@@ -28,7 +28,7 @@ a{color:inherit}
 .lang button[aria-pressed=true]{background:var(--tekst);color:#fff}
 header{position:relative;overflow:hidden;background:repeating-conic-gradient(from 0deg at 50% 60%,#ffd75e 0 10deg,#ffc93c 10deg 20deg);padding:72px 20px 90px;text-align:center}
 header::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:60px;background:var(--tlo);clip-path:ellipse(60% 100% at 50% 100%)}
-.edek{width:min(260px,60vw);aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 12px 0 rgba(29,27,58,.15);animation:hop 3s ease-in-out infinite}
+.edek{width:min(260px,60vw);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:8px solid #fff;box-shadow:0 12px 0 rgba(29,27,58,.15);animation:hop 3s ease-in-out infinite}
 @keyframes hop{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
 @media (prefers-reduced-motion:reduce){.edek{animation:none}}
 h1{font-size:clamp(44px,9vw,88px);line-height:1;margin:18px 0 8px;letter-spacing:1px;text-shadow:0 5px 0 #fff}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDEK Kids: robot Edek odpowiada na dziecięce „dlaczego?”</title>
+<meta name="description" content="EDEK Kids to kanał dla dzieci w wieku 3-7 lat. Robot Edek prostymi słowami i w kolorowych animacjach tłumaczy, dlaczego pada deszcz, jak działa magnes i skąd się bierze miód.">
+<meta property="og:title" content="EDEK Kids">
+<meta property="og:description" content="Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci w wieku 3-7 lat.">
+<meta property="og:image" content="https://edek.kids/img/og.jpg">
+<meta property="og:url" content="https://edek.kids/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="canonical" href="https://edek.kids/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids"]}
+</script>
+<style>
+:root{--zolty:#ffc93c;--pomarancz:#ff8a3d;--niebo:#5bc8ff;--fiolet:#8a5cf6;--rozowy:#ff5fa2;--ziel:#3ecf6e;--tekst:#1d1b3a;--tlo:#fffaf0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito","Trebuchet MS","Segoe UI Rounded","Segoe UI",system-ui,sans-serif;color:var(--tekst);background:var(--tlo);line-height:1.55;font-size:18px}
+a{color:inherit}
+.lang{position:fixed;top:14px;right:14px;z-index:5;display:flex;gap:6px}
+.lang button{border:3px solid var(--tekst);background:#fff;border-radius:999px;padding:4px 12px;font:800 14px/1 inherit;font-family:inherit;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--tekst);color:#fff}
+header{position:relative;overflow:hidden;background:repeating-conic-gradient(from 0deg at 50% 60%,#ffd75e 0 10deg,#ffc93c 10deg 20deg);padding:72px 20px 90px;text-align:center}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:60px;background:var(--tlo);clip-path:ellipse(60% 100% at 50% 100%)}
+.edek{width:min(260px,60vw);aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 12px 0 rgba(29,27,58,.15);animation:hop 3s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@media (prefers-reduced-motion:reduce){.edek{animation:none}}
+h1{font-size:clamp(44px,9vw,88px);line-height:1;margin:18px 0 8px;letter-spacing:1px;text-shadow:0 5px 0 #fff}
+h1 span{color:var(--rozowy)}
+.lead{font-size:clamp(19px,2.6vw,24px);font-weight:700;max-width:640px;margin:0 auto 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#ff0033;color:#fff;text-decoration:none;font-weight:900;font-size:20px;padding:14px 26px;border-radius:999px;border:4px solid var(--tekst);box-shadow:0 6px 0 var(--tekst);transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:28px;height:28px}
+main{max-width:1080px;margin:0 auto;padding:10px 20px 40px}
+section{margin:56px 0}
+h2{font-size:clamp(30px,5vw,44px);text-align:center;margin:0 0 8px}
+.pod{text-align:center;max-width:680px;margin:0 auto 28px;font-weight:600}
+.kroki{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.krok{background:#fff;border:4px solid var(--tekst);border-radius:22px;padding:22px;box-shadow:0 6px 0 var(--tekst)}
+.krok b{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;font-size:24px;color:#fff;margin-bottom:8px}
+.krok:nth-child(1) b{background:var(--niebo)}.krok:nth-child(2) b{background:var(--fiolet)}.krok:nth-child(3) b{background:var(--ziel)}
+.krok h3{margin:4px 0 6px;font-size:22px}
+.krok p{margin:0}
+.odcinki{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.odcinki figure{margin:0;background:#fff;border:4px solid var(--tekst);border-radius:18px;overflow:hidden;box-shadow:0 6px 0 var(--tekst)}
+.odcinki img{display:block;width:100%;height:auto}
+.odcinki figcaption{padding:10px 14px;font-weight:800}
+.tematy{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.tematy span{background:#fff;border:3px solid var(--tekst);border-radius:999px;padding:6px 14px;font-weight:800}
+.tematy span:nth-child(4n+1){background:#e4f6ff}.tematy span:nth-child(4n+2){background:#fff1c7}.tematy span:nth-child(4n+3){background:#ffe3f0}.tematy span:nth-child(4n){background:#e5fbe9}
+.rodzice{background:#fff;border:4px solid var(--tekst);border-radius:26px;padding:28px clamp(20px,4vw,44px);box-shadow:0 8px 0 var(--tekst)}
+.rodzice ul{margin:0;padding-left:22px}
+.rodzice li{margin:8px 0}
+.gdzie{text-align:center}
+.gdzie .wkrotce{margin-top:16px;font-weight:700;opacity:.75}
+footer{text-align:center;padding:34px 20px 50px;font-size:15px;opacity:.8}
+[data-l]{display:none}
+html[lang=pl] [data-l=pl],html[lang=en] [data-l=en]{display:revert}
+</style>
+</head>
+<body>
+<div class="lang" role="group" aria-label="Język / Language">
+  <button type="button" data-set="pl" aria-pressed="true">PL</button>
+  <button type="button" data-set="en" aria-pressed="false">EN</button>
+</div>
+
+<header>
+  <img class="edek" src="img/edek.jpg" width="512" height="512" alt="Robot Edek">
+  <h1>EDEK <span>Kids</span></h1>
+  <p class="lead" data-l="pl">Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci w wieku 3-7 lat.</p>
+  <p class="lead" data-l="en">Edek the robot answers kids' “why?” questions. Short episodes, songs and games for children aged 3-7.</p>
+  <a class="btn" href="https://www.youtube.com/@edekkids" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#ff0033" d="M9.7 15.1 15.5 12 9.7 8.9z"/></svg>
+    <span data-l="pl">Oglądaj na YouTube</span><span data-l="en">Watch on YouTube</span>
+  </a>
+</header>
+
+<main>
+  <section>
+    <h2 data-l="pl">Jak wygląda odcinek?</h2>
+    <h2 data-l="en">What is an episode like?</h2>
+    <div class="kroki">
+      <div class="krok"><b>1</b>
+        <h3 data-l="pl">Pytanie</h3><h3 data-l="en">A question</h3>
+        <p data-l="pl">Dlaczego pada deszcz? Jak działa magnes? Każdy odcinek zaczyna się od jednego dziecięcego pytania.</p>
+        <p data-l="en">Why does it rain? How does a magnet work? Every episode starts with one question a child would ask.</p>
+      </div>
+      <div class="krok"><b>2</b>
+        <h3 data-l="pl">Animacja</h3><h3 data-l="en">An animation</h3>
+        <p data-l="pl">Edek tłumaczy odpowiedź prostymi słowami i pokazuje ją w kolorowym świecie 3D.</p>
+        <p data-l="en">Edek explains the answer in simple words and shows it in a colourful 3D world.</p>
+      </div>
+      <div class="krok"><b>3</b>
+        <h3 data-l="pl">Rozmowa</h3><h3 data-l="en">A chat</h3>
+        <p data-l="pl">Na koniec Edek pyta dziecko o zdanie i czeka na odpowiedź, a potem zapowiada następne pytanie.</p>
+        <p data-l="en">At the end Edek asks the child what they think, waits for an answer and then teases the next question.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-l="pl">Odcinki</h2>
+    <h2 data-l="en">Episodes</h2>
+    <p class="pod" data-l="pl">Pogoda, kosmos, ciało, zwierzęta i to, skąd się biorą rzeczy wokół nas.</p>
+    <p class="pod" data-l="en">Weather, space, the human body, animals and where everyday things come from.</p>
+    <div class="odcinki">
+      <figure><img src="img/wulkan.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego wulkan wybucha?</span><span data-l="en">Why do volcanoes erupt?</span></figcaption></figure>
+      <figure><img src="img/tecza.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze tęcza?</span><span data-l="en">Where do rainbows come from?</span></figcaption></figure>
+      <figure><img src="img/burza.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze burza?</span><span data-l="en">Where do storms come from?</span></figcaption></figure>
+      <figure><img src="img/ksiezyc.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego Księżyc zmienia kształt?</span><span data-l="en">Why does the Moon change shape?</span></figcaption></figure>
+      <figure><img src="img/magnes.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego magnes przyciąga?</span><span data-l="en">Why do magnets attract?</span></figcaption></figure>
+      <figure><img src="img/kompas.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Jak działa kompas?</span><span data-l="en">How does a compass work?</span></figcaption></figure>
+      <figure><img src="img/samolot.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego samolot lata?</span><span data-l="en">How do planes fly?</span></figcaption></figure>
+      <figure><img src="img/snieg.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze śnieg?</span><span data-l="en">Where does snow come from?</span></figcaption></figure>
+    </div>
+    <div class="tematy" data-l="pl">
+      <span>Jak działa serce?</span><span>Dlaczego myjemy ręce?</span><span>Dlaczego śpimy?</span><span>Dlaczego ziewamy?</span>
+      <span>Skąd się bierze miód?</span><span>Skąd się bierze mleko?</span><span>Dlaczego koty mruczą?</span><span>Dlaczego zapinamy pasy?</span>
+      <span>Piosenka o liczeniu</span><span>Piosenka o kolorach</span><span>Piosenka o myciu zębów</span>
+    </div>
+    <div class="tematy" data-l="en">
+      <span>How does the heart work?</span><span>Why do we wash our hands?</span><span>Why do we sleep?</span><span>Why do we yawn?</span>
+      <span>Where does honey come from?</span><span>Where does milk come from?</span><span>Why do cats purr?</span><span>Why do we buckle up?</span>
+      <span>Counting song</span><span>Colours song</span><span>Tooth brushing song</span>
+    </div>
+  </section>
+
+  <section class="rodzice">
+    <h2 data-l="pl">Dla rodziców</h2>
+    <h2 data-l="en">For parents</h2>
+    <ul data-l="pl">
+      <li>Odcinki trwają 1-2 minuty, a dłuższe składanki około 15 minut.</li>
+      <li>Fakty sprawdzamy w źródłach naukowych i medycznych, a w opisie każdego odcinka podajemy, skąd pochodzą.</li>
+      <li>W odcinkach nie ma lokowania produktów ani strasznych scen.</li>
+      <li>Kanał na YouTube jest oznaczony jako przeznaczony dla dzieci.</li>
+      <li>Ta strona nie używa ciasteczek i nie zbiera żadnych danych.</li>
+    </ul>
+    <ul data-l="en">
+      <li>Episodes last 1-2 minutes, and longer compilations about 15 minutes.</li>
+      <li>We check the facts in scientific and medical sources and list them in every episode description.</li>
+      <li>There is no product placement and nothing scary.</li>
+      <li>The YouTube channel is set as made for kids.</li>
+      <li>This website uses no cookies and collects no data.</li>
+    </ul>
+  </section>
+
+  <section class="gdzie">
+    <h2 data-l="pl">Gdzie oglądać?</h2>
+    <h2 data-l="en">Where to watch?</h2>
+    <a class="btn" href="https://www.youtube.com/@edekkids" rel="noopener"><span>YouTube: @edekkids</span></a>
+    <p class="wkrotce" data-l="pl">Wkrótce także TikTok i Instagram. Na razie Edek mówi po polsku, kolejne języki są w drodze.</p>
+    <p class="wkrotce" data-l="en">TikTok and Instagram are coming soon. Edek speaks Polish for now, more languages are on the way.</p>
+  </section>
+</main>
+
+<footer>
+  <p>EDEK Kids · edek.kids</p>
+</footer>
+
+<script>
+(function(){
+  var d=document.documentElement,b=document.querySelectorAll('.lang button');
+  function ustaw(l){d.lang=l;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.set===l)});}
+  var q=new URLSearchParams(location.search).get('lang');
+  ustaw(q==='en'||q==='pl'?q:((navigator.language||'pl').toLowerCase().indexOf('pl')===0?'pl':'en'));
+  b.forEach(function(x){x.addEventListener('click',function(){ustaw(x.dataset.set)})});
+})();
+</script>
+</body>
+</html>

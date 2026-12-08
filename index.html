@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EDEK Kids: robot Edek odpowiada na dziecięce „dlaczego?”</title>
-<meta name="description" content="EDEK Kids to kanał dla dzieci w wieku 3-7 lat. Robot Edek prostymi słowami i w kolorowych animacjach tłumaczy, dlaczego pada deszcz, jak działa magnes i skąd się bierze miód.">
+<meta name="description" content="EDEK Kids to kanał dla dzieci. Robot Edek prostymi słowami i w kolorowych animacjach tłumaczy, dlaczego pada deszcz, jak działa magnes i skąd się bierze miód.">
 <meta property="og:title" content="EDEK Kids">
-<meta property="og:description" content="Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci w wieku 3-7 lat.">
+<meta property="og:description" content="Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci.">
 <meta property="og:image" content="https://edek.kids/img/og.jpg">
 <meta property="og:url" content="https://edek.kids/">
 <meta property="og:type" content="website">
@@ -84,6 +84,30 @@ h2{font-size:clamp(30px,5vw,44px);text-align:center;margin:0 0 8px}
 .rodzice li{margin:8px 0}
 .gdzie{text-align:center}
 .gdzie .wkrotce{margin-top:16px;font-weight:700;opacity:.75}
+#ogladaj{scroll-margin-top:20px}
+.ekran{position:relative;aspect-ratio:16/9;border:5px solid var(--tekst);border-radius:24px;overflow:hidden;box-shadow:0 8px 0 var(--tekst);background:#000;cursor:pointer;max-width:920px;margin:0 auto}
+.ekran img{width:100%;height:100%;object-fit:cover;display:block}
+.ekran iframe,.okno iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.graj{position:absolute;inset:0;margin:auto;width:104px;height:104px;border-radius:50%;background:#ff0033;border:5px solid #fff;display:grid;place-items:center;box-shadow:0 6px 0 rgba(0,0,0,.35);animation:puls 1.6s ease-in-out infinite;pointer-events:none}
+.graj::before{content:"";border-left:36px solid #fff;border-top:23px solid transparent;border-bottom:23px solid transparent;margin-left:10px}
+@keyframes puls{50%{transform:scale(1.08)}}
+.wybor{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.wybor button{border:4px solid var(--tekst);background:#fff;border-radius:999px;padding:8px 18px;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 4px 0 var(--tekst)}
+.wybor button[aria-pressed=true]{background:var(--zolty)}
+.shorty{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.short{position:relative;border:4px solid var(--tekst);border-radius:18px;overflow:hidden;box-shadow:0 5px 0 var(--tekst);background:#fff;cursor:pointer;padding:0;font:inherit;color:inherit;text-align:left;transition:transform .15s}
+.short:hover{transform:translateY(-4px) rotate(-1deg)}
+.short img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.short .znak{position:absolute;top:8px;left:8px;background:#ff3b6b;color:#fff;font-weight:900;border-radius:999px;padding:3px 10px;font-size:14px;border:3px solid #fff}
+.short.wkrotce{cursor:default}.short.wkrotce:hover{transform:none}.short.wkrotce img{filter:grayscale(.7) brightness(.8)}
+.short.wkrotce .znak{background:var(--tekst)}
+.okno{position:fixed;inset:0;background:rgba(29,27,58,.88);display:none;place-items:center;z-index:20;padding:16px}
+.okno.otwarte{display:grid}
+.okno .ramka{position:relative;height:min(80vh,760px);aspect-ratio:9/16;max-width:92vw;border:5px solid #fff;border-radius:22px;overflow:hidden;background:#000}
+.okno .pasek{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.okno .pasek button{border:4px solid #fff;background:var(--zolty);border-radius:999px;padding:8px 18px;font:inherit;font-weight:900;cursor:pointer}
+.okno .pasek button.zam{background:#fff}
+.btn-graj{background:var(--zolty);color:var(--tekst)}
 footer{text-align:center;padding:34px 20px 50px;font-size:15px;opacity:.8}
 html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
 </style>
@@ -100,11 +124,11 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
       <span class="kicker" data-l="pl"><a href="https://warchocki.pl" rel="noopener">Edward Warchocki</a> dla dzieci</span>
       <span class="kicker" data-l="en"><a href="https://warchocki.pl" rel="noopener">Edward Warchocki</a> for kids</span>
       <h1>EDEK <span class="kolory"><b>K</b><b>i</b><b>d</b><b>s</b></span></h1>
-      <p class="lead" data-l="pl">Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci w wieku 3-7 lat.</p>
-      <p class="lead" data-l="en">Edek the robot answers kids' “why?” questions. Short episodes, songs and games for children aged 3-7.</p>
+      <p class="lead" data-l="pl">Robot Edek odpowiada na dziecięce „dlaczego?”. Krótkie odcinki, piosenki i zabawy dla dzieci.</p>
+      <p class="lead" data-l="en">Edek the robot answers kids' “why?” questions. Short episodes, songs and games for kids.</p>
       <p class="lead2" data-l="pl">Edek to młodszy kolega robota Edwarda Warchockiego. Spokojnie i mądrze tłumaczy świat, a na koniec zawsze pyta dziecko, co o tym myśli.</p>
       <p class="lead2" data-l="en">Edek is the little buddy of Edward Warchocki, the famous Polish robot. He explains the world calmly and wisely, and always asks your child what they think.</p>
-      <div class="przyciski"><a class="btn" href="https://www.youtube.com/@edekkids" rel="noopener">
+      <div class="przyciski"><a class="btn btn-graj" href="#ogladaj"><span data-l="pl">▶ Oglądaj tutaj</span><span data-l="en">▶ Watch here</span></a><a class="btn" href="https://www.youtube.com/@edekkids" rel="noopener">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#ff0033" d="M9.7 15.1 15.5 12 9.7 8.9z"/></svg>
     <span data-l="pl">Oglądaj na YouTube</span><span data-l="en">Watch on YouTube</span>
   </a><a class="btn btn-tt" href="https://www.tiktok.com/@edekkids" rel="noopener" aria-label="TikTok @edekkids"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.6-.3-3.9-1.1v5.8c0 7.4-8 9.7-11.3 4.4-2.1-3.4-.8-9.4 6-9.6v3.3c-.5.1-1.1.2-1.6.4-1.5.5-2.4 1.5-2.1 3.2.5 3.2 6.4 4.2 5.9-2.1V3h3.1Z"/></svg><span>TikTok</span></a><a class="btn btn-ig" href="https://www.instagram.com/edekkids/" rel="noopener" aria-label="Instagram @edekkids"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.3 8c-.1-1.6-.4-3-1.6-4.2S17.1 2.3 15.5 2.2C13.8 2.1 10.2 2.1 8.5 2.2 6.9 2.3 5.5 2.6 4.3 3.8S2.8 6.4 2.7 8c-.1 1.7-.1 6.3 0 8 .1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.7.1 5.3.1 7 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.7.1-6.3 0-8Zm-2.1 9.9a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.3.4-5.3.4s-4.1.1-5.3-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.3-.4-5.9s-.1-4.5.4-5.9A3.3 3.3 0 0 1 6.7 4.2C8 3.7 11 3.8 12 3.8s4.1-.1 5.3.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.3.4 5.9s.1 4.5-.4 5.9Z"/></svg><span>Instagram</span></a></div>
@@ -122,6 +146,18 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
 </header>
 
 <main>
+  <section id="ogladaj">
+    <h2 data-l="pl">Obejrzyj z Edkiem</h2>
+    <h2 data-l="en">Watch with Edek</h2>
+    <p class="pod" data-l="pl">Kwadrans pytań, odpowiedzi i piosenek. Kliknij i oglądajcie razem.</p>
+    <p class="pod" data-l="en">Fifteen minutes of questions, answers and songs (in Polish). Press play and watch together.</p>
+    <div class="ekran" id="ekran" role="button" tabindex="0" aria-label="Odtwórz film"><img id="ekran-img" src="img/skladanka_02.jpg" width="960" height="540" alt="Edek tłumaczy pogodę i ruch"><span class="graj"></span></div>
+    <div class="wybor" id="wybor">
+      <button type="button" data-id="Bi0IP1QhcvE" data-img="img/skladanka_02.jpg" aria-pressed="true"><span data-l="pl">Pogoda i ruch</span><span data-l="en">Weather and motion</span></button>
+      <button type="button" data-id="PtlBtAfurQg" data-img="img/skladanka_03.jpg" aria-pressed="false"><span data-l="pl">Moje ciało</span><span data-l="en">My body</span></button>
+      <button type="button" data-lista="PLX0DukDt2ImA" data-img="img/skladanka_02.jpg" aria-pressed="false"><span data-l="pl">Wszystko po kolei</span><span data-l="en">Play everything</span></button>
+    </div>
+  </section>
   <section>
     <h2 data-l="pl">Jak wygląda odcinek?</h2>
     <h2 data-l="en">What is an episode like?</h2>
@@ -145,20 +181,12 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
   </section>
 
   <section>
-    <h2 data-l="pl">Odcinki</h2>
-    <h2 data-l="en">Episodes</h2>
-    <p class="pod" data-l="pl">Pogoda, kosmos, ciało, zwierzęta i to, skąd się biorą rzeczy wokół nas.</p>
-    <p class="pod" data-l="en">Weather, space, the human body, animals and where everyday things come from.</p>
-    <div class="odcinki">
-      <figure><img src="img/wulkan.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego wulkan wybucha?</span><span data-l="en">Why do volcanoes erupt?</span></figcaption></figure>
-      <figure><img src="img/tecza.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze tęcza?</span><span data-l="en">Where do rainbows come from?</span></figcaption></figure>
-      <figure><img src="img/burza.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze burza?</span><span data-l="en">Where do storms come from?</span></figcaption></figure>
-      <figure><img src="img/ksiezyc.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego Księżyc zmienia kształt?</span><span data-l="en">Why does the Moon change shape?</span></figcaption></figure>
-      <figure><img src="img/magnes.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego magnes przyciąga?</span><span data-l="en">Why do magnets attract?</span></figcaption></figure>
-      <figure><img src="img/kompas.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Jak działa kompas?</span><span data-l="en">How does a compass work?</span></figcaption></figure>
-      <figure><img src="img/samolot.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Dlaczego samolot lata?</span><span data-l="en">How do planes fly?</span></figcaption></figure>
-      <figure><img src="img/snieg.jpg" width="640" height="360" alt="" loading="lazy"><figcaption><span data-l="pl">Skąd się bierze śnieg?</span><span data-l="en">Where does snow come from?</span></figcaption></figure>
-    </div>
+    <h2 data-l="pl">Codziennie nowe pytanie</h2>
+    <h2 data-l="en">A new question every day</h2>
+    <p class="pod" data-l="pl">Codziennie po południu nowa minutowa bajka. Kliknij okładkę, a Edek zacznie opowiadać. Szare okładki czekają na premierę.</p>
+    <p class="pod" data-l="en">A new one-minute story every afternoon. Tap a cover and Edek starts talking. Grey covers are coming soon.</p>
+    <div class="shorty" id="shorty"></div>
+    <p class="pod" style="margin-top:30px" data-l="pl"><b>Edek już szykuje kolejne pytania:</b></p><p class="pod" style="margin-top:30px" data-l="en"><b>Coming next:</b></p>
     <div class="tematy" data-l="pl">
       <span>Jak działa serce?</span><span>Dlaczego myjemy ręce?</span><span>Dlaczego śpimy?</span><span>Dlaczego ziewamy?</span>
       <span>Skąd się bierze miód?</span><span>Skąd się bierze mleko?</span><span>Dlaczego koty mruczą?</span><span>Dlaczego zapinamy pasy?</span>
@@ -179,14 +207,14 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
       <li>Fakty sprawdzamy w źródłach naukowych i medycznych, a w opisie każdego odcinka podajemy, skąd pochodzą.</li>
       <li>W odcinkach nie ma lokowania produktów ani strasznych scen.</li>
       <li>Kanał na YouTube jest oznaczony jako przeznaczony dla dzieci.</li>
-      <li>Ta strona nie używa ciasteczek i nie zbiera żadnych danych.</li>
+      <li>Ta strona nie używa ciasteczek i nie zbiera danych. Film z YouTube ładuje się dopiero po kliknięciu, w trybie bez ciasteczek reklamowych (youtube-nocookie.com).</li>
     </ul>
     <ul data-l="en">
       <li>Episodes last 1-2 minutes, and longer compilations about 15 minutes.</li>
       <li>We check the facts in scientific and medical sources and list them in every episode description.</li>
       <li>There is no product placement and nothing scary.</li>
       <li>The YouTube channel is set as made for kids.</li>
-      <li>This website uses no cookies and collects no data.</li>
+      <li>This website uses no cookies and collects no data. A YouTube video loads only after you press play, in privacy-enhanced mode (youtube-nocookie.com).</li>
     </ul>
   </section>
 
@@ -202,6 +230,10 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
   </section>
 </main>
 
+<div class="okno" id="okno" role="dialog" aria-modal="true" aria-label="Film">
+  <div><div class="ramka" id="ramka"></div>
+  <div class="pasek"><button type="button" id="dalej"><span data-l="pl">Następne pytanie ▶</span><span data-l="en">Next question ▶</span></button><button type="button" class="zam" id="zamknij"><span data-l="pl">Zamknij</span><span data-l="en">Close</span></button></div></div>
+</div>
 <footer>
   <p>EDEK Kids · edek.kids</p>
 </footer>
@@ -213,6 +245,37 @@ html[lang=pl] [data-l=en],html[lang=en] [data-l=pl]{display:none!important}
   var q=new URLSearchParams(location.search).get('lang');
   ustaw(q==='en'||q==='pl'?q:((navigator.language||'pl').toLowerCase().indexOf('pl')===0?'pl':'en'));
   b.forEach(function(x){x.addEventListener('click',function(){ustaw(x.dataset.set)})});
+})();
+</script>
+<script>
+(function(){
+  var NC='https://www.youtube-nocookie.com/embed/';
+  function iframe(src,tytul){var f=document.createElement('iframe');f.src=src;f.title=tytul||'EDEK Kids';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;return f;}
+  var ekran=document.getElementById('ekran'),img=document.getElementById('ekran-img'),wyb=document.querySelectorAll('#wybor button'),akt=wyb[0];
+  function graj(){var src=akt.dataset.lista?NC+'videoseries?list='+akt.dataset.lista+'&autoplay=1&rel=0':NC+akt.dataset.id+'?autoplay=1&rel=0&playsinline=1';ekran.innerHTML='';ekran.appendChild(iframe(src));ekran.style.cursor='default';}
+  ekran.addEventListener('click',function(){if(!ekran.querySelector('iframe'))graj();});
+  ekran.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();graj();}});
+  wyb.forEach(function(b){b.addEventListener('click',function(){akt=b;wyb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});graj();});});
+  var S=[['w_pDSYsjuxg','2026-12-08','wulkan','Dlaczego wulkan wybucha?'],['U6sJpNWjzUU','2026-12-08','deszcz','Skąd się bierze deszcz?'],['8sgEJL8E3qU','2026-12-08','tecza','Jak powstaje tęcza?'],
+   ['KkjRzqQUxpw','2026-12-09','ksiezyc','Dlaczego Księżyc zmienia kształt?'],['e36bP7OgoeA','2026-12-10','prad','Jak działa prąd?'],['1r72aMWlELc','2026-12-11','zeby','Dlaczego myjemy zęby?'],
+   ['ftC1sRTOhO8','2026-12-12','kompas','Jak działa kompas?'],['B2l2Mug6K-U','2026-12-13','dzien_noc','Dlaczego jest dzień i noc?'],['LZtxKqUSMxY','2026-12-14','rybki','Jak oddychają rybki?'],
+   ['q0ws3XLsFJM','2026-12-15','magnes_pion1','Dlaczego magnes przyciąga? (1/2)'],['HAjA2VUeARg','2026-12-16','magnes_pion2','Dlaczego magnes przyciąga? (2/2)'],
+   ['_a2b5hBMQPo','2026-12-17','snieg_pion1','Skąd się bierze śnieg? (1/2)'],['xd9bon242Hw','2026-12-18','snieg_pion2','Skąd się bierze śnieg? (2/2)']];
+  var teraz=new Date(),pl=document.documentElement.lang!=='en';
+  function od(x){return new Date(x[1]+'T17:45:00+01:00');}
+  var gotowe=S.filter(function(x){return od(x)<=teraz}).reverse(),wkrotce=S.filter(function(x){return od(x)>teraz});
+  var siatka=document.getElementById('shorty'),okno=document.getElementById('okno'),ramka=document.getElementById('ramka'),nr=0;
+  function otworz(i){nr=i;var x=gotowe[i];ramka.innerHTML='';ramka.appendChild(iframe(NC+x[0]+'?autoplay=1&rel=0&playsinline=1',x[3]));okno.classList.add('otwarte');}
+  function zamknij(){okno.classList.remove('otwarte');ramka.innerHTML='';}
+  document.getElementById('zamknij').addEventListener('click',zamknij);
+  okno.addEventListener('click',function(e){if(e.target===okno)zamknij();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')zamknij();});
+  document.getElementById('dalej').addEventListener('click',function(){otworz((nr+1)%gotowe.length);});
+  gotowe.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.className='short';b.setAttribute('aria-label',x[3]);
+    var nowe=(teraz-od(x))<2*864e5;b.innerHTML='<img src="img/pion/'+x[2]+'.jpg" width="450" height="800" alt="" loading="lazy">'+(nowe?'<span class="znak">NOWE</span>':'');
+    b.addEventListener('click',function(){otworz(i)});siatka.appendChild(b);});
+  wkrotce.forEach(function(x){var d=document.createElement('div');d.className='short wkrotce';d.setAttribute('aria-label',x[3]);var dz=x[1].slice(8,10).replace(/^0/,'')+'.'+x[1].slice(5,7);
+    d.innerHTML='<img src="img/pion/'+x[2]+'.jpg" width="450" height="800" alt="" loading="lazy"><span class="znak">'+(document.documentElement.lang==='en'?'Soon ':'Premiera ')+dz+'</span>';siatka.appendChild(d);});
 })();
 </script>
 <script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>

@@ -103,3 +103,12 @@ footer{border-top:2px solid var(--ink);margin-top:60px;padding:24px 0 40px;flex-
 .finish h3{margin-top:8px;font-size:25px}
 .finish summary{color:#42348b}
 @media(max-width:600px){.lesson .strip,.words{grid-template-columns:1fr;gap:14px}.lesson .strip img{max-width:380px}}
+.quiz-read .finish{margin-top:20px}
+.quiz-read h3{margin-top:6px;font-size:clamp(20px,3vw,24px)}
+.quiz-read ul{padding-left:22px}
+.quiz-read summary{padding:10px 0;font-weight:bold;cursor:pointer}
+.quiz-read details{border-top:1px solid #1d1b3a26}
+.quiz-read p{margin-top:10px}
+#quiz:focus-visible{outline:3px solid #6b32d8;outline-offset:4px;border-radius:20px}
+.quiz-read summary{min-height:44px}
+@media(max-width:420px){.quiz-read .finish{padding:16px}}

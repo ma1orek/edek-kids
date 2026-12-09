@@ -38,3 +38,5 @@
 .activity a{display:inline-block;font-weight:bold;padding-block:10px;line-height:1.35}
 .all-parts{margin:0 18px 6px}
 @media(max-width:700px){.activity{font-size:16px}.activity summary{padding:11px 14px}.activity p{padding-inline:14px}.choices,.all-parts{margin-inline:14px}.filters{margin-top:22px}}
+.read-links{display:flex;flex-wrap:wrap;gap:0 18px;font-size:16px;font-weight:bold}
+.read-links a{display:inline-flex;align-items:center;min-height:44px}

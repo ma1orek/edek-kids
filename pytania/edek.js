@@ -45,7 +45,10 @@ if (data) {
   }
   next.addEventListener('click', () => { i = (i + 1) % questions.length; show(); prompt.focus(); });
   show();
-  one('#quiz').hidden = false;
+  const live = one('#quiz-live') || one('#quiz');
+  live.hidden = false;
+  const reading = one('.quiz-read');
+  if (reading) reading.hidden = true;
   if (one('#jump')) one('#jump').hidden = false;
 }
 if (one('#tools')) {

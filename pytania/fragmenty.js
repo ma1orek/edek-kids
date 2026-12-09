@@ -8,7 +8,6 @@ for (const bar of document.querySelectorAll('.part-tools')) {
   for (const button of bar.querySelectorAll('button[data-intro]')) {
     const english = button.lang === 'en';
     const text = button.dataset.intro + '\n' + url.href;
-    button.hidden = false;
     button.addEventListener('click', async () => {
       const current = ++attempt;
       clearTimeout(timeout);
@@ -34,5 +33,7 @@ for (const bar of document.querySelectorAll('.part-tools')) {
         field.select();
       }
     });
+    button.hidden = false;
+    bar.querySelector('.manual')?.remove();
   }
 }

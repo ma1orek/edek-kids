@@ -31,9 +31,11 @@
       lessons.some(a => normalize(a.dataset.en).some(w => tokens.includes(w)));
     const train = any(/^(pociag\w*|wagon\w*|konduktor\w*|sylab\w*|peron\w*)$/);
     const car = any(/^(samochod\w*|auto|autem|auta|aucie)$/);
-    const trip = any(travel) ||
+    const offlineGame = any(/^(zabaw\w*|zagad\w*|gry|gra|grac)$/) &&
+      /\b(offline|bez (sieci|internetu|zasiegu|wi fi|wifi))\b/.test(phrase);
+    const trip = offlineGame || any(travel) ||
       /\b(bez (ekranu|telefonu|tabletu)|za oknem|do samolotu|w samolocie)\b/.test(phrase);
-    const gamesOnly = trip && (any(/^(zabaw\w*|zagad\w*|sylab\w*|konduktor\w*|komunikat\w*)$/) ||
+    const gamesOnly = trip && (offlineGame || any(/^(zabaw\w*|zagad\w*|sylab\w*|konduktor\w*|komunikat\w*)$/) ||
       /\b(bez (ekranu|telefonu|tabletu)|czym zajac)\b/.test(phrase));
     const travelGame = any(/^sylab/) ? '#sylaby' : any(/^(konduktor|komunikat)/) ? '#komunikaty' :
       phrase.includes('za oknem') ? '#okno' : '';

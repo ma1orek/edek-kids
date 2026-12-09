@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edek.kids/</loc>
     <lastmod>2026-12-09</lastmod>
@@ -47,14 +47,38 @@
   <url>
     <loc>https://edek.kids/pytania/skad-sie-bierze-deszcz/</loc>
     <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://edek.kids/img/pion/deszcz.jpg</video:thumbnail_loc>
+      <video:title>Skąd się bierze deszcz? Edek tłumaczy #shorts</video:title>
+      <video:description>W chmurze unoszą się maleńkie kropelki wody. Gdy wpadają na siebie, mogą się połączyć w większe krople. Kiedy krople są już za ciężkie, by powietrze mogło je unieść, spadają na ziemię jako deszcz!</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/U6sJpNWjzUU</video:player_loc>
+      <video:duration>71</video:duration>
+      <video:publication_date>2026-12-08T18:48:47+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://edek.kids/pytania/jak-powstaje-tecza/</loc>
     <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://edek.kids/img/pion/tecza.jpg</video:thumbnail_loc>
+      <video:title>Jak powstaje tęcza? Edek wchodzi do kropelki #shorts</video:title>
+      <video:description>W świetle słonecznym kryje się mnóstwo kolorów. Gdy światło wpada do kropli deszczu, odbija się w środku i wychodzi, każdy kolor skręca trochę inaczej. Z wielu kropelek docierają do naszych oczu kolory, które układają się w łuk.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/8sgEJL8E3qU</video:player_loc>
+      <video:duration>80</video:duration>
+      <video:publication_date>2026-12-08T18:49:25+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://edek.kids/pytania/dlaczego-wulkan-wybucha/</loc>
     <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://edek.kids/img/pion/wulkan.jpg</video:thumbnail_loc>
+      <video:title>Dlaczego wulkan wybucha? Edek zagląda pod ziemię #shorts</video:title>
+      <video:description>Pod wulkanem jest gorąca, stopiona skała, czyli magma. Gdy jest lepka jak gęsty miód, pęcherzykom gazu trudno się z niej wydostać. Gaz napiera coraz mocniej, aż może wyrzucić magmę w górę!</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/w_pDSYsjuxg</video:player_loc>
+      <video:duration>74</video:duration>
+      <video:publication_date>2026-12-08T18:47:56+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://edek.kids/pytania/jak-powstaje-snieg/</loc>

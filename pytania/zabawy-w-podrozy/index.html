@@ -22,6 +22,8 @@
 <style>
     .trip,.trips #wybor{scroll-margin-top:24px}
     .trip>h2{margin-top:8px}
+    .riddle .hint{display:none}
+    .riddle:target .hint{display:block;color:#403468}
     .trip .riddle{margin:18px 0;box-shadow:0 4px var(--ink)}
     .trip .riddle h3{margin:0;font:700 clamp(18px,2.1vw,22px)/1.4 "Trebuchet MS","Segoe UI",sans-serif}
     .riddle .label{display:table;padding:7px 10px;border-radius:10px;font-size:12px;background:#cbeaff;margin-bottom:12px}
@@ -34,7 +36,18 @@
     .riddle details p{margin:0 0 10px}
     .sr-trip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
     @media(max-width:500px){.trip .riddle{padding:16px}.trips #wybor{gap:12px}.trips #wybor .pill{font-size:15px;padding:10px 12px}}
-    </style></head>
+    </style><style>
+.riddle[id]{scroll-margin-top:18px}
+.riddle:target,.detectives section:target>.quiz{outline:4px solid #6336b5;outline-offset:4px}
+.part-tools{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;border-top:1px solid #1d1b3a26;margin-top:18px;padding-top:8px}
+.part-tools a,.part-tools button{font:700 15px/1.35 "Trebuchet MS","Segoe UI",sans-serif;min-height:44px;display:inline-flex;align-items:center}
+.part-tools button{padding:7px 12px;color:var(--ink);border:2px solid var(--ink);border-radius:16px;background:#fff}
+.part-tools [hidden]{display:none}
+.part-tools button:hover{background:#ffedb9}
+.part-tools output{font-size:15px;flex-basis:100%}
+.part-tools output:empty{display:none}
+.part-tools textarea{font:16px/1.4 "Trebuchet MS","Segoe UI",sans-serif;width:100%;padding:10px;border:2px solid var(--ink);border-radius:8px}
+</style><script defer src="../fragmenty.js"></script></head>
 <body class="article" style="--accent:#afe7ff">
 <nav aria-label="Nawigacja"><a class="brand" href="../../"><img src="../../img/edek.jpg" width="53" height="53" alt="">EDEK Kids</a><a href="../">← Wszystkie pytania</a></nav>
 <main><article class="trips"><div class="band"><div class="wrap hero">
@@ -48,40 +61,67 @@
     <p><strong>W samochodzie telefon obsługuje wyłącznie pasażer.</strong> Jeśli jedziesz z dzieckiem jako kierowca bez drugiego dorosłego, zostawcie zagadki na postój.</p></aside>
     <section id="okno" class="block explain trip">
       <span class="label">ZABAWA 1 Z 3</span><h2>Kto jedzie na gapę?</h2>
-      <p>Przeczytaj po jednej wskazówce. Po każdej zrób przerwę. Gdy dziecko zgadnie, niech wymyśli własną wskazówkę dla następnego pasażera.</p><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 1 Z 9</span>Nie mam walizki, a wędruję po całym świecie. Poruszam gałęziami. Gdy pociąg stoi na stacji, nadal potrafię poruszać flagą. Kim jestem?</h3>
+      <p>Przeczytaj po jednej wskazówce. Po każdej zrób przerwę. Gdy dziecko zgadnie, niech wymyśli własną wskazówkę dla następnego pasażera.</p><div class="finish riddle" id="zagadka-1" tabindex="-1">
+        <span class="label">ZAGADKA 1 Z 9</span><p class="note hint">Zgadnij, co opisuje Edek.</p><h3>Nie mam walizki, a wędruję po całym świecie. Poruszam gałęziami. Gdy pociąg stoi na stacji, nadal potrafię poruszać flagą. Kim jestem?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 1</span></summary>
-        <p><strong>Wiatrem.</strong> Wiatr to powietrze w ruchu. Z wagonu trudno go zobaczyć, ale gałęzie i flagi zdradzają, że wieje.</p><a href="../skad-sie-bierze-wiatr/">Skąd się bierze wiatr? →</a></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 2 Z 9</span>Przylatuję z chmury. Mam ramiona, choć nie noszę kurtki. Gdy usiądę na ciepłej szybie, zostaje po mnie kropelka. Kim jestem?</h3>
+        <p><strong>Wiatrem.</strong> Wiatr to powietrze w ruchu. Z wagonu trudno go zobaczyć, ale gałęzie i flagi zdradzają, że wieje.</p><a href="../skad-sie-bierze-wiatr/">Skąd się bierze wiatr? →</a></details><div class="part-tools">
+    <a href="#zagadka-1" aria-label="Link do zagadki. Zagadka 1">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zgadnij, co opisuje Edek. Nie mam walizki, a wędruję po całym świecie. Poruszam gałęziami. Gdy pociąg stoi na stacji, nadal potrafię poruszać flagą. Kim jestem?" aria-label="Kopiuj tekst z linkiem. Zagadka 1">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-2" tabindex="-1">
+        <span class="label">ZAGADKA 2 Z 9</span><p class="note hint">Zgadnij, co opisuje Edek.</p><h3>Przylatuję z chmury. Mam ramiona, choć nie noszę kurtki. Gdy usiądę na ciepłej szybie, zostaje po mnie kropelka. Kim jestem?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 2</span></summary>
-        <p><strong>Płatkiem śniegu.</strong> Płatek składa się z kryształków lodu. Na ciepłej szybie lód się topi. Dlatego na miejscu białej gwiazdki możesz zobaczyć wodę.</p><a href="../jak-powstaje-snieg/">Jak powstaje śnieg? →</a></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 3 Z 9</span>W dzień zaglądam do wagonu. W długim tunelu znikam. Kiedy wyjeżdżamy na otwartą przestrzeń, znów mogę ogrzać ci kolana przez szybę. Czym jestem?</h3>
+        <p><strong>Płatkiem śniegu.</strong> Płatek składa się z kryształków lodu. Na ciepłej szybie lód się topi. Dlatego na miejscu białej gwiazdki możesz zobaczyć wodę.</p><a href="../jak-powstaje-snieg/">Jak powstaje śnieg? →</a></details><div class="part-tools">
+    <a href="#zagadka-2" aria-label="Link do zagadki. Zagadka 2">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zgadnij, co opisuje Edek. Przylatuję z chmury. Mam ramiona, choć nie noszę kurtki. Gdy usiądę na ciepłej szybie, zostaje po mnie kropelka. Kim jestem?" aria-label="Kopiuj tekst z linkiem. Zagadka 2">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-3" tabindex="-1">
+        <span class="label">ZAGADKA 3 Z 9</span><p class="note hint">Zgadnij, co opisuje Edek.</p><h3>W dzień zaglądam do wagonu. W długim tunelu znikam. Kiedy wyjeżdżamy na otwartą przestrzeń, znów mogę ogrzać ci kolana przez szybę. Czym jestem?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 3</span></summary>
-        <p><strong>Światłem słonecznym.</strong> Ściany i dach tunelu zasłaniają słońce. Za tunelem promienie znów mogą wpaść przez okno i ogrzać ubranie.</p><a href="../dlaczego-slonce-swieci-i-grzeje/">Dlaczego Słońce grzeje? →</a></details></div>
+        <p><strong>Światłem słonecznym.</strong> Ściany i dach tunelu zasłaniają słońce. Za tunelem promienie znów mogą wpaść przez okno i ogrzać ubranie.</p><a href="../dlaczego-slonce-swieci-i-grzeje/">Dlaczego Słońce grzeje? →</a></details><div class="part-tools">
+    <a href="#zagadka-3" aria-label="Link do zagadki. Zagadka 3">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zgadnij, co opisuje Edek. W dzień zaglądam do wagonu. W długim tunelu znikam. Kiedy wyjeżdżamy na otwartą przestrzeń, znów mogę ogrzać ci kolana przez szybę. Czym jestem?" aria-label="Kopiuj tekst z linkiem. Zagadka 3">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div>
       <a href="#wybor">Wróć do wyboru zabawy ↑</a></section><section id="komunikaty" class="block explain trip">
       <span class="label">ZABAWA 2 Z 3</span><h2>Edek pomylił jedno słowo</h2>
-      <p>Zagraj konduktora i przeczytaj komunikat poważnym głosem. Dziecko woła „Pomyłka!” i poprawia jedno słowo. Jeśli pasuje kilka odpowiedzi, wypróbujcie każdą.</p><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 4 Z 9</span>„Uwaga, uwaga! Na stacji czeka na nas pociąg złożony z lokomotywy i siedmiu ogórków”. Co doczepiono do lokomotywy?</h3>
+      <p>Zagraj konduktora i przeczytaj komunikat poważnym głosem. Dziecko woła „Pomyłka!” i poprawia jedno słowo. Jeśli pasuje kilka odpowiedzi, wypróbujcie każdą.</p><div class="finish riddle" id="zagadka-4" tabindex="-1">
+        <span class="label">ZAGADKA 4 Z 9</span><p class="note hint">Popraw jedno słowo w komunikacie Edka.</p><h3>„Uwaga, uwaga! Na stacji czeka na nas pociąg złożony z lokomotywy i siedmiu ogórków”. Co doczepiono do lokomotywy?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 4</span></summary>
-        <p><strong>Siedem wagonów.</strong> Zamień „ogórków” na „wagonów”. A gdyby to był pociąg towarowy, czy w jednym z wagonów mogłyby jechać ogórki?</p></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 5 Z 9</span>„Prosimy o spojrzenie przez okno. Nad lasem leci samolot z dwoma naleśnikami”. Co powinien mieć po bokach?</h3>
+        <p><strong>Siedem wagonów.</strong> Zamień „ogórków” na „wagonów”. A gdyby to był pociąg towarowy, czy w jednym z wagonów mogłyby jechać ogórki?</p></details><div class="part-tools">
+    <a href="#zagadka-4" aria-label="Link do zagadki. Zagadka 4">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Popraw jedno słowo w komunikacie Edka. „Uwaga, uwaga! Na stacji czeka na nas pociąg złożony z lokomotywy i siedmiu ogórków”. Co doczepiono do lokomotywy?" aria-label="Kopiuj tekst z linkiem. Zagadka 4">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-5" tabindex="-1">
+        <span class="label">ZAGADKA 5 Z 9</span><p class="note hint">Popraw jedno słowo w komunikacie Edka.</p><h3>„Prosimy o spojrzenie przez okno. Nad lasem leci samolot z dwoma naleśnikami”. Co powinien mieć po bokach?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 5</span></summary>
-        <p><strong>Dwa skrzydła.</strong> Powiedz „z dwoma skrzydłami”. Kiedy samolot leci, powietrze opływa skrzydła i pomaga unieść maszynę.</p><a href="../dlaczego-samolot-lata/">Jak ciężki samolot utrzymuje się w powietrzu? →</a></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 6 Z 9</span>„Znaleziono kompas. Jego igła wskazuje północ i niedzielę”. Jaki kierunek zniknął z komunikatu?</h3>
+        <p><strong>Dwa skrzydła.</strong> Powiedz „z dwoma skrzydłami”. Kiedy samolot leci, powietrze opływa skrzydła i pomaga unieść maszynę.</p><a href="../dlaczego-samolot-lata/">Jak ciężki samolot utrzymuje się w powietrzu? →</a></details><div class="part-tools">
+    <a href="#zagadka-5" aria-label="Link do zagadki. Zagadka 5">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Popraw jedno słowo w komunikacie Edka. „Prosimy o spojrzenie przez okno. Nad lasem leci samolot z dwoma naleśnikami”. Co powinien mieć po bokach?" aria-label="Kopiuj tekst z linkiem. Zagadka 5">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-6" tabindex="-1">
+        <span class="label">ZAGADKA 6 Z 9</span><p class="note hint">Popraw jedno słowo w komunikacie Edka.</p><h3>„Znaleziono kompas. Jego igła wskazuje północ i niedzielę”. Jaki kierunek zniknął z komunikatu?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 6</span></summary>
-        <p><strong>Południe.</strong> Zamień „niedzielę” na „południe”. Jeden koniec igły kompasu wskazuje w przybliżeniu północ, a drugi południe. Czy słowo „południe” może też oznaczać porę dnia?</p><a href="../jak-dziala-kompas/">Skąd kompas wie, gdzie jest północ? →</a></details></div>
+        <p><strong>Południe.</strong> Zamień „niedzielę” na „południe”. Jeden koniec igły kompasu wskazuje w przybliżeniu północ, a drugi południe. Czy słowo „południe” może też oznaczać porę dnia?</p><a href="../jak-dziala-kompas/">Skąd kompas wie, gdzie jest północ? →</a></details><div class="part-tools">
+    <a href="#zagadka-6" aria-label="Link do zagadki. Zagadka 6">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Popraw jedno słowo w komunikacie Edka. „Znaleziono kompas. Jego igła wskazuje północ i niedzielę”. Jaki kierunek zniknął z komunikatu?" aria-label="Kopiuj tekst z linkiem. Zagadka 6">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div>
       <a href="#wybor">Wróć do wyboru zabawy ↑</a></section><section id="sylaby" class="block explain trip">
       <span class="label">ZABAWA 3 Z 3</span><h2>Wagony w złej kolejności</h2>
-      <p>Każdy wyraz ma dwa wagony, czyli dwie sylaby. Edek zamienił je miejscami. Powiedz powoli obie części. Dziecko przenosi drugi wagon na początek. Na próbę powiedz „ma, zi”. Po zamianie usłyszycie „zi, ma”. Zima!</p><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 7 Z 9</span>„Let, bi”. Może być papierowy albo na ekranie telefonu. Pokazujemy go podczas kontroli. Co to?</h3>
+      <p>Każdy wyraz ma dwa wagony, czyli dwie sylaby. Edek zamienił je miejscami. Powiedz powoli obie części. Dziecko przenosi drugi wagon na początek. Na próbę powiedz „ma, zi”. Po zamianie usłyszycie „zi, ma”. Zima!</p><div class="finish riddle" id="zagadka-7" tabindex="-1">
+        <span class="label">ZAGADKA 7 Z 9</span><p class="note hint">Zamień sylaby miejscami i odgadnij słowo.</p><h3>„Let, bi”. Może być papierowy albo na ekranie telefonu. Pokazujemy go podczas kontroli. Co to?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 7</span></summary>
-        <p><strong>Bilet.</strong> Najpierw „bi”, potem „let”. Powiedzcie razem „bi-let”. Jakie inne słowo zaczyna się tak jak bilet? Może „bibuła”?</p></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 8 Z 9</span>„Ba, tor”. Ma uszy, ale nic nimi nie słyszy. Można do niej włożyć kanapkę i książkę. Co to?</h3>
+        <p><strong>Bilet.</strong> Najpierw „bi”, potem „let”. Powiedzcie razem „bi-let”. Jakie inne słowo zaczyna się tak jak bilet? Może „bibuła”?</p></details><div class="part-tools">
+    <a href="#zagadka-7" aria-label="Link do zagadki. Zagadka 7">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zamień sylaby miejscami i odgadnij słowo. „Let, bi”. Może być papierowy albo na ekranie telefonu. Pokazujemy go podczas kontroli. Co to?" aria-label="Kopiuj tekst z linkiem. Zagadka 7">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-8" tabindex="-1">
+        <span class="label">ZAGADKA 8 Z 9</span><p class="note hint">Zamień sylaby miejscami i odgadnij słowo.</p><h3>„Ba, tor”. Ma uszy, ale nic nimi nie słyszy. Można do niej włożyć kanapkę i książkę. Co to?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 8</span></summary>
-        <p><strong>Torba.</strong> Najpierw „tor”, potem „ba”. W słowie „tor-ba” ukrył się nawet cały tor. Gdy torba ma uszy, można ją za nie złapać.</p></details></div><div class="finish riddle">
-        <h3><span class="label">ZAGADKA 9 Z 9</span>„Ron, pe”. To na nim czekamy na pociąg. Kiedy pociąg rusza, to miejsce zostaje na stacji. Co to?</h3>
+        <p><strong>Torba.</strong> Najpierw „tor”, potem „ba”. W słowie „tor-ba” ukrył się nawet cały tor. Gdy torba ma uszy, można ją za nie złapać.</p></details><div class="part-tools">
+    <a href="#zagadka-8" aria-label="Link do zagadki. Zagadka 8">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zamień sylaby miejscami i odgadnij słowo. „Ba, tor”. Ma uszy, ale nic nimi nie słyszy. Można do niej włożyć kanapkę i książkę. Co to?" aria-label="Kopiuj tekst z linkiem. Zagadka 8">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div><div class="finish riddle" id="zagadka-9" tabindex="-1">
+        <span class="label">ZAGADKA 9 Z 9</span><p class="note hint">Zamień sylaby miejscami i odgadnij słowo.</p><h3>„Ron, pe”. To na nim czekamy na pociąg. Kiedy pociąg rusza, to miejsce zostaje na stacji. Co to?</h3>
         <details><summary>Odkryj odpowiedź <span class="sr-trip">do zagadki 9</span></summary>
-        <p><strong>Peron.</strong> Najpierw „pe”, potem „ron”. Powiedzcie „pe-ron” i wystukajcie palcem na kolanie po jednym stuknięciu na każdą sylabę.</p></details></div>
+        <p><strong>Peron.</strong> Najpierw „pe”, potem „ron”. Powiedzcie „pe-ron” i wystukajcie palcem na kolanie po jednym stuknięciu na każdą sylabę.</p></details><div class="part-tools">
+    <a href="#zagadka-9" aria-label="Link do zagadki. Zagadka 9">Link do zagadki</a>
+    <button hidden type="button" data-intro="Zagadka na podróż z Edkiem. Zamień sylaby miejscami i odgadnij słowo. „Ron, pe”. To na nim czekamy na pociąg. Kiedy pociąg rusza, to miejsce zostaje na stacji. Co to?" aria-label="Kopiuj tekst z linkiem. Zagadka 9">Kopiuj tekst z linkiem</button>
+    <output role="status"></output></div></div>
       <a href="#wybor">Wróć do wyboru zabawy ↑</a></section>
     <section class="block explain"><h2>Jeszcze jedna stacja?</h2>
     <p>Zamieńcie się rolami. Niech dziecko wybierze w myślach coś z przedziału. Poproś o trzy podpowiedzi. Jaki to ma kształt? Do czego służy? Gdzie można to znaleźć?</p>

@@ -1,0 +1,16 @@
+# EDEK Kids
+
+> Krótkie polskie filmy edukacyjne z robotem Edkiem i rodzinne quizy dla dzieci w wieku 3-7 lat. Każda strona tematyczna zawiera źródło dla dorosłych.
+
+## Oficjalne materiały
+
+- [EDEK Kids](https://edek.kids/)
+- [Kanał na YouTube](https://www.youtube.com/@edekkids)
+- [Pytania Edka](https://edek.kids/pytania/)
+- [Kanał RSS](https://edek.kids/pytania/feed.xml)
+
+## Pytania dzieci
+
+- [Skąd się bierze deszcz?](https://edek.kids/pytania/skad-sie-bierze-deszcz/)
+- [Jak powstaje tęcza?](https://edek.kids/pytania/jak-powstaje-tecza/)
+- [Dlaczego wulkan wybucha?](https://edek.kids/pytania/dlaczego-wulkan-wybucha/)

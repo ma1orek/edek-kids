@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Pytania Edka | EDEK Kids</title>
+    <link>https://edek.kids/pytania/</link>
+    <description>Jak odpowiedzieć na dziecięce pytania? Robot Edek tłumaczy świat po polsku. Krótkie filmy, rodzinne quizy i wyjaśnienia dla rodziców i nauczycieli.</description>
+    <language>pl</language>
+    <item>
+      <title>Dlaczego wulkan wybucha?</title>
+      <link>https://edek.kids/pytania/dlaczego-wulkan-wybucha/</link>
+      <guid>https://edek.kids/pytania/dlaczego-wulkan-wybucha/</guid>
+      <description>Pod wulkanem jest gorąca, stopiona skała, czyli magma. Gdy jest lepka jak gęsty miód, pęcherzykom gazu trudno się z niej wydostać. Gaz napiera coraz mocniej, aż może wyrzucić magmę w górę!</description>
+    </item>
+    <item>
+      <title>Jak powstaje tęcza?</title>
+      <link>https://edek.kids/pytania/jak-powstaje-tecza/</link>
+      <guid>https://edek.kids/pytania/jak-powstaje-tecza/</guid>
+      <description>W świetle słonecznym kryje się mnóstwo kolorów. Gdy światło wpada do kropli deszczu, odbija się w środku i wychodzi, każdy kolor skręca trochę inaczej. Z wielu kropelek docierają do naszych oczu kolory, które układają się w łuk.</description>
+    </item>
+    <item>
+      <title>Skąd się bierze deszcz?</title>
+      <link>https://edek.kids/pytania/skad-sie-bierze-deszcz/</link>
+      <guid>https://edek.kids/pytania/skad-sie-bierze-deszcz/</guid>
+      <description>W chmurze unoszą się maleńkie kropelki wody. Gdy wpadają na siebie, mogą się połączyć w większe krople. Kiedy krople są już za ciężkie, by powietrze mogło je unieść, spadają na ziemię jako deszcz!</description>
+    </item>
+  </channel>
+</rss>

@@ -16,3 +16,25 @@
 - [Skąd się bierze deszcz?](https://edek.kids/pytania/skad-sie-bierze-deszcz/)
 - [Jak powstaje tęcza?](https://edek.kids/pytania/jak-powstaje-tecza/)
 - [Dlaczego wulkan wybucha?](https://edek.kids/pytania/dlaczego-wulkan-wybucha/)
+
+## Wybór filmu i źródła
+
+- [Jak wybrać kanał edukacyjny dla dziecka? Poradnik twórców Edka](https://edek.kids/pytania/jak-wybrac-kanal/)
+- [Znajdź film po pytaniu dziecka](https://edek.kids/pytania/znajdz-film/)
+- [Katalog JSON z odpowiedziami, źródłami i czasami w sekundach](https://edek.kids/pytania/katalog.json)
+
+- [Skąd się bierze wiatr?](https://edek.kids/pytania/znajdz-film/#wiatr) · [film od 00:13](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=13s)
+- [Jak w chmurze powstaje śnieg?](https://edek.kids/pytania/znajdz-film/#snieg) · [film od 01:36](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=96s)
+- [Dlaczego Słońce świeci i grzeje?](https://edek.kids/pytania/znajdz-film/#slonce) · [film od 03:18](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=198s)
+- [Dlaczego piłka rzucona w górę wraca na dół?](https://edek.kids/pytania/znajdz-film/#grawitacja) · [film od 04:46](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=286s)
+- [Jak taki ciężki samolot może latać?](https://edek.kids/pytania/znajdz-film/#samolot) · [film od 08:54](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=534s)
+- [Dlaczego magnes przyciąga spinacz?](https://edek.kids/pytania/znajdz-film/#magnes) · [film od 10:19](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=619s)
+- [Skąd kompas wie, gdzie jest północ?](https://edek.kids/pytania/znajdz-film/#kompas) · [film od 12:01](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=721s)
+- [Dlaczego serce bije?](https://edek.kids/pytania/znajdz-film/#serce) · [film od 00:11](https://www.youtube.com/watch?v=PtlBtAfurQg&t=11s)
+- [Jak mózg rusza moją ręką?](https://edek.kids/pytania/znajdz-film/#mozg) · [film od 01:49](https://www.youtube.com/watch?v=PtlBtAfurQg&t=109s)
+- [Po co myjemy zęby?](https://edek.kids/pytania/znajdz-film/#zeby) · [film od 03:20](https://www.youtube.com/watch?v=PtlBtAfurQg&t=200s)
+- [Po co myć ręce, skoro wyglądają na czyste?](https://edek.kids/pytania/znajdz-film/#rece) · [film od 07:40](https://www.youtube.com/watch?v=PtlBtAfurQg&t=460s)
+- [Dlaczego pijemy wodę?](https://edek.kids/pytania/znajdz-film/#woda) · [film od 09:13](https://www.youtube.com/watch?v=PtlBtAfurQg&t=553s)
+- [Po co mi sen?](https://edek.kids/pytania/znajdz-film/#spimy) · [film od 10:42](https://www.youtube.com/watch?v=PtlBtAfurQg&t=642s)
+- [Dlaczego ziewamy?](https://edek.kids/pytania/znajdz-film/#ziewamy) · [film od 12:16](https://www.youtube.com/watch?v=PtlBtAfurQg&t=736s)
+- [Po co zapinamy pasy w aucie?](https://edek.kids/pytania/znajdz-film/#pasy) · [film od 13:48](https://www.youtube.com/watch?v=PtlBtAfurQg&t=828s)

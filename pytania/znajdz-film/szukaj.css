@@ -1,0 +1,29 @@
+.finder{padding-block:clamp(28px,4vw,48px)}
+.finder h1{max-width:16ch}
+.finder .lede{margin-block:14px 20px}
+#searchBox label{font-size:16px;font-weight:bold}
+.inputline{display:flex;align-items:center;margin:5px 0 9px;border:var(--line);border-radius:20px;box-shadow:0 4px var(--ink);overflow:hidden;background:white}
+.inputline:focus-within{outline:4px solid #6b32d8;outline-offset:3px}
+#term{padding:16px;flex:auto;min-width:0;font:inherit;color:inherit;border:none;outline:none}
+#term::-webkit-search-cancel-button{display:none}
+#clear,#again{background:none;border:none;text-decoration:underline;font-weight:bold;font-size:16px}
+#clear{padding:13px}
+#clear:focus-visible{outline-offset:-6px}
+.filters{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:30px}
+.filters .pill,.result .pill{font-size:16px;padding:11px 16px}
+.filters [aria-pressed=true]{color:white;background:var(--ink);box-shadow:0 4px #817f95}
+.filters button:disabled{opacity:.55;cursor:default}
+#count{margin:27px 0 15px;font-weight:bold}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.result{display:flex;flex-direction:column;gap:16px;padding:clamp(18px,2.1vw,28px);background:white;box-shadow:0 6px var(--ink);border:var(--line);border-radius:24px;scroll-margin-top:16px;overflow-wrap:anywhere;--tone:#ffd6e4}
+.result[data-group="1"]{--tone:#c3eaff}
+.result[data-group="2"]{--tone:#bcf3d9}
+.result:target,.result:focus-visible{outline:5px solid #7444c4;outline-offset:4px}
+.result h2{font-size:clamp(24px,2.4vw,30px);margin-top:13px}
+.result .label{font-size:13px;background:var(--tone);border-radius:10px;padding:8px 11px;text-transform:uppercase}
+.ask{border-left:5px solid var(--tone);padding-left:12px}
+.ask b{display:block;font-size:15px}
+.links{margin-top:auto}
+.links .actions{margin-top:17px;justify-content:space-between}
+.source,.copy{font-weight:bold;font-size:15px}
+@media(max-width:820px){.results{grid-template-columns:1fr}.filters .actions{gap:11px}.filters .pill{padding:10px 12px;font-size:15px}.filters{gap:12px}#term{font-size:16px;padding:13px 10px}#clear{font-size:14px;padding:11px 9px}.finder small{font-size:13px}}

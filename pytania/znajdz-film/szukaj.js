@@ -4,28 +4,95 @@
   const input = find('#term');
   const controls = [...document.querySelectorAll('[data-filter]')];
   const omit = new Set('a i o co to czy jak z ze dla do na sie skad bierze dlaczego czemu po jest sa ten w we mam mi mojej moje nie kiedy tak dzieci dziecka film bajka edek'.split(' '));
-  const words = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(t => t && !omit.has(t));
+  const normalize = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(Boolean);
+  const words = s => normalize(s).filter(t => !omit.has(t));
   const cards = [...document.querySelectorAll('.result')].map(el => ({
     el, phrases: [el.querySelector('h2').textContent, el.id, ...el.dataset.alias.split('|')].map(t => words(t).join(' ')),
     terms: words(el.querySelector('h2').textContent+' '+el.id+' '+el.dataset.alias)
   }));
+  const lessons = [...document.querySelectorAll('#language [data-topic]')];
+  const games = [...document.querySelectorAll('#trip .choices a')];
+  const panel = (id, show, expand) => {
+    const section = find(id);
+    section.hidden = !show;
+    section.open = expand;
+  };
+  const matches = (q, terms) => terms.some(t => t.startsWith(q) ||
+    (q.length >= 5 && t.length >= 4 && t.startsWith(q.slice(0,Math.max(4,q.length-2)))));
+  const practice = /^(polsk\w*|polish|poloni\w*|dwujezycz\w*|bilingual|nauk\w*|naucz\w*|uczy\w*|jezyk\w*|slow\w*|granica|za|lekcj\w*|cwicz\w*|mowic|rozmawiac|angielsk\w*|learn|learning|for|kids|children|in|to|about|video\w*|show\w*|cartoon\w*)$/;
+  const travel = /^(podroz\w*|droge|drodze|wyjazd\w*|trase|trasie|lot|lotu|pociag\w*|wagon\w*|konduktor\w*|peron\w*|sylab\w*|komunikat\w*|samochod\w*|auto|autem|auta|aucie)$/;
+  const general = /^(zabaw\w*|zagad\w*|krotk\w*|pol\w*jezycz\w*|filmy|bajki|edukacyjn\w*|dzieck\w*|przedszkol\w*|jakie|jaki|jaka|polecacie|maluch\w*|lat|latka|latkiem|[3-7]|youtube|obejrzec|wlaczyc|puscic|malym|dlug\w*|czym|zajac|bez|ekranu|telefonu|tabletu)$/;
+  // A language or travel request narrows the real film list. Keep ordinary topic queries unchanged.
+  function familySearch(value) {
+    const tokens = normalize(value);
+    const any = pattern => tokens.some(t => pattern.test(t));
+    const phrase = tokens.join(' ');
+    const language = any(/^(polsk(i|u|iego|ie|ich|a|im)|polish|dwujezycz\w*|bilingual|poloni\w*)$/) ||
+      lessons.some(a => normalize(a.dataset.en).some(w => tokens.includes(w)));
+    const train = any(/^(pociag\w*|wagon\w*|konduktor\w*|sylab\w*|peron\w*)$/);
+    const car = any(/^(samochod\w*|auto|autem|auta|aucie)$/);
+    const trip = any(travel) ||
+      /\b(bez (ekranu|telefonu|tabletu)|za oknem|do samolotu|w samolocie)\b/.test(phrase);
+    const gamesOnly = trip && (any(/^(zabaw\w*|zagad\w*|sylab\w*|konduktor\w*|komunikat\w*)$/) ||
+      /\b(bez (ekranu|telefonu|tabletu)|czym zajac)\b/.test(phrase));
+    const travelGame = any(/^sylab/) ? '#sylaby' : any(/^(konduktor|komunikat)/) ? '#komunikaty' :
+      phrase.includes('za oknem') ? '#okno' : '';
+    const broad = !tokens.length;
+    if (!language && !trip) {
+      panel('#language',broad,false);
+      panel('#trip',broad,false);
+      for (const a of [...lessons,...games]) a.hidden = false;
+      return {active:false,panels:0};
+    }
+    const forms = {wodzie:'woda',myciu:'mycie',zebach:'zeby',mozgu:'mozg',samolocie:'samolot',samolotu:'samolot',sniegu:'snieg'};
+    const topic = words(value).filter(t => !practice.test(t) && !general.test(t) && !travel.test(t))
+      .map(t => Object.hasOwn(forms,t) ? forms[t] : t);
+    const relevant = new Set();
+    if (topic.length) {
+      const named = cards.filter(c => topic.every(q => matches(q,words(c.el.id))));
+      for (const c of (named.length ? named : cards)) {
+        const lesson = lessons.find(a => a.dataset.topic === c.el.id);
+        const english = lesson ? normalize(lesson.dataset.en) : [];
+        if (topic.every(q => english.includes(q) || matches(q,c.terms))) relevant.add(c.el.id);
+      }
+    }
+    const selected = lessons.filter(a => !topic.length || relevant.has(a.dataset.topic));
+    const showLessons = language && selected.length > 0 && !gamesOnly;
+    panel('#language',showLessons,showLessons);
+    panel('#trip',trip,trip);
+    for (const a of lessons) a.hidden = !selected.includes(a);
+    for (const a of games) a.hidden = !!travelGame && a.hash !== travelGame;
+    const ids = new Set();
+    if (!gamesOnly) {
+      if (topic.length) for (const id of relevant) ids.add(id);
+      else {
+        if (showLessons) for (const a of selected) ids.add(a.dataset.topic);
+        if (trip && !train) for (const id of (car ? ['pasy'] : ['pasy','samolot','kompas'])) ids.add(id);
+      }
+    }
+    return {ids, active:true, panels: Number(showLessons)+Number(trip)};
+  }
   let group = 'all';
   function refresh(typing = false) {
     if (typing && location.hash) history.replaceState(null,'',location.pathname+location.search);
+    const family = familySearch(input.value);
+    if (family.panels && !family.ids.size) group = 'all';
     const query = words(input.value);
     const exact = query.join(' ');
     const included = el => group === 'all' || group === el.dataset.group;
     const precise = exact && cards.some(c => included(c.el) && c.phrases.includes(exact));
     let count = 0;
     for (const {el,terms,phrases} of cards) {
-      const match = precise ? phrases.includes(exact) : query.every(q => terms.some(t => t.startsWith(q) ||
-        (q.length >= 5 && t.length >= 4 && t.startsWith(q.slice(0,Math.max(4,q.length-2))))));
+      const match = precise ? phrases.includes(exact) : family.active ? family.ids.has(el.id) : query.every(q => matches(q,terms));
       el.hidden = !match || !included(el);
       if (!el.hidden) count++;
     }
     for (const c of controls) c.setAttribute('aria-pressed',String(c.dataset.filter === group));
-    find('#count').textContent = 'Znalezione pytania · '+count+' z '+cards.length;
-    find('#empty').hidden = count !== 0;
+    const activitiesOnly = family.panels > 0 && !family.ids.size;
+    find('.filters').hidden = activitiesOnly;
+    find('#count').textContent = activitiesOnly ? 'Znaleziono zabawy bez oglądania filmu.' :
+      (family.panels ? 'Zestawy zabaw · '+family.panels+' / ' : '') + 'Pytania filmowe · '+count+' z '+cards.length;
+    find('#empty').hidden = count !== 0 || family.panels > 0;
     find('#surprise').disabled = count === 0;
   }
   function reset() {

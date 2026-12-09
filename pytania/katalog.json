@@ -6,7 +6,7 @@
   "channel": "https://www.youtube.com/@edekkids",
   "language": "pl",
   "typicalAgeRange": "3-7",
-  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji.",
+  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji. W activities znajdziesz zabawy w podróży i ćwiczenia polskiego. Pole topicId łączy lekcję z id filmu w items.",
   "items": [
     {
       "id": "skad-sie-bierze-deszcz",
@@ -494,6 +494,93 @@
       "sourceLabel": "IIHS",
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/",
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zapinamy-pasy-w-samochodzie"
+    }
+  ],
+  "activities": [
+    {
+      "id": "language",
+      "name": "Polski dla dzieci za granicą",
+      "url": "https://edek.kids/pytania/polski-dla-dzieci/",
+      "description": "Wybierzcie krótki film po polsku. Po każdym możecie przećwiczyć trzy słowa i dokończyć zdanie. Rodzic ma podpowiedzi po angielsku.",
+      "parts": [
+        {
+          "name": "Pada deszcz · It’s raining",
+          "url": "https://edek.kids/pytania/polski-dla-dzieci/#lekcja-1",
+          "topicId": "skad-sie-bierze-deszcz",
+          "words": [
+            {
+              "pl": "chmura",
+              "en": "cloud"
+            },
+            {
+              "pl": "kropla",
+              "en": "drop"
+            },
+            {
+              "pl": "kałuża",
+              "en": "puddle"
+            }
+          ]
+        },
+        {
+          "name": "Kolory na niebie · Colours in the sky",
+          "url": "https://edek.kids/pytania/polski-dla-dzieci/#lekcja-2",
+          "topicId": "jak-powstaje-tecza",
+          "words": [
+            {
+              "pl": "słońce",
+              "en": "sun"
+            },
+            {
+              "pl": "łuk",
+              "en": "arc"
+            },
+            {
+              "pl": "tęcza",
+              "en": "rainbow"
+            }
+          ]
+        },
+        {
+          "name": "Co jest pod ziemią? · What’s underground?",
+          "url": "https://edek.kids/pytania/polski-dla-dzieci/#lekcja-3",
+          "topicId": "dlaczego-wulkan-wybucha",
+          "words": [
+            {
+              "pl": "wulkan",
+              "en": "volcano"
+            },
+            {
+              "pl": "magma",
+              "en": "magma"
+            },
+            {
+              "pl": "lawa",
+              "en": "lava"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip",
+      "name": "9 zagadek na podróż",
+      "url": "https://edek.kids/pytania/zabawy-w-podrozy/",
+      "description": "Czy do lokomotywy można doczepić siedem ogórków? Dorosły pasażer czyta, dziecko zgaduje. Kierowca może dołączyć na postoju.",
+      "parts": [
+        {
+          "name": "Za oknem",
+          "url": "https://edek.kids/pytania/zabawy-w-podrozy/#okno"
+        },
+        {
+          "name": "Komunikaty",
+          "url": "https://edek.kids/pytania/zabawy-w-podrozy/#komunikaty"
+        },
+        {
+          "name": "Sylaby",
+          "url": "https://edek.kids/pytania/zabawy-w-podrozy/#sylaby"
+        }
+      ]
     }
   ]
 }

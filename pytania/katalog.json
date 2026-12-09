@@ -6,7 +6,7 @@
   "channel": "https://www.youtube.com/@edekkids",
   "language": "pl",
   "typicalAgeRange": "3-7",
-  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizUrl prowadzi do zagadek bez uruchamiania filmu. quizCount podaje ich liczbę. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji. W activities znajdziesz zabawy w podróży i ćwiczenia polskiego. Pole topicId łączy lekcję z id filmu w items.",
+  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizUrl prowadzi do zagadek bez uruchamiania filmu. quizCount podaje ich liczbę. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji. Przy czytankach readingGroupUrl prowadzi do grupy tematycznej, a activityPreview krótko opisuje wspólną zabawę. W activities znajdziesz zabawy w podróży i ćwiczenia polskiego. Pole topicId łączy lekcję z id filmu w items.",
   "items": [
     {
       "id": "skad-sie-bierze-deszcz",
@@ -115,7 +115,9 @@
       "canonicalUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/",
       "quizUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=skad-sie-bierze-wiatr"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=skad-sie-bierze-wiatr",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#niebo",
+      "activityPreview": "Odegrajcie w parze, jak podmuch porusza trzciny i róg koca."
     },
     {
       "id": "snieg",
@@ -145,7 +147,9 @@
       "canonicalUrl": "https://edek.kids/pytania/jak-powstaje-snieg/",
       "quizUrl": "https://edek.kids/pytania/jak-powstaje-snieg/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-powstaje-snieg"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-powstaje-snieg",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#niebo",
+      "activityPreview": "Pokażcie palcami, jak sypki puch zmienia się w śnieżną kulę."
     },
     {
       "id": "slonce",
@@ -174,7 +178,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-slonce-swieci-i-grzeje"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-slonce-swieci-i-grzeje",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#niebo",
+      "activityPreview": "Poszukajcie cienia dłoni na oświetlonej podłodze."
     },
     {
       "id": "grawitacja",
@@ -204,7 +210,9 @@
       "canonicalUrl": "https://edek.kids/pytania/co-to-jest-grawitacja/",
       "quizUrl": "https://edek.kids/pytania/co-to-jest-grawitacja/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=co-to-jest-grawitacja"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=co-to-jest-grawitacja",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#niebo",
+      "activityPreview": "Jedna dłoń gra piłkę, druga pokazuje, dokąd przyciąga ją Ziemia."
     },
     {
       "id": "samolot",
@@ -234,7 +242,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-samolot-lata/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-samolot-lata/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-samolot-lata"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-samolot-lata",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
+      "activityPreview": "Pokażcie dłońmi start samolotu i lot szybowca nad stołem."
     },
     {
       "id": "magnes",
@@ -264,7 +274,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-magnes-przyciaga-spinacz"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-magnes-przyciaga-spinacz",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
+      "activityPreview": "Na hasło „magnes” skierujcie wszystkie palce w jedną stronę."
     },
     {
       "id": "kompas",
@@ -294,7 +306,9 @@
       "canonicalUrl": "https://edek.kids/pytania/jak-dziala-kompas/",
       "quizUrl": "https://edek.kids/pytania/jak-dziala-kompas/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-dziala-kompas"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-dziala-kompas",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
+      "activityPreview": "W parze zamieńcie otwartą książkę i palec w kompas."
     },
     {
       "id": "serce",
@@ -323,7 +337,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-serce-bije/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-serce-bije/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-serce-bije"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-serce-bije",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#cialo",
+      "activityPreview": "Zamieńcie dłoń w pompkę i pokażcie, jak pracuje serce."
     },
     {
       "id": "mozg",
@@ -352,7 +368,9 @@
       "canonicalUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/",
       "quizUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-mozg-steruje-ruchem"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-mozg-steruje-ruchem",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#cialo",
+      "activityPreview": "Znajdźcie dotykiem szew we własnej kieszeni."
     },
     {
       "id": "zeby",
@@ -383,7 +401,9 @@
       "canonicalUrl": "https://edek.kids/pytania/po-co-myjemy-zeby/",
       "quizUrl": "https://edek.kids/pytania/po-co-myjemy-zeby/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-myjemy-zeby"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-myjemy-zeby",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#nawyki",
+      "activityPreview": "Pokażcie na kostkach palców, jak porusza się szczoteczka."
     },
     {
       "id": "rece",
@@ -413,7 +433,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-myjemy-rece-mydlem"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-myjemy-rece-mydlem",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#nawyki",
+      "activityPreview": "Odegrajcie powrót do domu. Kiedy zawołać „stop” przed kanapką?"
     },
     {
       "id": "woda",
@@ -442,7 +464,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-pijemy-wode/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-pijemy-wode/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-pijemy-wode"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-pijemy-wode",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#nawyki",
+      "activityPreview": "Obserwujcie, jak znika mokry ślad palca na brzegu umywalki."
     },
     {
       "id": "spimy",
@@ -471,7 +495,9 @@
       "canonicalUrl": "https://edek.kids/pytania/po-co-spimy-co-robi-mozg/",
       "quizUrl": "https://edek.kids/pytania/po-co-spimy-co-robi-mozg/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-spimy-co-robi-mozg"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-spimy-co-robi-mozg",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#cialo",
+      "activityPreview": "Zacznijcie opowieść wieczorem i wróćcie do niej rano."
     },
     {
       "id": "ziewamy",
@@ -500,7 +526,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-ziewamy-i-czy-to-zarazliwe"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-ziewamy-i-czy-to-zarazliwe",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#cialo",
+      "activityPreview": "Przypomnijcie sobie czyjeś ziewnięcie. Co wiecie, a czego się domyślacie?"
     },
     {
       "id": "pasy",
@@ -529,7 +557,9 @@
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/#quiz",
       "quizCount": 2,
-      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zapinamy-pasy-w-samochodzie"
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zapinamy-pasy-w-samochodzie",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
+      "activityPreview": "Urządźcie na dywanie autobus i pokażcie, jak zapinacie pasy."
     }
   ],
   "activities": [

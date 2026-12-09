@@ -1,0 +1,12 @@
+'use strict';
+const sets = JSON.parse(document.getElementById('sets').textContent);
+const slug = new URLSearchParams(location.search).get('temat');
+const item = sets.find(x => x.slug === slug) || sets[0];
+const questionsNode = document.createElement('script');
+questionsNode.type = 'application/json';
+questionsNode.id = 'questions';
+questionsNode.textContent = JSON.stringify(item.quiz);
+document.body.append(questionsNode);
+const story = document.getElementById('story');
+story.href = item.url;
+story.textContent = item.label + ' Obejrzyj film ↗';

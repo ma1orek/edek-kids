@@ -46,8 +46,9 @@ if (data) {
   next.addEventListener('click', () => { i = (i + 1) % questions.length; show(); prompt.focus(); });
   show();
   one('#quiz').hidden = false;
-  one('#jump').hidden = false;
+  if (one('#jump')) one('#jump').hidden = false;
 }
+if (one('#tools')) {
 const share = one('#share'), copy = one('#copy'), statusMessage = one('#status');
 const url = one('link[rel=canonical]').href;
 function fallback(text = url) {
@@ -75,3 +76,4 @@ async function copyText(text, message) {
 copy.addEventListener('click', () => copyText(url, 'Link skopiowany.'));
 one('#copy-blurb').addEventListener('click', () => copyText(one('#blurb').textContent + '\n' + url, 'Tekst z linkiem skopiowany.'));
 one('#tools').hidden = false;
+}

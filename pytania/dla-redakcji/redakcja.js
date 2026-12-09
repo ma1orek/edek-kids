@@ -4,6 +4,7 @@ const sets = JSON.parse(byId('sets').textContent);
 const topic = byId('topic');
 const requested = new URLSearchParams(location.search).get('temat');
 if (sets.some(item => item.slug === requested)) topic.value = requested;
+let previewSize;
 function updatePreview() {
   const item = sets.find(x => x.slug === topic.value) || sets[0];
   const permalink = new URL(location.pathname, location.origin);
@@ -13,14 +14,29 @@ function updatePreview() {
   frame.title = 'Quiz EDEK Kids. ' + item.label;
   frame.src = new URL('ramka.html?temat=' + encodeURIComponent(item.slug), location.href).href;
   frame.width = '100%';
-  frame.height = '630';
+  frame.height = '680';
   frame.style.border = '0';
   frame.loading = 'lazy';
   frame.referrerPolicy = 'no-referrer';
-  byId('preview').replaceChildren(frame);
+  // A normal link also works when the host strips the frame or blocks popups inside it.
+  const link = document.createElement('a');
+  link.href = item.url;
+  link.rel = 'noopener noreferrer nofollow';
+  link.textContent = 'Otwórz poza ramką · ' + item.label;
+  // Only the same-origin editor preview can resize itself. The publisher needs no script.
+  previewSize?.disconnect();
+  frame.addEventListener('load', () => {
+    const body = frame.contentDocument?.body;
+    if (!frame.isConnected || !body || !window.ResizeObserver) return;
+    previewSize = new ResizeObserver(() => { frame.height = String(body.offsetHeight + 2); });
+    previewSize.observe(body);
+  }, {once:true});
+  byId('preview').replaceChildren(link,frame);
   const external = frame.cloneNode(false);
   external.src = 'https://edek.kids/pytania/dla-redakcji/ramka.html?temat=' + encodeURIComponent(item.slug);
-  byId('code').value = external.outerHTML;
+  const outside = link.cloneNode(true);
+  outside.style.display = 'block';
+  byId('code').value = outside.outerHTML + '\n' + external.outerHTML;
   byId('message').value = item.blurb + '\n' + item.url;
   byId('copied').textContent = '';
 }
@@ -45,5 +61,6 @@ topic.onchange = () => {
 };
 copier('getcode','code','Kod HTML skopiowany.');
 copier('getmessage','message','Tekst z linkiem skopiowany.');
-byId('editor').hidden = false;
 updatePreview();
+byId('editor').hidden = false;
+byId('direct-links').hidden = true;

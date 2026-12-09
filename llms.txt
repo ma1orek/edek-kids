@@ -9,13 +9,14 @@
 - [Pytania Edka](https://edek.kids/pytania/)
 - [Quizy na blogi i portale](https://edek.kids/pytania/dla-redakcji/)
 - [Polski dla dzieci za granicą](https://edek.kids/pytania/polski-dla-dzieci/)
+- [Polish science videos for kids aged 3–7. English family guide with three games](https://edek.kids/pytania/polish-videos-for-kids/)
 - [Kanał RSS](https://edek.kids/pytania/feed.xml)
 
 ## Pytania dzieci
 
-- [Skąd się bierze deszcz?](https://edek.kids/pytania/skad-sie-bierze-deszcz/)
-- [Jak powstaje tęcza?](https://edek.kids/pytania/jak-powstaje-tecza/)
-- [Dlaczego wulkan wybucha?](https://edek.kids/pytania/dlaczego-wulkan-wybucha/)
+- [Skąd się bierze deszcz?](https://edek.kids/pytania/skad-sie-bierze-deszcz/) · [Skąd się bierze deszcz? Edek tłumaczy #shorts](https://www.youtube.com/shorts/U6sJpNWjzUU)
+- [Jak powstaje tęcza?](https://edek.kids/pytania/jak-powstaje-tecza/) · [Jak powstaje tęcza? Edek wchodzi do kropelki #shorts](https://www.youtube.com/shorts/8sgEJL8E3qU)
+- [Dlaczego wulkan wybucha?](https://edek.kids/pytania/dlaczego-wulkan-wybucha/) · [Dlaczego wulkan wybucha? Edek zagląda pod ziemię #shorts](https://www.youtube.com/shorts/w_pDSYsjuxg)
 
 ## Wybór filmu i źródła
 
@@ -23,43 +24,35 @@
 - [Znajdź film po pytaniu dziecka](https://edek.kids/pytania/znajdz-film/)
 - [Katalog JSON z odpowiedziami, źródłami i czasami w sekundach](https://edek.kids/pytania/katalog.json)
 
-- [Skąd się bierze wiatr?](https://edek.kids/pytania/znajdz-film/#wiatr) · [film od 00:13](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=13s)
-- [Jak w chmurze powstaje śnieg?](https://edek.kids/pytania/znajdz-film/#snieg) · [film od 01:36](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=96s)
-- [Dlaczego Słońce świeci i grzeje?](https://edek.kids/pytania/znajdz-film/#slonce) · [film od 03:18](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=198s)
-- [Dlaczego piłka rzucona w górę wraca na dół?](https://edek.kids/pytania/znajdz-film/#grawitacja) · [film od 04:46](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=286s)
-- [Jak taki ciężki samolot może latać?](https://edek.kids/pytania/znajdz-film/#samolot) · [film od 08:54](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=534s)
-- [Dlaczego magnes przyciąga spinacz?](https://edek.kids/pytania/znajdz-film/#magnes) · [film od 10:19](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=619s)
-- [Skąd kompas wie, gdzie jest północ?](https://edek.kids/pytania/znajdz-film/#kompas) · [film od 12:01](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=721s)
-- [Dlaczego serce bije?](https://edek.kids/pytania/znajdz-film/#serce) · [film od 00:11](https://www.youtube.com/watch?v=PtlBtAfurQg&t=11s)
-- [Jak mózg rusza moją ręką?](https://edek.kids/pytania/znajdz-film/#mozg) · [film od 01:49](https://www.youtube.com/watch?v=PtlBtAfurQg&t=109s)
-- [Po co myjemy zęby?](https://edek.kids/pytania/znajdz-film/#zeby) · [film od 03:20](https://www.youtube.com/watch?v=PtlBtAfurQg&t=200s)
-- [Po co myć ręce, skoro wyglądają na czyste?](https://edek.kids/pytania/znajdz-film/#rece) · [film od 07:40](https://www.youtube.com/watch?v=PtlBtAfurQg&t=460s)
-- [Dlaczego pijemy wodę?](https://edek.kids/pytania/znajdz-film/#woda) · [film od 09:13](https://www.youtube.com/watch?v=PtlBtAfurQg&t=553s)
-- [Po co mi sen?](https://edek.kids/pytania/znajdz-film/#spimy) · [film od 10:42](https://www.youtube.com/watch?v=PtlBtAfurQg&t=642s)
-- [Dlaczego ziewamy?](https://edek.kids/pytania/znajdz-film/#ziewamy) · [film od 12:16](https://www.youtube.com/watch?v=PtlBtAfurQg&t=736s)
-- [Po co zapinamy pasy w aucie?](https://edek.kids/pytania/znajdz-film/#pasy) · [film od 13:48](https://www.youtube.com/watch?v=PtlBtAfurQg&t=828s)
+
+## [Czytanki Edka z zabawami i quizami](https://edek.kids/pytania/czytanki/)
+
+Czasy wskazują początek tematu w dłuższym filmie. Każda czytanka ma też dwie zagadki bez włączania filmu.
+
+### [Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci](https://www.youtube.com/watch?v=Bi0IP1QhcvE)
+
+- [Skąd się bierze wiatr i dlaczego wieje od jeziora?](https://edek.kids/pytania/skad-sie-bierze-wiatr/) · [film od 00:13](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=13s)
+- [Jak powstaje śnieg i dlaczego czasem nie da się ulepić bałwana?](https://edek.kids/pytania/jak-powstaje-snieg/) · [film od 01:36](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=96s)
+- [Dlaczego Słońce świeci i grzeje, skoro jest tak daleko?](https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/) · [film od 03:18](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=198s)
+- [Co to jest grawitacja i dlaczego piłka wraca na ziemię?](https://edek.kids/pytania/co-to-jest-grawitacja/) · [film od 04:46](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=286s)
+- [Dlaczego samolot lata, choć jest taki ciężki?](https://edek.kids/pytania/dlaczego-samolot-lata/) · [film od 08:54](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=534s)
+- [Dlaczego magnes przyciąga spinacz, a kartki nie?](https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/) · [film od 10:19](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=619s)
+- [Skąd kompas wie, gdzie jest północ?](https://edek.kids/pytania/jak-dziala-kompas/) · [film od 12:01](https://www.youtube.com/watch?v=Bi0IP1QhcvE&t=721s)
+
+### [Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci](https://www.youtube.com/watch?v=PtlBtAfurQg)
+
+- [Dlaczego serce bije i co tak stuka w piersi?](https://edek.kids/pytania/dlaczego-serce-bije/) · [film od 00:11](https://www.youtube.com/watch?v=PtlBtAfurQg&t=11s)
+- [Skąd ręka wie, że chcesz pomachać?](https://edek.kids/pytania/jak-mozg-steruje-ruchem/) · [film od 01:49](https://www.youtube.com/watch?v=PtlBtAfurQg&t=109s)
+- [Po co myjemy zęby, skoro wyglądają na czyste?](https://edek.kids/pytania/po-co-myjemy-zeby/) · [film od 03:20](https://www.youtube.com/watch?v=PtlBtAfurQg&t=200s)
+- [Dlaczego myjemy ręce mydłem przed jedzeniem?](https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/) · [film od 07:40](https://www.youtube.com/watch?v=PtlBtAfurQg&t=460s)
+- [Dlaczego po bieganiu chce nam się pić?](https://edek.kids/pytania/dlaczego-pijemy-wode/) · [film od 09:13](https://www.youtube.com/watch?v=PtlBtAfurQg&t=553s)
+- [Po co śpimy i co wtedy robi mózg?](https://edek.kids/pytania/po-co-spimy-co-robi-mozg/) · [film od 10:42](https://www.youtube.com/watch?v=PtlBtAfurQg&t=642s)
+- [Dlaczego ziewamy, gdy ktoś obok ziewa?](https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/) · [film od 12:16](https://www.youtube.com/watch?v=PtlBtAfurQg&t=736s)
+- [Dlaczego zapinamy pasy w samochodzie?](https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/) · [film od 13:48](https://www.youtube.com/watch?v=PtlBtAfurQg&t=828s)
 
 ## Zajęcia dla grup
 
 - [Jak powstaje tęcza? Scenariusz zajęć w przedszkolu na 5 lub 15 minut, z interaktywną ilustracją](https://edek.kids/pytania/tecza-scenariusz-zajec/)
-
-## [Czytanki Edka z zabawami i quizami](https://edek.kids/pytania/czytanki/)
-
-- [Jak powstaje śnieg i dlaczego czasem nie da się ulepić bałwana?](https://edek.kids/pytania/jak-powstaje-snieg/)
-- [Skąd się bierze wiatr i dlaczego wieje od jeziora?](https://edek.kids/pytania/skad-sie-bierze-wiatr/)
-- [Dlaczego Słońce świeci i grzeje, skoro jest tak daleko?](https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/)
-- [Co to jest grawitacja i dlaczego piłka wraca na ziemię?](https://edek.kids/pytania/co-to-jest-grawitacja/)
-- [Dlaczego samolot lata, choć jest taki ciężki?](https://edek.kids/pytania/dlaczego-samolot-lata/)
-- [Dlaczego magnes przyciąga spinacz, a kartki nie?](https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/)
-- [Skąd kompas wie, gdzie jest północ?](https://edek.kids/pytania/jak-dziala-kompas/)
-- [Dlaczego zapinamy pasy w samochodzie?](https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/)
-- [Skąd ręka wie, że chcesz pomachać?](https://edek.kids/pytania/jak-mozg-steruje-ruchem/)
-- [Dlaczego serce bije i co tak stuka w piersi?](https://edek.kids/pytania/dlaczego-serce-bije/)
-- [Dlaczego ziewamy, gdy ktoś obok ziewa?](https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/)
-- [Po co śpimy i co wtedy robi mózg?](https://edek.kids/pytania/po-co-spimy-co-robi-mozg/)
-- [Dlaczego myjemy ręce mydłem przed jedzeniem?](https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/)
-- [Dlaczego po bieganiu chce nam się pić?](https://edek.kids/pytania/dlaczego-pijemy-wode/)
-- [Po co myjemy zęby, skoro wyglądają na czyste?](https://edek.kids/pytania/po-co-myjemy-zeby/)
 
 ## Zabawy dla rodzin i przedszkoli
 

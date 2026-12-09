@@ -6,10 +6,14 @@
   "channel": "https://www.youtube.com/@edekkids",
   "language": "pl",
   "typicalAgeRange": "3-7",
-  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizUrl prowadzi do zagadek bez uruchamiania filmu. quizCount podaje ich liczbę. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji. Przy czytankach readingGroupUrl prowadzi do grupy tematycznej, a activityPreview krótko opisuje wspólną zabawę. W activities znajdziesz zabawy w podróży i ćwiczenia polskiego. Pole topicId łączy lekcję z id filmu w items.",
+  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalTitle i canonicalUrl podają tytuł i adres strony dla rodziny. videoId, videoTitle i videoUrl opisują cały film na YouTube. watchUrl prowadzi do początku wybranego tematu. quizUrl prowadzi do zagadek bez uruchamiania filmu. quizCount podaje ich liczbę. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji. Przy czytankach readingGroupUrl prowadzi do grupy tematycznej, a activityPreview krótko opisuje wspólną zabawę. W activities znajdziesz zabawy w podróży i ćwiczenia polskiego. Pole topicId łączy lekcję z id filmu w items.",
   "items": [
     {
       "id": "skad-sie-bierze-deszcz",
+      "videoId": "U6sJpNWjzUU",
+      "videoTitle": "Skąd się bierze deszcz? Edek tłumaczy #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/U6sJpNWjzUU",
+      "canonicalTitle": "Skąd się bierze deszcz?",
       "group": "Film i quiz",
       "url": "https://edek.kids/pytania/skad-sie-bierze-deszcz/",
       "watchUrl": "https://www.youtube.com/shorts/U6sJpNWjzUU",
@@ -37,6 +41,10 @@
     },
     {
       "id": "jak-powstaje-tecza",
+      "videoId": "8sgEJL8E3qU",
+      "videoTitle": "Jak powstaje tęcza? Edek wchodzi do kropelki #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/8sgEJL8E3qU",
+      "canonicalTitle": "Jak powstaje tęcza?",
       "group": "Film i quiz",
       "url": "https://edek.kids/pytania/jak-powstaje-tecza/",
       "watchUrl": "https://www.youtube.com/shorts/8sgEJL8E3qU",
@@ -63,6 +71,10 @@
     },
     {
       "id": "dlaczego-wulkan-wybucha",
+      "videoId": "w_pDSYsjuxg",
+      "videoTitle": "Dlaczego wulkan wybucha? Edek zagląda pod ziemię #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/w_pDSYsjuxg",
+      "canonicalTitle": "Dlaczego wulkan wybucha?",
       "group": "Film i quiz",
       "url": "https://edek.kids/pytania/dlaczego-wulkan-wybucha/",
       "watchUrl": "https://www.youtube.com/shorts/w_pDSYsjuxg",
@@ -89,6 +101,10 @@
     },
     {
       "id": "wiatr",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Skąd się bierze wiatr i dlaczego wieje od jeziora?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#wiatr",
       "articleUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/",
@@ -101,7 +117,7 @@
       "hasQuiz": false,
       "after": "Po czym poznasz przez zamknięte okno, że wieje wiatr?",
       "question": "Skąd się bierze wiatr?",
-      "answer": "Wiatr to powietrze w ruchu. Kiedy ciepłe powietrze nad rozgrzaną ziemią się unosi, na jego miejsce napływa chłodniejsze i czujesz na policzkach podmuch.",
+      "answer": "Wiatr to poruszające się powietrze. Przykładem jest bryza. W słoneczny dzień nad rozgrzanym brzegiem powietrze się unosi, a na jego miejsce napływa chłodniejsze powietrze znad wody.",
       "aliases": [
         "dlaczego wieje wiatr",
         "co to jest wiatr",
@@ -110,8 +126,8 @@
         "co dmucha w latawiec",
         "dlaczego powietrze się rusza"
       ],
-      "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind",
-      "sourceLabel": "Met Office",
+      "source": "https://www.weather.gov/hfo/kids",
+      "sourceLabel": "National Weather Service · Bryza",
       "canonicalUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/",
       "quizUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/#quiz",
       "quizCount": 2,
@@ -121,6 +137,10 @@
     },
     {
       "id": "snieg",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Jak powstaje śnieg i dlaczego czasem nie da się ulepić bałwana?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#snieg",
       "articleUrl": "https://edek.kids/pytania/jak-powstaje-snieg/",
@@ -153,6 +173,10 @@
     },
     {
       "id": "slonce",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Dlaczego Słońce świeci i grzeje, skoro jest tak daleko?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#slonce",
       "articleUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/",
@@ -184,6 +208,10 @@
     },
     {
       "id": "grawitacja",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Co to jest grawitacja i dlaczego piłka wraca na ziemię?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#grawitacja",
       "articleUrl": "https://edek.kids/pytania/co-to-jest-grawitacja/",
@@ -216,6 +244,10 @@
     },
     {
       "id": "samolot",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Dlaczego samolot lata, choć jest taki ciężki?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#samolot",
       "articleUrl": "https://edek.kids/pytania/dlaczego-samolot-lata/",
@@ -248,6 +280,10 @@
     },
     {
       "id": "magnes",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Dlaczego magnes przyciąga spinacz, a kartki nie?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#magnes",
       "articleUrl": "https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/",
@@ -260,7 +296,7 @@
       "hasQuiz": false,
       "after": "Którą część zeszytu mógłby przyciągnąć magnes, kartkę czy stalową zszywkę?",
       "question": "Dlaczego magnes przyciąga spinacz?",
-      "answer": "W żelaznym spinaczu są maleńkie obszary, które działają jak magnesiki. Gdy zbliża się magnes, wiele z nich ustawia się w tę samą stronę i magnes przyciąga cały spinacz.",
+      "answer": "W stalowym spinaczu jest żelazo. Wewnątrz są maleńkie obszary, które działają jak magnesiki. Gdy zbliża się magnes, wiele z nich ustawia się w tę samą stronę i magnes przyciąga cały spinacz.",
       "aliases": [
         "jak działa magnes",
         "czemu magnes przyciąga",
@@ -280,6 +316,10 @@
     },
     {
       "id": "kompas",
+      "videoId": "Bi0IP1QhcvE",
+      "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=Bi0IP1QhcvE",
+      "canonicalTitle": "Skąd kompas wie, gdzie jest północ?",
       "group": "Pogoda i ruch",
       "url": "https://edek.kids/pytania/znajdz-film/#kompas",
       "articleUrl": "https://edek.kids/pytania/jak-dziala-kompas/",
@@ -312,6 +352,10 @@
     },
     {
       "id": "serce",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Dlaczego serce bije i co tak stuka w piersi?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#serce",
       "articleUrl": "https://edek.kids/pytania/dlaczego-serce-bije/",
@@ -332,7 +376,7 @@
         "po co nam serce",
         "co pompuje krew"
       ],
-      "source": "https://www.nhlbi.nih.gov/health/heart/anatomy",
+      "source": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
       "sourceLabel": "NHLBI (NIH)",
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-serce-bije/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-serce-bije/#quiz",
@@ -343,6 +387,10 @@
     },
     {
       "id": "mozg",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Skąd ręka wie, że chcesz pomachać?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#mozg",
       "articleUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/",
@@ -363,7 +411,7 @@
         "skąd ręka wie że ma się ruszyć",
         "jak mózg steruje ciałem"
       ],
-      "source": "https://kidshealth.org/en/parents/nervous-system.html",
+      "source": "https://kidshealth.org/en/parents/bones-muscles-joints.html",
       "sourceLabel": "Nemours KidsHealth",
       "canonicalUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/",
       "quizUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/#quiz",
@@ -374,6 +422,10 @@
     },
     {
       "id": "zeby",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Po co myjemy zęby, skoro wyglądają na czyste?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#zeby",
       "articleUrl": "https://edek.kids/pytania/po-co-myjemy-zeby/",
@@ -407,6 +459,10 @@
     },
     {
       "id": "rece",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Dlaczego myjemy ręce mydłem przed jedzeniem?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#rece",
       "articleUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/",
@@ -428,8 +484,8 @@
         "jak zmyć zarazki",
         "dlaczego myjemy ręce przed jedzeniem"
       ],
-      "source": "https://kidshealth.org/en/parents/hand-washing.html",
-      "sourceLabel": "Nemours KidsHealth",
+      "source": "https://www.gov.uk/government/publications/farm-visits-avoiding-infection/avoiding-infection-on-farm-visits-advice-for-the-public",
+      "sourceLabel": "GOV.UK",
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/#quiz",
       "quizCount": 2,
@@ -439,6 +495,10 @@
     },
     {
       "id": "woda",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Dlaczego po bieganiu chce nam się pić?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#woda",
       "articleUrl": "https://edek.kids/pytania/dlaczego-pijemy-wode/",
@@ -470,6 +530,10 @@
     },
     {
       "id": "spimy",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Po co śpimy i co wtedy robi mózg?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#spimy",
       "articleUrl": "https://edek.kids/pytania/po-co-spimy-co-robi-mozg/",
@@ -501,6 +565,10 @@
     },
     {
       "id": "ziewamy",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Dlaczego ziewamy, gdy ktoś obok ziewa?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#ziewamy",
       "articleUrl": "https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/",
@@ -532,6 +600,10 @@
     },
     {
       "id": "pasy",
+      "videoId": "PtlBtAfurQg",
+      "videoTitle": "Moje ciało i dobre nawyki z Edkiem | 15 minut dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=PtlBtAfurQg",
+      "canonicalTitle": "Dlaczego zapinamy pasy w samochodzie?",
       "group": "Moje ciało",
       "url": "https://edek.kids/pytania/znajdz-film/#pasy",
       "articleUrl": "https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/",
@@ -562,6 +634,26 @@
       "activityPreview": "Urządźcie na dywanie autobus i pokażcie, jak zapinacie pasy."
     }
   ],
+  "englishParentGuide": {
+    "name": "Polish science videos for kids aged 3–7",
+    "url": "https://edek.kids/pytania/polish-videos-for-kids/",
+    "language": "en",
+    "videoLanguage": "pl",
+    "topics": [
+      {
+        "topicId": "skad-sie-bierze-deszcz",
+        "url": "https://edek.kids/pytania/polish-videos-for-kids/#rain"
+      },
+      {
+        "topicId": "jak-powstaje-tecza",
+        "url": "https://edek.kids/pytania/polish-videos-for-kids/#rainbow"
+      },
+      {
+        "topicId": "dlaczego-wulkan-wybucha",
+        "url": "https://edek.kids/pytania/polish-videos-for-kids/#volcano"
+      }
+    ]
+  },
   "activities": [
     {
       "id": "language",

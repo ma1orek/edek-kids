@@ -9,4 +9,4 @@ questionsNode.textContent = JSON.stringify(item.quiz);
 document.body.append(questionsNode);
 const story = document.getElementById('story');
 story.href = item.url;
-story.textContent = item.label + ' Obejrzyj film ↗';
+story.textContent = item.label + (item.story ? ' Przeczytaj z Edkiem ↗' : ' Obejrzyj film ↗');

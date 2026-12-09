@@ -58,22 +58,39 @@
   });
   for (const {el} of cards) {
     const a = el.querySelector('.copy');
-    if (!navigator.clipboard?.writeText) continue;
-    a.textContent = 'Kopiuj link';
-    a.setAttribute('aria-label','Kopiuj link. '+el.querySelector('h2').textContent);
+    const question = el.querySelector('h2').textContent;
+    const label = 'Kopiuj link do artykułu';
+    const message = text => {
+      a.textContent = text;
+      a.setAttribute('aria-label',text+'. '+question);
+    };
+    let timer;
+    let field;
+    message(label);
     a.setAttribute('aria-live','polite');
     a.addEventListener('click',async e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      const url = new URL(location.pathname,location.origin);
-      url.hash = el.id;
+      clearTimeout(timer);
       try {
-        await navigator.clipboard.writeText(url.href);
-        a.textContent = 'Skopiowano ✓';
-        setTimeout(() => { a.textContent = 'Kopiuj link'; },2200);
+        await navigator.clipboard.writeText(a.href);
+        if (field) field.hidden = true;
+        message('Skopiowano ✓');
+        timer = setTimeout(() => message(label),2200);
       } catch {
-        location.hash = el.id;
-        a.textContent = 'Skopiuj adres z paska';
+        if (!field) {
+          field = document.createElement('input');
+          field.type = 'text';
+          field.readOnly = true;
+          field.setAttribute('aria-label','Adres artykułu do skopiowania. '+question);
+          field.style.cssText = 'width:100%;margin-top:16px;padding:10px;font-size:16px';
+          field.value = a.href;
+          el.querySelector('.links').append(field);
+        }
+        message('Skopiuj zaznaczony adres');
+        field.hidden = false;
+        field.focus();
+        field.select();
       }
     });
   }

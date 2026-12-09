@@ -6,7 +6,7 @@
   "channel": "https://www.youtube.com/@edekkids",
   "language": "pl",
   "typicalAgeRange": "3-7",
-  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem.",
+  "description": "Pytania, krótkie odpowiedzi i propozycje rozmowy z dzieckiem. startSeconds to początek tematu w filmie, durationSeconds to długość całego filmu. hasQuiz dotyczy quizu przy samodzielnym filmie. articleUrl prowadzi do czytanki z osobnym quizem. canonicalUrl to adres materiału dla rodziny. quizBuilderUrl otwiera podgląd i kod quizu dla redakcji.",
   "items": [
     {
       "id": "skad-sie-bierze-deszcz",
@@ -29,7 +29,9 @@
       "sourceLabel": "USGS Water Science School · Jak powstają opady",
       "durationSeconds": 71,
       "published": "2026-12-08T18:48:47+00:00",
-      "after": "Które dwie krople na szybie za chwilę się połączą?"
+      "after": "Które dwie krople na szybie za chwilę się połączą?",
+      "canonicalUrl": "https://edek.kids/pytania/skad-sie-bierze-deszcz/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=skad-sie-bierze-deszcz"
     },
     {
       "id": "jak-powstaje-tecza",
@@ -51,7 +53,9 @@
       "sourceLabel": "NOAA National Weather Service · Jak powstaje tęcza",
       "durationSeconds": 80,
       "published": "2026-12-08T18:49:25+00:00",
-      "after": "Gdzie będzie słońce, gdy przed sobą zobaczysz tęczę?"
+      "after": "Gdzie będzie słońce, gdy przed sobą zobaczysz tęczę?",
+      "canonicalUrl": "https://edek.kids/pytania/jak-powstaje-tecza/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-powstaje-tecza"
     },
     {
       "id": "dlaczego-wulkan-wybucha",
@@ -73,7 +77,9 @@
       "sourceLabel": "USGS · Dlaczego wulkany wybuchają",
       "durationSeconds": 74,
       "published": "2026-12-08T18:47:56+00:00",
-      "after": "Jak nazywa się magma, która wypłynęła na powierzchnię?"
+      "after": "Jak nazywa się magma, która wypłynęła na powierzchnię?",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-wulkan-wybucha/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-wulkan-wybucha"
     },
     {
       "id": "wiatr",
@@ -99,7 +105,9 @@
         "dlaczego powietrze się rusza"
       ],
       "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind",
-      "sourceLabel": "Met Office"
+      "sourceLabel": "Met Office",
+      "canonicalUrl": "https://edek.kids/pytania/skad-sie-bierze-wiatr/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=skad-sie-bierze-wiatr"
     },
     {
       "id": "snieg",
@@ -125,7 +133,9 @@
         "jak robi się śnieg"
       ],
       "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow",
-      "sourceLabel": "Met Office"
+      "sourceLabel": "Met Office",
+      "canonicalUrl": "https://edek.kids/pytania/jak-powstaje-snieg/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-powstaje-snieg"
     },
     {
       "id": "slonce",
@@ -150,7 +160,9 @@
         "czemu słońce jest gorące"
       ],
       "source": "https://science.nasa.gov/sun/facts/",
-      "sourceLabel": "NASA"
+      "sourceLabel": "NASA",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-slonce-swieci-i-grzeje"
     },
     {
       "id": "grawitacja",
@@ -176,7 +188,9 @@
         "jak działa przyciąganie ziemskie"
       ],
       "source": "https://spaceplace.nasa.gov/what-is-gravity/en/",
-      "sourceLabel": "NASA Space Place"
+      "sourceLabel": "NASA Space Place",
+      "canonicalUrl": "https://edek.kids/pytania/co-to-jest-grawitacja/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=co-to-jest-grawitacja"
     },
     {
       "id": "samolot",
@@ -202,7 +216,9 @@
         "jak lata samolocik"
       ],
       "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/",
-      "sourceLabel": "NASA Glenn"
+      "sourceLabel": "NASA Glenn",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-samolot-lata/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-samolot-lata"
     },
     {
       "id": "magnes",
@@ -228,7 +244,9 @@
         "co jest w środku magnesu"
       ],
       "source": "https://nationalmaglab.org/magnet-academy/read-science-stories/science-simplified/magnets-from-mini-to-mighty/",
-      "sourceLabel": "National MagLab"
+      "sourceLabel": "National MagLab",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-magnes-przyciaga-spinacz"
     },
     {
       "id": "kompas",
@@ -254,7 +272,9 @@
         "czy ziemia jest magnesem"
       ],
       "source": "https://nationalmaglab.org/magnet-academy/watch-play/interactive-tutorials/compasses-in-magnetic-fields/",
-      "sourceLabel": "National MagLab"
+      "sourceLabel": "National MagLab",
+      "canonicalUrl": "https://edek.kids/pytania/jak-dziala-kompas/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-dziala-kompas"
     },
     {
       "id": "serce",
@@ -279,7 +299,9 @@
         "co pompuje krew"
       ],
       "source": "https://www.nhlbi.nih.gov/health/heart/anatomy",
-      "sourceLabel": "NHLBI (NIH)"
+      "sourceLabel": "NHLBI (NIH)",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-serce-bije/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-serce-bije"
     },
     {
       "id": "mozg",
@@ -304,7 +326,9 @@
         "jak mózg steruje ciałem"
       ],
       "source": "https://kidshealth.org/en/parents/nervous-system.html",
-      "sourceLabel": "Nemours KidsHealth"
+      "sourceLabel": "Nemours KidsHealth",
+      "canonicalUrl": "https://edek.kids/pytania/jak-mozg-steruje-ruchem/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-mozg-steruje-ruchem"
     },
     {
       "id": "zeby",
@@ -331,7 +355,9 @@
         "jak powstaje próchnica"
       ],
       "source": "https://www.nidcr.nih.gov/health-info/tooth-decay",
-      "sourceLabel": "NIDCR (NIH)"
+      "sourceLabel": "NIDCR (NIH)",
+      "canonicalUrl": "https://edek.kids/pytania/po-co-myjemy-zeby/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-myjemy-zeby"
     },
     {
       "id": "rece",
@@ -357,7 +383,9 @@
         "dlaczego myjemy ręce przed jedzeniem"
       ],
       "source": "https://kidshealth.org/en/parents/hand-washing.html",
-      "sourceLabel": "Nemours KidsHealth"
+      "sourceLabel": "Nemours KidsHealth",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-myjemy-rece-mydlem"
     },
     {
       "id": "woda",
@@ -382,7 +410,9 @@
         "gdzie znika woda z ciała"
       ],
       "source": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/",
-      "sourceLabel": "NHS"
+      "sourceLabel": "NHS",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-pijemy-wode/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-pijemy-wode"
     },
     {
       "id": "spimy",
@@ -407,7 +437,9 @@
         "czy rosnę kiedy śpię"
       ],
       "source": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
-      "sourceLabel": "NHLBI (NIH)"
+      "sourceLabel": "NHLBI (NIH)",
+      "canonicalUrl": "https://edek.kids/pytania/po-co-spimy-co-robi-mozg/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=po-co-spimy-co-robi-mozg"
     },
     {
       "id": "ziewamy",
@@ -432,7 +464,9 @@
         "ziewanie przed snem"
       ],
       "source": "https://my.clevelandclinic.org/health/symptoms/yawning",
-      "sourceLabel": "Cleveland Clinic"
+      "sourceLabel": "Cleveland Clinic",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-ziewamy-i-czy-to-zarazliwe"
     },
     {
       "id": "pasy",
@@ -457,7 +491,9 @@
         "co się dzieje gdy auto hamuje"
       ],
       "source": "https://www.iihs.org/research-areas/seat-belts",
-      "sourceLabel": "IIHS"
+      "sourceLabel": "IIHS",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/",
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zapinamy-pasy-w-samochodzie"
     }
   ]
 }

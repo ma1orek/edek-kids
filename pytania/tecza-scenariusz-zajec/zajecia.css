@@ -1,0 +1,18 @@
+.classes section{scroll-margin:20px}
+.weather{border:var(--line);border-radius:24px;overflow:hidden;background:white;box-shadow:0 6px var(--ink);margin:22px 0 32px}
+.weather svg{display:block;width:100%;border-bottom:var(--line)}
+.weather .light,.weather .drops,.weather .arc{display:none}
+.weather.sun .light,.weather.rain .drops,.weather.sun.rain .arc{display:inline}
+.panel{padding:clamp(15px,3vw,26px)}
+.panel .actions{display:grid;grid-template-columns:repeat(2,1fr)}
+.panel .pill{height:100%;border-radius:17px}
+.panel .pill:before{content:'+';font-size:1.28em}
+.panel .pill[aria-pressed=true]:before{content:'✓'}
+.classes .pill[aria-pressed=true]{background:var(--sun)}
+.classes #rain[aria-pressed=true]{background:#aee6ff}
+.classes #sky{margin:21px 0 0;font-weight:bold}
+.classes .finish{margin-top:24px}
+.classes .finish h3{margin-top:22px;font-size:clamp(21px,3vw,26px)}
+.classes .finish p:last-child{margin-bottom:0}
+.classes #modes{margin:23px 0}
+@media(max-width:500px){.panel .pill{padding:9px 5px;gap:4px;font-size:15px}.panel .actions{gap:10px}.panel .pill:before{font-size:16px}.classes .finish{padding:16px}}

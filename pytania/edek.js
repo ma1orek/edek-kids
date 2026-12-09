@@ -50,13 +50,13 @@ if (data) {
 }
 const share = one('#share'), copy = one('#copy'), statusMessage = one('#status');
 const url = one('link[rel=canonical]').href;
-function fallback() {
+function fallback(text = url) {
   const field = one('#address');
-  field.value = url;
+  field.value = text;
   field.hidden = false;
   field.focus();
   field.select();
-  statusMessage.textContent = 'Skopiuj zaznaczony adres.';
+  statusMessage.textContent = 'Skopiuj zaznaczony tekst.';
 }
 if (navigator.share) {
   share.hidden = false;
@@ -65,11 +65,13 @@ if (navigator.share) {
     catch (error) { if (error.name !== 'AbortError') fallback(); }
   });
 }
-copy.addEventListener('click', async () => {
+async function copyText(text, message) {
   try {
-    await navigator.clipboard.writeText(url);
+    await navigator.clipboard.writeText(text);
     one('#address').hidden = true;
-    statusMessage.textContent = 'Link skopiowany.';
-  } catch { fallback(); }
-});
+    statusMessage.textContent = message;
+  } catch { fallback(text); }
+}
+copy.addEventListener('click', () => copyText(url, 'Link skopiowany.'));
+one('#copy-blurb').addEventListener('click', () => copyText(one('#blurb').textContent + '\n' + url, 'Tekst z linkiem skopiowany.'));
 one('#tools').hidden = false;

@@ -55,7 +55,10 @@ nav>a:last-child,footer a{font-size:16px;font-weight:bold}
 .explain p,.share p{margin:13px 0}
 .explain a{font-size:16px;font-weight:700}
 .share{border-radius:22px;border:var(--line);background:#fff0bd;padding:23px}
-.share input{width:100%;font-size:16px;padding:12px;margin-top:10px}
+.share textarea{width:100%;font:inherit;font-size:16px;padding:12px;margin-top:10px}
+.share details{margin-top:24px;padding-top:16px;border-top:1px solid #1d1b3a44}
+.share summary{cursor:pointer;font-weight:bold}
+.share #blurb{margin:16px 0;padding-left:16px;border-left:3px solid var(--ink)}
 #status:empty{display:none}
 footer{border-top:2px solid var(--ink);margin-top:60px;padding:24px 0 40px;flex-wrap:wrap;font-size:15px}
 .mascot{width:min(100%,300px);border:5px solid var(--ink);border-radius:50%;box-shadow:0 8px var(--ink);transform:rotate(6deg);justify-self:center}

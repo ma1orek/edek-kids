@@ -17,44 +17,101 @@
 <meta property="og:image" content="https://edek.kids/img/og-tecza.jpg">
 <meta property="og:image:alt" content="Polski dla dzieci za granicą | Polish for kids | EDEK Kids">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Polski dla dzieci za granicą | Polish for kids | EDEK Kids","url":"https://edek.kids/pytania/polski-dla-dzieci/","publisher":{"@type":"Organization","@id":"https://edek.kids/#organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/"]},"inLanguage":["pl","en"],"isFamilyFriendly":true,"description":"Trzy polskie bajki z robotem Edkiem i dziewięć słów do zabawy. Pytania, podpowiedzi i tłumaczenia dla dwujęzycznych rodzin i polskich szkół za granicą.","typicalAgeRange":"3-7","learningResourceType":"Ćwiczenia językowe"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"Polski dla dzieci za granicą | Polish for kids | EDEK Kids","url":"https://edek.kids/pytania/polski-dla-dzieci/","publisher":{"@type":"Organization","@id":"https://edek.kids/#organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/"]},"inLanguage":["pl","en"],"isFamilyFriendly":true,"description":"Trzy polskie bajki z robotem Edkiem i dziewięć słów do zabawy. Pytania, podpowiedzi i tłumaczenia dla dwujęzycznych rodzin i polskich szkół za granicą.","typicalAgeRange":"3-7","learningResourceType":"Ćwiczenia językowe","hasPart":[{"@type":"LearningResource","url":"https://edek.kids/pytania/polski-dla-dzieci/#lekcja-1","name":"Pada deszcz · It’s raining","inLanguage":["pl","en"],"isBasedOn":"https://edek.kids/pytania/skad-sie-bierze-deszcz/","teaches":"chmura, kropla, kałuża","description":"Deszcz z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (chmura, kropla, kałuża), film (1:11) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku."},{"@type":"LearningResource","url":"https://edek.kids/pytania/polski-dla-dzieci/#lekcja-2","name":"Kolory na niebie · Colours in the sky","inLanguage":["pl","en"],"isBasedOn":"https://edek.kids/pytania/jak-powstaje-tecza/","teaches":"słońce, łuk, tęcza","description":"Tęcza z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (słońce, łuk, tęcza), film (1:20) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku."},{"@type":"LearningResource","url":"https://edek.kids/pytania/polski-dla-dzieci/#lekcja-3","name":"Co jest pod ziemią? · What’s underground?","inLanguage":["pl","en"],"isBasedOn":"https://edek.kids/pytania/dlaczego-wulkan-wybucha/","teaches":"wulkan, magma, lawa","description":"Wulkan z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (wulkan, magma, lawa), film (1:14) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku."}]}</script>
 <script defer src="../edek.js"></script>
-</head>
+<style>
+.riddle[id]{scroll-margin-top:18px}
+.riddle:target,.detectives section:target>.quiz{outline:4px solid #6336b5;outline-offset:4px}
+.part-tools{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;border-top:1px solid #1d1b3a26;margin-top:18px;padding-top:8px}
+.part-tools a,.part-tools button{font:700 15px/1.35 "Trebuchet MS","Segoe UI",sans-serif;min-height:44px;display:inline-flex;align-items:center}
+.part-tools button{padding:7px 12px;color:var(--ink);border:2px solid var(--ink);border-radius:16px;background:#fff}
+.part-tools [hidden]{display:none}
+.part-tools button:hover{background:#ffedb9}
+.part-tools output{font-size:15px;flex-basis:100%}
+.part-tools output:empty{display:none}
+.part-tools textarea{font:16px/1.4 "Trebuchet MS","Segoe UI",sans-serif;width:100%;padding:10px;border:2px solid var(--ink);border-radius:8px}
+</style><script defer src="../fragmenty.js?v=2"></script><style>
+    .lesson-links{margin-top:28px;gap:12px}
+    .lesson-links a{font-size:16px;padding:11px 15px;gap:5px}
+    .lesson-links a:nth-child(1){background:#cfedff}
+    .lesson-links a:nth-child(2){background:#ffdf91}
+    .lesson-links a:nth-child(3){background:#ffded7}
+    .lesson{scroll-margin-top:14px;padding-top:30px}
+    .lesson+.lesson{margin-top:24px;border-top:2px solid #1d1b3a26}
+    .lesson:focus{outline:none}
+    .lesson:target .strip,.lesson:focus-visible .strip{outline:3px solid #6336b5;outline-offset:6px;border-radius:16px}
+    .lesson .strip{text-decoration:none;overflow-wrap:anywhere}
+    .lesson .strip:focus-visible{outline:5px solid #522093;outline-offset:5px}
+    .lesson .strip:hover .video-name{text-decoration:underline}
+    .watch-text{margin-top:10px;font-weight:bold;font-size:16px}
+    .watch-text,.watch-text span,.finish .translation{display:block}
+    .watch-text span{text-decoration:underline;text-underline-offset:3px}
+    .finish .label{line-height:1.55}
+    .lesson .part-tools a{display:inline-block;line-height:1.5;padding-block:12px}
+    .lesson .part-tools button[lang=en]{background:#e5f4ff}
+    .lesson .part-tools button[lang=en]:hover{background:#ffedb9}
+    @media(max-width:600px){.lesson-links a{font-size:15px;padding:9px 12px}.lesson .part-tools{gap:9px}.lesson .strip img{max-width:290px}}
+    </style></head>
 <body class="article" style="--accent:#c5e1ff">
 <nav aria-label="Nawigacja"><a class="brand" href="../../"><img src="../../img/edek.jpg" width="53" height="53" alt="">EDEK Kids</a><a href="../">← Wszystkie pytania</a></nav>
 <main><div class="band"><div class="wrap hero"><div><span class="tag" lang="en">POLISH FOR KIDS · AGES 3-7</span>
-      <h1>Polski z Edkiem</h1><p class="lede">Trzy bajki, dziewięć słów i pomysły na rozmowę po polsku. Zacznijcie od tego, co dziś widać za oknem.</p>
-      <p lang="en">Three short cartoons in Polish with English prompts for grown-ups. Choose a story, watch together and tap a Polish word to see its meaning.</p></div>
+      <h1>Polski z Edkiem</h1><p class="lede">Trzy krótkie filmy, dziewięć słów i zdania do dokończenia. Wybierzcie deszcz, tęczę albo wulkan i porozmawiajcie po polsku.</p>
+      <p lang="en">Three short videos in Polish with English prompts for grown-ups. Tap a Polish word to see its meaning, then finish a sentence together. You can also play without watching the video.</p></div>
       <img class="mascot" src="../../img/edek.jpg" width="512" height="512" style="height:auto" alt="Robot Edek"></div></div>
       <div class="wrap"><div class="center lessonbook">
-      <section class="block"><h2>Jak się bawić?</h2><p>Wybierzcie film i wróćcie tutaj po seansie. Niech jedna osoba przeczyta wyraz, a druga spróbuje go pokazać albo powiedzieć po angielsku. Kliknięcie odsłoni tłumaczenie. Na koniec dokończcie zdanie po swojemu.</p></section>
-      <section class="block lesson" id="lekcja-1">
-        <div class="strip"><a href="../skad-sie-bierze-deszcz/" aria-label="Film i quiz. Skąd się bierze deszcz?"><img src="../../img/og-deszcz.jpg" alt="" width="1280" height="720"></a>
-        <div><span class="label" lang="en">1 / 3 · It’s raining</span><h2>Pada deszcz</h2><a href="../skad-sie-bierze-deszcz/">Skąd się bierze deszcz? Film i quiz →</a></div></div>
-        <p>Zapytaj przed filmem, gdzie chowa się deszcz, zanim spadnie. Po filmie spróbujcie opowiedzieć drogę jednej kropli, od chmury aż po kałużę.</p><p class="translation" lang="en">Before watching, ask where rain hides before it falls. Afterwards, follow one drop from the cloud to a puddle.</p>
+      <div class="actions lesson-links" role="group" aria-label="Wybierz lekcję · Choose a lesson"><a class="pill" href="#lekcja-1">Deszcz · <span lang="en">Rain</span></a><a class="pill" href="#lekcja-2">Tęcza · <span lang="en">Rainbow</span></a><a class="pill" href="#lekcja-3">Wulkan · <span lang="en">Volcano</span></a></div>
+      <section class="block"><h2>Jak się bawić?</h2><p>Wybierzcie temat. Jeśli oglądacie film, wróćcie tutaj po seansie. Niech jedna osoba przeczyta wyraz, a druga spróbuje go pokazać albo powiedzieć po angielsku. Kliknięcie odsłoni tłumaczenie. Na koniec dokończcie zdanie po swojemu.</p></section>
+      <section class="block lesson" id="lekcja-1" aria-labelledby="heading-1" tabindex="-1">
+        <a class="strip" href="../skad-sie-bierze-deszcz/"><img src="../../img/og-deszcz.jpg" alt="" width="1280" height="720">
+        <div><span class="label" lang="en">1 / 3 · It’s raining</span><h2 id="heading-1">Pada deszcz</h2>
+        <span class="video-name">Skąd się bierze deszcz?</span>
+        <span class="watch-text">Film i quiz · 1:11 <span lang="en">Video &amp; quiz in Polish →</span></span></div></a>
+        <p>Zapytaj, gdzie chowa się deszcz, zanim spadnie. Spróbujcie razem opowiedzieć o drodze jednej kropli od chmury aż po kałużę.</p><p class="translation" lang="en">Ask where rain hides before it falls. Together, tell the story of one drop travelling from a cloud to a puddle.</p>
         <div class="words"><details><summary>chmura</summary><span lang="en">cloud</span></details><details><summary>kropla</summary><span lang="en">drop</span></details><details><summary>kałuża</summary><span lang="en">puddle</span></details></div>
-        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE</span><h3>Z chmury spada…</h3>
-        <p>A co powstanie, gdy na chodniku zbierze się dużo kropli?</p><details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
-        <p>Z chmury spada kropla. Na chodniku robi się kałuża.</p><p class="translation" lang="en">A drop falls from a cloud. A puddle forms on the pavement.</p></details></div>
-        </section><section class="block lesson" id="lekcja-2">
-        <div class="strip"><a href="../jak-powstaje-tecza/" aria-label="Film i quiz. Jak powstaje tęcza?"><img src="../../img/og-tecza.jpg" alt="" width="1280" height="720"></a>
-        <div><span class="label" lang="en">2 / 3 · Colours in the sky</span><h2>Kolory na niebie</h2><a href="../jak-powstaje-tecza/">Jak powstaje tęcza? Film i quiz →</a></div></div>
-        <p>Gdy dziecko powie „rainbow”, odpowiedz „Tak, tęcza!”. Wybierzcie kolor z filmu. Jedna osoba opisuje w tym kolorze coś na ekranie, a druga zgaduje, co to jest.</p><p class="translation" lang="en">If your child says “rainbow”, try “Tak, tęcza!” Pick a colour in the video. Take turns describing and guessing something of that colour on the screen.</p>
+        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE · <span lang="en">FINISH THE SENTENCE</span></span>
+        <h3>Z chmury spada…</h3><span class="translation" lang="en">A … falls from the cloud.</span>
+        <p>A co powstanie, gdy na chodniku zbierze się dużo kropli?<span class="translation" lang="en">What forms when lots of drops collect on the ground?</span></p>
+        <details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
+        <p>Z chmury spada kropla. Na chodniku robi się kałuża.</p><p class="translation" lang="en">A drop falls from a cloud. A puddle forms on the ground.</p></details></div>
+        <div class="part-tools">
+        <a href="#lekcja-1" aria-label="Link do lekcji · Lesson link · Deszcz / Rain">Link do lekcji · <span lang="en">Lesson link</span></a>
+        <button type="button" hidden data-intro="Deszcz z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (chmura, kropla, kałuża), film (1:11) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku." aria-label="Kopiuj opis i link po polsku. Deszcz">Kopiuj opis i link</button>
+        <button type="button" hidden lang="en" data-intro="Rain with EDEK Kids (ages 3–7). Can you trace a raindrop all the way from a cloud to a puddle? Try three Polish words (chmura, kropla, kałuża), a short video in Polish (1:11) and a sentence to finish. English prompts for grown-ups." aria-label="Copy English note and link. Rain">Copy English note and link</button>
+        <output role="status"></output></div></section><section class="block lesson" id="lekcja-2" aria-labelledby="heading-2" tabindex="-1">
+        <a class="strip" href="../jak-powstaje-tecza/"><img src="../../img/og-tecza.jpg" alt="" width="1280" height="720">
+        <div><span class="label" lang="en">2 / 3 · Colours in the sky</span><h2 id="heading-2">Kolory na niebie</h2>
+        <span class="video-name">Jak powstaje tęcza?</span>
+        <span class="watch-text">Film i quiz · 1:20 <span lang="en">Video &amp; quiz in Polish →</span></span></div></a>
+        <p>Gdy dziecko powie „rainbow”, odpowiedz „Tak, tęcza!”. Wybierzcie jeden z kolorów tęczy. Jedna osoba opisuje przedmiot w tym kolorze, a druga zgaduje, co to jest.</p><p class="translation" lang="en">If your child says “rainbow”, try “Tak, tęcza!” Pick a colour from the rainbow. Take turns describing and guessing an object of that colour.</p>
         <div class="words"><details><summary>słońce</summary><span lang="en">sun</span></details><details><summary>łuk</summary><span lang="en">arc</span></details><details><summary>tęcza</summary><span lang="en">rainbow</span></details></div>
-        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE</span><h3>Na niebie widzę…</h3>
-        <p>Jak narysujesz kształt tęczy palcem w powietrzu?</p><details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
+        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE · <span lang="en">FINISH THE SENTENCE</span></span>
+        <h3>Na niebie widzę…</h3><span class="translation" lang="en">In the sky I can see…</span>
+        <p>Jak narysujesz kształt tęczy palcem w powietrzu?<span class="translation" lang="en">How would you draw a rainbow in the air with your finger?</span></p>
+        <details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
         <p>Na niebie widzę tęczę. Wygląda jak kolorowy łuk.</p><p class="translation" lang="en">I can see a rainbow in the sky. It looks like a colourful arc.</p></details></div>
-        </section><section class="block lesson" id="lekcja-3">
-        <div class="strip"><a href="../dlaczego-wulkan-wybucha/" aria-label="Film i quiz. Dlaczego wulkan wybucha?"><img src="../../img/og-wulkan.jpg" alt="" width="1280" height="720"></a>
-        <div><span class="label" lang="en">3 / 3 · What’s underground?</span><h2>Co jest pod ziemią?</h2><a href="../dlaczego-wulkan-wybucha/">Dlaczego wulkan wybucha? Film i quiz →</a></div></div>
-        <p>Umówcie się, że słowo „pod” oznacza dłonie pod brodą, a „nad” oznacza dłonie nad głową. Po filmie pokażcie, gdzie jest magma, a gdzie można zobaczyć lawę.</p><p class="translation" lang="en">Agree on two gestures. “Pod” means hands under your chin and “nad” means hands above your head. After the film, use gestures to show where magma and lava are found.</p>
+        <div class="part-tools">
+        <a href="#lekcja-2" aria-label="Link do lekcji · Lesson link · Tęcza / Rainbow">Link do lekcji · <span lang="en">Lesson link</span></a>
+        <button type="button" hidden data-intro="Tęcza z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (słońce, łuk, tęcza), film (1:20) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku." aria-label="Kopiuj opis i link po polsku. Tęcza">Kopiuj opis i link</button>
+        <button type="button" hidden lang="en" data-intro="Rainbow with EDEK Kids (ages 3–7). Choose a colour from the rainbow and take turns guessing what else is that colour. Try three Polish words (słońce, łuk, tęcza), a short video in Polish (1:20) and a sentence to finish. English prompts for grown-ups." aria-label="Copy English note and link. Rainbow">Copy English note and link</button>
+        <output role="status"></output></div></section><section class="block lesson" id="lekcja-3" aria-labelledby="heading-3" tabindex="-1">
+        <a class="strip" href="../dlaczego-wulkan-wybucha/"><img src="../../img/og-wulkan.jpg" alt="" width="1280" height="720">
+        <div><span class="label" lang="en">3 / 3 · What’s underground?</span><h2 id="heading-3">Co jest pod ziemią?</h2>
+        <span class="video-name">Dlaczego wulkan wybucha?</span>
+        <span class="watch-text">Film i quiz · 1:14 <span lang="en">Video &amp; quiz in Polish →</span></span></div></a>
+        <p>Umówcie się, że słowo „pod” oznacza dłonie pod brodą, a „nad” oznacza dłonie nad głową. Pokażcie, gdzie jest magma, a gdzie można zobaczyć lawę.</p><p class="translation" lang="en">Agree on two gestures. “Pod” means hands under your chin and “nad” means hands above your head. Use these gestures to show where magma and lava are found.</p>
         <div class="words"><details><summary>wulkan</summary><span lang="en">volcano</span></details><details><summary>magma</summary><span lang="en">magma</span></details><details><summary>lawa</summary><span lang="en">lava</span></details></div>
-        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE</span><h3>Pod ziemią jest…</h3>
-        <p>Jak zmienia się nazwa magmy, gdy wypływa na powierzchnię?</p><details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
+        <div class="finish"><span class="label">DOKOŃCZCIE ZDANIE · <span lang="en">FINISH THE SENTENCE</span></span>
+        <h3>Pod ziemią jest…</h3><span class="translation" lang="en">Underground, there is…</span>
+        <p>Jak zmienia się nazwa magmy, gdy wypływa na powierzchnię?<span class="translation" lang="en">What do we call magma once it reaches the surface?</span></p>
+        <details><summary>Przykład odpowiedzi · <span lang="en">Example</span></summary>
         <p>Pod ziemią jest magma. Kiedy wypływa na powierzchnię, nazywamy ją lawą.</p><p class="translation" lang="en">Magma is underground. When it reaches the surface, we call it lava.</p></details></div>
-        </section>
+        <div class="part-tools">
+        <a href="#lekcja-3" aria-label="Link do lekcji · Lesson link · Wulkan / Volcano">Link do lekcji · <span lang="en">Lesson link</span></a>
+        <button type="button" hidden data-intro="Wulkan z Edkiem dla dzieci w wieku 3–7 lat. Trzy słowa do zabawy po polsku (wulkan, magma, lawa), film (1:14) i zdanie do dokończenia. Dla dorosłych są też podpowiedzi po angielsku." aria-label="Kopiuj opis i link po polsku. Wulkan">Kopiuj opis i link</button>
+        <button type="button" hidden lang="en" data-intro="Volcano with EDEK Kids (ages 3–7). Try two gestures for the Polish words for “under” and “above”. Where is the magma? Try three Polish words (wulkan, magma, lawa), a short video in Polish (1:14) and a sentence to finish. English prompts for grown-ups." aria-label="Copy English note and link. Volcano">Copy English note and link</button>
+        <output role="status"></output></div></section>
       <div class="block" id="tools" hidden><section class="share">
-    <h2>Dla rodzin i szkół polonijnych</h2><p>Możesz udostępnić wszystkie trzy rozmowy w jednym linku.</p><div class="tools"><button type="button" class="pill yellow" id="share" hidden>Udostępnij</button>
+    <h2>Dla rodzin i szkół polonijnych</h2><p>Tutaj skopiujesz link do całego zestawu. Przy każdej lekcji znajdziesz też jej osobny opis po polsku lub angielsku.</p><div class="tools"><button type="button" class="pill yellow" id="share" hidden>Udostępnij</button>
     <button type="button" class="pill" id="copy">Kopiuj link</button></div>
     <details><summary>Tekst do wiadomości lub newslettera</summary>
     <p id="blurb">Polski z Edkiem to trzy krótkie bajki po polsku, dziewięć słów i zagadki do wspólnej rozmowy. Do każdej zabawy są angielskie podpowiedzi dla opiekunów.</p>

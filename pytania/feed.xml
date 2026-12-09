@@ -6,6 +6,96 @@
     <description>Jak odpowiedzieć na dziecięce pytania? Robot Edek tłumaczy świat po polsku. Krótkie filmy, rodzinne quizy i wyjaśnienia dla rodziców i nauczycieli.</description>
     <language>pl</language>
     <item>
+      <title>Jak powstaje śnieg i dlaczego czasem nie da się ulepić bałwana?</title>
+      <link>https://edek.kids/pytania/jak-powstaje-snieg/</link>
+      <guid>https://edek.kids/pytania/jak-powstaje-snieg/</guid>
+      <description>W zimnej chmurze rosną kryształki lodu. Mogą złączyć się w duże płatki. Jeśli po drodze na ziemię nie zdążą się roztopić, pada śnieg.</description>
+    </item>
+    <item>
+      <title>Skąd się bierze wiatr i dlaczego wieje od jeziora?</title>
+      <link>https://edek.kids/pytania/skad-sie-bierze-wiatr/</link>
+      <guid>https://edek.kids/pytania/skad-sie-bierze-wiatr/</guid>
+      <description>Wiatr to poruszające się powietrze. Różnice ciśnienia wprawiają je w ruch. Nad jeziorem taki podmuch można poczuć nawet w słoneczny dzień.</description>
+    </item>
+    <item>
+      <title>Dlaczego Słońce świeci i grzeje, skoro jest tak daleko?</title>
+      <link>https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/</link>
+      <guid>https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/</guid>
+      <description>W samym środku Słońca z wodoru powstaje hel. Uwalnia się przy tym energia. Część tej energii dociera jako światło do Ziemi i ogrzewa jej powierzchnię.</description>
+    </item>
+    <item>
+      <title>Co to jest grawitacja i dlaczego piłka wraca na ziemię?</title>
+      <link>https://edek.kids/pytania/co-to-jest-grawitacja/</link>
+      <guid>https://edek.kids/pytania/co-to-jest-grawitacja/</guid>
+      <description>Grawitacja to siła, z jaką ciała się przyciągają. Ziemia przyciąga piłkę także wtedy, gdy piłka po podrzuceniu wciąż leci w górę.</description>
+    </item>
+    <item>
+      <title>Dlaczego samolot lata, choć jest taki ciężki?</title>
+      <link>https://edek.kids/pytania/dlaczego-samolot-lata/</link>
+      <guid>https://edek.kids/pytania/dlaczego-samolot-lata/</guid>
+      <description>Gdy samolot leci, skrzydła kierują powietrze w dół. Powietrze z kolei pcha skrzydła w górę. Tak powstaje siła nośna.</description>
+    </item>
+    <item>
+      <title>Dlaczego magnes przyciąga spinacz, a kartki nie?</title>
+      <link>https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/</link>
+      <guid>https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/</guid>
+      <description>W stalowym spinaczu jest żelazo. Blisko magnesu sam spinacz na chwilę może stać się magnesem i przyciągnąć kolejny spinacz.</description>
+    </item>
+    <item>
+      <title>Skąd kompas wie, gdzie jest północ?</title>
+      <link>https://edek.kids/pytania/jak-dziala-kompas/</link>
+      <guid>https://edek.kids/pytania/jak-dziala-kompas/</guid>
+      <description>Igła kompasu to mały magnes. Może się obracać, więc ustawia się zgodnie z polem magnetycznym Ziemi i pokazuje mniej więcej północ.</description>
+    </item>
+    <item>
+      <title>Dlaczego zapinamy pasy w samochodzie?</title>
+      <link>https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/</link>
+      <guid>https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/</guid>
+      <description>Kiedy auto nagle hamuje, nasze ciało wciąż porusza się do przodu. Pasy przytrzymują nas i pomagają nam zwolnić razem z autem.</description>
+    </item>
+    <item>
+      <title>Skąd ręka wie, że chcesz pomachać?</title>
+      <link>https://edek.kids/pytania/jak-mozg-steruje-ruchem/</link>
+      <guid>https://edek.kids/pytania/jak-mozg-steruje-ruchem/</guid>
+      <description>Kiedy chcesz pomachać, mózg wysyła sygnały przez rdzeń kręgowy i nerwy do mięśni. Mięśnie kurczą się i ręka się porusza.</description>
+    </item>
+    <item>
+      <title>Dlaczego serce bije i co tak stuka w piersi?</title>
+      <link>https://edek.kids/pytania/dlaczego-serce-bije/</link>
+      <guid>https://edek.kids/pytania/dlaczego-serce-bije/</guid>
+      <description>Serce bije, żeby pompować krew do płuc i reszty ciała. Znajome podwójne stuknięcie słychać, gdy w sercu zamykają się zastawki.</description>
+    </item>
+    <item>
+      <title>Dlaczego ziewamy, gdy ktoś obok ziewa?</title>
+      <link>https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/</link>
+      <guid>https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/</guid>
+      <description>Czasem wystarczy zobaczyć albo usłyszeć cudze ziewnięcie, żeby też ziewnąć. Naukowcy wciąż badają, dlaczego tak się dzieje.</description>
+    </item>
+    <item>
+      <title>Po co śpimy i co wtedy robi mózg?</title>
+      <link>https://edek.kids/pytania/po-co-spimy-co-robi-mozg/</link>
+      <guid>https://edek.kids/pytania/po-co-spimy-co-robi-mozg/</guid>
+      <description>Sen pomaga zapamiętać to, czego uczysz się za dnia. Wspiera też wzrost i rozwój twojego ciała. Gdy zasypiasz, mózg dalej pracuje.</description>
+    </item>
+    <item>
+      <title>Dlaczego myjemy ręce mydłem przed jedzeniem?</title>
+      <link>https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/</link>
+      <guid>https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/</guid>
+      <description>Na pozornie czystych rękach mogą być zarazki. Mydło pomaga oderwać je od skóry, a płynąca woda spłukuje je z dłoni.</description>
+    </item>
+    <item>
+      <title>Dlaczego po bieganiu chce nam się pić?</title>
+      <link>https://edek.kids/pytania/dlaczego-pijemy-wode/</link>
+      <guid>https://edek.kids/pytania/dlaczego-pijemy-wode/</guid>
+      <description>Gdy biegamy, pocimy się i tracimy trochę wody. Pragnienie to sygnał od ciała, że czas uzupełnić ten zapas.</description>
+    </item>
+    <item>
+      <title>Po co myjemy zęby, skoro wyglądają na czyste?</title>
+      <link>https://edek.kids/pytania/po-co-myjemy-zeby/</link>
+      <guid>https://edek.kids/pytania/po-co-myjemy-zeby/</guid>
+      <description>Na zębach osiada prawie niewidoczna warstwa bakterii. Szczoteczka pomaga ją usunąć, a fluor w paście pomaga chronić szkliwo.</description>
+    </item>
+    <item>
       <title>Dlaczego wulkan wybucha?</title>
       <link>https://edek.kids/pytania/dlaczego-wulkan-wybucha/</link>
       <guid>https://edek.kids/pytania/dlaczego-wulkan-wybucha/</guid>

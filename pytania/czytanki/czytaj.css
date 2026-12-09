@@ -1,0 +1,20 @@
+.story .hero{grid-template-columns:1.55fr 1fr;gap:32px}
+.story h1{font-size:clamp(34px,4vw,54px);max-width:22ch;overflow-wrap:anywhere}
+.story .hero .note{margin-top:19px;max-width:55ch}
+.cover{width:100%;height:auto;border-radius:22px;border:var(--line);box-shadow:0 6px var(--ink);transform:rotate(2deg)}
+.byline{margin:28px 0 0;font-weight:bold;font-size:15px;color:#56546b}
+.part,.playtime{margin-top:36px}
+.part h2,.playtime h2,.books h2{font-size:clamp(24px,3vw,31px);margin-bottom:13px}
+.part p,.playtime p{font-size:clamp(18px,2vw,21px);line-height:1.65}
+.playtime,.books{padding:clamp(18px,3vw,30px);border:var(--line);border-radius:24px;box-shadow:0 5px var(--ink);background:var(--paper2,var(--accent))}
+.playtime .label{margin-bottom:13px}
+.further li{margin-block:8px;overflow-wrap:anywhere}
+.further ul{padding-left:22px}
+.shelf{display:grid;gap:13px;margin:18px 0 23px}
+.shelf a{display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px solid var(--ink);border-radius:16px;padding:14px 16px;font-weight:bold;background:white;line-height:1.35;text-decoration:none}
+.shelf b{font-size:23px}
+.shelf a:hover{background:#fff1b7;text-decoration:underline}
+.library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin-top:38px}
+.books .shelf{margin-bottom:0}
+.story .tag{text-decoration:none;letter-spacing:.015em}
+@media(max-width:760px){.library,.story .hero{grid-template-columns:1fr}.story .cover{max-width:350px;margin:auto;transform:none}.story .actions{gap:13px}.story .hero{gap:19px}.books h2{overflow-wrap:anywhere}.shelf a{padding:13px}.story .tag{font-size:12px}}

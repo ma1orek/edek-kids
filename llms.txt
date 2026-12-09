@@ -8,6 +8,7 @@
 - [Kanał na YouTube](https://www.youtube.com/@edekkids)
 - [Pytania Edka](https://edek.kids/pytania/)
 - [Quizy na blogi i portale](https://edek.kids/pytania/dla-redakcji/)
+- [Polski dla dzieci za granicą](https://edek.kids/pytania/polski-dla-dzieci/)
 - [Kanał RSS](https://edek.kids/pytania/feed.xml)
 
 ## Pytania dzieci

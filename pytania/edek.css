@@ -87,3 +87,19 @@ footer{border-top:2px solid var(--ink);margin-top:60px;padding:24px 0 40px;flex-
 .mini #story{display:block;font-size:16px;font-weight:bold;margin-top:24px}
 .mini .feedback{margin:15px 0;padding:9px 12px;line-height:1.35}
 @media(max-width:820px){.embed-grid{grid-template-columns:1fr;gap:24px}}
+
+.lessonbook p{margin-block:14px}
+.lessonbook .translation{color:#474365;font-size:17px}
+.lesson .strip{display:grid;grid-template-columns:37% 1fr;gap:24px;align-items:center;margin-bottom:20px}
+.strip h2{margin:8px 0}
+.strip img{width:100%;height:auto;border-radius:20px;border:var(--line)}
+.strip a,.lesson summary{font-weight:bold;cursor:pointer}
+.words{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.words details{border:var(--line);border-radius:16px;background:#d1edff;padding:12px 14px;box-shadow:0 4px var(--ink)}
+.words details:nth-child(2){background:#ffdcec}
+.words details:nth-child(3){background:#d6f5e1}
+.words span{display:block;margin:6px 0}
+.finish{border-radius:18px;border:var(--line);background:#fff;padding:22px}
+.finish h3{margin-top:8px;font-size:25px}
+.finish summary{color:#42348b}
+@media(max-width:600px){.lesson .strip,.words{grid-template-columns:1fr;gap:14px}.lesson .strip img{max-width:380px}}

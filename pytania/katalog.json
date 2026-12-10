@@ -316,6 +316,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=czy-czarna-dziura-wciaga-wszystko"
     },
     {
+      "id": "dlaczego-woda-na-stacji-kosmicznej-unosi-sie-w-kroplach",
+      "videoId": "L619T35vqS0",
+      "videoTitle": "Dlaczego woda w kosmosie nie spada? Astronauta robi z niej kółko",
+      "videoUrl": "https://www.youtube.com/shorts/L619T35vqS0",
+      "canonicalTitle": "Dlaczego kropla wody unosi się na stacji kosmicznej?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/dlaczego-woda-na-stacji-kosmicznej-unosi-sie-w-kroplach/",
+      "watchUrl": "https://www.youtube.com/shorts/L619T35vqS0",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Dlaczego kropla wody unosi się na stacji kosmicznej?",
+      "answer": "Ziemia przyciąga i kroplę, i astronautę, i całą stację. Kropla, astronauta i stacja spadają razem wokół Ziemi, więc w kabinie kropla może unosić się tuż przed nosem astronauty. Woda trzyma się razem i zaokrągla w kulkę.",
+      "aliases": [
+        "woda w kosmosie",
+        "dlaczego woda na stacji kosmicznej nie spada",
+        "jak zachowuje się kropla wody w nieważkości",
+        "dlaczego kropla wody jest kulą na orbicie",
+        "astronauta robi kółko z wody",
+        "skąd astronauci mają wodę do picia"
+      ],
+      "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+      "sourceLabel": "NASA · Dlaczego na orbicie przedmioty swobodnie się unoszą",
+      "durationSeconds": 33,
+      "published": "2026-12-09T21:28:47+01:00",
+      "after": "Połóż kroplę wody na suchej plastikowej pokrywce. Popatrz z boku. Jaki kształt ma jej wierzch? Nad zlewem powoli przechyl pokrywkę i sprawdź, kiedy kropla ruszy.",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-woda-na-stacji-kosmicznej-unosi-sie-w-kroplach/",
+      "quizUrl": "https://edek.kids/pytania/dlaczego-woda-na-stacji-kosmicznej-unosi-sie-w-kroplach/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-woda-na-stacji-kosmicznej-unosi-sie-w-kroplach"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -996,6 +1027,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 26,
-  "distinctVideoCount": 13
+  "topicCount": 27,
+  "distinctVideoCount": 14
 }

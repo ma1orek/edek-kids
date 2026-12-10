@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Robot Edek macha ręką na tle kolorowych promieni. Obok widnieje napis „Edek. Kanał dla dzieci”.">
 <meta name="twitter:image:alt" content="Robot Edek macha ręką na tle kolorowych promieni. Obok widnieje napis „Edek. Kanał dla dzieci”.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Quizy dla dzieci do osadzenia na stronie | EDEK Kids","description":"Dodaj polski quiz na stronę przedszkola, blog lub portal dla rodziców. Wybierz temat, wypróbuj zagadki i skopiuj kod HTML albo tekst do newslettera.","url":"https://edek.kids/pytania/dla-redakcji/","inLanguage":"pl","publisher":{"@type":"Organization","@id":"https://edek.kids/#organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/"]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Quizy dla dzieci do osadzenia na stronie | EDEK Kids","description":"Dodaj polski quiz na stronę przedszkola, blog lub portal dla rodziców. Wybierz temat, wypróbuj zagadki i skopiuj kod HTML albo tekst do newslettera.","url":"https://edek.kids/pytania/dla-redakcji/","inLanguage":"pl","publisher":{"@type":"Organization","@id":"https://edek.kids/#organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/"]},"hasPart":{"@type":"WebPageElement","@id":"https://edek.kids/pytania/dla-redakcji/#o-kanale","name":"EDEK Kids w skrócie","description":"EDEK Kids to polskojęzyczny kanał edukacyjny dla dzieci w wieku 3–7 lat. Animowany robot Edek wyjaśnia, jak powstaje tęcza i skąd kompas wie, gdzie jest północ. Na edek.kids można też przeczytać odpowiedź i rozwiązać zagadki z dzieckiem bez logowania i bez włączania filmu.","inLanguage":"pl","author":{"@id":"https://edek.kids/#organization"},"about":{"@type":"WebSite","@id":"https://edek.kids/#website","url":"https://edek.kids/","name":"EDEK Kids"}}}</script>
 <style>
     .topic-list summary{cursor:pointer;font-weight:bold;padding-block:12px}
     .topic-list ul{padding-left:22px;margin-top:0}
@@ -36,13 +36,35 @@
        .mini .feedback{margin-block:10px}
        .mini #story{margin-top:14px}
     }
+    </style><style>
+.riddle[id]{scroll-margin-top:18px}
+.riddle:target,.detectives section:target>.quiz{outline:4px solid #6336b5;outline-offset:4px}
+.part-tools{display:flex;align-items:center;gap:4px 16px;flex-wrap:wrap;border-top:1px solid #1d1b3a26;margin-top:18px;padding-top:8px}
+.part-tools a,.part-tools button{font:700 15px/1.35 "Trebuchet MS","Segoe UI",sans-serif;min-height:44px;display:inline-flex;align-items:center}
+.part-tools button{padding:7px 12px;color:var(--ink);border:2px solid var(--ink);border-radius:16px;background:#fff}
+.part-tools [hidden]{display:none}
+.part-tools button:hover{background:#ffedb9}
+.part-tools output{font-size:15px;flex-basis:100%}
+.part-tools output:empty{display:none}
+.part-tools textarea{font:16px/1.4 "Trebuchet MS","Segoe UI",sans-serif;width:100%;padding:10px;border:2px solid var(--ink);border-radius:8px}
+</style><script defer src="../fragmenty.js?v=2"></script><style>
+    .profile{background:#fff;border:var(--line);border-radius:24px;padding:clamp(16px,4vw,36px);margin-top:42px;scroll-margin-top:16px}
+    .profile:target{outline:4px solid #6336b5;outline-offset:4px}
+    .profile h2{margin:12px 0}.profile h3{margin-top:24px}.profile p{margin:12px 0}
+    .profile .label{font-size:13px}.profile a{font-weight:bold}.profile button{cursor:pointer;background:#ffedb9}
+    .profile .manual{width:100%;min-width:0}.manual summary{padding:10px 0;cursor:pointer}
+    .counts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+    .counts div{background:#d9f6e8;border-radius:16px;padding:14px;display:flex;flex-direction:column-reverse}
+    .counts div+div{background:#e2edff}.counts dt{font-weight:bold;font-size:16px}
+    .counts dd{font:900 34px/1.1 Edek,sans-serif;margin:0 0 5px}
     </style>
 </head>
 <body class="article" style="--accent:#b6efcd">
 <nav aria-label="Nawigacja"><a class="brand" href="../../"><img src="../../img/edek.jpg" width="53" height="53" alt="">EDEK Kids</a><a href="../">← Wszystkie pytania</a></nav>
 <main><div class="band"><div class="wrap hero"><div><span class="tag">DLA REDAKCJI I NAUCZYCIELI</span>
     <h1>Quiz Edka na Twojej stronie</h1>
-    <p class="lede">Prowadzisz blog, portal dla rodziców lub stronę przedszkola? Wybierz jeden z 18 quizów Edka. Czytelnicy rozwiążą go u Ciebie, a po powiązaną czytankę lub film zajrzą do Edka.</p></div>
+    <p class="lede">Prowadzisz blog, portal dla rodziców lub stronę przedszkola? Wybierz jeden z 18 quizów Edka. Czytelnicy rozwiążą go u Ciebie, a po powiązaną czytankę lub film zajrzą do Edka.</p>
+    <a class="pill" href="#o-kanale">Notka o kanale i źródła ↓</a></div>
     <img class="mascot" src="../../img/edek.jpg" width="512" height="512" style="height:auto" alt="Robot Edek"></div></div>
     <div class="wrap">
     <div class="embed-grid block" id="editor" hidden>
@@ -63,6 +85,26 @@
     </div>
     <section class="center block explain" id="direct-links"><h2>Quizy bez osadzania</h2>
     <p>Wybierz temat i prześlij link do czytanki lub filmu z zagadkami. Generator kodu wymaga JavaScriptu.</p><details class="topic-list"><summary>Wybierz quiz z listy (18)</summary><ul><li><a href="https://edek.kids/pytania/skad-sie-bierze-deszcz/">Skąd się bierze deszcz?</a></li><li><a href="https://edek.kids/pytania/jak-powstaje-tecza/">Jak powstaje tęcza?</a></li><li><a href="https://edek.kids/pytania/dlaczego-wulkan-wybucha/">Dlaczego wulkan wybucha?</a></li><li><a href="https://edek.kids/pytania/jak-powstaje-snieg/">Jak powstaje śnieg i dlaczego czasem nie da się ulepić bałwana?</a></li><li><a href="https://edek.kids/pytania/skad-sie-bierze-wiatr/">Skąd się bierze wiatr i dlaczego wieje od jeziora?</a></li><li><a href="https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/">Dlaczego Słońce świeci i grzeje, skoro jest tak daleko?</a></li><li><a href="https://edek.kids/pytania/co-to-jest-grawitacja/">Co to jest grawitacja i dlaczego piłka wraca na ziemię?</a></li><li><a href="https://edek.kids/pytania/dlaczego-samolot-lata/">Dlaczego samolot lata, choć jest taki ciężki?</a></li><li><a href="https://edek.kids/pytania/dlaczego-magnes-przyciaga-spinacz/">Dlaczego magnes przyciąga spinacz, a kartki nie?</a></li><li><a href="https://edek.kids/pytania/jak-dziala-kompas/">Skąd kompas wie, gdzie jest północ?</a></li><li><a href="https://edek.kids/pytania/dlaczego-zapinamy-pasy-w-samochodzie/">Dlaczego zapinamy pasy w samochodzie?</a></li><li><a href="https://edek.kids/pytania/jak-mozg-steruje-ruchem/">Skąd ręka wie, że chcesz pomachać?</a></li><li><a href="https://edek.kids/pytania/dlaczego-serce-bije/">Dlaczego serce bije i co tak stuka w piersi?</a></li><li><a href="https://edek.kids/pytania/dlaczego-ziewamy-i-czy-to-zarazliwe/">Dlaczego ziewamy, gdy ktoś obok ziewa?</a></li><li><a href="https://edek.kids/pytania/po-co-spimy-co-robi-mozg/">Po co śpimy i co wtedy robi mózg?</a></li><li><a href="https://edek.kids/pytania/dlaczego-myjemy-rece-mydlem/">Dlaczego myjemy ręce mydłem przed jedzeniem?</a></li><li><a href="https://edek.kids/pytania/dlaczego-pijemy-wode/">Dlaczego po bieganiu chce nam się pić?</a></li><li><a href="https://edek.kids/pytania/po-co-myjemy-zeby/">Po co myjemy zęby, skoro wyglądają na czyste?</a></li></ul></details></section>
+    <section class="center profile" id="o-kanale" tabindex="-1" aria-labelledby="profile-title">
+      <span class="label">NOTKA OD ZESPOŁU EDEK KIDS</span>
+      <h2 id="profile-title">EDEK Kids w skrócie</h2>
+      <p class="copy-note">EDEK Kids to polskojęzyczny kanał edukacyjny dla dzieci w wieku 3–7 lat. Animowany robot Edek wyjaśnia, jak powstaje tęcza i skąd kompas wie, gdzie jest północ. Na edek.kids można też przeczytać odpowiedź i rozwiązać zagadki z dzieckiem bez logowania i bez włączania filmu.</p>
+      <div class="part-tools">
+        <a href="https://edek.kids/pytania/">Filmy i quizy dla rodzin →</a>
+        <button type="button" hidden data-intro="EDEK Kids to polskojęzyczny kanał edukacyjny dla dzieci w wieku 3–7 lat. Animowany robot Edek wyjaśnia, jak powstaje tęcza i skąd kompas wie, gdzie jest północ. Na edek.kids można też przeczytać odpowiedź i rozwiązać zagadki z dzieckiem bez logowania i bez włączania filmu.">Kopiuj notkę z linkiem</button>
+        <output role="status"></output>
+        <details class="manual"><summary>Tekst do skopiowania</summary>
+          <textarea readonly rows="8" aria-label="Notka o kanale i link do quizów">EDEK Kids to polskojęzyczny kanał edukacyjny dla dzieci w wieku 3–7 lat. Animowany robot Edek wyjaśnia, jak powstaje tęcza i skąd kompas wie, gdzie jest północ. Na edek.kids można też przeczytać odpowiedź i rozwiązać zagadki z dzieckiem bez logowania i bez włączania filmu.&#10;https://edek.kids/pytania/</textarea>
+        </details>
+      </div>
+      <h3>Co zawiera katalog?</h3>
+      <dl class="counts"><div><dt>Tematy</dt><dd>18</dd></div><div><dt>Różne filmy</dt><dd>5</dd></div></dl>
+      <p>Każdy temat ma własny quiz. Wśród filmów są krótkie odcinki (3) i dłuższe nagrania (2). Do tych drugich przygotowaliśmy 15 linków z czasem rozpoczęcia tematu. Po wybranym fragmencie YouTube odtwarza film dalej.</p>
+      <p>To wybór materiałów z <a href="https://www.youtube.com/@edekkids">kanału @edekkids na YouTube ↗</a>. <a href="../katalog.json">Pobierz katalog z tytułami i czasami (JSON)</a>.</p>
+      <h3>Jak sprawdzić materiał przed poleceniem?</h3>
+      <p>Na przykładzie tęczy możesz porównać <a href="https://edek.kids/pytania/jak-powstaje-tecza/">film (01:20) i trzy zagadki</a> z <a href="https://www.weather.gov/fgz/Rainbow">wyjaśnieniem NOAA po angielsku ↗</a>. Link do źródła pozwala sprawdzić odpowiedź. Nie oznacza, że jego autorzy polecają kanał.</p>
+      <p>Do wykorzystania z grupą jest też <a href="../tecza-scenariusz-zajec/">zabawa o tęczy na 5 lub 15 minut</a>. Dla rodzin dwujęzycznych przygotowaliśmy <a href="../polish-videos-for-kids/#rainbow">instrukcję po angielsku</a>.</p>
+    </section>
     <section class="center block explain"><h2>Co zobaczą czytelnicy?</h2>
     <p>Dwa pytania do czytanki lub trzy do filmu. Po każdym wyborze Edek wyjaśnia odpowiedź po polsku. Do udziału wystarczy przeglądarka. W ramce nie ma reklam, zewnętrznego odtwarzacza ani formularzy. Wyniki nie są zapisywane.</p>
     <p>Ramka wczytuje się z edek.kids. W podglądzie dopasowuje się do treści. Na Twojej stronie ma stałą wysokość 680 pikseli, żeby zmieścić także wyjaśnienia po odpowiedzi. Wolisz polecać nowe odcinki w newsletterze? <a href="../feed.xml">Skorzystaj z RSS</a>.</p></section>

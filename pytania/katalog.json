@@ -224,6 +224,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zolwie-morskie-lecialy-samolotem"
     },
     {
+      "id": "jak-szybko-bije-serce-kolibra",
+      "videoId": "VAJhUOTV9AY",
+      "videoTitle": "Jak szybko bije serce kolibra? Ten film jest zwolniony 67 razy 🐦 #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/VAJhUOTV9AY",
+      "canonicalTitle": "Jak szybko bije serce kolibra?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/jak-szybko-bije-serce-kolibra/",
+      "watchUrl": "https://www.youtube.com/shorts/VAJhUOTV9AY",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Jak szybko bije serce kolibra?",
+      "answer": "Badacze zmierzyli u kolibra nawet 1260 uderzeń serca na minutę. To 21 uderzeń w jedną sekundę! Na filmie widać inny ruch. Koliber macha skrzydłami, żeby utrzymać się przy kwiecie.",
+      "aliases": [
+        "serce kolibra",
+        "ile razy na minutę bije serce kolibra",
+        "jak szybko macha skrzydłami koliber",
+        "koliber przy kwiecie",
+        "koliber w zwolnionym tempie",
+        "tętno kolibra"
+      ],
+      "source": "https://doi.org/10.2307/4083253",
+      "sourceLabel": "Robert i Richard Lasiewscy · Badanie tętna u kolibrów (1967)",
+      "durationSeconds": 35,
+      "published": "2026-12-09T21:31:03+01:00",
+      "after": "Jedną ręką naśladuj skrzydło, drugą wystukuj na stole rytm serca. Jak pokażesz, że skrzydło odpoczywa, a serce dalej pracuje?",
+      "canonicalUrl": "https://edek.kids/pytania/jak-szybko-bije-serce-kolibra/",
+      "quizUrl": "https://edek.kids/pytania/jak-szybko-bije-serce-kolibra/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-szybko-bije-serce-kolibra"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -904,6 +935,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 23,
-  "distinctVideoCount": 10
+  "topicCount": 24,
+  "distinctVideoCount": 11
 }

@@ -131,6 +131,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=ile-serc-ma-osmiornica"
     },
     {
+      "id": "z-czego-sa-pierscienie-saturna",
+      "videoId": "tdlJDhQhjhE",
+      "videoTitle": "Saturn gubi pierścienie! Co pół godziny spada basen lodu 🪐 #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/tdlJDhQhjhE",
+      "canonicalTitle": "Z czego są pierścienie Saturna?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/z-czego-sa-pierscienie-saturna/",
+      "watchUrl": "https://www.youtube.com/shorts/tdlJDhQhjhE",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Z czego są pierścienie Saturna?",
+      "answer": "Pierścienie Saturna tworzą głównie kawałki lodu, które krążą wokół planety. Między nimi są też pył i okruchy skał. Z daleka mnóstwo tych drobin wygląda jak jasne obręcze.",
+      "aliases": [
+        "z czego są zrobione pierścienie Saturna",
+        "czy Saturn ma obręcz",
+        "co krąży wokół Saturna",
+        "lodowe pierścienie",
+        "lód w kosmosie",
+        "z czego składają się pierścienie planety"
+      ],
+      "source": "https://science.nasa.gov/saturn/facts/",
+      "sourceLabel": "NASA · Saturn i jego pierścienie",
+      "durationSeconds": 37,
+      "published": "2026-12-10T09:01:04+00:00",
+      "after": "Zaciśnij dłoń w pięść jak planetę. Jak drugą ręką pokażesz drogę jednego kawałka lodu?",
+      "canonicalUrl": "https://edek.kids/pytania/z-czego-sa-pierscienie-saturna/",
+      "quizUrl": "https://edek.kids/pytania/z-czego-sa-pierscienie-saturna/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=z-czego-sa-pierscienie-saturna"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -811,6 +842,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 20,
-  "distinctVideoCount": 7
+  "topicCount": 21,
+  "distinctVideoCount": 8
 }

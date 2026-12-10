@@ -255,6 +255,36 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=jak-szybko-bije-serce-kolibra"
     },
     {
+      "id": "dlaczego-kostki-domina-przewracaja-sie-po-kolei",
+      "videoId": "F5AuA7IEx6s",
+      "videoTitle": "Czy mała kostka domina przewróci ogromną? #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/F5AuA7IEx6s",
+      "canonicalTitle": "Dlaczego kostki domina przewracają się po kolei?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/dlaczego-kostki-domina-przewracaja-sie-po-kolei/",
+      "watchUrl": "https://www.youtube.com/shorts/F5AuA7IEx6s",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Dlaczego kostki domina przewracają się po kolei?",
+      "answer": "Padająca kostka uderza w następną i ją przechyla. Ta z kolei przewraca swoją sąsiadkę. Jeśli kostki stoją dostatecznie blisko, ruch może dojść od najmniejszej aż do największej.",
+      "aliases": [
+        "efekt domina dla dzieci",
+        "jak działa domino",
+        "dlaczego kostki domina się przewracają",
+        "czy mała kostka domina przewróci ogromną",
+        "zabawa w przewracanie kostek domina"
+      ],
+      "source": "https://ugdemos.physics.utoronto.ca/db/demos/domino-chain-reaction",
+      "sourceLabel": "Wydział Fizyki Uniwersytetu w Toronto · Pokaz domina i praca Lorne’a Whiteheada",
+      "durationSeconds": 33,
+      "published": "2026-12-09T21:29:54+01:00",
+      "after": "Oprzyj łokcie na stole i ustaw dłonie pionowo, jedna za drugą. Przechyl pierwszą w stronę drugiej. Teraz rozsuń łokcie. Dokąd dosięgnie pierwsza dłoń tym razem?",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-kostki-domina-przewracaja-sie-po-kolei/",
+      "quizUrl": "https://edek.kids/pytania/dlaczego-kostki-domina-przewracaja-sie-po-kolei/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-kostki-domina-przewracaja-sie-po-kolei"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -935,6 +965,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 24,
-  "distinctVideoCount": 11
+  "topicCount": 25,
+  "distinctVideoCount": 12
 }

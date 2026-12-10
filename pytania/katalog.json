@@ -193,6 +193,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-ksiezyc-zmienia-ksztalt"
     },
     {
+      "id": "dlaczego-zolwie-morskie-lecialy-samolotem",
+      "videoId": "Ciw9X9wQ9tQ",
+      "videoTitle": "Dlaczego te żółwie przyleciały samolotem? Bo zmarzły 🐢 #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/Ciw9X9wQ9tQ",
+      "canonicalTitle": "Dlaczego żółwie morskie leciały samolotem?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/dlaczego-zolwie-morskie-lecialy-samolotem/",
+      "watchUrl": "https://www.youtube.com/shorts/Ciw9X9wQ9tQ",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Dlaczego żółwie morskie leciały samolotem?",
+      "answer": "Te żółwie odzyskały siły po wychłodzeniu. Woda na północy wciąż była dla nich za zimna, więc piloci zabrali je na Florydę. Tam ratownicy wypuścili je do Atlantyku.",
+      "aliases": [
+        "dlaczego żółwie przyleciały samolotem",
+        "czy żółw morski może zmarznąć",
+        "żółwie na Florydzie",
+        "co się dzieje z żółwiem w zimnej wodzie",
+        "ratowanie żółwi morskich",
+        "wychłodzone żółwie"
+      ],
+      "source": "https://www.fisheries.noaa.gov/national/marine-life-distress/cold-stunning-and-sea-turtles-frequently-asked-questions",
+      "sourceLabel": "NOAA Fisheries · Co dzieje się z wychłodzonym żółwiem",
+      "durationSeconds": 36,
+      "published": "2026-12-10T12:00:23+01:00",
+      "after": "Jedną dłonią pokaż lot samolotu, a drugą pływającego żółwia. Który ruch kończy historię?",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-zolwie-morskie-lecialy-samolotem/",
+      "quizUrl": "https://edek.kids/pytania/dlaczego-zolwie-morskie-lecialy-samolotem/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zolwie-morskie-lecialy-samolotem"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -873,6 +904,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 22,
-  "distinctVideoCount": 9
+  "topicCount": 23,
+  "distinctVideoCount": 10
 }

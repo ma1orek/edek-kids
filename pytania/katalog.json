@@ -663,6 +663,44 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-zapinamy-pasy-w-samochodzie",
       "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
       "activityPreview": "Urządźcie na dywanie autobus i pokażcie, jak zapinacie pasy."
+    },
+    {
+      "id": "echo",
+      "videoId": "zp_rqZrSlY0",
+      "videoTitle": "Dlaczego statek nie tonie? Balonik, echo, lustro i cień | 14 minut z robotem Edkiem dla dzieci",
+      "videoUrl": "https://www.youtube.com/watch?v=zp_rqZrSlY0",
+      "canonicalTitle": "Skąd się bierze echo i dlaczego słyszymy je chwilę później?",
+      "group": "Jak to działa?",
+      "url": "https://edek.kids/pytania/znajdz-film/#echo",
+      "articleUrl": "https://edek.kids/pytania/skad-sie-bierze-echo/",
+      "articleTitle": "Skąd się bierze echo i dlaczego słyszymy je chwilę później?",
+      "articleQuizCount": 3,
+      "watchUrl": "https://www.youtube.com/watch?v=zp_rqZrSlY0&t=370s",
+      "startSeconds": 370,
+      "durationSeconds": 865,
+      "published": "2026-12-09T15:13:43+00:00",
+      "hasQuiz": false,
+      "after": "Pokaż palcem drogę głosu do skały i z powrotem. Co się zmieni, gdy skała będzie dalej?",
+      "endSeconds": 449,
+      "question": "Skąd się bierze echo?",
+      "answer": "Dźwięk rozchodzi się w powietrzu. Gdy odbije się na przykład od skały i wróci do uszu po wyraźnej przerwie, słyszymy echo.",
+      "aliases": [
+        "dlaczego słyszę echo",
+        "czemu głos wraca",
+        "odbicie dźwięku",
+        "jak powstaje echo",
+        "dlaczego w górach słychać echo",
+        "echo w tunelu",
+        "pogłos"
+      ],
+      "source": "https://www.scienceandmediamuseum.org.uk/sites/default/files/2017-03/Echo%20Tube.pdf",
+      "sourceLabel": "National Science and Media Museum",
+      "canonicalUrl": "https://edek.kids/pytania/skad-sie-bierze-echo/",
+      "quizUrl": "https://edek.kids/pytania/skad-sie-bierze-echo/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=skad-sie-bierze-echo",
+      "readingGroupUrl": "https://edek.kids/pytania/czytanki/#jak-to-dziala",
+      "activityPreview": "Prześledźcie palcem drogę głosu i zmieńcie odległość od skały."
     }
   ],
   "englishParentGuide": {
@@ -773,6 +811,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 19,
-  "distinctVideoCount": 6
+  "topicCount": 20,
+  "distinctVideoCount": 7
 }

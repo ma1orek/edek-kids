@@ -100,6 +100,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-wulkan-wybucha"
     },
     {
+      "id": "ile-serc-ma-osmiornica",
+      "videoId": "dAzZ_352Ps0",
+      "videoTitle": "Ile serc ma ośmiornica? To nie jest w niej najdziwniejsze 🐙 #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/dAzZ_352Ps0",
+      "canonicalTitle": "Ile serc ma ośmiornica?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/ile-serc-ma-osmiornica/",
+      "watchUrl": "https://www.youtube.com/shorts/dAzZ_352Ps0",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Ile serc ma ośmiornica?",
+      "answer": "Ośmiornica ma trzy serca. Dwa pompują krew do skrzeli, gdzie pobiera ona tlen z wody. Trzecie rozsyła krew z tlenem po całym ciele, aż po końce ośmiu ramion.",
+      "aliases": [
+        "ile serc ma ośmiornica",
+        "trzy serca",
+        "niebieska krew",
+        "ośmiornice",
+        "po co ośmiornicy skrzela",
+        "ile ramion ma ośmiornica"
+      ],
+      "source": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+      "sourceLabel": "Natural History Museum w Londynie · Serca i krew ośmiornicy",
+      "durationSeconds": 35,
+      "published": "2026-12-09T20:27:11+00:00",
+      "after": "Pokaż trzy palce. Które dwa będą sercami przy skrzelach? Dokąd wyśle krew trzecie serce?",
+      "canonicalUrl": "https://edek.kids/pytania/ile-serc-ma-osmiornica/",
+      "quizUrl": "https://edek.kids/pytania/ile-serc-ma-osmiornica/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=ile-serc-ma-osmiornica"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -742,6 +773,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 18,
-  "distinctVideoCount": 5
+  "topicCount": 19,
+  "distinctVideoCount": 6
 }

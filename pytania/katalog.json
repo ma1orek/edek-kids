@@ -285,6 +285,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-kostki-domina-przewracaja-sie-po-kolei"
     },
     {
+      "id": "czy-czarna-dziura-wciaga-wszystko",
+      "videoId": "GJ5RXpb8Sz8",
+      "videoTitle": "Czarna dziura wciąga jak odkurzacz? Wcale nie! 🕳️ #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/GJ5RXpb8Sz8",
+      "canonicalTitle": "Czy czarna dziura wciąga wszystko?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/czy-czarna-dziura-wciaga-wszystko/",
+      "watchUrl": "https://www.youtube.com/shorts/GJ5RXpb8Sz8",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Czy czarna dziura wciąga wszystko?",
+      "answer": "Nie. Gwiazdy mogą krążyć wokół czarnej dziury. Wyobraź sobie, że w miejscu Słońca pojawia się czarna dziura o tej samej masie. Ziemia dalej krążyłaby po tej samej drodze wokół niej.",
+      "aliases": [
+        "czarna dziura dla dzieci",
+        "czy czarna dziura wciąga jak odkurzacz",
+        "czy Ziemia wpadnie do czarnej dziury",
+        "co świeci wokół czarnej dziury",
+        "czy Słońce może stać się czarną dziurą",
+        "co to jest horyzont zdarzeń"
+      ],
+      "source": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-k-4/",
+      "sourceLabel": "NASA dla dzieci · Czarna dziura i orbita Ziemi",
+      "durationSeconds": 56,
+      "published": "2026-12-10T15:00:13+01:00",
+      "after": "Zaciśnij dłoń. To Słońce. Niech dziecko okrąża ją palcem jak Ziemia. Powiedz „zamiana!”. Dłoń gra teraz czarną dziurę o tej samej masie i w tym samym miejscu. Jaką drogę pokaże palec?",
+      "canonicalUrl": "https://edek.kids/pytania/czy-czarna-dziura-wciaga-wszystko/",
+      "quizUrl": "https://edek.kids/pytania/czy-czarna-dziura-wciaga-wszystko/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=czy-czarna-dziura-wciaga-wszystko"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -965,6 +996,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 25,
-  "distinctVideoCount": 12
+  "topicCount": 26,
+  "distinctVideoCount": 13
 }

@@ -20,9 +20,9 @@ function updatePreview() {
   frame.referrerPolicy = 'no-referrer';
   // A normal link also works when the host strips the frame or blocks popups inside it.
   const link = document.createElement('a');
-  link.href = item.url;
+  link.href = item.url + '#quiz';
   link.rel = 'noopener noreferrer nofollow';
-  link.textContent = 'Otwórz poza ramką · ' + item.label;
+  link.textContent = 'Rozwiąż quiz · ' + item.label;
   // Only the same-origin editor preview can resize itself. The publisher needs no script.
   previewSize?.disconnect();
   frame.addEventListener('load', () => {
@@ -37,17 +37,22 @@ function updatePreview() {
   const outside = link.cloneNode(true);
   outside.style.display = 'block';
   byId('code').value = outside.outerHTML + '\n' + external.outerHTML;
-  byId('message').value = item.blurb + '\n' + item.url;
+  byId('quiz-address').value = link.href;
+  byId('message').value = item.blurb + '\n' + link.href;
   byId('copied').textContent = '';
 }
 function copier(button, id, label) {
-  byId(button).onclick = async () => {
+  const trigger = byId(button);
+  const originalLabel = trigger.textContent;
+  let resetLabel;
+  trigger.onclick = async () => {
     const field = byId(id);
     try {
       await navigator.clipboard.writeText(field.value);
       byId('copied').textContent = label;
-      byId(button).textContent = 'Skopiowano ✓';
-      setTimeout(() => {byId(button).textContent = id === 'code' ? 'Kopiuj kod HTML' : 'Kopiuj tekst z linkiem';}, 2000);
+      trigger.textContent = 'Skopiowano ✓';
+      clearTimeout(resetLabel);
+      resetLabel = setTimeout(() => {trigger.textContent = originalLabel;}, 2000);
     } catch {
       field.focus();
       field.select();
@@ -60,6 +65,7 @@ topic.onchange = () => {
   history.replaceState(null, '', byId('topic-link').href);
 };
 copier('getcode','code','Kod HTML skopiowany.');
+copier('getaddress','quiz-address','Adres quizu skopiowany.');
 copier('getmessage','message','Tekst z linkiem skopiowany.');
 updatePreview();
 byId('editor').hidden = false;

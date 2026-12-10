@@ -2,6 +2,7 @@
 const byId = id => document.getElementById(id);
 const sets = JSON.parse(byId('sets').textContent);
 const topic = byId('topic');
+const frameAddress = byId('frame-address');
 const requested = new URLSearchParams(location.search).get('temat');
 if (sets.some(item => item.slug === requested)) topic.value = requested;
 let previewSize;
@@ -34,6 +35,7 @@ function updatePreview() {
   byId('preview').replaceChildren(link,frame);
   const external = frame.cloneNode(false);
   external.src = 'https://edek.kids/pytania/dla-redakcji/ramka.html?temat=' + encodeURIComponent(item.slug);
+  if (frameAddress) frameAddress.value = external.src;
   const outside = link.cloneNode(true);
   outside.style.display = 'block';
   byId('code').value = outside.outerHTML + '\n' + external.outerHTML;
@@ -65,6 +67,7 @@ topic.onchange = () => {
   history.replaceState(null, '', byId('topic-link').href);
 };
 copier('getcode','code','Kod HTML skopiowany.');
+if (frameAddress) copier('getframe','frame-address','Adres ramki skopiowany.');
 copier('getaddress','quiz-address','Adres quizu skopiowany.');
 copier('getmessage','message','Tekst z linkiem skopiowany.');
 updatePreview();

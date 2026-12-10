@@ -162,6 +162,37 @@
       "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=z-czego-sa-pierscienie-saturna"
     },
     {
+      "id": "dlaczego-ksiezyc-zmienia-ksztalt",
+      "videoId": "KkjRzqQUxpw",
+      "videoTitle": "Dlaczego Księżyc zmienia kształt? Edek leci w kosmos #shorts",
+      "videoUrl": "https://www.youtube.com/shorts/KkjRzqQUxpw",
+      "canonicalTitle": "Dlaczego Księżyc zmienia kształt?",
+      "group": "Film i quiz",
+      "url": "https://edek.kids/pytania/dlaczego-ksiezyc-zmienia-ksztalt/",
+      "watchUrl": "https://www.youtube.com/shorts/KkjRzqQUxpw",
+      "startSeconds": 0,
+      "hasQuiz": true,
+      "question": "Dlaczego Księżyc zmienia kształt?",
+      "answer": "Księżyc jest kulą. Słońce oświetla jedną jego połowę. Gdy Księżyc okrąża Ziemię, widzimy raz więcej, raz mniej tej jasnej połowy. Stąd na niebie pełna tarcza albo cienki sierp.",
+      "aliases": [
+        "fazy Księżyca",
+        "dlaczego Księżyc wygląda jak rogalik",
+        "czemu widać tylko sierp",
+        "co to jest pełnia",
+        "co to jest nów",
+        "skąd Księżyc ma światło"
+      ],
+      "source": "https://science.nasa.gov/moon/moon-phases/",
+      "sourceLabel": "NASA · Fazy Księżyca",
+      "durationSeconds": 83,
+      "published": "2026-12-09T16:30:15+01:00",
+      "after": "Jedną dłonią zatocz w powietrzu okrąg jak tarcza w pełni. Jak palcem pokazać tylko jej wąski jasny sierp?",
+      "canonicalUrl": "https://edek.kids/pytania/dlaczego-ksiezyc-zmienia-ksztalt/",
+      "quizUrl": "https://edek.kids/pytania/dlaczego-ksiezyc-zmienia-ksztalt/#quiz",
+      "quizCount": 3,
+      "quizBuilderUrl": "https://edek.kids/pytania/dla-redakcji/?temat=dlaczego-ksiezyc-zmienia-ksztalt"
+    },
+    {
       "id": "wiatr",
       "videoId": "Bi0IP1QhcvE",
       "videoTitle": "Edek tłumaczy pogodę i ruch: 7 pytań i piosenka | 14 minut dla dzieci",
@@ -842,6 +873,6 @@
     }
   ],
   "providerProfileUrl": "https://edek.kids/pytania/dla-redakcji/#o-kanale",
-  "topicCount": 21,
-  "distinctVideoCount": 8
+  "topicCount": 22,
+  "distinctVideoCount": 9
 }

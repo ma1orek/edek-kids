@@ -459,10 +459,21 @@
         "czemu słonko grzeje",
         "skąd słońce ma światło",
         "co jest w środku słońca",
-        "czemu słońce jest gorące"
+        "czemu słońce jest gorące",
+        "skąd się bierze cień",
+        "teatr cieni",
+        "jak powstaje cień"
       ],
       "source": "https://science.nasa.gov/sun/facts/",
       "sourceLabel": "NASA",
+      "relatedChapter": {
+        "question": "Skąd się bierze cień?",
+        "watchUrl": "https://www.youtube.com/watch?v=zp_rqZrSlY0&t=526s",
+        "startSeconds": 526,
+        "suggestedPauseSeconds": 612,
+        "viewingSeconds": 86,
+        "after": "Zróbcie z palców uszy zająca w świetle latarki skierowanej na ścianę. Jak zmieni się cień, gdy dłoń zbliży się do latarki?"
+      },
       "viewingSeconds": 84,
       "canonicalUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/",
       "quizUrl": "https://edek.kids/pytania/dlaczego-slonce-swieci-i-grzeje/#quiz",

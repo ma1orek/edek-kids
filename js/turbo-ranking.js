@@ -22,11 +22,11 @@ async function load(){
     list.replaceChildren()
     status.hidden=true
     if(!leaders.length)message('Jeszcze nikt nie dodał wyniku. Spróbujesz?','No scores yet. Want to go first?')
-    leaders.slice(0,5).forEach(({badge,score},i)=>{
+    leaders.slice(0,5).forEach(({badge,nick,score},i)=>{
       const row=document.createElement('li'),rank=document.createElement('b'),value=document.createElement('strong')
       rank.textContent=i+1
       value.textContent=score.toLocaleString('pl-PL')
-      row.append(rank,document.createTextNode(alias(badge)),value)
+      row.append(rank,document.createTextNode(nick||alias(badge)),value)
       list.append(row)
     })
   }catch{

@@ -69,9 +69,12 @@ footer a:hover{text-decoration:underline}
 @media(max-width:600px){
  .mast .wrap{height:72px}.mast .brand{width:clamp(78px,23vw,110px)}
  .mast .grown{display:none}.mast .meta{gap:6px}
- #hamb{display:block}
+ .mast.menu-ready #hamb{display:block}
+ .mast:not(.menu-ready) .wrap{height:auto;flex-wrap:wrap;padding:8px 0}
+ .mast:not(.menu-ready) nav{order:3;width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px}
+ .mast:not(.menu-ready) nav a{display:flex;min-height:40px;font-size:18px}
  .open #hamb i:first-child{transform:translateY(7px) rotate(45deg)}.open #hamb i:nth-child(2){opacity:0}.open #hamb i:last-child{transform:translateY(-7px) rotate(-45deg)}
- .mast:not(.open) nav a:nth-child(n+3){display:none}
+ .mast.menu-ready:not(.open) nav a:nth-child(n+3){display:none}
  .mast nav{gap:3vw}.mast nav a{font-size:clamp(18px,5.2vw,24px)}
  .mast.open nav{position:absolute;display:grid;grid-template-columns:1fr 1fr;gap:.6em;top:97%;left:0;right:0;background:var(--cream);border-radius:24px;padding:12px 19px;box-shadow:0 16px 27px #101e5029}
  .mast.open nav a{display:flex;padding:12px 0;font-size:21px;justify-content:center}

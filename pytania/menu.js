@@ -1,6 +1,7 @@
 (() => {
   const mast = document.querySelector('.mast')
-  const toggle = mast.querySelector('#hamb')
+  const toggle = mast?.querySelector('#hamb')
+  if (!toggle) return
   function openMenu(open) {
     toggle.setAttribute('aria-expanded', String(open))
     mast.classList.toggle('open', open)
@@ -16,4 +17,6 @@
     }
   })
   matchMedia('(max-width: 600px)').addEventListener('change', () => openMenu(false))
-})
+  toggle.hidden = false
+  mast.classList.add('menu-ready')
+})();

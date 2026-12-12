@@ -1,4 +1,4 @@
-const prefix='edek-kids-farma-',version=prefix+'d5d78f168fce'
+const prefix='edek-kids-farma-',version=prefix+'6d490241b38e'
 const root=new URL('./',self.registration.scope).href
 const urls=['./','manifest.webmanifest','icon192.png','icon512.png'].map(p=>new URL(p,root).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{

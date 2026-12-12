@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gry z Edkiem | Turbo Deska i Farma Edka | EDEK Kids</title>
+<title>Gry z Edkiem | Turbo Deska i ranking | EDEK Kids</title>
 <meta name="description" content="Zagraj z Edkiem na telefonie lub komputerze. Skacz nad belkami, zbieraj tęczowe krople i dodaj wynik do rankingu Turbo Deski.">
 <link rel="canonical" href="https://edek.kids/gry/">
 <link rel="icon" href="/img/favicon.png">
 <meta property="og:url" content="https://edek.kids/gry/">
 <meta property="og:title" content="Gry z Edkiem | Turbo Deska">
 <meta property="og:image" content="https://edek.kids/gry/turbo-deska/okladka.jpg">
-<link rel="stylesheet" href="/kids.css">
+<link rel="stylesheet" href="/kino.css?v=4">
 </head>
 <body class="games">
-<header class="mast"><div class="wrap"><a class="brand" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="-8 -8 454 254" xmlns="http://www.w3.org/2000/svg">
+<header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="-8 -8 454 254" xmlns="http://www.w3.org/2000/svg">
 <defs><filter id="keyline" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
  <feComponentTransfer in="SourceAlpha" result="shape"><feFuncA type="linear" slope="7" intercept="-4.4"/></feComponentTransfer>
  <feMorphology in="shape" operator="dilate" radius="4.65" result="wide"/>
@@ -23,39 +23,55 @@
  <feMerge><feMergeNode in="outline"/><feMergeNode in="clean"/></feMerge>
 </filter></defs>
 <image href="/img/edek-kids.png" width="438" height="238" filter="url(#keyline)" />
-</svg></a>
-<nav aria-label="Menu">
-<a href="/"><svg class="symbol dom" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12Q.5 10 3 8L10 2Q12 0 14 2L22 9Q24 12 21 12V19Q21 22 18 22H14V16Q12 14 10 16V22H6Q3 22 3 19V12Z"/></svg><span data-l="pl">Start</span><span data-l="en">Home</span></a>
+</svg></a><nav id="menu" aria-label="Menu">
+<a href="/#ogladaj"><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Filmy</span><span data-l="en">Videos</span></a>
 <a href="/gry/" aria-current="page"><svg class="symbol pad" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5Q2 5 1 11L0 17Q0 22 4 21Q6 21 8 18H16Q19 22 22 21Q25 20 24 16L23 10Q22 5 17 5Z"/><path stroke="white" fill="none" stroke-width="2.1" stroke-linecap="round" d="M5 12h5m-2.5-2.5v5"/><g fill="white"><circle cx="18.8" cy="10.6" r="1.45"/><circle cx="15.9" cy="13.8" r="1.45"/></g></svg><span data-l="pl">Gry</span><span data-l="en">Games</span></a>
-<a href="/#ogladaj"><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Bajki</span><span data-l="en">Videos</span></a>
-<a href="/#pytania"><svg class="symbol quiz" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12Q1 2 12 2T22 12Q22 21 13 21H8L3 24 4 18Q2 16 2 12"/><path stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" d="M9 9C10 4 18 7 14 11Q12 12 12 13M12 16.6v.2"/></svg><span data-l="pl">Zagadki</span><span data-l="en">Quizzes</span></a></nav>
-<a class="grown" href="/#rodzice"><span data-l="pl">Dla rodziców</span><span data-l="en">Parents</span></a><div class="lang" role="group" aria-label="Język / Language">
+<a href="/#pytania"><svg class="symbol quiz" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12Q1 2 12 2T22 12Q22 21 13 21H8L3 24 4 18Q2 16 2 12"/><path stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" d="M9 9C10 4 18 7 14 11Q12 12 12 13M12 16.6v.2"/></svg><span data-l="pl">Zabawy</span><span data-l="en">Quizzes</span></a>
+<a href="/#rolki"><svg class="symbol star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3q2-4 4 0l2 4 5 1q4 1 1 4l-3.5 3.5.8 4.7q.5 4-3 2l-4.3-2.4-4.3 2.4q-3.5 2-3-2l.8-4.7L2 12q-3-3 1-4l5-1Z"/></svg><span data-l="pl">Rolki</span><span data-l="en">Shorts</span></a></nav><div class="meta"><a class="grown" href="/#rodzice"><span data-l="pl">Dla rodziców</span><span data-l="en">Parents</span></a><div class="lang" role="group" aria-label="Język / Language">
   <button type="button" data-set="pl" aria-pressed="true">PL</button>
   <button type="button" data-set="en" aria-pressed="false">EN</button>
-</div></div></header>
-<main class="wrap">
- <section id="gry">
- <div class="row"><h1><svg class="symbol pad" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5Q2 5 1 11L0 17Q0 22 4 21Q6 21 8 18H16Q19 22 22 21Q25 20 24 16L23 10Q22 5 17 5Z"/><path stroke="white" fill="none" stroke-width="2.1" stroke-linecap="round" d="M5 12h5m-2.5-2.5v5"/><g fill="white"><circle cx="18.8" cy="10.6" r="1.45"/><circle cx="15.9" cy="13.8" r="1.45"/></g></svg><span data-l="pl">Gry z Edkiem</span><span data-l="en">Games with Edek</span></h1></div>
- <div class="featured">
-  <a class="cover" href="/gry/turbo-deska/"><img width="1280" height="720" src="/gry/turbo-deska/okladka.jpg" alt="Turbo Deska"><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
-  <aside id="ranking">
- <h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Ranking</span><span data-l="en">Leaderboard</span> <small>TOP 5</small></h3>
- <p id="ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en">Looking for records…</span></p>
- <ol id="ek-leaders"></ol>
- <a class="more" href="/gry/turbo-deska/#ranking"><span data-l="pl">Ranking Turbo Deski</span><span data-l="en">Turbo Deska rankings</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
-</aside>
- </div>
-</section>
-<script src="/js/turbo-ranking.js?v=3" defer></script>
-<a class="farm" href="/gry/farma-edka/">
-  <img loading="lazy" src="/gry/farma-edka/okladka.jpg" width="1280" height="720" alt="">
-  <div><h3>Farma Edka</h3>
-   <p data-l="pl">Zbieraj owoce, pomagaj zwierzakom i zdobywaj gwiazdki. Czeka na Ciebie 2400 poziomów i Puchar Farmy!</p>
-   <p data-l="en">Gather fruit, help the animals and earn stars across 2,400 levels. Can you win the Farm Cup?</p>
-   <span class="cta purple"><span data-l="pl">Zagraj na farmie</span><span data-l="en">Play on the farm</span></span>
+</div><button id="hamb" aria-expanded="false" aria-label="Menu" aria-controls="menu"><i></i><i></i><i></i></button></div></div></header>
+
+<main>
+<section id="gry"><div class="wrap">
+  <div class="row"><h1><svg class="symbol pad" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5Q2 5 1 11L0 17Q0 22 4 21Q6 21 8 18H16Q19 22 22 21Q25 20 24 16L23 10Q22 5 17 5Z"/><path stroke="white" fill="none" stroke-width="2.1" stroke-linecap="round" d="M5 12h5m-2.5-2.5v5"/><g fill="white"><circle cx="18.8" cy="10.6" r="1.45"/><circle cx="15.9" cy="13.8" r="1.45"/></g></svg><span data-l="pl">Gry z Edkiem</span><span data-l="en">Games with Edek</span></h1><a class="more" href="#instr"><span data-l="pl">Jak grać?</span><span data-l="en">How to play</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+  <div class="featured">
+   <div class="rides">
+    <div class="cover"><video class="preview race" data-src="/klipy/jazda.mp4" poster="/gry/turbo-deska/podglad.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
+     <a class="to-game" href="/gry/turbo-deska/" aria-label="Turbo Deska"><span class="game-name">Turbo<br><em>Deska</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
+     <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
+    </div>
+   </div>
+   <aside id="ranking">
+    <h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Ranking</span><span data-l="en">Leaderboard</span> <small>TOP 5</small></h3>
+    <p id="ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en">Looking for records…</span></p>
+    <ol id="ek-leaders"></ol>
+    <button class="more" id="expand"><span data-l="pl">Pełny ranking</span><span data-l="en">All scores</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+   </aside>
   </div>
- </a>
- <section class="learn" id="instrukcja">
+  <div class="featured farmland">
+   <div class="rides">
+    <div class="cover"><video class="preview race" data-src="/klipy/farma.mp4" poster="/img/farma-gra.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
+     <a class="to-game" href="/gry/farma-edka/" aria-label="Farma Edka"><span class="game-name">Farma<br><em>Edka</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
+     <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
+    </div>
+   </div>
+   <aside id="farm-ranking">
+    <h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Liga farmerów</span><span data-l="en">Farm league</span> <small>TOP 5</small></h3>
+    <p id="farm-ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en">Looking for records…</span></p>
+    <ol id="farm-ek-leaders"></ol>
+    <button class="more" id="farm-expand"><span data-l="pl">Pełny ranking</span><span data-l="en">All scores</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+   </aside>
+  </div>
+ </div></section>
+ <dialog id="scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Turbo Deska</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
+ <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Dystans</span><span data-l="en">Distance</span><span data-l="pl">Punkty</span><span data-l="en">Score</span></div><ol id="all-scores"></ol><p role="status" id="feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
+ <div class="again"><a class="cta gold" href="/gry/turbo-deska/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
+<dialog id="farm-scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Farma Edka</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
+ <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Wygrane</span><span data-l="en">Wins</span><span data-l="pl">Mapy</span><span data-l="en">Maps</span></div><ol id="farm-all-scores"></ol><p role="status" id="farm-feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
+ <div class="again"><a class="cta gold" href="/gry/farma-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
+ <script src="/js/turbo-ranking.js?v=k4" defer></script>
+<section id="instr" class="learn wrap">
   <div>
    <h2><span data-l="pl">Jak grać w Turbo Deskę?</span><span data-l="en">How to play Turbo Deska</span></h2>
    <p><span data-l="pl">Masz trzy serca i za każdym razem inną trasę. Jak daleko dojedziemy?</span><span data-l="en">You have three hearts and a new track every time. How far can we go?</span></p>
@@ -70,14 +86,37 @@
     <li><b>Collect 14 drops.</b> Boost triples your points. Crashes still cost a heart!</li>
    </ul>
   </div>
-  <div class="demo">
-   <video controls playsinline preload="none" width="960" height="540" aria-label="Przejazd Edka / Gameplay" poster="/gry/turbo-deska/podglad.jpg" src="/gry/turbo-deska/jazda.mp4"><track kind="captions" label="Polski" srclang="pl" src="/gry/turbo-deska/jazda.vtt"></video>
-   <p><span data-l="pl">Po grze wpisz wymyślony nick lub zostaw losowy i wybierz „Dodaj do rankingu”.</span><span data-l="en">After the ride, pick a nickname or keep the suggested one and tap “Dodaj do rankingu”.</span></p>
-  </div>
- </section>
- <div class="again"><a class="cta gold" href="/gry/turbo-deska/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a><a href="/#pytania" class="more"><span data-l="pl">Rozwiąż zagadkę</span><span data-l="en">Try a quiz</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-</main>
-<footer>EDEK Kids &nbsp; · &nbsp; <a href="https://warchocki.pl" rel="noopener">Edward Warchocki</a></footer>
+
+<div class="how"><video controls playsinline preload="none" width="960" height="540" aria-label="Przejazd z dźwiękiem / Gameplay with sound" poster="/gry/turbo-deska/okladka.jpg" src="/gry/turbo-deska/jazda.mp4"><track kind="captions" label="Polski" srclang="pl" src="/gry/turbo-deska/jazda.vtt"></video><p><span data-l="pl">Po przejeździe wpisz wymyślony nick albo zostaw losowy. Wybierz „Dodaj do rankingu”. W tabeli zostanie Twój najlepszy wynik.</span><span data-l="en">After a ride, pick a nickname or keep the suggested one and tap “Dodaj do rankingu”. Your best score stays on the board.</span></p></div></section>
+<section class="learn farm-guide wrap"><div><h2><span data-l="pl">Jak grać na farmie?</span><span data-l="en">How to play on the farm</span></h2>
+  <p><span data-l="pl">Zamień miejscami dwa sąsiednie owoce, żeby ułożyć trzy takie same w rzędzie. Zobacz, czego brakuje w koszyku Edka, i zbierz to, zanim skończą się ruchy.</span><span data-l="en">Swap two neighbours to line up three matching fruits. Check what Edek needs and collect it before you run out of moves.</span></p>
+  <p><span data-l="pl">Dodaj wynik po zwycięstwie. W lidze liczą się różne wygrane poziomy. Za każde 20 ukończonych poziomów jednej mapy zdobywasz całą mapę.</span><span data-l="en">Share each win. The league counts unique levels you beat. Finish all 20 levels on a map to complete it.</span></p></div>
+  <a href="/gry/farma-edka/" class="how"><img width="1280" height="720" alt="Farma Edka" loading="lazy" src="/gry/farma-edka/okladka.jpg"></a></section></main>
+<footer><div class="wrap">
+ <div class="follow"><h2><span data-l="pl">Znajdź Edka</span><span data-l="en">Find Edek</span> <span>@edekkids</span></h2><div class="przyciski"><a class="btn" href="https://www.youtube.com/@edekkids" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#ff0033" d="M9.7 15.1 15.5 12 9.7 8.9z"/></svg>
+    <span>YouTube</span>
+  </a><a class="btn btn-tt" href="https://www.tiktok.com/@edekkids" rel="noopener" aria-label="TikTok @edekkids"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v3.1c-1.4.1-2.6-.3-3.9-1.1v5.8c0 7.4-8 9.7-11.3 4.4-2.1-3.4-.8-9.4 6-9.6v3.3c-.5.1-1.1.2-1.6.4-1.5.5-2.4 1.5-2.1 3.2.5 3.2 6.4 4.2 5.9-2.1V3h3.1Z"/></svg><span>TikTok</span></a><a class="btn btn-ig" href="https://www.instagram.com/edekkids/" rel="noopener" aria-label="Instagram @edekkids"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.3 8c-.1-1.6-.4-3-1.6-4.2S17.1 2.3 15.5 2.2C13.8 2.1 10.2 2.1 8.5 2.2 6.9 2.3 5.5 2.6 4.3 3.8S2.8 6.4 2.7 8c-.1 1.7-.1 6.3 0 8 .1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.7.1 5.3.1 7 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.7.1-6.3 0-8Zm-2.1 9.9a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.3.4-5.3.4s-4.1.1-5.3-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.3-.4-5.9s-.1-4.5.4-5.9A3.3 3.3 0 0 1 6.7 4.2C8 3.7 11 3.8 12 3.8s4.1-.1 5.3.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.3.4 5.9s.1 4.5-.4 5.9Z"/></svg><span>Instagram</span></a><a class="btn btn-fb" href="https://www.facebook.com/edekkids" rel="noopener" aria-label="Facebook EDEK Kids"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 23V13h3.4l.6-4H14V6.5C14 5 14.6 4.4 16.3 4.4H18V1.2C17 1 16 1 15 1c-3.5 0-5.3 2-5.3 5.3V9H6v4h3.7v10Z"/></svg><span>Facebook</span></a></div></div>
+ <details id="rodzice"><summary><span data-l="pl">Dla rodziców</span><span data-l="en">For parents</span></summary><ul data-l="pl">
+      <li>Możesz wybrać 35 sekund o ośmiornicy, 1 minutę i 11 sekund o deszczu albo 13 minut i 35 sekund o pogodzie i ruchu.</li>
+      <li>Fakty sprawdzamy w źródłach naukowych i medycznych, a w opisie każdego odcinka podajemy, skąd pochodzą.</li>
+      <li>W odcinkach nie ma lokowania produktów ani strasznych scen.</li>
+      <li>Kanał na YouTube jest oznaczony jako przeznaczony dla dzieci.</li>
+      <li>W Farmie Edka dzieci mogą dodać wynik pod losowym pseudonimem. Liga farmerów zlicza różne wygrane poziomy i całe mapy. Jedna mapa to 20 poziomów.</li>
+<li>Turbo Deska zapamiętuje w przeglądarce rekord, dźwięk, nick i identyfikator gracza. Po kliknięciu „Dodaj do rankingu” gra wysyła nick i ruchy do sprawdzenia wyniku. Ranking pokazuje nick, punkty i dystans. Wybierzcie wymyślony nick albo zostawcie losowy.</li>
+    <li>Pełny film z YouTube wczytuje się dopiero po kliknięciu w trybie zwiększonej prywatności.</li></ul>
+    <ul data-l="en">
+      <li>Choose 35 seconds about an octopus, 1 minute 11 seconds about rain, or 13 minutes 35 seconds about weather and motion.</li>
+      <li>We check the facts in scientific and medical sources and list them in every episode description.</li>
+      <li>There is no product placement and nothing scary.</li>
+      <li>The YouTube channel is set as made for kids.</li>
+      <li>Farma Edka lets children post their scores under a random nickname. The league counts unique levels and completed maps of 20 levels.</li>
+<li>Turbo Deska saves a player ID, nickname, sound setting and high score in your browser. Choosing “Dodaj do rankingu” sends your nickname and moves for score verification. Other players see the nickname, score and distance. Use a made-up nickname or keep the suggested one.</li>
+    <li>The full YouTube player loads in privacy-enhanced mode when you press play.</li></ul>
+ <div class="extras"><a class="more" href="/pytania/jak-wybrac-kanal/"><span data-l="pl">Jak wybrać kanał edukacyjny?</span><span data-l="en">Choosing an educational channel</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="more" href="/pytania/znajdz-film/"><span data-l="pl">Znajdź film po pytaniu</span><span data-l="en">Find an episode</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="more" href="/pytania/polski-dla-dzieci/"><span data-l="pl">Polski dla dzieci</span><span data-l="en">Polish for kids</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></details>
+ <div class="sign">EDEK Kids &nbsp; · &nbsp; <a href="https://warchocki.pl" rel="noopener">Edward Warchocki</a>
+ <button id="motion" aria-pressed="false"><span data-l="pl">Zatrzymaj animacje</span><span data-l="en">Pause animations</span></button></div>
+</div></footer>
 <script>
 (()=>{
  const d=document.documentElement,buttons=document.querySelectorAll('.lang button')
@@ -89,7 +128,7 @@
  const q=new URLSearchParams(location.search).get('lang')
  let prior
  try{prior=localStorage.getItem('edek.lang')}catch{}
- set(valid(q)?q:valid(prior)?prior:(navigator.language||'pl').startsWith('pl')?'pl':'en')
+ set(valid(q)?q:valid(prior)?prior:'pl')
  buttons.forEach(x=>x.addEventListener('click',()=>{
   set(x.dataset.set)
   try{localStorage.setItem('edek.lang',d.lang)}catch{}
@@ -97,5 +136,5 @@
  }))
 })()
 </script>
-</body>
-</html>
+<script src="/js/kino.js?v=4" defer></script>
+</body></html>

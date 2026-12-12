@@ -1,0 +1,11 @@
+{
+ "id": "./", "scope": "./", "start_url": "./",
+ "name": "Farma Edka • Edek Kids", "short_name": "Farma Edka",
+ "description": "Układaj owoce i rozbuduj farmę Edka. 2400 poziomów i Puchar Farmy.",
+ "lang": "pl", "display": "standalone", "orientation": "any",
+ "background_color": "#218be0", "theme_color": "#1788c9",
+ "icons": [
+  {"src":"icon192.png","sizes":"192x192","type":"image/png"},
+  {"src":"icon512.png","sizes":"512x512","type":"image/png"}
+ ]
+}

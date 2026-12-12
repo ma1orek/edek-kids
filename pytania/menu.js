@@ -1,0 +1,19 @@
+(() => {
+  const mast = document.querySelector('.mast')
+  const toggle = mast.querySelector('#hamb')
+  function openMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open))
+    mast.classList.toggle('open', open)
+  }
+  toggle.addEventListener('click', () => openMenu(!mast.classList.contains('open')))
+  document.addEventListener('click', event => {
+    if (!mast.contains(event.target)) openMenu(false)
+  })
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mast.classList.contains('open')) {
+      openMenu(false)
+      toggle.focus()
+    }
+  })
+  matchMedia('(max-width: 600px)').addEventListener('change', () => openMenu(false))
+})

@@ -26,10 +26,27 @@
 <link rel="alternate" type="application/json" title="Katalog pytań Edka" href="../katalog.json">
 <link rel="stylesheet" href="szukaj.css?v=5">
 <script src="szukaj.js?v=6" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"EDEK Kids","item":"https://edek.kids/"},{"@type":"ListItem","position":2,"name":"Zabawy","item":"https://edek.kids/zabawy/"},{"@type":"ListItem","position":3,"name":"Pytania Edka","item":"https://edek.kids/pytania/"},{"@type":"ListItem","position":4,"name":"O co dziś pyta dziecko?","item":"https://edek.kids/pytania/znajdz-film/"}]}</script>
+<link rel="stylesheet" href="/pytania/szata.css?v=1">
+<script src="/pytania/menu.js?v=1" defer></script>
 </head>
 <body class="article" style="--accent:#aee6ff">
-<nav aria-label="Nawigacja"><a class="brand" href="../../"><img src="../../img/edek.jpg" width="53" height="53" alt="">EDEK Kids</a><a href="../">← Wszystkie pytania</a></nav>
-<main><div class="band"><div class="wrap hero finder"><div><span class="tag">PYTANIA DZIECI · 3-7 LAT</span>
+<header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="-8 -8 454 254" xmlns="http://www.w3.org/2000/svg">
+<defs><filter id="keyline" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+ <feComponentTransfer in="SourceAlpha" result="shape"><feFuncA type="linear" slope="7" intercept="-4.4"/></feComponentTransfer>
+ <feMorphology in="shape" operator="dilate" radius="4.65" result="wide"/>
+ <feFlood flood-color="white" result="white"/>
+ <feComposite in="white" in2="wide" operator="in" result="outline"/>
+ <feComposite in="SourceGraphic" in2="shape" operator="in" result="clean"/>
+ <feMerge><feMergeNode in="outline"/><feMergeNode in="clean"/></feMerge>
+</filter></defs>
+<image href="/img/edek-kids.png" width="438" height="238" filter="url(#keyline)" />
+</svg></a><nav id="menu" aria-label="Menu">
+<a href="/filmy/"><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Filmy</span><span data-l="en">Videos</span></a>
+<a href="/gry/"><svg class="symbol pad" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5Q2 5 1 11L0 17Q0 22 4 21Q6 21 8 18H16Q19 22 22 21Q25 20 24 16L23 10Q22 5 17 5Z"/><path stroke="white" fill="none" stroke-width="2.1" stroke-linecap="round" d="M5 12h5m-2.5-2.5v5"/><g fill="white"><circle cx="18.8" cy="10.6" r="1.45"/><circle cx="15.9" cy="13.8" r="1.45"/></g></svg><span data-l="pl">Gry</span><span data-l="en">Games</span></a>
+<a href="/zabawy/"><svg class="symbol quiz" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 12Q1 2 12 2T22 12Q22 21 13 21H8L3 24 4 18Q2 16 2 12"/><path stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" d="M9 9C10 4 18 7 14 11Q12 12 12 13M12 16.6v.2"/></svg><span data-l="pl">Zabawy</span><span data-l="en">Quizzes</span></a>
+<a href="/rolki/"><svg class="symbol star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3q2-4 4 0l2 4 5 1q4 1 1 4l-3.5 3.5.8 4.7q.5 4-3 2l-4.3-2.4-4.3 2.4q-3.5 2-3-2l.8-4.7L2 12q-3-3 1-4l5-1Z"/></svg><span data-l="pl">Rolki</span><span data-l="en">Shorts</span></a><a class="on-phone" href="/dla-rodzicow/"><span data-l="pl">Dla rodziców</span><span data-l="en" lang="en">Parents</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></nav><div class="meta"><a class="grown" href="/dla-rodzicow/"><span data-l="pl">Dla rodziców</span><span data-l="en">Parents</span></a><a class="other" href="/pytania/polish-videos-for-kids/" lang="en">EN</a><button id="hamb" aria-expanded="false" aria-label="Menu" aria-controls="menu"><i></i><i></i><i></i></button></div></div></header>
+<main><div class="band"><div class="wrap hero finder"><div><div class="trailhead"><a href="/zabawy/">Zabawy</a> <span>›</span> <a href="/pytania/">Wszystkie pytania</a></div><span class="tag">PYTANIA DZIECI · 3-7 LAT</span>
     <h1>O co dziś pyta dziecko?</h1><p class="lede">Wybierzcie pytanie. Edek podpowie, co odpowiedzieć i od którego momentu zacząć film.</p>
     <div id="searchBox" role="search" hidden><label for="term">Wpisz tytuł, pytanie lub zabawę</label>
     <div class="inputline"><input id="term" type="search" placeholder="np. czemu wszystko spada" maxlength="120" autocomplete="off" spellcheck="false"><button id="clear" type="button">Wyczyść</button></div>
@@ -159,5 +176,5 @@
     <div class="center"><section class="block explain"><h2>Jak oglądać razem?</h2><p>Przy krótkich filmach znajdziesz trzy zagadki. Każda czytanka ma własną zabawę i quiz. Link z czasem otwiera dłuższy film na YouTube od wybranego tematu. Film będzie trwał dalej, więc po odpowiedzi zatrzymajcie go na rozmowę.</p>
     <a href="../jak-wybrac-kanal/">Jak wybrać kanał edukacyjny dla dziecka? →</a></section>
     <p class="block note">Dla redakcji i twórców aplikacji · <a href="../katalog.json">Katalog pytań, źródeł i czasów w JSON</a> · <a href="../dla-redakcji/">Quiz do osadzenia na stronie</a></p></div></div></main>
-<footer><a href="../../">EDEK Kids</a><a href="https://www.youtube.com/@edekkids">Kanał na YouTube ↗</a><a href="../znajdz-film/">Znajdź film</a><a href="../jak-wybrac-kanal/">Poradnik dla rodziców</a><a href="../feed.xml">RSS z pytaniami</a></footer>
+<footer><a href="../../">EDEK Kids</a><a href="https://www.youtube.com/@edekkids">Kanał na YouTube ↗</a><a href="../znajdz-film/">Znajdź film</a><a href="../jak-wybrac-kanal/">Poradnik dla rodziców</a><a href="../feed.xml">RSS z pytaniami</a><a href="/dla-rodzicow/">Dla rodziców</a></footer>
 </body></html>

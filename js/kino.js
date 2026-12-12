@@ -20,9 +20,8 @@
  document.addEventListener('keydown',e=>{if(e.key==='Escape')reveal(false)})
  function parents(){if(location.hash==='#rodzice'){q('#rodzice').open=true;q('#rodzice').scrollIntoView()}}
  addEventListener('hashchange',parents)
- q('.grown').addEventListener('click',()=>q('#rodzice').open=true)
  parents()
- const motion=q('#motion'),player=q('#player'),rail=q('#shorty')
+ const motion=q('#motion'),player=q('#player'),rail=q('#shorty'),grid=q('.reel-grid')
  let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,shortActive=null,raf=0
  try{reduced=(localStorage.getItem('edek.motion')||String(reduced))==='true'}catch{}
  const playing=()=>!document.hidden&&!q('dialog[open]')
@@ -76,25 +75,27 @@
  }
  let over=null
  function choose(){
-  if(!rail||raf)return
+  if(!(rail||grid)||raf)return
   raf=requestAnimationFrame(()=>{
    raf=0
    let el=null
-   const box=rail.getBoundingClientRect()
+   const box=(rail||grid).getBoundingClientRect()
    if(box.top<innerHeight-65&&box.bottom>60&&!reduced&&playing()){
     let best=Infinity
-    for(const v of rail.querySelectorAll('video')){
-     const r=v.getBoundingClientRect(),dist=Math.abs((r.left+r.right-innerWidth)/2)
+    for(const v of (rail||grid).querySelectorAll('video')){
+     const r=v.getBoundingClientRect()
+     if(!r.height||r.bottom<55||r.top>innerHeight-65||r.left>innerWidth||r.right<0)continue
+     const dist=Math.abs((r.left+r.right-innerWidth)/2)+Math.abs((r.top+r.bottom-innerHeight)/2)
      if(dist<best){best=dist;el=v}
     }
-    if(over)el=over
+    if(over&&over.offsetWidth&&over.getBoundingClientRect().bottom>0&&over.getBoundingClientRect().top<innerHeight)el=over
    }
    if(el!==shortActive){preview(shortActive,false);shortActive=el}
    if(el)preview(el,true)
   })
  }
- if(rail){
-  const clips=S.filter(x=>new Date(x[1]+'T17:45:00+01:00')<=Date.now()).reverse()
+ if(player){
+  const clips=(window.S||[]).filter(x=>new Date(x[1]+'T17:45:00+01:00')<=Date.now()).reverse()
   const fileSet=new Set(['tecza','deszcz','wulkan','prad','ksiezyc','zeby','kompas'])
   const stage=q('.stage'),source=q('.source'),next=q('.next')
   let index=0,previous
@@ -105,21 +106,52 @@
    frame.title=el.getAttribute('aria-label')||el.innerText
    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
    frame.referrerPolicy='strict-origin-when-cross-origin'
-   frame.src='https://www.youtube-nocookie.com/embed/'+key+'?autoplay=1&rel=0&playsinline=1'
-   source.href='https://www.youtube.com/watch?v='+key
-   player.classList.toggle('vertical',idx>=0)
+   const start=Number(el.dataset.at)||0
+   frame.src='https://www.youtube-nocookie.com/embed/'+key+'?autoplay=1&rel=0&playsinline=1'+(start?'&start='+start:'')
+   source.href='https://www.youtube.com/watch?v='+key+(start?'&t='+start+'s':'')
+   player.classList.toggle('vertical',idx>=0||el.dataset.portrait==='1')
    next.hidden=idx<0
    stage.replaceChildren(frame)
    if(!player.open)player.showModal()
   }
-  next.onclick=()=>{const n=(index+1)%clips.length;play(rail.children[n],n)}
+  const cards=()=>all('.reel:not([hidden]), #shorty .short')
+  next.onclick=()=>{const group=cards(),n=(index+1)%group.length;play(group[n],n)}
   player.onclose=()=>{stage.replaceChildren();if(previous)previous.focus({preventScroll:true})}
-  for(const btn of all('.movie')){
+  for(const btn of all('.movie,.seek,.plan-image')){
    const v=btn.querySelector('video')
-   btn.onclick=()=>play(btn,-1)
+   btn.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();play(btn,-1)}
    btn.onpointerenter=btn.onfocus=e=>{if(e.pointerType!=='touch'&&!reduced)preview(v,true)}
    btn.onpointerleave=btn.onblur=()=>preview(v,false)
   }
+  if(grid){
+   for(const [key,date,img,title] of clips){
+    if(grid.querySelector('[data-film="'+key+'"]'))continue
+    const card=document.createElement('a')
+    card.href='https://www.youtube.com/shorts/'+key
+    card.dataset.film=key
+    card.dataset.type=['dzien_noc','rybki','snieg_pion1','snieg_pion2'].includes(img)?'natura':'dom'
+    card.className='reel'
+    const thumb=grid.querySelector('.short').cloneNode(true)
+    thumb.querySelector('img,video').remove()
+    const image=new Image()
+    image.alt='';image.src='/img/pion/'+img+'.jpg'
+    thumb.prepend(image)
+    const b=document.createElement('b')
+    b.textContent=title
+    card.append(thumb,b)
+    card.dataset.planned=date
+    grid.insertBefore(card,grid.querySelector('.reel:not([data-planned])'))
+   }
+   cards().forEach(card=>{
+    card.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();play(card,cards().indexOf(card))}
+    card.onpointerenter=e=>{if(e.pointerType!=='touch'){over=card.querySelector('video');choose()}}
+    card.onpointerleave=()=>{over=null;choose()}
+   })
+   addEventListener('scroll',choose,{passive:true})
+   new ResizeObserver(choose).observe(grid)
+   document.addEventListener('filtered',()=>{over=null;choose()})
+  }
+  if(rail){
   clips.forEach(([key,date,img,title],i)=>{
    const card=document.createElement('button')
    card.className='short'
@@ -139,6 +171,7 @@
   rail.addEventListener('scroll',scroll,{passive:true})
   addEventListener('scroll',choose,{passive:true})
   new ResizeObserver(scroll).observe(rail)
+  }
  }
  animate()
 })()

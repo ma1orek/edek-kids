@@ -29,7 +29,6 @@ function render(){
   if(i===own)li.className='mine'
   const computer=window.edekComputerName?.(farm?'farm':'turbo',x)
   item('b',i+1);item('span',computer||x.nick||alias(x.badge))
-  if(computer)li.lastChild.title=pl?'Wynik komputera':'Computer score'
   if(expanded)item('small',farm?fmt(x.wins):fmt(x.metres)+' m')
   else if(last.length<=3){
    const sub=document.createElement('small')
@@ -40,8 +39,12 @@ function render(){
   item('strong',farm?(expanded?fmt(x.maps):fmt(x.wins)+(pl?' wygr.':' wins')):fmt(x.score)+(expanded?'':pl?' pkt':' pts'))
   return li
  }
- list.replaceChildren(...last.slice(0,5).map((x,i)=>row(x,i,false)))
+ const preview=last.slice(0,5)
+ const game=farm?'farm':'turbo'
+ list.replaceChildren(...preview.map((x,i)=>row(x,i,false)))
  full.replaceChildren(...last.map((x,i)=>row(x,i,true)))
+ window.edekRankingNote?.(list,game,preview)
+ window.edekRankingNote?.(full,game,last)
 }
 async function load(){
  if(inFlight)return

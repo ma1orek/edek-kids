@@ -1,4 +1,4 @@
-/* EDEK Kids: Google Analytics 4 (ta sama usługa co strony MERA, G-R35GHGKMG9; w raportach domena edek.kids).
+/* EDEK Kids: Google Analytics 4, własna usługa „EDEK Kids (edek.kids)” (konto merarobots, G-V5752XT32Z; od 12.12.2026 osobno od stron MERA).
    Działa tylko po zgodzie rodzica z paska na dole strony. Przed zgodą i po odmowie do Google nie idzie żadne żądanie.
    Bez reklam: sygnały reklamowe i personalizacja są wyłączone na stałe. Decyzja leży w localStorage (edek.ga = granted | denied).
    Pasek nie pojawia się na stronach samych gier (/gry/<gra>/), żeby nie zasłaniał zabawy; tam liczy się wcześniejsza decyzja.
@@ -7,7 +7,7 @@
   'use strict'
   if (window.edekGA) return
   window.edekGA = true
-  var ID = 'G-R35GHGKMG9', KEY = 'edek.ga', W = window, D = document
+  var ID = 'G-V5752XT32Z', KEY = 'edek.ga', W = window, D = document
   var onSite = location.hostname.replace(/^www\./, '') === 'edek.kids'
   /* podgląd na komputerze: pasek widać, ale do Google nic nie idzie */
   var local = /^(?:localhost|127\.0\.0\.1)$/.test(location.hostname)

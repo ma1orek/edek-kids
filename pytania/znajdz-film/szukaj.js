@@ -6,10 +6,28 @@
   const omit = new Set('a i o co to czy jak z ze dla do na sie skad bierze dlaczego czemu po jest sa ten w we mam mi mojej moje nie kiedy tak dzieci dziecka film bajka edek'.split(' '));
   const normalize = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(Boolean);
   const words = s => normalize(s).filter(t => !omit.has(t));
+  // The format describes the catalogue; use the remaining words to find a topic.
+  function filmTopic(value) {
+    const phrase = normalize(value).join(' ');
+    if (!/\b(?:bajka|bajke|bajki|film|filmy|youtube)\b/.test(phrase)) return value;
+    const topic = phrase
+      .replace(/^(?:jaka|jaki|jakie)\s+/, '')
+      .replace(/\bwarto (?:ogladac|obejrzec)\b/g, ' ')
+      .replace(/\b(?:bajka|bajke|bajki)(?: dla dzieci)? do czytania\b/g, 'czytanka')
+      .replace(/\b(?:bajka|bajke|bajki|film|filmy|youtube|edukacyjne|edukacyjna|edukacyjny)\b/g, ' ');
+    const withoutLanguage = topic.replace(/\bpo polsku\b/g, ' ');
+    return words(withoutLanguage).length ? topic : withoutLanguage;
+  }
   const cards = [...document.querySelectorAll('.result')].map(el => ({
     el, phrases: [el.querySelector('h2').textContent, el.id, ...el.dataset.alias.split('|')].map(t => words(t).join(' ')),
     terms: words(el.querySelector('h2').textContent+' '+el.id+' '+el.dataset.alias)
   }));
+  // Match a quoted title separately so words in a compilation title never become chapter keywords.
+  const titleKey = text => normalize(text).join(' ').replace(/^(?:edek kids )|(?: edek kids)$/g,'').replace(/ shorts$/,'');
+  const films = [...document.querySelectorAll('#film-titles li')].map(el => {
+    const title = el.querySelector('a').textContent;
+    return {el, titles: [titleKey(title), titleKey(title.split('|')[0])]};
+  });
   const lessons = [...document.querySelectorAll('#language [data-topic]')];
   const games = [...document.querySelectorAll('#trip .choices a')];
   const panel = (id, show, expand) => {
@@ -29,7 +47,7 @@
   function readingResults(phrase) {
     const rest = phrase.replace(readingFormat,' ');
     if (rest === phrase || /^(dlaczego|czemu|po co|co to|jak dziala) /.test(phrase)) return null;
-    const topic = words(rest).filter(t => !readingFiller.test(t) && !general.test(t))
+    const topic = words(rest.replace(/\bpo polsku\b/g, ' ')).filter(t => !readingFiller.test(t) && !general.test(t))
       .map(t => Object.hasOwn(readingForms,t) ? readingForms[t] : t);
     const named = readings.filter(c => topic.length === 1 && c.el.id === topic[0]);
     const found = named.length ? named : readings.filter(c => topic.every(q =>
@@ -37,7 +55,13 @@
     return new Set(found.map(c => c.el.id));
   }
   // A language or travel request narrows the real film list. Keep ordinary topic queries unchanged.
-  function familySearch(value) {
+  function familySearch(value, titleMatch) {
+    if (titleMatch) {
+      find('#reading-guide').hidden = true;
+      panel('#language',false,false);
+      panel('#trip',false,false);
+      return {active:false,panels:0};
+    }
     const tokens = normalize(value);
     const any = pattern => tokens.some(t => pattern.test(t));
     const phrase = tokens.join(' ');
@@ -98,15 +122,28 @@
   let group = 'all';
   function refresh(typing = false) {
     if (typing && location.hash) history.replaceState(null,'',location.pathname+location.search);
-    const family = familySearch(input.value);
+    const topic = filmTopic(input.value);
+    const title = titleKey(input.value);
+    const selected = films.filter(film => film.titles.includes(title));
+    const filmIds = new Set(selected.map(film => film.el.dataset.video));
+    if (typing && filmIds.size) group = 'all';
+    const family = familySearch(topic,filmIds.size > 0);
     if (family.reading || (family.panels && !family.ids.size)) group = 'all';
-    const query = words(input.value);
+    const query = words(topic);
     const exact = query.join(' ');
     const included = el => group === 'all' || group === el.dataset.group;
     const precise = exact && cards.some(c => included(c.el) && c.phrases.includes(exact));
+    const available = new Set(cards.filter(c => included(c.el)).map(c => c.el.dataset.video));
+    const showAllTitles = !query.length && !family.active;
+    for (const {el} of films) {
+      el.hidden = !available.has(el.dataset.video) || (!showAllTitles && !filmIds.has(el.dataset.video));
+    }
+    const showTitles = films.some(film => !film.el.hidden);
+    panel('#film-titles',showTitles,showTitles && filmIds.size > 0);
     let count = 0;
     for (const {el,terms,phrases} of cards) {
-      const match = precise ? phrases.includes(exact) : family.active ? family.ids.has(el.id) : query.every(q => matches(q,terms));
+      const match = filmIds.size ? filmIds.has(el.dataset.video) :
+        precise ? phrases.includes(exact) : family.active ? family.ids.has(el.id) : query.every(q => matches(q,terms));
       el.hidden = !match || !included(el);
       if (!el.hidden) count++;
     }

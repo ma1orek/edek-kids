@@ -136,3 +136,12 @@ main section:not(#gry){scroll-margin-top:24px}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+a.farm{display:grid;grid-template-columns:1fr 1.24fr;gap:4%;align-items:center;margin:0 0 46px;overflow:hidden;border-radius:28px;background:#e3f9e9;box-shadow:0 6px #bdeacd;text-decoration:none}
+.farm img{width:100%;height:auto;display:block}
+.farm div{padding:20px 10% 27px 0}
+.farm h3{font-size:clamp(28px,3vw,42px)}
+.farm p{margin:.5em 0 1em;font-size:clamp(16px,1.4vw,20px)}
+.farm .cta{font-size:clamp(16px,1.5vw,20px)}
+.farm:hover .cta{transform:translateY(-3px)}
+#gry,.games #gry{margin-bottom:34px}
+@media(max-width:740px){a.farm{grid-template-columns:1fr;gap:0;margin-bottom:32px;border-radius:21px}.farm div{padding:18px 22px 26px}.farm p{margin-top:5px}}

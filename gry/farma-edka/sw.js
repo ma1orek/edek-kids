@@ -1,4 +1,4 @@
-const prefix='edek-kids-farma-',version=prefix+'6d490241b38e'
+const prefix='edek-kids-farma-',version=prefix+'48b22b740898'
 const root=new URL('./',self.registration.scope).href
 const urls=['./','manifest.webmanifest','icon192.png','icon512.png'].map(p=>new URL(p,root).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -16,17 +16,18 @@ self.addEventListener('fetch',event=>{
  u.search='';u.hash=''
  let url=u.href===root+'index.html'?root:u.href
  if(!urls.includes(url))return
- event.respondWith((async()=>{
-  const store=await caches.open(version)
-  try {
-   const response=await fetch(req)
-   if(response.ok&&(!response.redirected||response.url.startsWith(root))){
-    await store.put(url,response.clone()).catch(()=>{})
-    return response
-   }
-   return await store.match(url)||response
-  }catch{
-   return await store.match(url)||Response.error()
+ // Return the network stream immediately so the splash can animate while we cache the rest.
+ const cache=caches.open(version)
+ const online=fetch(req)
+ event.waitUntil(online.then(response=>{
+  if(response.ok&&(!response.redirected||response.url.startsWith(root))){
+   const copy=response.clone()
+   return cache.then(store=>store.put(url,copy))
   }
+ }).catch(()=>{}))
+ event.respondWith((async()=>{
+  const response=await online.catch(()=>null)
+  if(response?.ok)return response
+  return await (await cache).match(url)||response||Response.error()
  })())
 })

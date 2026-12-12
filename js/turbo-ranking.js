@@ -27,7 +27,9 @@ function render(){
   const li=document.createElement('li')
   function item(tag,str){const el=document.createElement(tag);el.textContent=str;li.append(el)}
   if(i===own)li.className='mine'
-  item('b',i+1);item('span',x.nick||alias(x.badge))
+  const computer=window.edekComputerName?.(farm?'farm':'turbo',x)
+  item('b',i+1);item('span',computer||x.nick||alias(x.badge))
+  if(computer)li.lastChild.title=pl?'Wynik komputera':'Computer score'
   if(expanded)item('small',farm?fmt(x.wins):fmt(x.metres)+' m')
   else if(last.length<=3){
    const sub=document.createElement('small')

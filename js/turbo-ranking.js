@@ -70,9 +70,6 @@ function render(){
  const preview=last.slice(0,5)
  list.replaceChildren(...preview.map((x,i)=>row(x,i,false)))
  full.replaceChildren(...expandedRows.map((x,i)=>row(x,i,true)))
- if(boars)return
- window.edekRankingNote?.(list,game,preview)
- window.edekRankingNote?.(full,game,last)
 }
 async function load(){
  if(inFlight)return

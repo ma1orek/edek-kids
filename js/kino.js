@@ -58,7 +58,7 @@
   motion.setAttribute('aria-pressed',String(reduced))
   motion.querySelector('[data-l=pl]').textContent=reduced?'Włącz animacje':'Zatrzymaj animacje'
   motion.querySelector('[data-l=en]').textContent=reduced?'Play animations':'Pause animations'
-  if(reduced||!playing())all('video').forEach(v=>v.pause())
+  if(reduced||!playing())all('video').forEach(v=>{if(document.hidden||!v.closest('dialog[open]'))v.pause()})
   rideControls.forEach(apply=>apply());choose()
  }
  motion.onclick=()=>{reduced=!reduced;try{localStorage.setItem('edek.motion',reduced)}catch{}animate()}

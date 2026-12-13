@@ -1,0 +1,23 @@
+{
+  "id": "szachy-edka",
+  "title": {
+    "pl": "Szachy Edka",
+    "en": "Edek Chess"
+  },
+  "description": {
+    "pl": "Wybierz drużynę i daj mata! Zagraj z Edkiem, we dwoje przy jednej szachownicy albo online.",
+    "en": "Choose a side and checkmate the king! Play Edek, share a board or join a friend online."
+  },
+  "category": {
+    "pl": "Logiczne",
+    "en": "Puzzles"
+  },
+  "unit": {
+    "pl": "wygrana",
+    "en": "win"
+  },
+  "target": 1,
+  "accent": "#B78441",
+  "icon": "♟",
+  "players": 2
+}

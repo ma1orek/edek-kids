@@ -1,0 +1,15 @@
+Szachy Edka / Edek Chess • EDEK World • 32 • 13.12.2026
+
+Projekt i kod gry, bot, ilustracje wektorowe, modele zespołu, dekoracje i animacje przygotowane w tej sesji dla EDEK World (Codex, MERA Robotics). Efekty dźwiękowe syntezowane w Web Audio. Kadry i film pochodzą z gry.
+
+Edek, logo i pokoje należą do projektu EDEK World. Źródła właściciela to kanal-edek/edek3d/edek_model.py i ruchy.py, /ew/word.webp oraz /js/edek-party.js. Oryginalny model Edka zachowuje proporcje, przeguby, otwarty hełm, belkę LED i tabliczkę. Pozostałe postacie to nowe projekty do tej gry. Materiały własne do użytku w EDEK World. Nie udzielamy licencji na ich dalsze rozpowszechnianie.
+
+Głos Edka PL i EN, ElevenLabs eleven_v3 w projekcie kanal-edek. Skok pochodzi z eo337_sprezyk, kwestia klik, polskie i angielskie nagrania z projektu. Pozostałe sześć kwestii powstało do tej gry w tym samym głosie. Nagrania są gotowymi plikami. Teksty i źródła zachowano w katalogu produkcyjnym.
+
+Three.js r180, autorzy Three.js, MIT, https://github.com/mrdoob/three.js
+chess.js 1.4.0, Jeff Hlywa, BSD-2-Clause, https://github.com/jhlywa/chess.js
+fflate 0.8.2, Arjun Barrett, MIT, https://github.com/101arrowz/fflate
+Licencje powyższych zależności znajdują się w licenses.txt.
+Meshoptimizer 0.24.0, Arseny Kapoulkine, MIT, https://github.com/zeux/meshoptimizer, narzędzie do przetwarzania siatek w pracowni.
+Czcionki Lilita One i Nunito z zasobów World, SIL Open Font License 1.1. Teksty licencji w /fonts/lilita-one-LICENSE.txt oraz /fonts/nunito-LICENSE.txt. Poppins ExtraBold, The Poppins Project Authors, SIL OFL 1.1. Napis na stroju jest siatką, font i Poppins-OFL.txt zachowano z projektem Blendera.
+Tytuł i napisy wykorzystują Cormorant Garamond oraz Crimson Pro w odmianie Bold z Fontsource. Licencje SIL OFL 1.1 w cormorant-garamond-licence.txt i crimson-pro-licence.txt.

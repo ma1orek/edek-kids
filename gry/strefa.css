@@ -1,0 +1,107 @@
+/* Strefa gier */
+.games .zone-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:1.1em}
+.games .zone-hero-actions .cta,.games .zone-hero-actions #watch-games{margin:0;gap:.45em;font-size:clamp(17px,1.42vw,25px);padding:.66em 1.08em;min-height:2.6em}
+.games .zone-hero-actions .cup{width:1.18em;height:1.18em;color:#994313}
+#gry.zone{padding-block:clamp(30px,3.8vw,66px)}
+#gry.zone .zone-row{scroll-margin:20px;align-items:center;flex-wrap:wrap}
+#gry.zone .zone-row h2{font-size:clamp(36px,3.48vw,60px)}
+.zone-nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.zone-nav a{display:flex;align-items:center;justify-content:center;gap:.37em;font:400 clamp(18px,1.45vw,24px)/1.1 var(--font);padding:.62em .96em;border-radius:99px;background:#075e48;color:#fff9ea}
+.zone-nav a .symbol{height:1.1em;width:1.1em}
+.zone-nav a:hover,.zone-nav a[aria-current]{background:var(--cream);color:var(--ink)}
+.zone-nav .zone-rank:not([aria-current]){background:var(--sun);color:var(--ink)}
+.zone-nav .zone-rank .cup{color:#ac5000}
+.zone-nav .zone-rank:hover{background:#ffec96}
+.zone:not(.show-ranks) .zone-charts,.zone.show-ranks .zone-default,.zone:not(.show-ranks) .zone-thumb{display:none}
+.zone .zone-play{display:flex;align-items:stretch;gap:10px;margin-top:auto;padding-top:5px}
+.zone .zone-play .game-start{margin:0;flex:1}
+.zone-help{display:grid;place-items:center;flex:none;width:clamp(46px,4vw,60px);padding:0;background:#e6e2fc;color:#4931a9;border-radius:999px;box-shadow:0 4px #b8ade9}
+.zone-help:hover{background:#d6ccff}
+.zone-help svg{width:1.4em;height:1.4em}
+#gry.zone .game-top{font-size:clamp(13px,1.07vw,17px)}
+#gry.zone .game-heading h3{font-size:clamp(23px,2.1vw,35px)}
+#gry.zone .game-body .game-story .game-film{margin:0}
+#gry.zone.show-ranks .games-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.zone.show-ranks .game-tile .cover,.zone.show-ranks .game-versus{display:none}
+.zone.show-ranks .zone-thumb{width:clamp(75px,7vw,114px);aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.zone.show-ranks .game-heading{gap:14px;min-height:50px}
+.zone.show-ranks .game-heading h3{margin-right:auto}
+#gry.zone.show-ranks .game-scores{justify-content:flex-start;min-height:0;font-size:clamp(16px,1.35vw,22px)}
+#gry.zone.show-ranks .game-scores ol li{display:grid;min-height:2.45em;padding-inline:.15em}
+#gry.zone.show-ranks .game-scores ol li+li{border-top:1px solid #21104315}
+#gry.zone.show-ranks .game-top{min-height:42px;padding-inline:14px}
+.zone.show-ranks .game-top .arrow{display:block}
+#gry.zone.show-ranks .game-scores ol li span{white-space:normal;overflow-wrap:anywhere}
+.zone-guide-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:clamp(38px,4.8vw,82px);padding-bottom:25px;flex-wrap:wrap}
+.zone-guide-head h2{display:flex;align-items:center;gap:.35em;font-size:clamp(36px,3.5vw,62px)}
+.zone-guide-head .symbol{color:#6247ce;width:1em;height:1em}
+.zone-guide-head label{font-size:clamp(16px,1.3vw,22px);display:flex;align-items:center;gap:.75em}
+#guide-select{max-width:100%;font:inherit;color:#302275;background:white;border:2px solid #9985e8;border-radius:14px;padding:.55em 1.3em .55em .75em}
+.games main>.learn.wrap{display:grid;width:min(87%,1460px);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(25px,4.8vw,78px);padding:clamp(31px,3.5vw,60px) 0;border-top:2px solid #241b4815;scroll-margin-top:12px}
+.games main>.learn>div{min-width:0;width:100%}
+.games main>.learn .how{position:relative;align-self:center;justify-self:stretch;width:100%;max-width:none;padding:clamp(12px,1.25vw,22px);background:#ffe5a0;border-radius:clamp(20px,2.1vw,34px)}
+.games main>.learn .how video{display:block;max-width:100%;width:100%;height:auto;object-fit:contain;aspect-ratio:16/9;background:#131931;border-radius:clamp(12px,1.35vw,21px)}
+.games main>.learn .how p{margin:.75em .4em .25em;font-size:clamp(15px,1.18vw,20px);line-height:1.43}
+.games main>.learn h2{font-size:clamp(32px,3.05vw,52px);line-height:1.08;text-wrap:balance}
+.games main>.learn p,.games main>.learn li{font-size:clamp(16px,1.24vw,21px)}
+.games main>.learn li{padding-block:.23em}
+.guide-links{display:flex;gap:17px;align-items:center;flex-wrap:wrap;margin-top:1.1em}
+.guide-links a{font:400 clamp(18px,1.44vw,24px)/1.15 var(--font);color:#5837b6}
+.guide-links a:first-child{display:flex;align-items:center;gap:.45em;background:var(--sun);box-shadow:0 4px #ea9015;color:var(--ink);border-radius:100px;padding:.62em .96em}
+.guide-links a:first-child svg{width:.9em;height:.9em}
+.guide-links a:hover{text-decoration:underline}
+@media(max-width:1120px){
+ .games main>.learn.wrap,.zone-guide-head{width:91%}
+ #gry.zone .game-top .arrow{display:none}
+ #gry.zone .game-heading h3{font-size:clamp(23px,2.15vw,29px)}
+}
+@media(max-width:980px){
+ #gry.zone .game-heading h3{font-size:clamp(22px,3.3vw,32px)}
+ .zone.show-ranks .zone-thumb{display:none}
+ .zone.show-ranks .game-heading{gap:4px}
+ #gry.zone.show-ranks .game-top{padding-inline:10px}
+ .games main>.learn.wrap{gap:25px}
+ .games .zone-hero-actions .cta,.games .zone-hero-actions #watch-games{font-size:16px;padding:.55em .84em}
+ .games .zone-hero-actions{gap:10px}
+}
+@media(max-width:800px){
+ .games main>.learn.wrap{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:32px}
+ .games main>.learn .how{padding:14px}
+ .games main>.learn h2{font-size:clamp(28px,5.25vw,38px)}
+ .zone-guide-head{gap:15px}
+}
+@media(max-width:750px){
+ .games .zone-hero-actions{justify-content:center}
+ #gry.zone .zone-row{align-items:flex-start;flex-direction:column;gap:16px}
+ .zone-nav a{font-size:18px}
+}
+@media(max-width:670px){
+ #gry.zone.show-ranks .games-grid{grid-template-columns:minmax(0,1fr)}
+ .zone.show-ranks .zone-thumb{display:block;width:68px}
+ .zone.show-ranks .game-heading{gap:10px}
+}
+@media(max-width:610px){
+ #gry.zone .game-heading h3{font-size:clamp(22px,6.6vw,32px)}
+ .zone-nav{width:100%;gap:5px;flex-wrap:nowrap}
+ .zone-nav a{font-size:clamp(15px,3.95vw,19px);flex:1 1 auto;padding:.78em .5em;white-space:nowrap;gap:.24em}
+ .zone-nav .zone-jump .symbol{display:none}
+ #gry.zone .game-top .arrow{display:block}
+ .zone-guide-head label{width:100%;justify-content:space-between;gap:12px}
+ #guide-select{font-size:16px;padding:.55em .35em}
+ #gry.zone.show-ranks .game-top .arrow{display:none}
+ .zone .zone-play{gap:9px}
+}
+@media(max-width:420px){
+ .zone.show-ranks .zone-thumb{display:none}
+ .zone.show-ranks .game-heading{gap:5px}
+ .games .zone-hero-actions .cta,.games .zone-hero-actions #watch-games{font-size:15px}
+ .zone-nav a{font-size:clamp(14px,3.8vw,16px);padding-inline:.38em}
+ .zone-nav .zone-rank svg{width:1em}
+ #gry.zone .game-top .arrow{display:none}
+}
+@media(max-width:360px){
+ .zone-nav .zone-rank svg{display:none}
+ .games .zone-hero-actions #watch-games span:last-child{display:none}
+ .zone-guide-head label{align-items:flex-start;flex-direction:column}
+ .guide-links{gap:14px}
+}

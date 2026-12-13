@@ -80,3 +80,15 @@
 html[lang=en] #gry .game-scores #wozek-ek-leaders strong:after{content:" pts"}
 .home-games .game-story #ge-concert{margin:0}
 .home-games .game-guides{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;width:100%}
+
+.home-games .home-rank-link{display:inline-flex;align-items:center;justify-content:center;gap:.45em;background:var(--sun);color:var(--ink);font:400 clamp(18px,1.66vw,28px)/1.1 var(--font);padding:.57em 1em;border-radius:99px;box-shadow:0 4px #d88400}
+.home-games .home-rank-link:hover{background:#ffea85}
+.home-rank-link .cup{color:#93420d}
+.home-rank-link .arrow{width:1em}
+#gry:has(.home-rank-link) .row{flex-wrap:wrap}
+@media(max-width:610px){
+ .home-games .home-rank-link{font-size:clamp(15px,4.1vw,20px);padding:.61em .8em;gap:.34em}
+ .home-rank-link .arrow{display:none}
+ #gry:has(.home-rank-link) .row h2{font-size:clamp(24px,6.65vw,36px)}
+ #gry:has(.home-rank-link) .row{gap:9px}
+}

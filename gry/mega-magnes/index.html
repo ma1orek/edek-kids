@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Mega Magnes | Edek Kids</title>
 <meta name="theme-color" content="#122558">
@@ -489,40 +489,6 @@ body{line-height:1.28}
 <button id="audio" class="round" aria-label="Wyłącz dźwięk" hidden><svg><use href="#sound"/></svg></button>
 <div id="loader">Ładowanie miasta…</div>
 <script src="./profile.js"></script>
-
-<script>(()=>{
- let lang=window.ewLanguage
- const valid=x=>x==='pl'||x==='en'
- if(!valid(lang)){
-  lang=new URLSearchParams(location.search).get('lang')
-  try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
-  if(!valid(lang))lang=/^pl\b/i.test(navigator.language)?'pl':'en'
-  window.ewLanguage=lang
- }
- document.documentElement.lang=lang
- window.__ewActEN=lang==='en'
- if(!window.__ewActEN)return
- const dictionary={"Mega Magnes | Edek Kids":"Mega Magnet | Edek Kids","Miasto Edka":"Edek’s city","Zbierz metal i zbuduj rakietę!":"Collect metal and build a rocket!","Graj":"Play","Rekord":"Best","Gry":"Games","Profil i ranking":"Profile and leaderboard","Pauza":"Pause","Mapa miasta":"City map","Impuls":"Pulse","Wyłącz dźwięk":"Mute","Ładowanie miasta…":"Loading the city…","Mega Magnes":"Mega Magnet","Graj solo":"Play solo","Graj we dwoje":"Play together","2 graczy":"2 players","Kacza ekipa":"Duck crew","Impuls gracza 2":"Player 2 pulse"}
- function translate(value){
-  const key=value.trim()
-  return Object.prototype.hasOwnProperty.call(dictionary,key)?value.replace(key,dictionary[key]):value
- }
- const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT)
- let node
- while(node=walker.nextNode()){
-  if(node.parentElement?.closest('style,script,noscript,template'))continue
-  const result=translate(node.nodeValue)
-  if(node.nodeValue!==result)node.nodeValue=result
- }
- for(const attr of ['aria-label','alt','title','placeholder','data-copy','data-title']){
-  for(const entry of document.querySelectorAll('['+attr+']')){
-   const value=entry.getAttribute(attr),result=translate(value)
-   if(result!==value)entry.setAttribute(attr,result)
-  }
- }
- for(const meta of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]'))meta.content=document.title
- for(const meta of document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'))meta.content="Collect metal and recycle your haul to build a rocket. Catch stars in space!"
- for(const badge of document.querySelectorAll('img.titleArt[src="./tytul.svg"]'))badge.src='./title-en.svg'
-})()</script>
+<script src="/js/edek-world.js"></script>
 <script src="./magnes.js"></script>
 </body></html>

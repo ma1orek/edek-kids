@@ -26,34 +26,34 @@
  function show(name){
  panel.replaceChildren();el('h2',name,panel).id='oceanName'
  }
- function close(parent,txt=(window.ewLanguage==="en"?"Back":"Wróć")){
+ function close(parent,txt='Wróć'){
  let x=el('button',txt,parent);x.className='chip';x.type='button';x.onclick=()=>panel.close()}
  function display(){if(!panel.open)panel.showModal()}
  function scores(){
- show((window.ewLanguage==="en"?"My best scores":"Moje rekordy"))
- if(!rows.length)el('p',(window.ewLanguage==="en"?"Finish your first round to save your score.":"Ukończ pierwszą rundę, aby zapisać wynik."),panel)
+ show('Moje rekordy')
+ if(!rows.length)el('p','Ukończ pierwszą rundę, aby zapisać wynik.',panel)
  else{
  let list=el('ol','',panel)
  rows.forEach(({score,detail},i)=>{let item=el('li','',list)
- el('strong',(i+1)+'.  '+score+(window.ewLanguage==="en"?" pts":" pkt"),item);el('span',detail,item)})}
- el('p',(window.ewLanguage==="en"?"Your five best scores on this device.":"Pięć najlepszych wyników na tym urządzeniu."),panel)
+ el('strong',(i+1)+'.  '+score+' pkt',item);el('span',detail,item)})}
+ el('p','Pięć najlepszych wyników na tym urządzeniu.',panel)
  close(panel);display()}
  function info(name,txt){show(name);el('p',txt,panel);close(panel);display()}
  function adult(action){
  const a=3+Math.floor(Math.random()*7),b=4+Math.floor(Math.random()*6)
- show((window.ewLanguage==="en"?"For an adult":"Dla dorosłego"))
- el('p',(window.ewLanguage==="en"?"Solve this sum to share the score.":"Aby udostępnić wynik, rozwiąż działanie."),panel)
+ show('Dla dorosłego')
+ el('p','Aby udostępnić wynik, rozwiąż działanie.',panel)
  const f=el('form','',panel),label=el('label',a+' × '+b+' + 5 = ',f)
  let field=el('input','',label);field.inputMode='numeric';field.maxLength=3;field.autocomplete='off';field.required=true
  const alert=el('p','',f);alert.setAttribute('role','status')
- close(f,(window.ewLanguage==="en"?"Cancel":"Anuluj"))
- el('button',(window.ewLanguage==="en"?"Continue":"Dalej"),f).type='submit'
+ close(f,'Anuluj')
+ el('button','Dalej',f).type='submit'
  f.onsubmit=e=>{e.preventDefault()
- if(Number(field.value)!==a*b+5){field.value='';alert.textContent=(window.ewLanguage==="en"?"Try again.":"Spróbuj ponownie.");field.focus();return}
+ if(Number(field.value)!==a*b+5){field.value='';alert.textContent='Spróbuj ponownie.';field.focus();return}
  panel.close();Promise.resolve().then(action).catch(err=>{
- if(!/cancel|abort/i.test(String(err)))info((window.ewLanguage==="en"?"Sharing":"Udostępnianie"),(window.ewLanguage==="en"?"Couldn’t open the sharing window.":"Nie udało się otworzyć okna udostępniania."))})}
+ if(!/cancel|abort/i.test(String(err)))info('Udostępnianie','Nie udało się otworzyć okna udostępniania.')})}
  display();field.focus()}
- const title=(window.ewLanguage==="en"?"Edek’s Ocean of Light":"Edek i Ocean Światła")
+ const title='Edek i Ocean Światła'
  const signal=(key,item)=>window.dispatchEvent(new CustomEvent('edek:'+key,{detail:{slug:'glebia',...item}}))
  window.EdekWorld={
  oceanLocal:true,
@@ -69,14 +69,14 @@
  share({seed,score,map,lap}={}){
  if(!last||last.score!==score||![seed,score,map,lap].every(Number.isSafeInteger))return
  const url='https://edek.kids/gry/glebia/#lumi-'+seed+'-'+score+'-'+map+'-'+lap
- const text=(window.ewLanguage==="en"?"Can you beat ":"Zdobądź więcej niż ")+score+(window.ewLanguage==="en"?" pts in Edek’s Ocean of Light?":" pkt w grze Edek i Ocean Światła!")
+ const text='Zdobądź więcej niż '+score+' pkt w grze Edek i Ocean Światła!'
  adult(async()=>{
- if(native)return cap.Plugins.Share.share({title,text,url,dialogTitle:(window.ewLanguage==="en"?"Share with an adult":"Udostępnij z dorosłym")})
+ if(native)return cap.Plugins.Share.share({title,text,url,dialogTitle:'Udostępnij z dorosłym'})
  if(navigator.share)return navigator.share({title,text,url})
- try{await navigator.clipboard.writeText(text+' '+url);info((window.ewLanguage==="en"?"Done!":"Gotowe!"),(window.ewLanguage==="en"?"Challenge copied.":"Skopiowano wyzwanie."))}
- catch{info((window.ewLanguage==="en"?"Challenge link":"Link do wyzwania"),url)}})
+ try{await navigator.clipboard.writeText(text+' '+url);info('Gotowe!','Skopiowano wyzwanie.')}
+ catch{info('Link do wyzwania',url)}})
  }}
- for(const e of document.querySelectorAll('.profile'))e.lastChild.textContent=(window.ewLanguage==="en"?"My best scores":"Moje rekordy")
+ for(const e of document.querySelectorAll('.profile'))e.lastChild.textContent='Moje rekordy'
  if(!native)return
  const {App,Filesystem,Share}=cap.Plugins
  window.nativeShare=({files})=>adult(async()=>{
@@ -86,7 +86,7 @@
  let data=await new Promise((ok,no)=>{let reader=new FileReader()
  reader.onload=()=>ok(reader.result.split(',')[1]);reader.onerror=no;reader.readAsDataURL(file)})
  let {uri}=await Filesystem.writeFile({path,directory:'CACHE',recursive:true,data})
- try{await Share.share({title,files:[uri],dialogTitle:(window.ewLanguage==="en"?"Share with an adult":"Udostępnij z dorosłym")})}
+ try{await Share.share({title,files:[uri],dialogTitle:'Udostępnij z dorosłym'})}
  finally{setTimeout(()=>Filesystem.deleteFile({path,directory:'CACHE'}).catch(()=>{}),180000)}})
  const pause=()=>{if(!$('hud').hidden&&!$('pause').hidden)$('pause').click()}
  App.addListener('appStateChange',ev=>{if(!ev.isActive)pause()})

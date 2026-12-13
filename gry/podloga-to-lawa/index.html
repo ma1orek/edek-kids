@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#291531">
@@ -18,7 +18,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='orange' d='M16 1L30 21L16 32L2 21Z'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:Nunito;src:url(./latin.woff2);font-weight:900;font-display:swap}
@@ -316,39 +316,5 @@ document.getElementById('load').append(spark)
 document.querySelector('.branding img').decode().then(()=>document.getElementById('fuel').style.width='51%').catch(()=>{})
 </script>
 </main>
-<script>(()=>{
- let lang=window.ewLanguage
- const valid=x=>x==='pl'||x==='en'
- if(!valid(lang)){
-  lang=new URLSearchParams(location.search).get('lang')
-  try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
-  if(!valid(lang))lang=/^pl\b/i.test(navigator.language)?'pl':'en'
-  window.ewLanguage=lang
- }
- document.documentElement.lang=lang
- window.__ewActEN=lang==='en'
- if(!window.__ewActEN)return
- const dictionary={"Podłoga to lawa | Gra 3D z Edkiem • EDEK Kids":"The Floor Is Lava | Edek Kids · 3D game","Trójwymiarowa trasa Edka":"Edek’s 3D course","Wróć do gier":"Back to games","Gry":"Games","Podłoga to lawa":"The Floor Is Lava","PODŁOGA TO":"THE FLOOR IS","LAWA":"LAVA","Graj":"Play","Dwóch graczy":"2 players","Ruch":"Move","Spacja":"Space","Skok":"Jump","Podwójny skok":"Double jump","Rekord":"Best","Profil i ranking":"Profile and leaderboard","Jak grać?":"How to play","Wyłącz dźwięk":"Mute","Pauza":"Pause","Sterowanie":"Controls","Cel":"Goal","• Skacz coraz wyżej. Liczy się najwyższa wyspa, na której wylądujesz.":"• Keep climbing. Your highest landing is your score.","Drugi skok":"Double jump","• Wciśnij skok ponownie w powietrzu. Przytrzymaj, żeby skakać przy każdym lądowaniu.":"• Press Jump again in the air. Hold it to jump after each landing.","Od początku":"Restart","Podsumowanie":"Results","Udostępnij":"Share","Wszystkie gry":"All games","Gwiazdki":"Stars","• Za 5 dostajesz tarczę na jeden upadek. Jeśli już ją masz, lawa opada o metr. Trzy gwiazdki razem dają od razu 3.":"• Collect 5 for a shield that saves you once. Already have a shield? The lava drops 1 m. A cluster of stars gives you 3.","Magnes i skrzydła":"Magnet and wings","• Magnes przyciąga gwiazdki przez 7 sekund. Skrzydła pozwalają skoczyć trzeci raz przez 9 sekund.":"• The magnet pulls stars in for 7 seconds. Wings let you triple jump for 9 seconds.","Śnieżynka":"Snowflake","• Na 5 sekund zamienia lawę w lód. Odbijesz się od niego i wrócisz na wyspę. Tarcza zostaje!":"• Freezes the lava for 5 seconds. Bounce off the ice to reach an island and keep your shield!","Wyspy":"Islands","• Różowa trampolina wybija na 3 m. Kiedy wokół Edka znika żółty pierścień, wyspa zaraz się rozpadnie. Skacz dalej!":"• Pink trampolines bounce you 3 m up. When Edek’s yellow ring fades, the island is about to crumble. Jump!"}
- function translate(value){
-  const key=value.trim()
-  return Object.prototype.hasOwnProperty.call(dictionary,key)?value.replace(key,dictionary[key]):value
- }
- const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT)
- let node
- while(node=walker.nextNode()){
-  if(node.parentElement?.closest('style,script,noscript,template'))continue
-  const result=translate(node.nodeValue)
-  if(node.nodeValue!==result)node.nodeValue=result
- }
- for(const attr of ['aria-label','alt','title','placeholder','data-copy','data-title']){
-  for(const entry of document.querySelectorAll('['+attr+']')){
-   const value=entry.getAttribute(attr),result=translate(value)
-   if(result!==value)entry.setAttribute(attr,result)
-  }
- }
- for(const meta of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]'))meta.content=document.title
- for(const meta of document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'))meta.content="Jump from island to island. Climb higher with Edek and stay ahead of the rising lava."
- for(const badge of document.querySelectorAll('img.titleArt[src="./tytul.svg"]'))badge.src='./title-en.svg'
-})()</script>
 <script src="./lawa.js"></script>
 </body></html>

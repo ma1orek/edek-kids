@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#103652">
@@ -17,7 +17,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="icon" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="./gra.css">
@@ -186,39 +186,5 @@
 </div>
 <div id="speech" hidden><b>EDEK</b><span></span></div>
 
-<script>(()=>{
- let lang=window.ewLanguage
- const valid=x=>x==='pl'||x==='en'
- if(!valid(lang)){
-  lang=new URLSearchParams(location.search).get('lang')
-  try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
-  if(!valid(lang))lang=/^pl\b/i.test(navigator.language)?'pl':'en'
-  window.ewLanguage=lang
- }
- document.documentElement.lang=lang
- window.__ewActEN=lang==='en'
- if(!window.__ewActEN)return
- const dictionary={"Król Kaucjomatów | Gra 3D z Edkiem • EDEK Kids":"Recycling King | Edek Kids · 3D game","Trójwymiarowe miasto Edka":"Edek’s 3D town","Gry":"Games","Profil i ranking":"Profile and leaderboard","Dźwięk":"Sound","Graj":"Play","Swobodny spacer":"Free walk","Rekord":"Best","pkt":"pts","Zwroty":"Returns","Ulepszenia":"Upgrades","Pauza":"Pause","Skok":"Jump","Podsumowanie":"Results","Wracam do gry":"Resume","Od początku":"Restart","Menu gry":"Menu","Wszystkie gry":"All games","Jeszcze raz":"Try again","Udostępnij":"Share","Król Kaucjomatów":"Recycling King","Otwieram rynek…":"Opening the square…","Oddaj":"Return","butelek i puszek w":"bottles and cans in","3 minuty":"3 minutes","Graj o koronę":"Play for the crown","Czas":"Time","Podbiegnij":"Run over","Sterowanie":"Controls","WASD lub strzałki":"WASD or arrows","Bieg":"Run","Spacja":"Space","Przeciągnij myszą albo użyj Q i E":"Drag the mouse or use Q and E","Obrót":"Turn","Sklep":"Shop"}
- function translate(value){
-  const key=value.trim()
-  return Object.prototype.hasOwnProperty.call(dictionary,key)?value.replace(key,dictionary[key]):value
- }
- const walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT)
- let node
- while(node=walker.nextNode()){
-  if(node.parentElement?.closest('style,script,noscript,template'))continue
-  const result=translate(node.nodeValue)
-  if(node.nodeValue!==result)node.nodeValue=result
- }
- for(const attr of ['aria-label','alt','title','placeholder','data-copy','data-title']){
-  for(const entry of document.querySelectorAll('['+attr+']')){
-   const value=entry.getAttribute(attr),result=translate(value)
-   if(result!==value)entry.setAttribute(attr,result)
-  }
- }
- for(const meta of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]'))meta.content=document.title
- for(const meta of document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'))meta.content="Explore the town with Edek. Return bottles and cans to win the recycling crown."
- for(const badge of document.querySelectorAll('img.titleArt[src="./tytul.svg"]'))badge.src='./title-en.svg'
-})()</script>
 <script src="./gra.js"></script>
 </body></html>

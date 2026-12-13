@@ -18,7 +18,7 @@
  dialog.addEventListener('keydown',e=>e.stopPropagation())
  const emit=(type,detail)=>window.dispatchEvent(new CustomEvent('edek:'+type,{detail}))
  function show(title,body){
-  dialog.innerHTML=(window.ewLanguage==="en"?"<div class=\"tag\">Dino Expedition</div><h2 id=\"dinoTitle\">":"<div class=\"tag\">Dino Wyprawa</div><h2 id=\"dinoTitle\">")+title+'</h2>'+body+(window.ewLanguage==="en"?"<form method=\"dialog\"><button class=\"gold\" autofocus>Resume</button></form><a href=\"./pomoc/\">How to play</a><a href=\"./prywatnosc/\">Privacy</a>":"<form method=\"dialog\"><button class=\"gold\" autofocus>Wróć do gry</button></form><a href=\"./pomoc/\">Jak grać?</a><a href=\"./prywatnosc/\">Prywatność</a>")
+  dialog.innerHTML='<div class="tag">Dino Wyprawa</div><h2 id="dinoTitle">'+title+'</h2>'+body+'<form method="dialog"><button class="gold" autofocus>Wróć do gry</button></form><a href="./pomoc/">Jak grać?</a><a href="./prywatnosc/">Prywatność</a>'
   if(!dialog.open)dialog.showModal()
   dialog.scrollTop=0
  }
@@ -38,19 +38,19 @@
    const data=read('edek.dino.v1',{})
    const total=Array.isArray(data.ids)?Math.min(36,data.ids.length):0
    const record=Math.max(valid(data.best)?data.best:0,rows[0]||0)
-   show((window.ewLanguage==="en"?"Profile & ranks":"Profil i ranking"),(window.ewLanguage==="en"?"<p>Your field guide <b>":"<p>Twój atlas <b>")+total+(window.ewLanguage==="en"?" / 36</b> · Best <b>":" / 36</b> · Rekord <b>")+record+(window.ewLanguage==="en"?"</b></p><p>Best trips ":"</b></p><p>Najlepsze wyprawy ")+(saved?(window.ewLanguage==="en"?"on this device":"na tym urządzeniu"):(window.ewLanguage==="en"?"this session":"w tej sesji"))+'</p>'+(rows.length?'<ol>'+rows.map(n=>'<li>'+n+' / 36</li>').join('')+'</ol>':(window.ewLanguage==="en"?"<p>Take a photo and choose “Results” in the pause menu to save your score.</p>":"<p>Zrób zdjęcie i wybierz „Podsumowanie” w pauzie, aby zapisać wynik.</p>")))
+   show('Profil i ranking','<p>Twój atlas <b>'+total+' / 36</b> · Rekord <b>'+record+'</b></p><p>Najlepsze wyprawy '+(saved?'na tym urządzeniu':'w tej sesji')+'</p>'+(rows.length?'<ol>'+rows.map(n=>'<li>'+n+' / 36</li>').join('')+'</ol>':'<p>Zrób zdjęcie i wybierz „Podsumowanie” w pauzie, aby zapisać wynik.</p>'))
   },
   async share(){
    if(!last)return
-   const url='https://edek.kids/gry/dino-wyprawa/',title=(window.ewLanguage==="en"?"Dino Expedition | Edek Kids":"Dino Wyprawa | Edek Kids"),text=(window.ewLanguage==="en"?"My expedition with Edek! Species photographed • ":"Moja wyprawa z Edkiem! Gatunki na zdjęciach • ")+last.score+(window.ewLanguage==="en"?" of 36.":" z 36.")
+   const url='https://edek.kids/gry/dino-wyprawa/',title='Dino Wyprawa | Edek Kids',text='Moja wyprawa z Edkiem! Gatunki na zdjęciach • '+last.score+' z 36.'
    if(navigator.share){try{await navigator.share({title,text,url});return}catch(e){if(e.name==='AbortError')return}}
    const value=text+' '+url
-   show((window.ewLanguage==="en"?"Your score":"Twój wynik"),(window.ewLanguage==="en"?"<textarea rows=\"3\" readonly aria-label=\"Score and link\"></textarea><button class=\"green\" type=\"button\">Copy score and link</button><p role=\"status\"></p>":"<textarea rows=\"3\" readonly aria-label=\"Wynik i link\"></textarea><button class=\"green\" type=\"button\">Kopiuj wynik i link</button><p role=\"status\"></p>"))
+   show('Twój wynik','<textarea rows="3" readonly aria-label="Wynik i link"></textarea><button class="green" type="button">Kopiuj wynik i link</button><p role="status"></p>')
    const field=dialog.querySelector('textarea')
    field.value=value
    dialog.querySelector('.green').onclick=async()=>{
     const hint=dialog.querySelector('[role=status]')
-    try{await navigator.clipboard.writeText(value);hint.textContent=(window.ewLanguage==="en"?"Copied!":"Skopiowano!")}catch{field.focus();field.select();hint.textContent=(window.ewLanguage==="en"?"Copy the selected text.":"Skopiuj zaznaczony tekst.")}
+    try{await navigator.clipboard.writeText(value);hint.textContent='Skopiowano!'}catch{field.focus();field.select();hint.textContent='Skopiuj zaznaczony tekst.'}
    }
   }
  }

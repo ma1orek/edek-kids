@@ -1,16 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
-<script>(function(){if (window.ewLanguage!=="pl" && window.ewLanguage!=="en"){(()=>{
- const valid=x=>x==='en'||x==='pl'
- let lang=new URLSearchParams(location.search).get('lang')
- try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
- if(!valid(lang))lang=navigator.language.startsWith('pl')?'pl':'en'
- document.documentElement.lang=lang
- window.ewLanguage=lang
-})()
-
-}document.documentElement.lang=window.ewLanguage})()</script>
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#091c46">
@@ -27,7 +17,7 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="icon" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="./style.css">
@@ -88,6 +78,5 @@
 <div id="overlay" hidden><section class="panel dialog"><div id="dialog"></div></section></div>
 <div id="msg" role="status" hidden></div>
 <div id="loading"><b>MISJA KOSMOS</b><span>Przygotowuję rakietę…</span></div>
-<script>(()=>{if(window.ewLanguage!=="en")return;const labels={"Rakieta Edka w 3D":"Edek’s 3D rocket","Wróć do gier":"Back to games","Profil i ranking":"Profile and rankings","Dźwięk":"Sound","Jak grać?":"How to play","MISJA":"SPACE","KOSMOS":"MISSION","Usuń stopień":"Remove stage","Dodaj stopień":"Add stage","Pauza":"Pause","MISJA KOSMOS":"SPACE MISSION","Przygotowuję rakietę…":"Getting your rocket ready…","Misja Kosmos":"Space Mission","Misja Kosmos | Gra 3D z Edkiem • EDEK Kids":"Space Mission | A 3D game with Edek • EDEK Kids","Moja rakieta":"My rocket","Zmień część":"Swap part","Sklep z częściami":"Parts shop","Dotknij części lub obróć rakietę":"Tap a part or spin your rocket","Dodaj":"Add","Misja Kosmos • EDEK Kids":"Space Mission • EDEK Kids","Zbuduj rakietę z Edkiem, zbieraj gwiazdki i poleć w stronę dziewięciu światów.":"Build a rocket with Edek, collect stars and fly to nine worlds.","Zbuduj rakietę z Edkiem, zbieraj gwiazdki i poleć w stronę dziewięciu światów. Gra 3D na telefon i komputer, bez reklam.":"Build a rocket with Edek, collect stars and fly to nine worlds. An ad-free 3D game for phones and computers.","pl_PL":"en_US"};function en(v){const key=v.trim();return Object.hasOwn(labels,key)?v.replace(key,labels[key]):v}const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;if(!n.parentElement.closest("script,style"))n.nodeValue=n.nodeValue==='Światła' && n.parentElement.closest('#tally') ? 'Lights' : en(n.nodeValue)}document.title=en(document.title);for(const attr of ["title","data-t","alt","placeholder","aria-label","content"])for(const n of document.querySelectorAll("["+attr+"]")){let v=n.getAttribute(attr);if(en(v)!==v)n.setAttribute(attr,en(v))}})()</script>
 <script src="./kosmos.js"></script>
 </body></html>

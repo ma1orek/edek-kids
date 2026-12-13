@@ -1,16 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
-<script>(function(){if (window.ewLanguage!=="pl" && window.ewLanguage!=="en"){(()=>{
- const valid=x=>x==='en'||x==='pl'
- let lang=new URLSearchParams(location.search).get('lang')
- try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
- if(!valid(lang))lang=navigator.language.startsWith('pl')?'pl':'en'
- document.documentElement.lang=lang
- window.ewLanguage=lang
-})()
-
-}document.documentElement.lang=window.ewLanguage})()</script>
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#041d42">
@@ -530,8 +520,7 @@ button svg,button i,a svg,a i{pointer-events:none}
 </div></section>
 <div id="toast" role="status" hidden></div>
 </main>
-<script>(()=>{if(window.ewLanguage!=="en")return;const labels={"Edek i Ocean Światła":"Edek’s Ocean of Light","Podwodna wyprawa Edka":"Edek’s underwater adventure","Oceanarium":"Aquarium","Wróć":"Back","Przeciągnij, żeby obrócić":"Drag to rotate","Poprzednie zwierzę":"Previous animal","Następne zwierzę":"Next animal","Zanurzamy się…":"Diving in…","Gry":"Games","Edek i":"Edek’s","Światła":"of Light","Przepłyń przez 8 bram. Masz 3 życia!":"Swim through 8 gates with 3 lives!","Uratuj Lumi":"Rescue Lumi","12 map":"12 maps","Profil i ranking":"Profile & ranks","Życia":"Lives","Tarcza":"Shield","Wyłącz dźwięk":"Mute","Pauza":"Pause","Płyń dalej":"Resume","Od początku":"Restart","Mapy":"Maps","Wynik":"Score","Bramy":"Gates","Muszle":"Shells","Jeszcze raz":"Try again","Drugi gracz":"Player 2","Udostępnij":"Share","Mój film":"My video","Karta wyniku":"Score card","Wróć do gier":"Back to games","Pojedynek na jednym urządzeniu":"Two players on one device","Teraz drugi gracz!":"Player 2, your turn!","Płyń tą samą trasą. Przy każdej bramie zobaczysz, kto prowadzi.":"Swim the same route. See who’s ahead at every gate.","Zaczynam!":"Let’s go!","Atlas oceanu":"Ocean atlas","Zamknij atlas":"Close atlas","Zdobywaj gwiazdki za ukończenie mapy, wszystkie bramy i trasę bez zderzeń.":"Earn stars for finishing a map, hitting every gate and avoiding all crashes.","Tworzę film…":"Making your video…","Zamknij":"Close","Zapisz film":"Save video","Pojedynek":"Duel","Jeszcze":"Just","z 3":"of 3","bram":"gates","gwiazdki":"stars"," i ":" and "," z ":" of ","Edek i Ocean Światła | Edek Kids":"Edek’s Ocean of Light | Edek Kids","Uratuj Lumi w podwodnej grze 3D. Zbieraj gwiazdki, przepływaj przez bramy i odkryj 12 map. W Oceanarium obejrzysz zwierzęta z bliska.":"Rescue Lumi in a 3D underwater adventure. Collect stars and swim through gates across 12 maps. Meet the animals up close in the aquarium."};function en(v){const key=v.trim();return Object.hasOwn(labels,key)?v.replace(key,labels[key]):v}const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;if(!n.parentElement.closest("script,style"))n.nodeValue=n.nodeValue==='Światła' && n.parentElement.closest('#tally') ? 'Lights' : en(n.nodeValue)}document.title=en(document.title);for(const attr of ["title","data-t","alt","placeholder","aria-label","content"])for(const n of document.querySelectorAll("["+attr+"]")){let v=n.getAttribute(attr);if(en(v)!==v)n.setAttribute(attr,en(v))}})()</script>
-
+<script src="/js/edek-world.js"></script>
 <script src="./rekordy.js"></script>
 <script src="./ocean.js?v=5.1"></script>
 </body></html>

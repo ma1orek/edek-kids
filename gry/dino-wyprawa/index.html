@@ -1,16 +1,6 @@
 <!doctype html>
 <html lang="pl">
-<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
-<script>(function(){if (window.ewLanguage!=="pl" && window.ewLanguage!=="en"){(()=>{
- const valid=x=>x==='en'||x==='pl'
- let lang=new URLSearchParams(location.search).get('lang')
- try{if(valid(lang))localStorage.setItem('edek.lang',lang);else lang=localStorage.getItem('edek.lang')}catch{}
- if(!valid(lang))lang=navigator.language.startsWith('pl')?'pl':'en'
- document.documentElement.lang=lang
- window.ewLanguage=lang
-})()
-
-}document.documentElement.lang=window.ewLanguage})()</script>
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#10382f"><title>Dino Wyprawa | Edek Kids</title>
 <link rel="preload" href="./cover.webp" as="image" fetchpriority="high"><link rel="icon" href="./cover.webp"><link rel="stylesheet" href="./ui.css">
@@ -64,8 +54,7 @@
  <button class="gold action" data-action="shoot" id="shoot"><i data-i="camera"></i><b>Zrób zdjęcie</b><kbd>Spacja</kbd></button>
 </main>
 <aside id="screen" hidden></aside><div id="toast" role="status" hidden></div><div id="flash"></div>
-<script>(()=>{if(window.ewLanguage!=="en")return;const labels={"Dino Wyprawa | Edek Kids":"Dino Expedition | Edek Kids","Dolina dinozaurów":"Dinosaur Valley","Powrót do gier":"Back to games","Gry":"Games","Profil i ranking":"Profile & ranks","Dźwięk":"Sound","WYPRAWA":"EXPEDITION","Ruszaj na wyprawę":"Start exploring","Atlas":"Guide","Mapa":"Map","Pauza":"Pause","Spójrz na trop":"Check the clue","Poruszanie":"Move","Wróć":"Back","Przybliż":"Zoom in","Oddal":"Zoom out","Zrób zdjęcie":"Take a photo","To":"It’s","Dino Wyprawa":"Dino Expedition","Pakuję aparat…":"Packing your camera…","Sfotografuj":"Photograph","gatunków":"species","Atlas i encyklopedia":"Guide and encyclopedia","Odznaki badacza":"Explorer badges","Marsz":"Walk","Skręt":"Turn","Skok":"Jump","Skocz":"Jump","Aparat":"Camera","Spacja":"Space","Zawołaj":"Call","Obróć kadr":"Pan camera","Dolina":"Valley","Odznaki":"Badges"," z ":" of ","pl":"en","Rusz z Edkiem na fotograficzną wyprawę 3D. Poznaj 36 gatunków dinozaurów, odkryj pięć krain i zbierz 108 odznak do atlasu.":"Join Edek on a 3D photo safari. Meet 36 dinosaur species, explore five regions and collect 108 badges for your field guide."};function en(v){const key=v.trim();return Object.hasOwn(labels,key)?v.replace(key,labels[key]):v}const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;if(!n.parentElement.closest("script,style"))n.nodeValue=n.nodeValue==='Światła' && n.parentElement.closest('#tally') ? 'Lights' : en(n.nodeValue)}document.title=en(document.title);for(const attr of ["title","data-t","alt","placeholder","aria-label","content"])for(const n of document.querySelectorAll("["+attr+"]")){let v=n.getAttribute(attr);if(en(v)!==v)n.setAttribute(attr,en(v))}})()</script>
 <script src="./rekordy.js"></script>
-
-<script src="./game.js" defer onerror="document.getElementById('load').textContent=window.ewLanguage==='en'?'Game files missing. Open the full extracted folder.':'Brakuje plików gry. Otwórz cały rozpakowany folder.'"></script>
+<script src="/js/edek-world.js"></script>
+<script src="./game.js" defer onerror="document.getElementById('load').textContent='Brakuje plików gry. Otwórz cały rozpakowany folder.'"></script>
 </body></html>

@@ -41,3 +41,29 @@ html[lang=pl] .ea-share [lang=en],html[lang=en] .ea-share [lang=pl]{display:none
 .ea-hubnav .ea-hubworld img{width:112px;height:auto}
 html[lang=pl] .ea-hubnav [data-l=en],html[lang=en] .ea-hubnav [data-l=pl]{display:none}
 @media(max-width:600px){.hg-grid{grid-template-columns:1fr}.hub-gry .mascot{max-width:150px}}
+
+/* Szata strefy EDEK World (jak /ew/front.css na /gry/): laguna, granat, złote przyciski, białe karty */
+body.ew-zona{--ink:#0c2256;background:linear-gradient(180deg,#ddf3ff 0,#f1f8ff 760px,#f6f7ff)}
+.ew-zona .mast{background:#fff;box-shadow:0 2px 0 #d1e4fa}
+.ew-zona .mast .brand .ew-menu-mark{display:block;width:118px;height:auto;object-fit:contain;filter:drop-shadow(0 2px 2px #0e245b35)}
+.ew-zona .mast nav a[aria-current]{text-decoration:underline 3px #1161d8;text-underline-offset:9px}
+.ew-zona .band{isolation:isolate;background:#112772 url("/ew/lagoon.webp") center 26%/cover no-repeat;color:#fff}
+.ew-zona .band:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071048d9,#0a145ab3 48%,#0a145a40),linear-gradient(180deg,#05155624,#152f9a94)}
+.ew-zona .band:after{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 50' preserveAspectRatio='none'%3E%3Cpath d='M0 25Q130 0 270 26T570 25T900 27T1200 23V50H0Z' fill='%23ddf3ff'/%3E%3C/svg%3E") center/100% 100%}
+.ew-zona .band h1,.ew-zona .band .lede,.ew-zona .band .trailhead,.ew-zona .band .trailhead a{color:#fff}
+.ew-zona .band h1{text-shadow:0 3px 0 #08184e66}
+.ew-zona .band .tag{background:#ffdf36;color:#0c2256}
+.ew-zona .band .mascot{background:none;border-radius:0;filter:drop-shadow(0 10px 9px #08033b80) drop-shadow(0 0 13px #00d9ff85)}
+.ew-zona .hg-sec h2,.ew-zona .hg h2,.ew-zona .hg-card h3{color:#0c2256}
+.ew-zona .hg-card,.ew-zona .hg-why li{border-color:#fff;box-shadow:0 4px 0 #c6dcf6,0 8px 17px #14478013}
+.ew-zona .hg-play{background:#ffdf36;color:#0c2256;border-color:#ffdf36;box-shadow:0 4px 0 #e0a90f}
+.ew-zona .hg-play:hover{background:#ffe866}
+.ew-zona .hg-more{background:#ebe8ff;color:#3b2d8f;border-color:#ebe8ff}
+.ew-zona footer{background:#0c2256}
+.ew-zona footer a{color:#fff}
+/* pasek zestawień: na /gry/ ciągnie dalej granat strefy, w artykułach to granatowa karta */
+.ea-hubnav{background:linear-gradient(180deg,#113e99,#0c2768);border:0;box-shadow:0 6px 18px #0c27682e}
+.ea-hubnav a{border:0;background:#fff;color:#0c2256;box-shadow:0 3px 0 #9fc0ee}
+.ea-hubnav a:hover{background:#ffdf36}
+.ea-hubnav .ea-hubworld,.ea-hubnav .ea-hubworld:hover{box-shadow:none;background:none}
+.games .ea-hubnav{width:auto;margin:0;border-radius:0;background:#0c2768;box-shadow:none;padding:6px 4vw 38px}

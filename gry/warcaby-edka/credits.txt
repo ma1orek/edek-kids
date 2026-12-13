@@ -1,0 +1,20 @@
+Warcaby Edka / Edek’s Checkers • EDEK World • 33
+Gra i opracowanie 3D / Game and 3D art: Codex dla MERA Robotics, 2026.
+Oranżeria, bursztyn, jadeit, korony, kasetka, nadruk, meble, roślinność, animacja,
+efekty, ikony i kod gry wykonane na potrzeby projektu. Prawa do materiałów
+projektowych pozostają przy ich właścicielach.
+
+Postać Edek / Edek character: projekt kanał Edek, źródło edek3d/edek_model.py
+w wariancie pusta ramka z belką LED i kopułką czujnika. Napis na postaci Poppins ExtraBold,
+Indian Type Foundry, SIL Open Font License 1.1, w eksporcie jako geometria.
+Logo EDEK World, klient pokoi i materiały głosowe pochodzą z projektu.
+Nagrania Edka / Edek voice: ElevenLabs eleven_v3. Dwa wycinki z odcinków
+06_zabawa (zabka) i 06_zgadywanka (odp1). Pozostałe wypowiedzi wyprodukowano
+dla tej gry. Pliki MP3 do użytku w projekcie. Efekty własne, Web Audio.
+
+Lilita One, Juan Montoreano. Nunito, Nunito Project Authors.
+SIL OFL 1.1: /fonts/lilita-one-LICENSE.txt, /fonts/nunito-LICENSE.txt.
+Three.js r180, GLTFLoader, BufferGeometryUtils, MIT: three-license.txt.
+Modele przygotowano w Blenderze 5.3 i zoptymalizowano gltfpack (meshoptimizer,
+Arseny Kapoulkine, MIT). Narzędzia produkcyjne nie są wymagane do gry.
+Nie użyto obcego kodu silnika warcabowego ani zewnętrznych modeli.

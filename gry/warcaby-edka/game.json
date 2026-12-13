@@ -1,0 +1,14 @@
+{
+ "id": "warcaby-edka",
+ "title": {"pl": "Warcaby Edka", "en": "Edek’s Checkers"},
+ "description": {
+  "pl": "Rozłóż kasetkę w oranżerii. Zagraj bursztynem i jadeitem z Edkiem lub znajomym w warcaby 8 × 8.",
+  "en": "Open the travel set in the sunroom. Play 8 × 8 checkers with Edek or a friend using amber and jade."
+ },
+ "category": {"pl": "Planszowe", "en": "Board games"},
+ "unit": {"pl": "pkt", "en": "pts"},
+ "target": 12,
+ "accent": "#16865E",
+ "icon": "🟠",
+ "players": 2
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl" data-ew-game="warcaby-edka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#103c32">
+<title>Warcaby Edka | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/warcaby-edka/">
+<meta name="description" content="Warcaby brazylijskie 8 × 8 w słonecznej oranżerii Edka. Wybierz poziom trudności, zagraj we dwoje przy jednej planszy lub zaproś znajomego online.">
+<meta property="og:url" content="https://edek.kids/gry/warcaby-edka/">
+<meta property="og:title" content="Warcaby Edka | EDEK World">
+<meta property="og:image" content="https://edek.kids/gry/warcaby-edka/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="preload" href="/ew/word.webp" as="image">
+<link rel="stylesheet" href="style.css?v=791575d014">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=465f84cf11"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="scene" tabindex="0"></canvas>
+<section id="home" hidden>
+ <img class="brand" alt="EDEK World" src="/ew/word.webp">
+ <section id="prefs"></section>
+ <div id="menu"><h1 id="title"></h1><nav id="modes"></nav></div>
+</section>
+<section id="arena" hidden>
+ <aside id="white" class="player"></aside>
+ <aside id="coral" class="player"></aside>
+ <section id="turn" role="status"></section>
+ <section id="tools"></section>
+</section>
+<div id="load"><img src="/ew/word.webp" alt="EDEK World"><i></i><strong>8 × 8</strong></div>
+<dialog id="popup"></dialog>
+<script src="game.js?v=cef53b157c"></script>
+</body></html>

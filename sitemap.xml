@@ -880,4 +880,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/edek-world/en/"/>
   </url>
   <url><loc>https://edek.kids/gry/szachy-edka/</loc><lastmod>2026-12-14</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/ping-pong-edka/</loc>
+  </url>
 </urlset>

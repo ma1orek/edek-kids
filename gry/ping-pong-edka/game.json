@@ -1,0 +1,23 @@
+{
+  "id": "ping-pong-edka",
+  "title": {
+    "pl": "Ping-pong Edka",
+    "en": "Edek's Table Tennis"
+  },
+  "description": {
+    "pl": "Zagraj podkręconą piłkę w hali Edek Open! Graj z Edkiem, we dwoje na jednym ekranie lub w pokoju online.",
+    "en": "Put a spin on the ball at the Edek Open! Play against Edek, share a screen or meet in an online room."
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sports"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 5,
+  "accent": "#078865",
+  "icon": "🏓",
+  "players": 2
+}

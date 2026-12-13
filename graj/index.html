@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dołącz do gry | EDEK World</title><meta name="robots" content="noindex">
+<link rel="icon" href="/img/edek-kids.png">
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=73906b92"></script><script src="/js/edek-ghost.js?v=db54f5cb"></script>
+<style>
+html,body{margin:0;min-height:100%;background:linear-gradient(140deg,#172e78,#10163b 80%);color:#fff;font:800 18px/1.4 Nunito,system-ui,sans-serif}
+main{min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;padding:24px}
+img{width:min(60vw,220px)}a,button{min-height:48px;padding:10px 20px;border:0;border-radius:16px;background:#ffd848;color:#0c1a47;font:inherit;text-decoration:none;cursor:pointer}
+p{margin:0;color:#d8e6ff;font-size:16px}
+</style></head>
+<body><main><img src="/ew/word.webp" alt="Edek World">
+<h1 id="msg">Łączę z pokojem…</h1><p id="sub">Za chwilę przeniesiemy Cię do gry.</p>
+<button id="code" type="button" hidden>Wpisz kod pokoju</button><a href="/gry/">Wszystkie gry</a></main>
+<script>
+// Strona z linku zaproszenia: https://edek.kids/graj/#KOD (pokój) albo #duch=KOD (przejazd Turbo).
+// edek-party-online.js sam dołącza i przenosi do gry pokoju, edek-ghost.js robi to samo dla duchów.
+(function(){
+ var en=(navigator.language||'').slice(0,2)!=='pl';try{var l=localStorage.getItem('edek.lang');if(l)en=l==='en'}catch(e){}
+ var $=function(i){return document.getElementById(i)},h=location.hash.slice(1)
+ if(en){document.documentElement.lang='en';document.title='Join a game | EDEK World';$('msg').textContent='Joining the room…';$('sub').textContent='You will be taken to the game in a moment.';$('code').textContent='Enter a room code';document.querySelector('a').textContent='All games'}
+ var none=!h||(!/^[A-Za-z0-9]{12}$/.test(h)&&h.indexOf('party=')<0&&h.indexOf('duch=')<0)
+ function ask(){$('msg').textContent=en?'Join a private room':'Dołącz do prywatnego pokoju';$('sub').textContent=en?'Ask the person who invited you for the code.':'Kod podaje osoba, która Cię zaprosiła.';$('code').hidden=false}
+ $('code').onclick=function(){window.EdekParty&&EdekParty.open()}
+ if(none)ask();else setTimeout(function(){if(!window.EdekParty||!EdekParty.state.connected)ask()},9000)
+})()
+</script></body></html>

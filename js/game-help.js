@@ -1,0 +1,135 @@
+// Shared by the home page and the game library. Each entry has a stable fragment,
+// one film with captions and three short illustrated tips.
+(() => {
+ const icons={
+  "book": "M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14",
+  "all": "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
+  "duo": "M2 20v-1a6 6 0 0 1 12 0v1 M12 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M16 4a3.5 3.5 0 0 1 0 7m1 3q5 1 5 6",
+  "note": "M9 17V5l12-3v14M9 17a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0m12-2a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M9 9l12-3",
+  "music": "M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4",
+  "bolt": "M14 2 4 14h7l-1 8 10-12h-7Z",
+  "steer": "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M3 10h18m-9 12v-8m-9-3 9 4 9-4",
+  "side": "M2 12h20m-5-5 5 5-5 5M7 7l-5 5 5 5",
+  "jump": "M12 18V3M5 10l7-7 7 7M4 21h16",
+  "star": "m12 2 3.1 6.2L22 9.3l-5 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5-4.9 6.9-1.1Z",
+  "tools": "M3 8l9-5 9 5-9 5Z M3 8v10l9 5 9-5V8M12 13v10M7.5 5.5l9 5v5",
+  "fruit": "M12 8c-9-6-12 8-5 13 2 2 4-1 5-1s3 3 5 1c7-5 4-19-5-13ZM12 8q-1-6 6-6-1 6-6 6ZM12 8 8 3",
+  "rocket": "M7 12Q12 2 22 2q0 10-10 15ZM7 12H2l3-5 6-1m1 11v5l5-3 1-6M7 17l-4 4m13-13h.2",
+  "bottle": "M9 3h6m-5 0v4l-3 4v10h10V11l-3-4V3M7 13h10M7 18h10",
+  "waves": "M2 6q2.5 3 5 0t5 0 5 0 5 0M2 12q2.5 3 5 0t5 0 5 0 5 0M2 18q2.5 3 5 0t5 0 5 0 5 0",
+  "clock": "M21 13a9 9 0 1 1-18 0 9 9 0 0 1 18 0M9 2h6m-3 11V8m0 5 4 2M19 6l2-2",
+  "snow": "M12 2v20M3 7l18 10M3 17 21 7M9 4l3 3 3-3M9 20l3-3 3 3M3 10l4-1-1-4m15 5-4-1 1-4M3 14l4 1-1 4m15-5-4 1 1 4",
+  "camera": "M4 6h4l2-3h4l2 3h4q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 2-2ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0",
+  "close": "M6 6l12 12M6 18 18 6",
+  "play": "M6 3l15 9-15 9Z",
+  "paw": "M5 18q0-3 5-6 2-1 4 0 5 3 5 6 0 4-7 2-7 2-7-2ZM3 10v.4m5-5V6m8-1v1m5 4v.4",
+  "tap": "M9 12V5a2 2 0 1 1 4 0v6l5 1q3 0 2 4l-2 6H9l-6-8a2 2 0 0 1 3-2l3 3Zm-4-5a6 6 0 1 1 12 0",
+  "magnet": "M4 4h5v10a3 3 0 0 0 6 0V4h5v10a8 8 0 0 1-16 0ZM4 9h5m6 0h5",
+  "drop": "M12 2q8 9 8 12a8 8 0 1 1-16 0q0-3 8-12ZM8 14q0 4 4 4"
+ }
+ const guides={
+  "glebia": {"anchor":"ocean-instr","title":"Ocean Światła","video":"/gry/glebia/gameplay.mp4","captions":"/gry/glebia/lumi.vtt","poster":"/gry/glebia/cover.webp","help":true,"privacy":true,"steps":[["waves","Płyń palcem, myszą lub strzałkami.","Steer by touch, mouse or arrow keys."],["star","Przepłyń przez 8 bram i dotrzyj do Lumi z sercem.","Pass 8 gates and reach Lumi with a heart left."],["duo","Na mecie wybierz „Pojedynek” i zamieńcie się.","Pick Pojedynek at the finish and take turns."]]},
+  "dino-wyprawa": {"anchor":"dino-instr","title":"Dino Wyprawa","video":"/gry/dino-wyprawa/gameplay.mp4","captions":"/gry/dino-wyprawa/gameplay.vtt","poster":"/gry/dino-wyprawa/cover.webp","help":true,"privacy":true,"steps":[["paw","Idź po tropach. Użyj drążka lub strzałek.","Follow tracks using the joystick or arrow keys."],["camera","Wybierz „Aparat” i „Zrób zdjęcie” lub naciśnij dwa razy spację.","Tap Aparat and Zrób zdjęcie, or press Space twice."],["star","Każdy nowy gatunek na zdjęciu daje punkt.","Earn one point for each new species you photograph."]]},
+  "turbo-wozek": {"anchor":"instr","title":"Turbo Wózek","video":"/gry/turbo-wozek/gameplay.mp4","captions":"/gry/turbo-wozek/gameplay.vtt","poster":"/gry/turbo-wozek/cover.webp","help":false,"privacy":false,"steps":[["steer","Steruj strzałkami. Skacz spacją lub przyciskiem „Skok”.","Steer with arrows. Press Space or tap Skok to jump."],["bolt","Na zakręcie przytrzymaj Shift lub „Drift”. Puść, żeby przyspieszyć.","Hold Shift or Drift in a corner. Release to boost."],["duo","Podzielcie ekran. Gracz 1 używa WASD, gracz 2 strzałek.","Split the screen. Use WASD for player 1 and arrows for player 2."]]},
+  "turbo-deska": {"anchor":"deska-instr","title":"Turbo Deska","video":"/gry/turbo-deska/jazda.mp4","captions":"/gry/turbo-deska/jazda.vtt","poster":"/gry/turbo-deska/okladka.jpg","help":true,"privacy":true,"steps":[["side","Przesuń palcem lub użyj strzałek, żeby ominąć krzyżyki.","Swipe or press an arrow key to dodge crosses."],["jump","Dotknij trasy lub naciśnij spację, żeby skoczyć.","Tap the track or press Space to jump."],["drop","Zbierz 14 kropli. Turbo potroi punkty!","Collect 14 drops. Turbo triples your points!"]]},
+  "dziki-do-lasu": {"anchor":"dziki-instr","title":"Dziki do lasu!","video":"/gry/dziki-do-lasu/bieg.mp4","captions":"/gry/dziki-do-lasu/bieg.vtt","poster":"/gry/dziki-do-lasu/okladka.jpg","help":true,"privacy":true,"steps":[["side","Zmieniaj pas palcem lub strzałkami.","Swipe or use the arrow keys to change lanes."],["paw","Podbiegnij do dzika. Za rodzinkę dostaniesz 3 punkty.","Run up to a boar. A family earns 3 points."],["jump","Dotknij trasy lub naciśnij spację, żeby skoczyć. Auta omijaj.","Tap or press Space to jump. Steer around cars."]]},
+  "farma-edka": {"anchor":"farma-instr","title":"Farma Edka","video":"/gry/farma-edka/gra.mp4","captions":"/gry/farma-edka/gra.vtt","poster":"/gry/farma-edka/plony.jpg","help":true,"privacy":true,"steps":[["fruit","Zamień owoce miejscami. Ułóż 3 takie same w linii.","Swap fruits. Match 3 in a row."],["rocket","Ułóż 4 w linii, żeby zdobyć rakietę. Kwadrat daje pszczółkę.","Match 4 in a row for a rocket or in a square for a bee."],["star","Zbieraj gwiazdki i rozbudowuj wioskę.","Collect stars to build your village."]]},
+  "gitara-edka": {"anchor":"gitara-instr","title":"Gitara Edka","video":"/gry/gitara-edka/gameplay.mp4","captions":"/gry/gitara-edka/gameplay.vtt","poster":"/gry/gitara-edka/cover.webp","help":true,"privacy":true,"steps":[["note","Wybierz „Słoneczny riff” i zacznij próbę.","Pick Słoneczny riff and start practice."],["tap","Gdy znaki się pokryją, dotknij pola lub naciśnij D, F, J albo K.","When the shapes match, tap or press D, F, J or K."],["music","W studiu połącz gitarę, bas i perkusję.","Mix guitar, bass and drums in the studio."]]},
+  "mega-magnes": {"anchor":"mega-magnes-film","title":"Mega Magnes","video":"/gry/mega-magnes/gameplay.mp4","captions":"/gry/mega-magnes/gameplay.vtt","poster":"/gry/mega-magnes/cover.webp","help":false,"privacy":false,"steps":[["magnet","Przyciągnij metal i odwieź kulę na zielone pole.","Pull in metal and deliver the ball to the green zone."],["bolt","Rozbijaj pralki impulsem. Cztery dostawy i lecisz w kosmos!","Zap washers with a pulse. Deliver 4 loads to blast off!"],["duo","We dwoje użyjcie WASD i spacji oraz strzałek i Enter.","Two players use WASD and Space, or arrows and Enter."]]},
+  "misja-kosmos": {"anchor":"misja-kosmos","title":"Misja Kosmos","video":"/gry/misja-kosmos/prezentacja/lot.mp4","captions":"/gry/misja-kosmos/prezentacja/lot.pl.vtt","poster":"/gry/misja-kosmos/podglad.jpg","help":true,"privacy":true,"steps":[["rocket","Wybierz części i zbuduj rakietę.","Pick parts and build your rocket."],["star","Steruj palcem lub klawiszami A i D. Łap gwiazdki.","Steer by touch or with A and D. Catch stars."],["bolt","Gdy przycisk zmieni kolor na zielony, dotknij go lub naciśnij spację.","Tap the button or hit Space when it turns green."]]},
+  "kaucjomat": {"anchor":"kaucjomat","title":"Król Kaucjomatów","video":"/gry/kaucjomat/o-grze/rozgrywka.mp4","captions":"/gry/kaucjomat/o-grze/napisy.vtt","poster":"/gry/kaucjomat/podglad.jpg","help":true,"privacy":true,"steps":[["steer","Biegaj drążkiem, klawiszami WASD lub strzałkami.","Run with the joystick, WASD or arrow keys."],["bottle","Zbieraj butelki i puszki. Strzałka prowadzi do kaucjomatu.","Grab bottles and cans. Follow the arrow to the return machine."],["clock","Oddaj 36 sztuk w 3 minuty, żeby zdobyć koronę!","Return 36 items in 3 minutes to win the crown!"]]},
+  "kontra-ges": {"anchor":"kontra-ges","title":"Edek kontra Gęś","video":"/gry/kontra-ges/zwiastun.mp4","captions":"/gry/kontra-ges/zwiastun.vtt","poster":"/gry/kontra-ges/podglad.jpg","help":true,"privacy":true,"steps":[["drop","Wbiegnij w 6 niebieskich kałuż, żeby ochlapać gęś.","Run through 6 blue puddles to splash the goose."],["jump","Przy żółtych strzałkach przesuń palcem w górę lub wciśnij spację.","Swipe up or press Space at the yellow arrows."],["duo","We dwoje użyjcie A, W, D i strzałek lub przycisków po swojej stronie.","Use A, W, D and the arrows, or tap your side of the screen."]]},
+  "podloga-to-lawa": {"anchor":"podloga-to-lawa","title":"Podłoga to lawa","video":"/gry/podloga-to-lawa/rozgrywka.mp4","captions":"/gry/podloga-to-lawa/rozgrywka.vtt","poster":"/gry/podloga-to-lawa/podglad.jpg","help":true,"privacy":true,"steps":[["jump","Skacz po wyspach. Drugi skok w locie włącza plecak.","Jump across islands. Jump again in mid-air to activate the jetpack."],["snow","Złap śnieżynkę, żeby zamrozić lawę na 5 sekund.","Grab a snowflake to freeze lava for 5 seconds."],["duo","We dwoje na komputerze użyjcie WASD i spacji oraz strzałek i Enter.","On a computer, use WASD and Space for one player, arrows and Enter for the other."]]},
+  "odlotowy-garaz": {"anchor":"lot-garaz","title":"Odlotowy Garaż","video":"/gry/odlotowy-garaz/gameplay.mp4","captions":"/gry/odlotowy-garaz/gameplay.vtt","poster":"/gry/odlotowy-garaz/cover.webp","help":true,"privacy":true,"steps":[["tools","Przeciągnij części. Dodaj napęd i skrzydła.","Drag parts into place. Add an engine and wings."],["bolt","Wybierz „Jazda!” i przytrzymaj Turbo lub spację.","Pick Jazda! and hold Turbo or Space."],["steer","Strzałkami w górę i w dół ustaw auto kołami do ziemi.","Use the up and down arrows to land on your wheels."]]}
+ }
+ const dialog=document.createElement('dialog')
+ dialog.id='game-help'
+ dialog.setAttribute('aria-labelledby','guide-heading')
+ const isEN=()=>document.documentElement.lang==='en'
+ const text=(pl,en)=>isEN()?en:pl
+ const icon=k=>'<svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(k==='paw'?3:2.2)+'" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+icons[k]+'"/></svg>'
+ dialog.innerHTML='<header><b>'+icon('book')+'</b><h2 id="guide-heading"></h2><button type="button" class="close" autofocus>'+icon('close')+'</button></header><div class="guide-pane"></div>'
+ document.body.append(dialog)
+ const pane=dialog.querySelector('.guide-pane')
+ const close=dialog.querySelector('.close')
+ const title=dialog.querySelector('h2')
+ const prefix=document.querySelector('#gry.zone')?'':'jak-'
+ const byAnchor=new Map(Object.entries(guides).map(([id,g])=>[prefix+g.anchor,id]))
+ let opener=null,active=null
+ function stop(){
+  const v=pane.querySelector('video')
+  if(v){v.pause();v.removeAttribute('src');v.load()}
+ }
+ function show(id){
+  const g=guides[id]
+  if(!g&&id!=='all')return
+  if(dialog.open&&active===id)return
+  stop()
+  active=id
+  title.textContent=text('Jak grać?','How to play')
+  close.setAttribute('aria-label',text('Zamknij','Close'))
+  if(!g){
+   const pick=document.createElement('div')
+   pick.className='guide-pick'
+   for(const [key,game] of Object.entries(guides)){
+    const el=document.createElement('button')
+    el.type='button'
+    el.innerHTML='<img alt="" src="'+game.poster+'"><span>'+game.title+'</span>'
+    el.onclick=()=>navigate(key,true)
+    pick.append(el)
+   }
+   pane.replaceChildren(pick)
+  }else{
+   const group=document.createElement('div')
+   group.className='guide-detail'
+   const url='/gry/'+id+'/'
+   const more=g.help?'<a href="'+url+'pomoc/">'+text('Więcej wskazówek','More tips')+'</a>':''
+   const privacy=g.privacy?'<a href="'+url+'prywatnosc/">'+text('Dane w grze','Privacy')+'</a>':''
+   const list=g.steps.map(([k,pl,en])=>'<li><b>'+icon(k)+'</b><span>'+text(pl,en)+'</span></li>').join('')
+   group.innerHTML='<div class="guide-info"><div class="guide-left"><div class="guide-preview"><video preload="none" playsinline controls poster="'+g.poster+'" aria-label="'+g.title+'" src="'+g.video+'"><track kind="captions" label="Polski" srclang="pl" src="'+g.captions+'"></video></div><div class="guide-extras">'+more+privacy+'</div></div><div class="guide-tips"><h3>'+g.title+'</h3><ul>'+list+'</ul></div></div>'+
+    '<div class="guide-actions"><button type="button" class="guide-switch">'+icon('all')+text('Wybierz grę','Choose a game')+'</button><a class="cta gold" href="'+url+'">'+icon('play')+text('Zagraj teraz','Play now')+'</a></div>'
+   pane.replaceChildren(group)
+   group.querySelector('.guide-switch').onclick=()=>navigate('all',true)
+  }
+  if(!dialog.open)dialog.showModal()
+  close.focus({preventScroll:true})
+  dialog.scrollTop=0;pane.scrollTop=0
+ }
+ const hashId=()=>location.hash==='#jak-grac'?'all':byAnchor.get(location.hash.slice(1))
+ function navigate(id,replace=false){
+  if(!dialog.open)opener=document.activeElement
+  const hash=id==='all'?'jak-grac':prefix+guides[id].anchor
+  const state={...history.state,edekHelp:replace?!!history.state?.edekHelp:true}
+  history[replace?'replaceState':'pushState'](state,'','#'+hash)
+  show(id)
+ }
+ document.addEventListener('click',e=>{
+  if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return
+  const el=e.target.closest('a[data-guide]')
+  if(!el)return
+  e.preventDefault()
+  const id=el.dataset.guide
+  if(!dialog.open)opener=el
+  navigate(id)
+  opener=el
+ })
+ function sync(){
+  const id=hashId()
+  if(id)show(id)
+  else if(dialog.open)dialog.close()
+ }
+ dialog.addEventListener('close',()=>{
+  // The browser may deliver a queued close event after a rapid Back / Forward.
+  if(dialog.open||!active)return
+  stop();pane.replaceChildren();active=null
+  if(hashId()){
+   if(history.state?.edekHelp)history.back()
+   else history.replaceState(null,'',location.pathname+location.search)
+  }
+  if(opener?.isConnected)opener.focus({preventScroll:true})
+  opener=null
+ })
+ window.addEventListener('popstate',sync)
+ window.addEventListener('hashchange',sync)
+ sync()
+})()

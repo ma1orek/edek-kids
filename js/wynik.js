@@ -115,9 +115,7 @@ function paint(canvas,data,logo,pic,t=0,movie=false,challenge=false){
   c.save();c.translate(x,y);c.rotate(i*9+t*2);c.globalAlpha=.72;c.fillStyle=confetti[i%5];c.fillRect(-6,-3,8+i%6,17);c.restore()
  }
  if(logo){
-  c.save();c.shadowColor='#fff';c.shadowBlur=7
-  for(let i=0;i<3;i++)c.drawImage(logo,245,80,230,125)
-  c.restore()
+  c.drawImage(logo,245,80,230,230*logo.height/logo.width)
  }else txt('EDEK KIDS',360,150,51,'white',400,true)
  c.save();c.translate(360,262);c.rotate(-.048)
  txt(game.name.toUpperCase(),0,0,79,'#ffdf36',646,true);c.restore()

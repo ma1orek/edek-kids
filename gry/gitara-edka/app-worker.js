@@ -1,7 +1,7 @@
 // Cache only files in this mini-game. The host profile is always handled by the host.
 const scope=new URL('./',self.location.href)
 const prefix='edek-guitar:'+scope.pathname+':'
-const key=prefix+'05bd09a3cdc946-mark2'
+const key=prefix+'05bd09a3cdc946-mark3'
 const urls=new Set(["index.html","bundle.js","style.css","bank.js","song0.js","song1.js","song2.js","cover.webp","app.webmanifest","pick192.png","pick512.png","edek-world.js","world.css","/img/edek-kids.svg"].map(name=>new URL(name,scope).href))
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const store=await caches.open(key)

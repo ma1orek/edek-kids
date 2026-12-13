@@ -202,7 +202,7 @@ function draw(c,entry,img,logo,t=0){
  }
  const shade=g.createLinearGradient(0,0,0,h)
  shade.addColorStop(0,'#08082777');shade.addColorStop(.31,'#15133b06');shade.addColorStop(.68,'#111239');shade.addColorStop(1,'#17144a');g.fillStyle=shade;g.fillRect(0,0,w,h)
- if(logo){g.shadowColor='#fff';g.shadowBlur=5;g.drawImage(logo,36,35,162,162*logo.height/logo.width);g.shadowBlur=0}
+ if(logo)g.drawImage(logo,36,35,162,162*logo.height/logo.width)
  const txt=(v,y,size,color)=>{
   g.fillStyle=color;g.textAlign='center';g.font='900 italic '+size+'px "EdekDisplay",Arial,sans-serif'
   g.shadowColor='#080c2a';g.shadowOffsetY=6;g.fillText(v,w/2,y,w-64);g.shadowOffsetY=0

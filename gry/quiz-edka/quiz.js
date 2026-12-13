@@ -99,18 +99,13 @@ function jingle(kind){
  a?.forEach((v,i)=>tone(v,kind==='tap'?.13:.48,.25,.085*i,'triangle'))
  if(kind!=='tap')window.studio?.react(kind)
 }
-function stopVoice(){try{speechSynthesis.cancel()}catch{}}
-function speak(str){
- if(muted||blocked())return
- try{
-  const v=speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase().startsWith(lang))
-  if(!v)throw 0
-  stopVoice()
-  const u=new SpeechSynthesisUtterance(str.replaceAll(' × ',T(' razy ',' times ')).replaceAll(' ÷ ',T(' podzielić przez ',' divided by ')).replaceAll(' − ',' minus '))
-  u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))tell(T('Głos urządzenia jest niedostępny.','The device voice is unavailable.'))};u.lang=v.lang;u.voice=v;u.rate=.92;u.volume=.88;speechSynthesis.speak(u)
- }catch{tell(T('Brak polskiego głosu na urządzeniu.','No English voice installed on this device.'))}
+function stopVoice(){window.EdekVoice?.stop()}
+function readQuestion(){
+ if(muted||blocked()||!M)return
+ const [id,ord]=M.deck[M.t], ref=n=>id+'-'+n
+ const keys=M.show?[ref(1),ref(5)]:[ref(0),...ord.flatMap((opt,i)=>['ABCD'[i],ref(opt+1)])]
+ window.EdekVoice?.play(lang,keys,()=>tell(T('Nie udało się odtworzyć nagrania. Spróbuj jeszcze raz.','Audio could not play. Tap to try again.')))
 }
-try{speechSynthesis.getVoices()}catch{}
 function audioState(){
  const halt=blocked()||sheet.open
  if(halt!==stopped){stopped=halt;window.studio?.pause(halt);if(halt)stopVoice()}
@@ -297,7 +292,7 @@ function scoreboard(){
  }).join('')}</div>`
 }
 function playScreen(){
- const p=active(),q=question(),[id,ord]=M.deck[M.t],wait=!!pending||p.pick>=0,canHear=!muted&&'speechSynthesis' in window
+ const p=active(),q=question(),[id,ord]=M.deck[M.t],wait=!!pending||p.pick>=0,canHear=!muted&&!!window.EdekVoice
  const final=M.t===M.deck.length-1,answer=correct(),hit=answer===p.pick
  const speech=canHear?ib('speak','read',T('Przeczytaj na głos','Read aloud')):''
  const lead=familyMode()?name(seat()):T('Pytanie','Question')
@@ -507,10 +502,7 @@ function act(a){
  if(a==='next'){next();return}
  if(/^a[0-3]$/.test(a)){submit(+a[1]);return}
  if(a==='scan'||a==='echo'){submit(a);return}
- if(a==='speak'){
-  const q=question()
-  speak(M.show?q[1]+'. '+q[5]:q[0]+' '+M.deck[M.t][1].map((j,i)=>'ABCD'[i]+'. '+q[j+1]+'.').join(' '));return
- }
+ if(a==='speak'){readQuestion();return}
  if(a==='close'){hide();return}
  if(a==='league'&&typeof world()?.open==='function'){sdk('open','league');return}
  if(a==='share'&&typeof world()?.share==='function'){sdk('share');return}

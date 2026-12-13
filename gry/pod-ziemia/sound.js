@@ -1,8 +1,8 @@
 // An original bell and pizzicato score, a noise motor and a little two-formant robot voice.
 (() => {
 'use strict'
-try{window.speechSynthesis?.getVoices()}catch{}
-let ac,bus,music,noise,paused=false,muted=false,vocal=true,bed=true,when=0,beat=0,word=null
+
+let ac,bus,music,noise,paused=false,muted=false,vocal=true,bed=true,when=0,beat=0
 let motor,rumble,pitch,whirl,dialogue,serial=0,until=0,voices,effectsMix,master,pending=0
 const clips={}
 function motorOn(){
@@ -73,7 +73,7 @@ function mix(){
  if(!ac)return
  master.gain.setTargetAtTime(muted||paused?0:.56,ac.currentTime,.012)
  music.gain.setTargetAtTime(bed?.58:0,ac.currentTime,.03)
- if((paused||muted||!vocal)&&word){try{speechSynthesis.cancel()}catch{}word=null}
+
 }
 function wake(){
  try{
@@ -138,19 +138,7 @@ function chirp(rise=1){
   o.start(t);o.stop(t+d)
  }
 }
-function say(text,lang){
- if(muted||paused||!vocal)return
- try{
-  const voice=speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase().startsWith(lang))
-  if(voice&&!speechSynthesis.speaking&&!speechSynthesis.pending){
-   word=new SpeechSynthesisUtterance(text);word.lang=voice.lang;word.voice=voice
-   word.pitch=1.22;word.rate=1.04;word.volume=.7
-   word.onend=word.onerror=()=>{word=null}
-   speechSynthesis.speak(word);return
-  }
- }catch{}
- chirp()
-}
+function say(){if(!muted&&!paused&&vocal)chirp()}
 const notes=[[50,57,62,66,69,76],[47,54,59,62,66,73],[43,50,59,62,69,71],[45,52,57,61,64,71]]
 function tick(depth){
  if(!ac||paused||muted||!bed||ac.state!=='running')return

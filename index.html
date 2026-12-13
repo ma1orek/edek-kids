@@ -29,6 +29,15 @@
 <script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="stylesheet" href="/gry/gitara-edka/preview.css">
 <script defer src="/gry/gitara-edka/preview.js"></script>
+<style>
+.garage-ride .game-name{font-size:clamp(36px,4.6vw,82px);text-shadow:0 .075em #14245b}
+.garage-ride .game-name em{font-size:1.26em}
+.garage-ride .garage-text{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(18px,2.1vw,36px);background:#eff9ff;border:3px solid #d5eeff;border-radius:28px;box-shadow:0 6px #bddff8;gap:14px;color:#172853}
+.garage-ride .garage-text h3{margin:0;font:400 clamp(27px,2.6vw,45px)/1.07 var(--font);letter-spacing:-.03em}
+.garage-ride .garage-text p{margin:0;font:800 clamp(16px,1.35vw,22px)/1.35 Nunito,sans-serif}
+.garage-ride .garage-text .more{font-size:18px;text-decoration:none;line-height:1.3}
+@media(max-width:760px){.garage-ride .game-name{font-size:9.1vw}.garage-ride .garage-text{gap:9px;padding:18px}}
+</style>
 </head>
 <body>
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="-8 -8 454 254" xmlns="http://www.w3.org/2000/svg">
@@ -115,6 +124,19 @@
     <p id="ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en">Looking for records…</span></p>
     <ol id="ek-leaders"></ol>
     <button class="more" id="expand"><span data-l="pl">Pełny ranking</span><span data-l="en">All scores</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+   </aside>
+  </div>
+  <div class="featured garage-ride">
+   <div class="rides">
+    <div class="cover"><video class="preview race" data-src="/gry/odlotowy-garaz/podglad.mp4" poster="/gry/odlotowy-garaz/cover.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
+     <a class="to-game" href="/gry/odlotowy-garaz/" aria-label="Odlotowy Garaż"><span class="game-name">Odlotowy<br><em>Garaż</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
+     <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
+    </div>
+   </div>
+   <aside class="garage-text">
+    <h3><span data-l="pl">Auto ze skrzydłami?</span><span data-l="en">A car with wings?</span></h3>
+    <p><span data-l="pl">Zbuduj pojazd, włącz turbo i przeskocz nad wyspami. Złap tarczę, żeby odbić się po lądowaniu!</span><span data-l="en">Build a car, hit turbo and soar over the islands. Catch a shield for an extra bounce!</span></p>
+    <a class="more" href="/gry/#lot-garaz"><span data-l="pl">▶ Zobacz skok Edka</span><span data-l="en">▶ Watch Edek jump</span></a>
    </aside>
   </div>
   <div class="featured boar-run">

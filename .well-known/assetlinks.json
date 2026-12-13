@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.merarobotics.edekworld",
+    "sha256_cert_fingerprints": [
+      "58:02:7C:AB:2C:90:1B:ED:91:20:E0:E7:FF:1F:87:E8:26:4C:0F:04:8D:4F:92:54:AF:63:3F:D1:CE:34:CF:6E"
+    ]
+  }
+}]

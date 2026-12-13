@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["S32SG859YZ.com.merarobotics.edekworld"],
+        "components": [
+          { "/": "/graj", "comment": "Zaproszenie do gry online w EDEK World" },
+          { "/": "/graj/*", "comment": "Zaproszenie do gry online w EDEK World" }
+        ]
+      }
+    ]
+  }
+}

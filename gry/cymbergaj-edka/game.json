@@ -1,0 +1,23 @@
+{
+  "id": "cymbergaj-edka",
+  "title": {
+    "pl": "Cymbergaj",
+    "en": "Air Hockey"
+  },
+  "description": {
+    "pl": "Wyceluj, odbij krążek od bandy i strzel pięć goli. Zagraj z Edkiem lub ze znajomym na jednym ekranie albo online.",
+    "en": "Bank the puck off a rail and score five goals. Play against Edek or challenge a friend on one screen or online."
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sports"
+  },
+  "unit": {
+    "pl": "gole",
+    "en": "goals"
+  },
+  "target": 5,
+  "accent": "#008AFF",
+  "icon": "🏒",
+  "players": 2
+}

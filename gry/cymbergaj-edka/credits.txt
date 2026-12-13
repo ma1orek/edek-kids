@@ -1,0 +1,11 @@
+CYMBERGAJ EDKA / AIR HOCKEY
+EDEK World • 35 • 13.12.2026
+
+Projekt i wykonanie dla MERA Robotics / EDEK World
+Stół, bandy, bramki, uchwyty, krążek, automaty salonowe, żeton, licznik, scena i oprawa graficzna, animacje, efekty, fizyka oraz kod gry powstały na potrzeby tej gry. Modele wykonano w Blenderze 5.3. Efekty dźwiękowe syntezuje Web Audio. Gra nie zawiera muzyki ani modeli innych producentów.
+Postać i marka Edek, źródła edek_model.py i ruchy.py, logo /ew/word.webp oraz klient pokoi /js/edek-party.js pochodzą z wewnętrznych materiałów kanału Edek i EDEK World. Do użytku w tym projekcie. Prawa do postaci i głosu pozostają przy właścicielach.
+Głos Edka • ElevenLabs eleven_v3, projekt kanału Edek. Fragmenty PL z 06_zgadywanka, k09_02_tgv i eo5_domino oraz pięć kwestii przygotowanych do gry. Gotowe pliki lokalne. Brak syntezy mowy podczas gry.
+Three.js 0.180.0 i GLTFLoader • three.js authors, MIT. Pełny tekst w three-LICENSE.txt.
+Lilita One • Juan Montoreano. Nunito • The Nunito Project Authors. Obie rodziny SIL OFL 1.1. Teksty w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Montserrat Black • The Montserrat Project Authors, SIL OFL 1.1. Krój platformy /fonts/montserrat-black.woff2.
+Poppins ExtraBold • Indian Type Foundry, SIL OFL 1.1, napis na oryginalnym modelu Edka wyeksportowany jako geometria. Krój nie jest dołączony do gry.

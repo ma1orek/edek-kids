@@ -1,0 +1,17 @@
+{
+ "id":"./",
+ "name":"Gitara Edka | Edek Kids",
+ "short_name":"Gitara Edka",
+ "lang":"pl",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "theme_color":"#15052f",
+ "background_color":"#15052f",
+ "description":"Zagraj z Edkiem na scenie. Skomponuj riff i rzuć wyzwanie znajomym.",
+ "icons":[
+  {"src":"./pick192.png","sizes":"192x192","type":"image/png"},
+  {"src":"./pick512.png","sizes":"512x512","type":"image/png"},
+  {"src":"./pick512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}

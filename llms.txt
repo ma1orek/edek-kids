@@ -5,6 +5,7 @@
 ## Na stronie
 
 - [Filmy](https://edek.kids/filmy/) pokazują bajki edukacyjne, piosenki i rozdziały filmów.
+- [Gitara Edka](https://edek.kids/gry/gitara-edka/) to gra rytmiczna z własnym studiem muzycznym.
 - [Gry](https://edek.kids/gry/) to [Turbo Deska](https://edek.kids/gry/turbo-deska/), [Dziki do lasu!](https://edek.kids/gry/dziki-do-lasu/), [Farma Edka](https://edek.kids/gry/farma-edka/) i osobne rankingi.
 - [Zabawy](https://edek.kids/zabawy/) to quizy, czytanki i pomysły na wspólną zabawę.
 - [Rolki](https://edek.kids/rolki/) zawierają krótkie odpowiedzi Edka na pytania dzieci.

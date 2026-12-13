@@ -1,0 +1,21 @@
+{
+ "owner": "MERA Robotics",
+ "origin": "Edek Kids • Turbo Deska / Dziki do lasu!",
+ "clips": {
+  "look.mp3": {
+   "caption": "Łoł! Ale tu pięknie!",
+   "source": "game/assets/30.mp3",
+   "sha256": "405dde6036239d0bd3867503e418ccf2eeb9e9701537ab16634263483bd6acc6"
+  },
+  "record.mp3": {
+   "caption": "Jest rekord!",
+   "source": "game/assets/31.mp3",
+   "sha256": "4509c9a1f65c7ead4bd3c43c46309ed6d5c266de787844fe53920860504557b5"
+  },
+  "reflex.mp3": {
+   "caption": "Ale masz refleks!",
+   "source": "game/assets/47.mp3",
+   "sha256": "23924e782346ae4ed1a976213d6910f6b6fd155421939d37bac42c6366a301c5"
+  }
+ }
+}

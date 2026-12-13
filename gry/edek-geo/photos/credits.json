@@ -1,0 +1,486 @@
+{
+  "PL": "Fotografie z Wikimedia Commons, zmniejszone i przekodowane do WebP. Każda kopia zachowuje licencję oryginału.",
+  "EN": "Photos via Wikimedia Commons, resized and encoded as WebP. Each copy retains its source license.",
+  "photos": [
+    {
+      "id": 0,
+      "name": [
+        "Wieża Eiffla",
+        "Eiffel Tower"
+      ],
+      "by": "Benh LIEU SONG",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+    },
+    {
+      "id": 1,
+      "name": [
+        "Wawel",
+        "Wawel Castle"
+      ],
+      "by": "Monika Towiańska",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Wawel_(4).jpg"
+    },
+    {
+      "id": 2,
+      "name": [
+        "Big Ben",
+        "Big Ben"
+      ],
+      "by": "Christian David",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+    },
+    {
+      "id": 3,
+      "name": [
+        "Kirkjufell",
+        "Kirkjufell"
+      ],
+      "by": "Anjali Kiggal",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kirkjufell_in_Iceland.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Kirkjufell_in_Iceland.jpg"
+    },
+    {
+      "id": 4,
+      "name": [
+        "Sagrada Família",
+        "Sagrada Família"
+      ],
+      "by": "Canaan",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:SF_maig_2_cropped.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "SF_maig_2_cropped.jpg"
+    },
+    {
+      "id": 5,
+      "name": [
+        "Zamek Neuschwanstein",
+        "Neuschwanstein Castle"
+      ],
+      "by": "AuHaidhausen",
+      "lic": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+      "legal": "https://creativecommons.org/licenses/by/4.0",
+      "file": "Schloss_Neuschwanstein_(45_mm).jpg"
+    },
+    {
+      "id": 6,
+      "name": [
+        "Stonehenge",
+        "Stonehenge"
+      ],
+      "by": "garethwiscombe",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg",
+      "legal": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Stonehenge2007_07_30.jpg"
+    },
+    {
+      "id": 7,
+      "name": [
+        "Piramidy w Gizie",
+        "Pyramids of Giza"
+      ],
+      "by": "KennyOMG",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Pyramids_of_the_Giza_Necropolis.jpg"
+    },
+    {
+      "id": 8,
+      "name": [
+        "Abu Simbel",
+        "Abu Simbel"
+      ],
+      "by": "youssef_alam",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg",
+      "legal": "https://creativecommons.org/licenses/by/3.0",
+      "file": "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg"
+    },
+    {
+      "id": 9,
+      "name": [
+        "Kilimandżaro",
+        "Kilimanjaro"
+      ],
+      "by": "© Sergey Pesterev / Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Kilimanjaro_from_Amboseli.jpg"
+    },
+    {
+      "id": 10,
+      "name": [
+        "Góra Stołowa",
+        "Table Mountain"
+      ],
+      "by": "Danie van der Merwe from Cape Town, South Africa",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+      "legal": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Table_Mountain_DanieVDM.jpg"
+    },
+    {
+      "id": 11,
+      "name": [
+        "Wodospady Wiktorii",
+        "Victoria Falls"
+      ],
+      "by": "Diego Delso",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg"
+    },
+    {
+      "id": 12,
+      "name": [
+        "Aleja Baobabów",
+        "Avenue of the Baobabs"
+      ],
+      "by": "Pat Hooper from Chicago, IL, USA",
+      "lic": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri_Pat_Hooper.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/2.0",
+      "file": "Adansonia_grandidieri_Pat_Hooper.jpg"
+    },
+    {
+      "id": 13,
+      "name": [
+        "Wielki Meczet w Dżenne",
+        "Great Mosque of Djenné"
+      ],
+      "by": "Ruud Zwart",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Djenne_great_mud_mosque.jpg"
+    },
+    {
+      "id": 14,
+      "name": [
+        "Petra",
+        "Petra"
+      ],
+      "by": "Azurfrog",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Al_Deir_Petra.JPG"
+    },
+    {
+      "id": 15,
+      "name": [
+        "Tadź Mahal",
+        "Taj Mahal"
+      ],
+      "by": "© Yann Forget / Wikimedia Commons · Jim Carter (edit)",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Taj_Mahal_(Edited).jpeg"
+    },
+    {
+      "id": 16,
+      "name": [
+        "Wielki Mur Chiński",
+        "Great Wall of China"
+      ],
+      "by": "Severin.stalder",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    },
+    {
+      "id": 17,
+      "name": [
+        "Fudżi",
+        "Mount Fuji"
+      ],
+      "by": "Suicasmo",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg"
+    },
+    {
+      "id": 18,
+      "name": [
+        "Angkor Wat",
+        "Angkor Wat"
+      ],
+      "by": "Bjørn Christian Tørrissen",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Angkor_Wat.jpg"
+    },
+    {
+      "id": 19,
+      "name": [
+        "Borobudur",
+        "Borobudur"
+      ],
+      "by": "Heri nugroho",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Pradaksina.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Pradaksina.jpg"
+    },
+    {
+      "id": 20,
+      "name": [
+        "Mount Everest",
+        "Mount Everest"
+      ],
+      "by": "Rdevany",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
+    },
+    {
+      "id": 21,
+      "name": [
+        "Zatoka Ha Long",
+        "Hạ Long Bay"
+      ],
+      "by": "Taewangkorea",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Ha_Long_Bay_in_2019.jpg"
+    },
+    {
+      "id": 22,
+      "name": [
+        "Sigirija",
+        "Sigiriya"
+      ],
+      "by": "Wrobell",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Sigiriya_(141688197).jpeg"
+    },
+    {
+      "id": 23,
+      "name": [
+        "Kapadocja",
+        "Cappadocia"
+      ],
+      "by": "Arian Zwegers from Brussels, Belgium",
+      "lic": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+      "legal": "https://creativecommons.org/licenses/by/2.0",
+      "file": "Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg"
+    },
+    {
+      "id": 24,
+      "name": [
+        "Most Golden Gate",
+        "Golden Gate Bridge"
+      ],
+      "by": "© Frank Schulenburg",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    },
+    {
+      "id": 25,
+      "name": [
+        "Statua Wolności",
+        "Statue of Liberty"
+      ],
+      "by": "AskALotl",
+      "lic": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg",
+      "legal": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "file": "Front_view_of_Statue_of_Liberty_(cropped).jpg"
+    },
+    {
+      "id": 26,
+      "name": [
+        "Chichén Itzá",
+        "Chichén Itzá"
+      ],
+      "by": "Daniel Schwen",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Chichen_Itza_3.jpg"
+    },
+    {
+      "id": 27,
+      "name": [
+        "Wielki Kanion",
+        "Grand Canyon"
+      ],
+      "by": "Lennart Sikkema",
+      "lic": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Canyon_River_Tree_(165872763).jpeg",
+      "legal": "https://creativecommons.org/licenses/by/3.0",
+      "file": "Canyon_River_Tree_(165872763).jpeg"
+    },
+    {
+      "id": 28,
+      "name": [
+        "Niagara",
+        "Niagara Falls"
+      ],
+      "by": "Saffron Blaze",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "3Falls_Niagara.jpg"
+    },
+    {
+      "id": 29,
+      "name": [
+        "Jezioro Moraine",
+        "Moraine Lake"
+      ],
+      "by": "Gorgo",
+      "lic": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg",
+      "legal": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "file": "Moraine_Lake_17092005.jpg"
+    },
+    {
+      "id": 30,
+      "name": [
+        "Tikal",
+        "Tikal"
+      ],
+      "by": "Mundo Maya",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tikal_3.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Tikal_3.jpg"
+    },
+    {
+      "id": 31,
+      "name": [
+        "Machu Picchu",
+        "Machu Picchu"
+      ],
+      "by": "Draceane",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Machu_Picchu,_2023_(012).jpg"
+    },
+    {
+      "id": 32,
+      "name": [
+        "Głowa Cukru",
+        "Sugarloaf Mountain"
+      ],
+      "by": "Arne Müseler / www.arne-mueseler.com",
+      "lic": "CC BY-SA 3.0 de",
+      "url": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "file": "Pão_de_Açucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg"
+    },
+    {
+      "id": 33,
+      "name": [
+        "Wodospady Iguazú",
+        "Iguazú Falls"
+      ],
+      "by": "Mariordo (Mario Roberto Durán Ortiz)",
+      "lic": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file": "Aerial_Foz_de_Iguaçu_26_Nov_2005.jpg"
+    },
+    {
+      "id": 34,
+      "name": [
+        "Ahu Tongariki",
+        "Ahu Tongariki"
+      ],
+      "by": "Bjørn Christian Tørrissen",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu-Tongariki-from-south-west-2013.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Ahu-Tongariki-from-south-west-2013.jpg"
+    },
+    {
+      "id": 35,
+      "name": [
+        "Skalna Fala",
+        "Wave Rock"
+      ],
+      "by": "Kaliumfredrik at the English-language Wikipedia",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wave_rock_(2005).jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Wave_rock_(2005).jpg"
+    },
+    {
+      "id": 36,
+      "name": [
+        "Milford Sound",
+        "Milford Sound"
+      ],
+      "by": "Maros M r a z (Maros)",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Milford_Sound_(New_Zealand).JPG",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Milford_Sound_(New_Zealand).JPG"
+    },
+    {
+      "id": 37,
+      "name": [
+        "Opera w Sydney",
+        "Sydney Opera House"
+      ],
+      "by": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+      "file": "Sydney_opera_house_side_view.jpg"
+    },
+    {
+      "id": 38,
+      "name": [
+        "Głazy Moeraki",
+        "Moeraki Boulders"
+      ],
+      "by": "Beast from the Bush",
+      "lic": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Moeraki_Boulders.jpg",
+      "legal": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "file": "Moeraki_Boulders.jpg"
+    },
+    {
+      "id": 39,
+      "name": [
+        "Erebus",
+        "Mount Erebus"
+      ],
+      "by": "Richard Waitt, U.S. Geological Survey",
+      "lic": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Mt_erebus.jpg",
+      "legal": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "file": "Mt_erebus.jpg"
+    }
+  ]
+}

@@ -28,6 +28,7 @@
   "drop": "M12 2q8 9 8 12a8 8 0 1 1-16 0q0-3 8-12ZM8 14q0 4 4 4"
  }
  const guides={
+  "edek-geo": {"anchor":"edek-geo-instr","title":"Edek Geo","titleEN":"Edek Geo","video":"/gry/edek-geo/prezentacja/film.mp4","captions":"/gry/edek-geo/prezentacja/passport.pl.vtt","poster":"/gry/edek-geo/cover.webp","help":false,"privacy":false,"steps":[["tap","Przeciągnij panoramę.","Drag to look around."],["star","Postaw pinezkę na mapie.","Place a pin on the map."],["duo","Zaproś drugą osobę do pokoju.","Invite a friend to a room."]]},
   "edek-rush": {"anchor":"edek-rush-instr","title":"Edek Rush: Tower Defence","titleEN":"Edek Rush: Tower Defence","video":"/gry/edek-rush/prezentacja/film.mp4","captions":"/gry/edek-rush/prezentacja/picnic.pl.vtt","poster":"/gry/edek-rush/cover.webp","help":false,"privacy":false,"steps":[["tap","Wybierz miejsce na wieżę.","Pick a spot for a tower."],["waves","Połącz wodę z wiatrem.","Pair water with wind."],["star","Zbieraj z Edkiem truskawki.","Collect strawberries with Edek."]]},
   "edek-stars": {"anchor":"edek-stars-instr","title":"Edek Stars","titleEN":"Edek Stars","video":"/gry/edek-stars/prezentacja/film.mp4","captions":"/gry/edek-stars/prezentacja/comet.pl.vtt","poster":"/gry/edek-stars/cover.webp","help":false,"privacy":false,"steps":[["tap","Wybierz robota i arenę.","Pick a robot and an arena."],["duo","Podaj kometę partnerowi.","Pass the comet to your teammate."],["star","Rzuć do bazy swojej pary.","Throw it into your team’s base."]]},
   "wodna-arena": {"anchor":"wodna-arena-instr","title":"Wodna arena","titleEN":"Splash Squad","video":"/gry/wodna-arena/prezentacja/film.mp4","captions":"/gry/wodna-arena/prezentacja/splash.pl.vtt","poster":"/gry/wodna-arena/cover.webp","help":false,"privacy":false,"steps":[["tap","Przytrzymaj kroplę lub spację.","Hold the drop or Space."],["waves","Uzupełnij wodę w fontannie.","Refill at a fountain."],["star","Złap złotą perłę.","Grab the golden pearl."]]},
@@ -113,7 +114,7 @@
  }
  const hashId=()=>location.hash==='#jak-grac'?'all':byAnchor.get(location.hash.slice(1))
  function navigate(id,replace=false){
-  if(id!=='all'&&Object.hasOwn(guides,id)){location.assign('/gry/'+id+'/prezentacja/'+(['kanapa','robot-rush','kolorowy-szal','turbo-gol','wyspy-przyjazni','fryzjer-edek','mega-myjnia','bar-mleczny','na-rybach','balonowe-sumo','rozmontuj-edka','laboratorium','edek-rush','edek-stars','wodna-arena','pod-ziemia'].includes(id)?'?lang='+document.documentElement.lang:''));return}
+  if(id!=='all'&&Object.hasOwn(guides,id)){location.assign('/gry/'+id+'/prezentacja/'+(['kanapa','robot-rush','kolorowy-szal','turbo-gol','wyspy-przyjazni','fryzjer-edek','mega-myjnia','bar-mleczny','na-rybach','balonowe-sumo','rozmontuj-edka','laboratorium','edek-rush','edek-stars','wodna-arena','pod-ziemia','edek-geo'].includes(id)?'?lang='+document.documentElement.lang:''));return}
   if(!dialog.open)opener=document.activeElement
   const hash=id==='all'?'jak-grac':prefix+guides[id].anchor
   const state={...history.state,edekHelp:replace?!!history.state?.edekHelp:true}

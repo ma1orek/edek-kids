@@ -1,11 +1,12 @@
-// Invite-only Sumo, Edek Stars and Splash Squad rooms. Only encrypted setup messages pass through the rendezvous service.
+// Invite-only Sumo, Edek Stars, Splash Squad and Edek Geo rooms. Only encrypted setup messages pass through the rendezvous service.
 // Positions and controls stay on direct, data-only connections to the host.
 (()=>{
 'use strict'
 const page=location.pathname.split('/')[2],endpoint=document.querySelector('meta[name=ew-party]')?.content
-if(window.EdekParty || !endpoint || !['balonowe-sumo','edek-stars','wodna-arena'].includes(page))return
-const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump'],'edek-stars':[4,'Edek Stars','Edek Stars'],'wodna-arena':[4,'Wodna arena','Splash Squad']}
-const stars=page==='edek-stars',water=page==='wodna-arena',channelName=water?'edek-splash':stars?'edek-stars':'edek-sumo',namespace=water?'water/':stars?'stars/':''
+if(window.EdekParty || !endpoint || !['balonowe-sumo','edek-stars','wodna-arena','edek-geo'].includes(page))return
+const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump'],'edek-stars':[4,'Edek Stars','Edek Stars'],'wodna-arena':[4,'Wodna arena','Splash Squad'],'edek-geo':[2,'Edek Geo','Edek Geo']}
+const geo=page==='edek-geo',capacity=games[page][0]
+const stars=page==='edek-stars',water=page==='wodna-arena',channelName=geo?'edek-geo':water?'edek-splash':stars?'edek-stars':'edek-sumo',namespace=geo?'geo/':water?'water/':stars?'stars/':''
 function t(a,b){return document.documentElement.lang==='pl'?a:b}
 const code=x=>String(x||'').trim().toUpperCase().replace(/[- ]/g,'')
 const valid=s=>/^[A-HJ-NP-Z2-9]{12}$/.test(s)
@@ -61,7 +62,7 @@ function fail(s,e){
  if(s!==session)return
  const msg=e.message==='404'?t('Pokój wygasł. Poproś o nowy kod.','Room expired. Ask for a new code.'):
  ['423','429','full'].includes(e.message)?t('Pokój jest pełny albo zamknięty.','Room full or locked.'):
- water?t('Nie udało się połączyć. Spróbuj w tej samej sieci Wi-Fi lub zagraj solo.','Connection failed. Try the same Wi-Fi or play solo.'):
+ (water||geo)?t('Nie udało się połączyć. Spróbuj w tej samej sieci Wi-Fi lub zagraj solo.','Connection failed. Try the same Wi-Fi or play solo.'):
  t('Nie udało się połączyć. Spróbuj w tej samej sieci Wi-Fi lub zagraj we dwoje na jednym urządzeniu.','Connection failed. Try the same Wi-Fi or play on one device.')
  end(msg,true)
 }
@@ -72,16 +73,26 @@ function dispatch(p,obj){
 }
 function connected(s,players,locked){
  if(s!==session)return
- const first=!state.connected
+ const first=!state.connected,filled=players.length===capacity&&state.players.length<capacity
  if(first)history.replaceState(null,'','#party='+s.code)
  message=''
- update({connected:true,me:s.me,room:s.code,players:Object.freeze(players),host:'host',game:page,locked,capacity:4})
- if(first&&!s.owner)modal?.close()
+ update({connected:true,me:s.me,room:s.code,players:Object.freeze(players),host:'host',game:page,locked,capacity})
+ if(first&&!s.owner||geo&&filled)modal?.close()
+ // Geo opens its own lobby dialog on the state event. Keep the invite on top while waiting.
+ if(geo&&s.owner&&!filled&&players.length===1&&modal?.open){modal.close();modal.showModal()}
 }
 function publish(s){
  if(s!==session||!s.owner)return
  const live=[...s.peers.values()].filter(p=>p.joined)
  const players=['host',...live.map(p=>p.id)]
+ // Geo needs exactly two peers. Stop accepting invitations until that seat is free.
+ if(geo){
+  const closed=s.locked||players.length===capacity
+  if(!!s.closed!==closed){
+   s.closed=closed
+   s.sync=(s.sync||Promise.resolve()).then(()=>session===s&&signal(s,'lock',{locked:closed})).then(()=>{if(!closed)s.resumePoll?.()}).catch(()=>{})
+  }
+ }
  for(const p of live)dispatch(p,{type:'members',players,locked:s.locked})
  connected(s,players,s.locked)
 }
@@ -105,7 +116,7 @@ function slot(s,id){
   channel.onopen=()=>{
    if(session!==s||s.peers.get(id)!==p)return pc.close()
    if(!s.owner)return
-   if(s.locked||state.players.length>=4)return drop(s,p)
+   if(s.locked||state.players.length>=capacity)return drop(s,p)
    clearTimeout(p.timer);p.joined=true;publish(s)
   }
   let last=0,count=0
@@ -118,9 +129,9 @@ function slot(s,id){
    if(!m||typeof m!=='object')return
    if(!s.owner&&m.type==='members'&&Array.isArray(m.players)){
     const a=m.players
-    if(a[0]!=='host'||!a.includes(s.me)||a.length>4||!a.slice(1).every(v=>typeof v==='string'&&/^[a-f0-9]{24}$/.test(v)))return
+    if(a[0]!=='host'||!a.includes(s.me)||a.length>capacity||!a.slice(1).every(v=>typeof v==='string'&&/^[a-f0-9]{24}$/.test(v)))return
     clearTimeout(p.timer);p.joined=true;connected(s,a,!!m.locked)
-   }else if(p.joined&&m.type==='game'&&(stars?m.payload?.tag==='stars2':water?m.payload?.g==='wa26wave':m.payload?.bb===1)){
+   }else if(p.joined&&m.type==='game'&&(geo?m.payload?.game==='edek-geo':stars?m.payload?.tag==='stars2':water?m.payload?.g==='wa26wave':m.payload?.bb===1)){
     emit({type:'message',from:s.owner?p.id:'host',payload:m.payload})
    }
   }
@@ -138,7 +149,7 @@ async function gather(s,p){
  return seal(s,p.id,pc.localDescription)
 }
 async function answer(s,{id,data}){
- if(session!==s||s.peers.has(id)||s.peers.size>=3||s.locked)return
+ if(session!==s||s.peers.has(id)||s.peers.size>=capacity-1||s.locked)return
  const p=slot(s,id)
  try{
   await p.pc.setRemoteDescription(await unseal(s,id,'offer',data))
@@ -153,7 +164,7 @@ async function host(s){
  publish(s)
  let errors=0
  while(session===s){
-  if(s.locked||s.peers.size===3){
+  if(s.locked||s.peers.size===capacity-1){
    // A seat can reopen before the next keepalive. Wake up before the guest gives up.
    await new Promise(resolve=>{
     const timer=setTimeout(resolve,18000)
@@ -209,7 +220,7 @@ function send(m){
  if(!s.owner)return false
  if(m.type==='lock'||m.type==='remove'){
   s.locked=m.type==='remove'||!!m.value
-  signal(s,'lock',{locked:s.locked}).then(()=>{if(!s.locked)s.resumePoll?.()}).catch(()=>{})
+  if(!geo)signal(s,'lock',{locked:s.locked}).then(()=>{if(!s.locked)s.resumePoll?.()}).catch(()=>{})
   if(m.type==='remove'&&s.peers.has(m.id))drop(s,s.peers.get(m.id))
   else publish(s)
   return true

@@ -1,0 +1,979 @@
+[
+ {
+  "id": 40,
+  "r": 0,
+  "p": [
+   52.361782,
+   4.896059
+  ],
+  "name": [
+   "Amsterdam",
+   "Amsterdam"
+  ],
+  "country": [
+   "Holandia",
+   "Netherlands"
+  ],
+  "clue": [
+   "Wypatruj kanałów, rowerów i wąskich domów. To kraj nad Morzem Północnym.",
+   "Look for canals, bikes and narrow houses in a country on the North Sea."
+  ],
+  "fact": [
+   "W Amsterdamie domy nad kanałami często mają pod dachem hak do wciągania mebli.",
+   "Canal houses in Amsterdam often have a hook below the roof for hoisting furniture."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "00_0",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/tears_of_steel_bridge",
+    "p": [
+     52.361782,
+     4.896059
+    ],
+    "yaw": 0.147,
+    "pitch": 2.0
+   },
+   {
+    "src": "00_1",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/museumplein",
+    "p": [
+     52.357328,
+     4.880681
+    ],
+    "yaw": 0.877,
+    "pitch": 3.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal",
+  "url": "https://polyhaven.com/a/tears_of_steel_bridge"
+ },
+ {
+  "id": 41,
+  "r": 0,
+  "p": [
+   41.8904,
+   12.4936
+  ],
+  "name": [
+   "Rzym",
+   "Rome"
+  ],
+  "country": [
+   "Włochy",
+   "Italy"
+  ],
+  "clue": [
+   "Spójrz na łuki amfiteatru. Szukaj stolicy na półwyspie w kształcie buta.",
+   "Notice the arches of the arena. Find the capital on the boot-shaped peninsula."
+  ],
+  "fact": [
+   "Pod areną Koloseum kryły się korytarze i windy z drewnianymi platformami.",
+   "Corridors and lifts with wooden platforms ran under the Colosseum arena."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "01_0",
+    "author": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/colosseum",
+    "p": [
+     41.8904,
+     12.4936
+    ],
+    "yaw": 0.882,
+    "pitch": 15.0
+   },
+   {
+    "src": "01_1",
+    "author": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/piazza_martin_lutero",
+    "p": [
+     41.8912,
+     12.4975
+    ],
+    "yaw": 0.13,
+    "pitch": 4.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal, Rico Cilliers",
+  "url": "https://polyhaven.com/a/colosseum"
+ },
+ {
+  "id": 42,
+  "r": 2,
+  "p": [
+   31.2417,
+   121.486
+  ],
+  "name": [
+   "Szanghaj",
+   "Shanghai"
+  ],
+  "country": [
+   "Chiny",
+   "China"
+  ],
+  "clue": [
+   "Spójrz na wieżę z kulami. Miasto leży przy ujściu Jangcy.",
+   "Look at the tower with spheres. The city is near the mouth of the Yangtze."
+  ],
+  "fact": [
+   "Na drugim brzegu rzeki Huangpu rozciąga się dzielnica wieżowców Pudong.",
+   "The high-rises across the Huangpu River are in the district of Pudong."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "02_0",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/shanghai_bund",
+    "p": [
+     31.2417,
+     121.486
+    ],
+    "yaw": 0.587,
+    "pitch": 6.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal",
+  "url": "https://polyhaven.com/a/shanghai_bund"
+ },
+ {
+  "id": 43,
+  "r": 1,
+  "p": [
+   -34.077758,
+   18.356725
+  ],
+  "name": [
+   "Kapsztad",
+   "Cape Town"
+  ],
+  "country": [
+   "RPA",
+   "South Africa"
+  ],
+  "clue": [
+   "Droga biegnie nad Atlantykiem, blisko południowego krańca Afryki.",
+   "The road hugs the Atlantic coast near the southern tip of Africa."
+  ],
+  "fact": [
+   "Ta droga wije się między skalistym zboczem góry Chapman’s Peak a oceanem.",
+   "This road winds between the rocky slopes of Chapman’s Peak and the ocean."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "03_0",
+    "author": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/chapmans_drive",
+    "p": [
+     -34.077758,
+     18.356725
+    ],
+    "yaw": 0.038,
+    "pitch": 1.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal, Rico Cilliers",
+  "url": "https://polyhaven.com/a/chapmans_drive"
+ },
+ {
+  "id": 44,
+  "r": 2,
+  "p": [
+   39.900977,
+   116.397888
+  ],
+  "name": [
+   "Pekin",
+   "Beijing"
+  ],
+  "country": [
+   "Chiny",
+   "China"
+  ],
+  "clue": [
+   "Ta brama znajduje się na południe od Zakazanego Miasta.",
+   "This gate stands south of the Forbidden City."
+  ],
+  "fact": [
+   "Brama Zhengyangmen była częścią murów, które otaczały miasto.",
+   "Zhengyangmen Gate once formed part of the walls that surrounded the city."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "04_0",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/zhengyang_gate",
+    "p": [
+     39.900977,
+     116.397888
+    ],
+    "yaw": 0.783,
+    "pitch": 8.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal",
+  "url": "https://polyhaven.com/a/zhengyang_gate"
+ },
+ {
+  "id": 45,
+  "r": 0,
+  "p": [
+   45.434284,
+   12.338462
+  ],
+  "name": [
+   "Wenecja",
+   "Venice"
+  ],
+  "country": [
+   "Włochy",
+   "Italy"
+  ],
+  "clue": [
+   "Zamiast autobusów kursują tu tramwaje wodne. Szukaj laguny nad Adriatykiem.",
+   "Water buses run here. Find the lagoon on the Adriatic coast."
+  ],
+  "fact": [
+   "Podczas wysokiej wody fale docierają czasem aż na plac św. Marka.",
+   "At high tide the water can sometimes reach St Mark’s Square."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "05_0",
+    "author": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/piazza_san_marco",
+    "p": [
+     45.434284,
+     12.338462
+    ],
+    "yaw": 0.536,
+    "pitch": 12.0
+   },
+   {
+    "src": "05_1",
+    "author": "Greg Zaal, Rico Cilliers",
+    "url": "https://polyhaven.com/a/venice_sunrise",
+    "p": [
+     45.4334,
+     12.3401
+    ],
+    "yaw": 0.302,
+    "pitch": 6.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal, Rico Cilliers",
+  "url": "https://polyhaven.com/a/piazza_san_marco"
+ },
+ {
+  "id": 46,
+  "r": 2,
+  "p": [
+   35.1849,
+   136.902
+  ],
+  "name": [
+   "Nagoja",
+   "Nagoya"
+  ],
+  "country": [
+   "Japonia",
+   "Japan"
+  ],
+  "clue": [
+   "Spójrz na ogród i kamienne mury. To wyspa Honsiu, między Tokio a Osaką.",
+   "Look at the garden and stone walls. This is Honshu, between Tokyo and Osaka."
+  ],
+  "fact": [
+   "Na dachu zamku w Nagoi są dwie złote figury z ciałami ryb i głowami tygrysów.",
+   "Two golden figures with fish bodies and tiger heads sit on Nagoya Castle."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "06_0",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/ninomaru_teien",
+    "p": [
+     35.1849,
+     136.902
+    ],
+    "yaw": 0.737,
+    "pitch": 0.0
+   },
+   {
+    "src": "06_1",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/nagoya_wall_path",
+    "p": [
+     35.1836,
+     136.899
+    ],
+    "yaw": 0.62,
+    "pitch": 0.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal",
+  "url": "https://polyhaven.com/a/ninomaru_teien"
+ },
+ {
+  "id": 47,
+  "r": 0,
+  "p": [
+   51.503704,
+   -0.020148
+  ],
+  "name": [
+   "Londyn",
+   "London"
+  ],
+  "country": [
+   "Wielka Brytania",
+   "United Kingdom"
+  ],
+  "clue": [
+   "Za wieżowcami zakręca Tamiza. Szukaj stolicy na wyspie.",
+   "The Thames bends behind the skyscrapers. Find the capital on an island."
+  ],
+  "fact": [
+   "Zanim w Canary Wharf powstały biurowce, statki przywoziły tu towary z całego świata.",
+   "Before the offices went up, ships delivered goods from around the world to the docks at Canary Wharf."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "07_0",
+    "author": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/canary_wharf",
+    "p": [
+     51.503704,
+     -0.020148
+    ],
+    "yaw": 0.495,
+    "pitch": 12.0
+   },
+   {
+    "src": "07_1",
+    "author": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/urban_street_03",
+    "p": [
+     51.481339,
+     0.006877
+    ],
+    "yaw": 0.51,
+    "pitch": 4.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Andreas Mischok",
+  "url": "https://polyhaven.com/a/canary_wharf"
+ },
+ {
+  "id": 48,
+  "r": 0,
+  "p": [
+   50.842651,
+   16.293057
+  ],
+  "name": [
+   "Zamek Książ",
+   "Książ Castle"
+  ],
+  "country": [
+   "Polska",
+   "Poland"
+  ],
+  "clue": [
+   "To Dolny Śląsk, na południowy zachód od Wrocławia.",
+   "Look in Lower Silesia, southwest of Wrocław."
+  ],
+  "fact": [
+   "Zamek Książ stoi na skalistym wzgórzu nad zakolem rzeki Pełcznicy.",
+   "Książ Castle stands on a rocky hill above a bend in the Pełcznica River."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "08_0",
+    "author": "Grzegorz Wronkowski",
+    "url": "https://polyhaven.com/a/furstenstein",
+    "p": [
+     50.842651,
+     16.293057
+    ],
+    "yaw": 0.01,
+    "pitch": 6.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Grzegorz Wronkowski",
+  "url": "https://polyhaven.com/a/furstenstein"
+ },
+ {
+  "id": 49,
+  "r": 0,
+  "p": [
+   51.10659532324824,
+   17.02765314139507
+  ],
+  "name": [
+   "Wrocław",
+   "Wrocław"
+  ],
+  "country": [
+   "Polska",
+   "Poland"
+  ],
+  "clue": [
+   "Tropem jest Odra i miasto słynące z małych krasnali.",
+   "Follow the Oder to a city famous for tiny gnome statues."
+  ],
+  "fact": [
+   "Na placu Wolności mieści się Narodowe Forum Muzyki.",
+   "The National Forum of Music stands on Freedom Square."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "09_0",
+    "author": "Grzegorz Wronkowski",
+    "url": "https://polyhaven.com/a/plac_wolnosci",
+    "p": [
+     51.10659532324824,
+     17.02765314139507
+    ],
+    "yaw": 0.475,
+    "pitch": 6.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Grzegorz Wronkowski",
+  "url": "https://polyhaven.com/a/plac_wolnosci"
+ },
+ {
+  "id": 50,
+  "r": 0,
+  "p": [
+   52.51855,
+   13.372964
+  ],
+  "name": [
+   "Berlin",
+   "Berlin"
+  ],
+  "country": [
+   "Niemcy",
+   "Germany"
+  ],
+  "clue": [
+   "Szukaj nad Szprewą, na zachód od Polski.",
+   "Look along the River Spree, west of Poland."
+  ],
+  "fact": [
+   "Nad salą obrad w Reichstagu wznosi się szklana kopuła.",
+   "A glass dome rises above the debating chamber of the Reichstag."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "10_0",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/reichstag_1",
+    "p": [
+     52.51855,
+     13.372964
+    ],
+    "yaw": 0.83,
+    "pitch": 5.0
+   },
+   {
+    "src": "10_1",
+    "author": "Greg Zaal",
+    "url": "https://polyhaven.com/a/modern_buildings",
+    "p": [
+     52.5201,
+     13.3761
+    ],
+    "yaw": 0.38,
+    "pitch": 2.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Greg Zaal",
+  "url": "https://polyhaven.com/a/reichstag_1"
+ },
+ {
+  "id": 51,
+  "r": 1,
+  "p": [
+   -6.161257996537621,
+   39.18935791993835
+  ],
+  "name": [
+   "Zanzibar",
+   "Zanzibar"
+  ],
+  "country": [
+   "Tanzania",
+   "Tanzania"
+  ],
+  "clue": [
+   "Szukaj wyspy na Oceanie Indyjskim tuż przy wschodnim brzegu Afryki.",
+   "Find an island in the Indian Ocean just off East Africa."
+  ],
+  "fact": [
+   "W murach Starego Fortu na Zanzibarze znajduje się dziś scena pod gołym niebem.",
+   "An open-air stage now sits inside Zanzibar’s Old Fort."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "11_0",
+    "author": "Dimitrios Savva, Jarod Guest",
+    "url": "https://polyhaven.com/a/amphitheatre_zanzibar_fort",
+    "p": [
+     -6.161257996537621,
+     39.18935791993835
+    ],
+    "yaw": 0.158,
+    "pitch": 5.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Dimitrios Savva, Jarod Guest",
+  "url": "https://polyhaven.com/a/amphitheatre_zanzibar_fort"
+ },
+ {
+  "id": 52,
+  "r": 3,
+  "p": [
+   42.093349,
+   -79.242974
+  ],
+  "name": [
+   "Jamestown",
+   "Jamestown"
+  ],
+  "country": [
+   "USA",
+   "USA"
+  ],
+  "clue": [
+   "To stan Nowy Jork. Poszukaj południowego brzegu jeziora Erie i przesuń się kawałek na południe.",
+   "In New York State, look slightly south of Lake Erie."
+  ],
+  "fact": [
+   "Pod kładką płynie rzeka Chadakoin, która wypływa z jeziora Chautauqua.",
+   "The Chadakoin River flows from Chautauqua Lake and passes under this footbridge."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "12_0",
+    "author": "G. Edward Johnson",
+    "url": "https://commons.wikimedia.org/wiki/File:Chadakoin_River_Footbridge_360_photo_Jamestown_NY_2025-09-05_08-42-26_1.jpg",
+    "p": [
+     42.093349,
+     -79.242974
+    ],
+    "yaw": 0.119,
+    "pitch": 3.0
+   },
+   {
+    "src": "12_1",
+    "author": "G. Edward Johnson",
+    "url": "https://commons.wikimedia.org/wiki/File:Warner_Dam_360_photo_Jamestown_NY_2025-09-04_07-27-35_1.jpg",
+    "p": [
+     42.0936,
+     -79.241912
+    ],
+    "yaw": 0.48,
+    "pitch": 3.0
+   }
+  ],
+  "lic": "CC BY 4.0",
+  "legal": "https://creativecommons.org/licenses/by/4.0",
+  "by": "G. Edward Johnson",
+  "url": "https://commons.wikimedia.org/wiki/File:Chadakoin_River_Footbridge_360_photo_Jamestown_NY_2025-09-05_08-42-26_1.jpg"
+ },
+ {
+  "id": 53,
+  "r": 0,
+  "p": [
+   53.346038,
+   -6.237996
+  ],
+  "name": [
+   "Dublin",
+   "Dublin"
+  ],
+  "country": [
+   "Irlandia",
+   "Ireland"
+  ],
+  "clue": [
+   "Znajdź port u ujścia rzeki Liffey na wschodzie Zielonej Wyspy.",
+   "Look for the port at the mouth of the Liffey on the east coast of the Emerald Isle."
+  ],
+  "fact": [
+   "Rzeka Liffey dzieli Dublin na część północną i południową.",
+   "The River Liffey divides Dublin into a north side and a south side."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "13_0",
+    "author": "Savva Zakharov",
+    "url": "https://polyhaven.com/a/docklands_02",
+    "p": [
+     53.346038,
+     -6.237996
+    ],
+    "yaw": 0.9,
+    "pitch": 4.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Savva Zakharov",
+  "url": "https://polyhaven.com/a/docklands_02"
+ },
+ {
+  "id": 54,
+  "r": 2,
+  "p": [
+   43.055686,
+   76.976042
+  ],
+  "name": [
+   "Góry nad Ałmaty",
+   "Mountains above Almaty"
+  ],
+  "country": [
+   "Kazachstan",
+   "Kazakhstan"
+  ],
+  "clue": [
+   "To Azja Centralna. Odnajdź góry na południe od Ałmaty.",
+   "This is Central Asia. Find the mountains south of Almaty."
+  ],
+  "fact": [
+   "Góry na południe od Ałmaty są częścią pasma Tienszan.",
+   "The mountains south of Almaty are part of the Tian Shan range."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "14_0",
+    "author": "Alex Radosnov",
+    "url": "https://polyhaven.com/a/orbita",
+    "p": [
+     43.055686,
+     76.976042
+    ],
+    "yaw": 0.682,
+    "pitch": 4.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Alex Radosnov",
+  "url": "https://polyhaven.com/a/orbita"
+ },
+ {
+  "id": 55,
+  "r": 4,
+  "p": [
+   -22.98458,
+   -43.21533
+  ],
+  "name": [
+   "Rio de Janeiro",
+   "Rio de Janeiro"
+  ],
+  "country": [
+   "Brazylia",
+   "Brazil"
+  ],
+  "clue": [
+   "Niedaleko są plaże Ipanema i Leblon. Szukaj wybrzeża Atlantyku.",
+   "Ipanema and Leblon beaches are close by. Look along the Atlantic coast."
+  ],
+  "fact": [
+   "Kanał w Jardim de Alah łączy lagunę Rodrigo de Freitas z oceanem.",
+   "The canal at Jardim de Alah links Rodrigo de Freitas Lagoon to the ocean."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "15_0",
+    "author": "Avelludo",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Mulher_e_o_Felino_(julho_2023),_Jardim_de_Alah_(360%C2%B0).jpg",
+    "p": [
+     -22.98458,
+     -43.21533
+    ],
+    "yaw": 0.202,
+    "pitch": 3.0
+   }
+  ],
+  "lic": "CC BY-SA 4.0",
+  "legal": "https://creativecommons.org/licenses/by-sa/4.0",
+  "by": "Avelludo",
+  "url": "https://commons.wikimedia.org/wiki/File:A_Mulher_e_o_Felino_(julho_2023),_Jardim_de_Alah_(360%C2%B0).jpg"
+ },
+ {
+  "id": 56,
+  "r": 0,
+  "p": [
+   38.199191,
+   13.329368
+  ],
+  "name": [
+   "Palermo",
+   "Palermo"
+  ],
+  "country": [
+   "Włochy",
+   "Italy"
+  ],
+  "clue": [
+   "Ta plaża leży na największej wyspie Morza Śródziemnego.",
+   "This beach is on the largest island in the Mediterranean."
+  ],
+  "fact": [
+   "Plaża Mondello leży między dwiema górami na północy Sycylii.",
+   "Mondello Beach lies between two mountains in northern Sicily."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "16_0",
+    "author": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/spiaggia_di_mondello",
+    "p": [
+     38.199191,
+     13.329368
+    ],
+    "yaw": 0.235,
+    "pitch": 4.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Andreas Mischok",
+  "url": "https://polyhaven.com/a/spiaggia_di_mondello"
+ },
+ {
+  "id": 57,
+  "r": 3,
+  "p": [
+   37.789556,
+   -122.390656
+  ],
+  "name": [
+   "San Francisco",
+   "San Francisco"
+  ],
+  "country": [
+   "USA",
+   "USA"
+  ],
+  "clue": [
+   "Niedaleko stąd jest zatoka i słynny czerwony most w Kalifornii.",
+   "A bay and a famous red bridge are close by in California."
+  ],
+  "fact": [
+   "Po stromych ulicach tego miasta jeżdżą tramwaje ciągnięte przez liny pod jezdnią.",
+   "Cable cars climb the steep streets here with the help of moving cables beneath the road."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "17_0",
+    "author": "Bob Dass",
+    "url": "https://commons.wikimedia.org/wiki/File:Folsom_and_Main_Streets,_Financial_District,_San_Francisco_(Explored)_-_Flickr_-_Bob_Dass.jpg",
+    "p": [
+     37.789556,
+     -122.390656
+    ],
+    "yaw": 0.749,
+    "pitch": 12.0
+   }
+  ],
+  "lic": "CC BY 2.0",
+  "legal": "https://creativecommons.org/licenses/by/2.0",
+  "by": "Bob Dass",
+  "url": "https://commons.wikimedia.org/wiki/File:Folsom_and_Main_Streets,_Financial_District,_San_Francisco_(Explored)_-_Flickr_-_Bob_Dass.jpg"
+ },
+ {
+  "id": 58,
+  "r": 0,
+  "p": [
+   46.609194,
+   9.429675
+  ],
+  "name": [
+   "Alpy Szwajcarskie",
+   "Swiss Alps"
+  ],
+  "country": [
+   "Szwajcaria",
+   "Switzerland"
+  ],
+  "clue": [
+   "Szukaj alpejskiej doliny we wschodniej części kraju zegarków i czekolady.",
+   "Look for an Alpine valley in the east of the country known for watches and chocolate."
+  ],
+  "fact": [
+   "Tu, w Gryzonii, jednym z urzędowych języków jest retoromański.",
+   "Here in Graubünden, Romansh is one of the official languages."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "18_0",
+    "author": "Andreas Mischok",
+    "url": "https://polyhaven.com/a/alps_field",
+    "p": [
+     46.609194,
+     9.429675
+    ],
+    "yaw": 0.476,
+    "pitch": 3.0
+   }
+  ],
+  "lic": "CC0",
+  "legal": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "by": "Andreas Mischok",
+  "url": "https://polyhaven.com/a/alps_field"
+ },
+ {
+  "id": 59,
+  "r": 5,
+  "p": [
+   -33.945081,
+   151.180222
+  ],
+  "name": [
+   "Sydney",
+   "Sydney"
+  ],
+  "country": [
+   "Australia",
+   "Australia"
+  ],
+  "clue": [
+   "Za ogrodzeniem jest lotnisko. To samo miasto ma operę przypominającą żagle.",
+   "Behind the fence is an airport. This city also has an opera house that looks like sails."
+  ],
+  "fact": [
+   "Dwa pasy startowe lotniska w Sydney sięgają w głąb zatoki Botany.",
+   "Two of Sydney Airport’s runways extend out into Botany Bay."
+  ],
+  "extra": [
+   "",
+   ""
+  ],
+  "views": [
+   {
+    "src": "19_0",
+    "author": "Bidgee",
+    "url": "https://commons.wikimedia.org/wiki/File:Shep%27s_Mound_at_Sydney_Airport_03.jpg",
+    "p": [
+     -33.945081,
+     151.180222
+    ],
+    "yaw": 0.356,
+    "pitch": 5.0
+   }
+  ],
+  "lic": "CC BY-SA 3.0",
+  "legal": "https://creativecommons.org/licenses/by-sa/3.0",
+  "by": "Bidgee",
+  "url": "https://commons.wikimedia.org/wiki/File:Shep%27s_Mound_at_Sydney_Airport_03.jpg"
+ }
+]

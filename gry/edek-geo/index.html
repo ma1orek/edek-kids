@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e2438">
+<title>Edek Geo | Edek World</title>
+<link rel="icon" href="logo.webp">
+<link rel="preload" as="image" href="journey.webp">
+<link rel="preload" as="image" href="logo.webp">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="explore.css">
+<link rel="canonical" href="https://edek.kids/gry/edek-geo/">
+<meta name="description" content="Gdzie jesteś? Rozejrzyj się w panoramie 360°, postaw pinezkę na mapie i sprawdź odległość. Pięć rund solo lub w duecie.">
+<meta property="og:url" content="https://edek.kids/gry/edek-geo/">
+<meta property="og:title" content="Edek Geo | Edek Geo">
+<meta property="og:image" content="https://edek.kids/gry/edek-geo/cover.webp">
+<script src="/js/ek-rounds.js?v=4-rooms"></script>
+<script defer src="/js/ek-tables.js?v=geo1"></script>
+<meta name="ew-party" content="https://merarobotics.com/api/edek-party">
+<script src="/js/edek-party.js?v=geo1"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<div id="geo">
+ <div id="arena">
+  <div id="view" tabindex="0"></div>
+  <div class="shade"></div>
+  <header id="hud"></header>
+  <aside id="tools"></aside>
+  <div id="walk"></div>
+  <div id="guide"><div id="edek"></div><div id="advice"></div></div>
+  <div id="scrim"></div>
+  <main id="panel">
+    <div id="surface"><canvas id="map" role="application" tabindex="0"></canvas><div id="adjust"></div><div id="size"></div></div>
+    <div id="answer"></div>
+    <div id="check"></div>
+  </main>
+  <div id="confetti"></div>
+ </div>
+ <section id="home" hidden></section>
+ <dialog id="sheet" aria-labelledby="heading"></dialog>
+  <div id="toast" role="status"></div>
+</div>
+</body>
+</html>

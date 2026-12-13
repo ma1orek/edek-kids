@@ -1,0 +1,60 @@
+#passport .hero:before{inset:0 0 0 29%;background-position:center}
+@media(min-width:801px){#passport .hero:before{mask-image:linear-gradient(90deg,transparent,black 18%)}}
+#passport .hero:after{background:linear-gradient(0deg,var(--night) 0%,transparent 22%),linear-gradient(90deg,var(--color) 29%,color-mix(in srgb,var(--color) 88%,transparent) 34%,transparent 55%)}
+#passport .intro{padding:clamp(54px,5vw,110px) 0 32px}
+#passport .intro p{max-width:min(440px,36vw);margin:26px 0}
+#passport .facts{gap:4px}
+#passport .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+#passport .step i{top:9px;left:9px;font-size:19px;width:36px;height:36px}
+#passport .step .tip{font-size:16px}
+#passport .step strong{line-height:1.13}
+#passport .more{border-radius:29px;font-size:clamp(15px,3.8cqw,24px);background:linear-gradient(#fff688,#ffb326);color:#32234a;box-shadow:0 5px #b65411,inset 0 3px #fffbd9;padding:.48em .95em}
+details{border-bottom:1px solid #ffffff38;padding-block:16px}
+details:first-of-type{margin-top:42px}
+summary{cursor:pointer;font-size:clamp(18px,1.7vw,26px);color:var(--light)}
+details p{max-width:938px;margin:12px 0 4px;color:#fff3ec}
+@media(min-width:801px) and (max-width:1160px){
+ #passport .hero:before{inset:0 0 0 33%;background-position:45% center}
+ #passport .actions{gap:12px}
+ #passport .intro .actions a{padding:14px 17px;font-size:16px}
+}
+@media(max-width:1160px){#passport .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){
+ #passport .hero:before{inset:57px 0 auto;height:62vw;background-size:cover;background-position:center;mask-image:linear-gradient(transparent,black 16%,black 73%,transparent)}
+ @media(min-width:801px){#passport .hero:before{mask-image:linear-gradient(90deg,transparent,black 18%)}}
+#passport .hero:after{background:linear-gradient(0deg,var(--night) 2%,transparent 40%)}
+ #passport .intro{padding:calc(50vw - 20px) 0 14px}
+ #passport .intro p{margin:18px auto 17px;max-width:100%}
+ #passport h2{font-size:clamp(30px,7vw,45px)}
+ #passport #warsztat{grid-template-columns:100%}
+ #passport .facts{border-radius:19px;padding:13px 3px}
+ #passport .facts div{gap:0}
+ #passport .effects{inset:85px 0 auto;height:49vw}
+}
+@media(max-width:580px){
+ #passport .grid{grid-template-columns:1fr}
+ #passport .step img{aspect-ratio:16/9}
+}
+@media(prefers-reduced-motion:reduce){#passport .effects i,#passport .toy *{animation:none;transition:none}}
+
+#passport{--night:#0b2947;--ink:#071c45;--color:#064a74;--light:#63ffe1;--plate:#054d83;--copy:#efffff;--yellow:#ffde47}
+#passport h1{font:900 clamp(58px,8.5vw,150px)/.87 Lilita;letter-spacing:-.043em;transform:rotate(-5deg);filter:drop-shadow(0 .045em #119bd3) drop-shadow(0 .05em #001e72);text-transform:uppercase}
+#passport h1 em,#passport h1 b{display:block;padding:.02em .05em .08em;font-size:1em}
+#passport .facts{background:#005e70;border:2px solid #65f8ff;box-shadow:0 6px #007aa4,0 18px 25px #0005}
+#passport .effects i{border-radius:100% 100% 100% 0;transform:rotate(-45deg);background:radial-gradient(circle,#fff 21%,#fa4c5c 25%,#bd0c57 72%);opacity:.85}
+#passport .toy{border-radius:24px;transform:rotate(-1deg);box-shadow:0 12px 26px #03173577;overflow:hidden;padding:13px;background:#fffcf0}
+#passport .postcard{position:relative;overflow:hidden;aspect-ratio:2.1;border-radius:12px;background:#cff url(step0.jpg) 19% 34%/166% auto}
+#passport .postcard span{position:absolute;right:5%;top:12%;color:#0cffbb;background:#00304aad;border-radius:50%;border:4px double currentColor;padding:.75em .38em;font:clamp(20px,3vw,40px) Lilita;transform:rotate(22deg) scale(2);opacity:0;transition:.24s}
+#passport .postcard[data-win=true] span{opacity:1;transform:rotate(-15deg) scale(1)}
+#passport .cities{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+#passport .cities button{background:#d6f2fd;color:#123059;border:none;border-radius:12px;padding:13px 0;font:clamp(14px,1.55vw,21px) Lilita;cursor:pointer;box-shadow:0 3px #8cc4e2}
+#passport .cities button[aria-pressed=true]{background:#ffd163;box-shadow:0 3px #e58b1f}
+#passport .cities button[data-city="1"][aria-pressed=true]{background:#32edb3;box-shadow:0 3px #0eac9a}
+#passport .toy output{color:#052e55;text-align:center;display:block;font:800 16px/1.35 sans-serif;min-height:3em;padding-top:14px}
+@media(max-width:800px){#passport h1{font-size:clamp(46px,14vw,90px)}}
+@media(max-width:400px){#passport .toy{transform:none;padding:9px}#passport .cities{gap:4px}}
+@media(min-width:801px){
+ #passport .hero:before{inset:0 0 0 36%;mask-image:linear-gradient(90deg,transparent,black 10%);background-position:20% center}
+ #passport .hero:after{background:linear-gradient(0deg,var(--night) 0%,transparent 23%),linear-gradient(90deg,var(--color) 31%,#064a74cf 37%,transparent 49%)}
+ #passport .intro p{max-width:min(395px,33vw)}
+}

@@ -31,9 +31,10 @@ const games={
  'edek-rush':['Edek Rush: Tower Defence','pkt',9700],
  'edek-stars':['Edek Stars','pkt',2800],
  'wodna-arena':['Wodna arena','pkt',3000],
- 'pod-ziemia':['Edek pod ziemią','pkt',12000]
+ 'pod-ziemia':['Edek pod ziemią','pkt',12000],
+ 'edek-geo':['Edek Geo','pkt',21500]
 }
-const englishTitles={"wyspy-przyjazni":"Friendship Islands","kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!","na-rybach":"Fishing with Edek","balonowe-sumo":"Bubble Bump","rozmontuj-edka":"Edek Goes to Pieces","laboratorium":"Edek’s Critter Lab","edek-rush":"Edek Rush: Tower Defence","edek-stars":"Edek Stars","wodna-arena":"Splash Squad","pod-ziemia":"Edek Digs Deep"}
+const englishTitles={"wyspy-przyjazni":"Friendship Islands","kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!","na-rybach":"Fishing with Edek","balonowe-sumo":"Bubble Bump","rozmontuj-edka":"Edek Goes to Pieces","laboratorium":"Edek’s Critter Lab","edek-rush":"Edek Rush: Tower Defence","edek-stars":"Edek Stars","wodna-arena":"Splash Squad","pod-ziemia":"Edek Digs Deep","edek-geo":"Edek Geo"}
 const en=()=>document.documentElement.lang==='en'
 const t=(pl,eng)=>en()?eng:pl
 const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]

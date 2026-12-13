@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#291531">
+<link rel="preload" href="./logo.png" as="image">
+<title>Podłoga to lawa | Gra 3D z Edkiem • EDEK Kids</title>
+<meta name="description" content="Lawa rośnie! Skacz z Edkiem po wyspach, zanim się rozpadną, i otwieraj bramy co 20 metrów. Solo albo we dwoje na jednym ekranie. Gra 3D na telefon i komputer, bez reklam.">
+<link rel="canonical" href="https://edek.kids/gry/podloga-to-lawa/">
+<meta property="og:url" content="https://edek.kids/gry/podloga-to-lawa/">
+<meta property="og:title" content="Podłoga to lawa • EDEK Kids">
+<meta property="og:description" content="Lawa rośnie! Skacz z Edkiem po wyspach, zanim się rozpadną, i otwieraj bramy co 20 metrów. Solo albo we dwoje na jednym ekranie.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="EDEK Kids">
+<meta property="og:image" content="https://edek.kids/gry/podloga-to-lawa/podglad.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='orange' d='M16 1L30 21L16 32L2 21Z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Nunito;src:url(./latin.woff2);font-weight:900;font-display:swap}
+@font-face{font-family:Nunito;src:url(./latin-ext.woff2);unicode-range:U+0100-024F;font-weight:900;font-display:swap}
+@font-face{font-family:Lilita;src:url(./lilita.ttf);font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#221333;--panel:#201934ed;--s:clamp(12px,2.4vmin,26px);--top:max(var(--s),env(safe-area-inset-top));--bot:max(var(--s),env(safe-area-inset-bottom));--l:max(var(--s),env(safe-area-inset-left));--r:max(var(--s),env(safe-area-inset-right))}
+body,html{width:100%;height:100%;margin:0;overscroll-behavior:none;overflow:hidden;background:#2c1736;color:white;font:900 16px/1.26 Nunito,Arial,sans-serif}
+#game{position:fixed;inset:0;user-select:none;touch-action:manipulation}
+#scene{touch-action:none}
+#scene,#shade,#front,#hud,#veil,#touch{position:absolute;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}
+#shade{background:linear-gradient(90deg,rgba(30,8,46,.76),rgba(66,14,55,.38) 34%,transparent 62%),linear-gradient(0deg,#260b38a6,transparent 23%);pointer-events:none}
+#game svg.icon{height:1.28em;width:1.28em;flex-shrink:0;fill:currentColor;display:block}
+#game button,#game a{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:.45em;line-height:1;color:white;font-family:inherit;font-weight:900;cursor:pointer;text-decoration:none;transition:transform .16s,filter .16s;touch-action:none;white-space:nowrap}
+#game button:focus-visible,#game a:focus-visible{outline:4px solid #fff;outline-offset:3px}
+@media (hover:hover){#game button:hover,#game a:hover{filter:brightness(1.13);transform:translateY(-2px)}}
+#game button:active,#game a:active{transform:translateY(3px) scale(.98)}
+.dark,.pill{min-height:48px;color:white;background:linear-gradient(160deg,#362042f7,#1d1233f5);box-shadow:0 4px 0 #140e26a6,0 5px 16px #2b0d3244,inset 0 2px #ffffff12;border:2px solid #ffffff47;border-radius:20px;padding:0 18px;font-size:16px}
+.circle{width:50px;height:50px;border-radius:50%;padding:0;font-size:21px}
+#bar,#tools,#foot,#multi,#topline{display:flex;align-items:center;gap:12px}
+#bar,#tools{position:absolute;top:var(--top);z-index:3}
+#bar{left:var(--l)}
+#tools{right:var(--r)}
+.gold,#rank svg,.record svg{color:#ffcb35}
+#actions{position:absolute;top:47%;width:min(48vw,79vh);left:max(5.2vw,calc((100vw - 160vh)*.37));transform:translateY(-50%);display:flex;align-items:center;flex-direction:column}
+#title{width:100%;display:block;overflow:visible;transform:rotate(-5deg);filter:drop-shadow(0 10px 0 #230f2e) drop-shadow(0 9px 10px #26102675);margin-bottom:5.7vh}
+#game .play{height:clamp(64px,11vh,90px);width:74%;color:#0a4040;border:4px solid #172035;border-radius:30px;font:normal clamp(27px,min(5vw,6.6vh),53px)/1 Lilita,Nunito,sans-serif;letter-spacing:.01em;text-shadow:0 2px #c8ffe196;box-shadow:inset 0 4px 0 #d9ff9d,inset 0 -7px 0 #09bd75,0 6px 0 #152138,0 12px 20px #230e3077;background:linear-gradient(#cfff54,#6cf646 54%,#43e977)}
+#game .play svg{width:.82em;height:.87em}
+#multi{width:65%;margin-top:clamp(17px,3.8vh,32px);font-size:clamp(15px,2.5vh,20px);min-height:clamp(44px,7vh,60px);border-radius:23px}
+#multi svg{color:#6bffed}
+#foot{position:absolute;bottom:var(--bot);left:var(--l);right:var(--r);justify-content:space-between}
+.record,.controls{display:flex;align-items:center;gap:.5em;min-height:42px}
+.record,.controls,.data{background:#21142be6;border:1px solid #ffffff32;box-shadow:0 3px 8px #250a3640;padding:8px 14px;border-radius:17px}
+.record strong{color:#fff094}
+.controls{font-size:15px;gap:12px}
+kbd{font:900 13px Nunito,Arial;display:inline-block;padding:3px 7px;background:#fff2dc;color:#301939;border-radius:7px;box-shadow:0 3px #be9b96}
+#hud{pointer-events:none;display:flex}
+.unit{position:relative;flex:1}
+.unit+.unit{border-left:3px solid #fff5d5}
+
+.note{position:absolute;bottom:calc(var(--bot) + 4px);left:50%;transform:translateX(-50%);text-align:center;max-width:94%;width:max-content;border-radius:18px;padding:10px 16px;font-size:clamp(14px,2.4vh,20px);background:#1c102de8;border:2px solid #fff3;box-shadow:0 4px 0 #1b102d75}
+.note:empty{display:none}
+.unit.out{background:#200b2f6b;backdrop-filter:blur(4px)}
+.unit.out .note{bottom:50%;font-size:26px}
+#veil{z-index:7;display:grid;place-items:center;background:#1709289c;backdrop-filter:blur(6px);padding:max(9px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))}
+#box{width:min(430px,94vw);max-width:calc(100vw - 24px);max-height:100%;overflow:auto;touch-action:pan-y;text-align:center;padding:clamp(14px,4vh,30px) 25px;background:linear-gradient(140deg,#402251,#211535 75%);border:3px solid #79476f;box-shadow:0 7px #1a0f26,0 12px 48px #130b20;border-radius:32px}
+h2,p{margin:0}
+#box h2{color:#ffe35a;font:normal clamp(32px,6vh,52px)/1.07 Lilita,Nunito;text-shadow:0 4px 0 #942e32,0 6px #190e2d}
+#sub{line-height:1.55;margin:13px 0;white-space:pre-line}
+#numbers{font:normal clamp(32px,7vh,63px) Lilita,Nunito;color:#7bfbee;margin:14px 0}
+#box .play{font-size:31px;height:62px;border-radius:23px;width:100%;margin:6px 0 9px}
+.row{display:flex;gap:8px;margin-top:12px;justify-content:center}
+.row>*{flex:1;font-size:15px;padding:0 11px}
+.row:has(>[hidden]:first-child):has(>[hidden]:last-child){display:none}
+#helptext{display:grid;gap:10px;text-align:left;font-size:15px;line-height:1.36;touch-action:pan-y}
+#helptext b{color:#68ffe3}
+#touch{display:none;pointer-events:none}
+#pad,#jump{position:absolute;pointer-events:auto;touch-action:none;bottom:calc(var(--bot) + 12px);height:clamp(92px,27vmin,137px);aspect-ratio:1;border-radius:50%;background:#170d33a6;border:3px solid #ffffffa6;display:grid;place-items:center}
+#pad{left:calc(var(--l) + 12px)}
+#pad i{width:48%;height:48%;border-radius:50%;background:linear-gradient(155deg,#fcfffa,#b2b4ee);box-shadow:inset 0 -5px #7875b4,0 4px 10px #27102b82}
+#game #jump{right:calc(var(--r) + 10px);color:#163246;background:linear-gradient(#baff52,#3cf287);box-shadow:inset 0 -6px #02c982,0 5px #201535b8;border:3px solid #242438;font-size:26px;flex-direction:column;gap:0;justify-content:center}
+#jump span{font-size:16px}
+#game #jump.pressed{transform:translateY(4px);filter:brightness(1.16)}
+#game #jump svg{width:1.5em;height:1.5em}
+#load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff4af;font-size:23px;background:#23132e;z-index:9}
+#game.mobile #touch{display:block}
+.mobile #multi,.mobile .controls{display:none!important}
+.mobile .note{bottom:calc(var(--bot) + 145px);font-size:14px}
+@media(max-aspect-ratio:94/100){
+ #shade{background:linear-gradient(#281234a6,transparent 39%,transparent 62%,#210c2bbc)}
+ #actions{display:contents}
+ #title{position:absolute;top:max(calc(var(--top) + 56px),10%);width:min(79vw,42vh);left:50%;transform:translateX(-50%) rotate(-5deg);filter:drop-shadow(0 6px #230f2e) drop-shadow(0 6px 4px #26102665)}
+ #game #go{position:absolute;bottom:calc(var(--bot) + 8.6vh);left:50%;margin-left:max(-36vw,-155px);width:min(72vw,310px);height:clamp(50px,8.7vh,77px);font-size:clamp(29px,5.6vh,45px);border-radius:25px}
+ #foot{justify-content:center}
+ #multi,.controls{display:none!important}
+ .record{font-size:14px;min-height:30px;padding:6px 11px}
+}
+@media(max-width:680px),(max-height:490px){
+ #tools,#bar{gap:7px}
+ #bar a,#tools button{height:42px;min-height:42px;font-size:14px;padding:0 10px}
+ #bar a,.dark{border-radius:17px}
+ #tools .circle{border-radius:50%;width:42px;font-size:18px;padding:0}
+ 
+}
+@media(max-height:520px) and (min-aspect-ratio:94/100){
+ #actions{width:min(42vw,69vh);top:52%;left:10%}
+ #title{margin-bottom:4vh;filter:drop-shadow(0 6px #230f2e)}
+ #game #go{height:12vh;border-width:3px;border-radius:19px;min-height:40px}
+ #multi{margin-top:14px;min-height:32px;font-size:13px}
+ #foot{justify-content:end}
+ .record,.controls{font-size:12px;min-height:30px;padding:6px 10px}
+ .controls{display:none}
+ .mobile .note{bottom:var(--bot);max-width:45%}
+ #box{padding:10px 20px}
+ #box .play{font-size:24px;height:45px}
+ #numbers{margin:5px}
+ #sub{margin:7px 0;font-size:14px}
+ .row{margin-top:8px}
+ .row>*{min-height:39px}
+}
+@media(max-width:365px){#bar a span{display:none}#bar a{width:42px;border-radius:50%}#rank span{font-size:12px}}
+@media(max-width:370px){#box{padding-left:12px;padding-right:12px}.row>*{padding:0 6px;font-size:13px}#tools,#bar{gap:4px}#tools button{padding:0 7px}}
+@media(max-width:690px){#game:has(.unit:nth-child(2)) #stop:not([hidden]){position:fixed;bottom:var(--bot);right:var(--r)}#game:has(.unit:nth-child(2)) #sound{display:none}}
+@media(max-width:500px) and (max-height:640px) and (max-aspect-ratio:94/100){
+ #title{width:min(68vw,35vh)}
+ #game #go{bottom:calc(var(--bot) + 9.5vh)}
+ #game.mobile .note{bottom:calc(var(--bot) + 114px);font-size:12px;padding:7px 10px}
+}
+@media(min-aspect-ratio:94/100) and (max-aspect-ratio:153/100){#actions{left:3.3vw;width:46vw}}
+@media(max-height:490px) and (max-aspect-ratio:94/100){#title{width:min(64vw,30vh)}}
+.unit.alert{box-shadow:inset 0 -12vh 9vh -10vh #ff3310e0}
+.unit.alert .heat{color:#ffeb91;box-shadow:0 2px 6px #18082e42,0 0 0 2px #ffc459}
+.readout,.subhud{position:absolute;left:var(--l);display:flex;gap:8px;align-items:flex-start;font-size:clamp(13px,1.95vmin,19px)}
+.readout{top:var(--top);font-family:Lilita,Nunito;font-weight:400}
+.climbcard,.starcard{height:4.59em;border:2px solid #fff5;border-radius:1.26em;background:linear-gradient(150deg,#352445fa,#1b1131f7);box-shadow:0 .24em #170f2b,0 .38em .66em #250a3640,inset 0 2px #ffffff18;display:grid;align-items:center;padding:.1em .74em .52em;gap:.59em;grid-template-rows:1fr .46em}
+.climbcard{min-width:10em;grid-template-columns:1fr auto}
+.digits,.next,.tally{display:flex;align-items:center;gap:.19em;line-height:1;white-space:nowrap;font-size:2.37em;color:#fbffff;text-shadow:0 .07em #715888,0 .12em #17162f}
+#game .digits svg{width:.9em;height:.9em;color:#47ffe1;filter:drop-shadow(0 2px #009694)}
+.digits small{font-size:.52em;color:#5effea}
+.unit+.unit .digits small{color:#ff81b9}
+.next{align-self:center;gap:.29em;font-size:1.06em;color:#ffc449}
+#game .next svg{width:1em;height:1.2em}
+.scale{height:100%;grid-column:span 2;background:#100c26;box-shadow:0 1px #fff3;position:relative;border-radius:1em;overflow:hidden}
+.scale div{position:absolute;inset:0;transform-origin:left center;background:linear-gradient(90deg,#00d4ce,#88ff8d);transition:transform .19s cubic-bezier(.13,.6,.35,1)}
+.scale div.reset{transition:none}
+.scale:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1.6px),#221632 0 10%)}
+.starcard{border-color:#ffdc795e;gap:.4em;min-width:5.25em}
+.tally{font-size:1.99em;justify-content:center;color:#fff4ab}
+#game .tally svg{width:1.08em;height:1.08em}
+.five{display:flex;gap:.17em;justify-content:center}
+.five i{flex:1;background:#130b26;border-radius:.2em;height:.45em;box-shadow:0 1px #fff2}
+.five i.lit{background:#ffcb2a;box-shadow:0 0 .45em #ffb3258c,inset 0 .1em #fff193}
+.subhud{top:calc(var(--top) + 5.34em);flex-direction:column;gap:.42em}
+.heat,.power{display:flex;align-items:center;background:#251434ed;border:1.5px solid #fff3;box-shadow:0 .15em #1d102ca1;border-radius:1.25em;gap:.32em;line-height:1;font-size:.92em;padding:.35em .73em .35em .51em}
+.heat svg{color:#ff6939}
+.heat.hot{background:#ad1326}
+.heat.cold{background:#15598c}
+.heat.cold svg{color:#56eaff}
+.boosts{display:flex;gap:.3em;flex-wrap:wrap;max-width:16em}
+.power{background:linear-gradient(#2a1e46,#1c1738);padding:.31em .49em;border-color:#00effdb0}
+.power.shield{padding:.32em;border-color:#2bfc96}
+.power.wings{border-color:#d28aff}
+.power.magnet{border-color:#ff4488}
+#game .power svg{width:1.6em;height:1.6em}
+.floatGain,.mile{position:absolute;left:62%;top:46%;font:normal clamp(30px,5.75vmin,60px)/1 Lilita,Nunito;-webkit-text-stroke:.16em #281638;paint-order:stroke fill;color:#91fff0;filter:drop-shadow(0 .08em #261635);white-space:nowrap}
+.floatGain.big{color:#ffea43;font-size:clamp(36px,6.45vmin,69px)}
+.mile{top:15%;left:50%;font-size:clamp(26px,5vmin,48px);color:#fff289}
+.unit:not(:only-child) .floatGain{left:73%;font-size:clamp(26px,4.7vmin,45px)}
+.unit:not(:only-child) .mile{top:24%;font-size:clamp(18px,2.4vw,36px)}
+@media (max-width:1080px){.unit:not(:only-child) .readout{font-size:11.5px}}
+@media (max-width:850px){.unit:not(:only-child) .next{display:none}.unit:not(:only-child) .climbcard{min-width:8em}}
+@media (max-width:430px){.climbcard{min-width:8.75em}.next{font-size:.92em}}
+@media(max-width:680px),(max-height:510px){.readout,.subhud{font-size:11.5px;gap:5px}.digits{font-size:2em}.tally{font-size:1.75em}.climbcard,.starcard{padding-left:.6em;padding-right:.6em}.heat,.power{font-size:1.08em}.floatGain{left:76%}.mile{top:20%}}
+@media(max-width:940px){.unit:not(:only-child) .readout,.unit:not(:only-child) .subhud{font-size:11.5px}}
+@media(max-width:360px){.readout,.subhud{font-size:10px}.unit .next{display:none}.climbcard{min-width:8.36em}}
+@media(max-height:500px){.floatGain{left:65%}.mile{top:13%;font-size:22px}}
+@media(max-aspect-ratio:94/100){.floatGain{left:74%}.boosts{max-width:21em}}
+@media(prefers-reduced-motion:reduce){.scale div{transition:none}}
+@media (max-aspect-ratio:94/100) and (max-height:740px){.mile{top:143px;font-size:23px}}
+@media (max-width:370px){.mile{font-size:21px}}
+@media (max-aspect-ratio:94/100) and (min-height:741px){.mile{top:max(151px,18%)}}
+@media (max-width:500px){.scale{min-width:76px}}
+
+#game #brand{position:absolute;top:calc(var(--top) - 6px);left:27%;transform:translateX(-50%) rotate(-3deg);width:min(19vw,18vh,194px);filter:drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 5px 4px #2c082aa8)}
+#game #brand img{width:100%;display:block}
+#game.mobile .solo{display:none}
+#load{overflow:hidden;background:radial-gradient(ellipse at 50% 81%,#ffb11f 0%,#fc5520 19%,#cd264e 39%,#562458 65%,#211744 100%);color:white;isolation:isolate;transition:opacity .28s}
+#load.fade{opacity:0;pointer-events:none}
+#load .land{position:absolute;bottom:-1px;width:100%;height:44%;z-index:-1}
+#load .branding{width:min(76vw,64vh,472px);display:grid;place-items:center;gap:clamp(8px,2.7vh,26px);transform:translateY(-6%)}
+.branding img{margin-bottom:clamp(10px,2vh,17px);width:94%;filter:drop-shadow(0 5px 0 #fff) drop-shadow(0 -4px 0 #fff) drop-shadow(4px 0 #fff) drop-shadow(-4px 0 #fff) drop-shadow(0 10px 0 #361442);animation:floatLogo 2s ease-in-out infinite alternate}
+.branding span{font:400 clamp(22px,4.1vmin,35px)/1 Lilita,Nunito,Arial,sans-serif;letter-spacing:.02em;text-shadow:0 3px 0 #852549,0 5px 10px #6b163a}
+.branding .track{border:3px solid #351137;background:#351137;width:84%;height:clamp(16px,2.8vh,22px);border-radius:1em;box-shadow:0 2px 0 #ffce95}
+#fuel{position:relative;width:24%;height:100%;background:linear-gradient(#fff597 0%,#ffda21 55%,#ff9b0a 60%);border-radius:inherit;transition:width .34s cubic-bezier(.27,.75,.49,1)}
+#fuel:after{content:"";position:absolute;right:-11px;top:50%;transform:translateY(-50%) rotate(9deg);width:27px;height:27px;clip-path:polygon(50% 0,65% 32%,100% 39%,75% 65%,81% 100%,50% 83%,19% 100%,25% 65%,0 39%,35% 32%);background:linear-gradient(#fff,#ffec55);box-shadow:0 0 4px #fff}
+#load .spark{position:absolute;z-index:-1;width:5px;height:9px;bottom:-24px;border-radius:60%;background:#ffe686;box-shadow:0 0 9px #ff8f00;animation:rise 3.2s linear infinite}
+@keyframes rise{0%{transform:translate(0,0) scale(.8)}78%{opacity:1}100%{transform:translate(7vw,-90vh) scale(0) rotate(110deg);opacity:0}}
+@keyframes floatLogo{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-2.2%) rotate(1deg)}}
+@media(min-aspect-ratio:94/100){
+ #actions{top:50%;width:min(47vw,74vh)}
+ #title{margin-bottom:4.7vh}
+}
+@media(max-aspect-ratio:94/100){
+ #game #brand{width:min(28vw,10vh,148px);left:calc(50% - 35px);top:var(--top)}
+ #game #rank span{display:none}
+ #game #rank{padding:0;width:42px}
+ #title{top:max(calc(var(--top) + 58px),11.5%);width:min(77vw,37.5vh)}
+ @media(max-height:630px){#title{width:min(67vw,34vh)}}
+}
+@media(max-width:480px){#game #bar span{display:none}#game #bar a{width:42px}}
+@media(max-height:520px) and (min-aspect-ratio:94/100){
+ #game #brand{width:min(14vw,17vh);top:calc(var(--top) - 3px);left:26%}
+ #actions{top:54%;width:min(42vw,64vh)}
+ #title{margin-bottom:4vh}
+}
+@media(prefers-reduced-motion:reduce){.branding img,#load .spark{animation:none}}
+#game.app #bar,#game.app #exit{display:none!important}
+#game.app{--top:max(var(--s),env(safe-area-inset-top),var(--cut-top,0px));--bot:max(var(--s),env(safe-area-inset-bottom),var(--cut-bottom,0px));--l:max(var(--s),env(safe-area-inset-left),var(--cut-left,0px));--r:max(var(--s),env(safe-area-inset-right),var(--cut-right,0px))}
+</style>
+</head><body>
+<main id="game">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="back" viewBox="0 0 24 24"><path d="M11 3 2 12l9 9 2.8-2.8L9.5 14H22v-4H9.5l4.3-4.2Z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 2h14v2h4v4q0 5-7 6l-2 2v3h4v3H6v-3h4v-3l-2-2Q1 13 1 8V4h4ZM5 6H3q0 5 3.5 5ZM19 6h2q0 5-3.5 5Z"/></symbol>
+<symbol id="snd" viewBox="0 0 24 24"><path d="M2 8h5l6-5v18l-6-5H2Z"/><path d="M16 8q4 4 0 8m3-12q7 8 0 16" stroke="currentColor" stroke-width="2.2" fill="none"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 8h5l6-5v18l-6-5H2Z"/><path d="m16 9 6 6m-6 0 6-6" stroke="currentColor" stroke-width="2.3" fill="none"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><path d="M6 8a6 5 0 1 1 9 4q-3 2-3 4" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="12" cy="21" r="2"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><rect x="4" y="3" width="6" height="18" rx="1.7"/><rect x="14" y="3" width="6" height="18" rx="1.7"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="M4 4Q4 0 8 2L22 10Q25 12 22 14L8 22Q4 24 4 20Z"/></symbol>
+<symbol id="pair" viewBox="0 0 24 24"><circle cx="8" cy="7" r="4.3"/><circle cx="18" cy="8" r="3.3"/><path d="M1 21v-2a7 6 0 0 1 14 0v2zm16 0q1-5-3-7 9-3 9 5v2z"/></symbol>
+<symbol id="climb" viewBox="0 0 24 24"><path d="m2 10 10-8 10 8-3 3-7-5-7 5zm0 9 10-8 10 8-3 3-7-5-7 5Z"/></symbol>
+<symbol id="hot" viewBox="0 0 24 24"><path d="M11 1Q22 8 21 15A9 8 0 0 1 3 15L5 8Q6 11 8 12Q12 8 11 1Z"/><path fill="#ffea6f" d="M12 12Q19 22 12 22Q6 22 12 12Z"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 1l3.6 7 7.4 1-5.3 5.7L19 23l-7-3.8L5 23l1.3-8.3L1 9l7.5-1Z"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="m12 1 9 4v7q0 6-9 11Q3 18 3 12V5Z"/></symbol>
+<symbol id="summit" viewBox="0 0 32 32"><path d="M2 14 16 2l14 12-4 5-10-8-10 8Z"/><path d="m3 25 13-11 13 11-4 4-9-7-9 7Z" fill="#9affe9"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M3 2h3v21H3ZM7 3h16l-5 5 5 5H7Z"/></symbol>
+<symbol id="prize" viewBox="0 0 32 32"><path d="m16 2 4.7 8.4 9.5 1.8-6.7 7.3 1.6 9.6-9.1-4.3L7 29l1.5-9.5L2 12.2l9.4-1.8Z" fill="#ffb310" stroke="#ffe86a" stroke-linejoin="round" stroke-width="2.4"/><path d="m3 13 8.8-1.7L16 3l.2 13Z" fill="#fff489"/><g fill="#4a263d"><ellipse cx="13" cy="16.5" rx="1.25" ry="3"/><ellipse cx="19" cy="16.5" rx="1.25" ry="3"/></g></symbol>
+<symbol id="badge-shield" viewBox="0 0 32 32"><path d="M16 2 28 7 27 18Q25 25 16 30 6 25 5 18L4 7Z" fill="#00d9a1" stroke="#ffe053" stroke-width="2.8"/><path d="M16 6v20Q8 21 8 10Z" fill="#0ba0a3"/><path d="M14 9h4v5h5v4h-5v5h-4v-5H9v-4h5Z" fill="#fff"/></symbol>
+<symbol id="badge-ice" viewBox="0 0 32 32"><path d="M16 0 30 8v16l-14 8L2 24V8Z" fill="#00b6f2"/><path d="M16 4v24M6 10l20 12M6 22l20-12M12 6l4 4 4-4M12 26l4-4 4 4M6 14l4-2-1-5M6 18l4 2-1 5M26 14l-4-2 1-5M26 18l-4 2 1 5" stroke="white" fill="none" stroke-width="2.3" stroke-linecap="round"/></symbol>
+<symbol id="badge-magnet" viewBox="0 0 32 32"><path d="M6 25V15a10 10 0 0 1 20 0v10" fill="none" stroke="#ff3566" stroke-width="8"/><path fill="#d2faff" d="M2 21h8v8H2Zm20 0h8v8h-8Z"/><path d="m17 11-5 9h4l-2 9 7-11h-4Z" fill="#ffdf45"/></symbol>
+<symbol id="badge-wings" viewBox="0 0 32 32"><path d="M14 12 0 6q0 6 7 8l-5-1q1 6 8 6l-4 1q2 5 9 4Zm4 0L32 6q0 6-7 8l5-1q-1 6-8 6l4 1q-2 5-9 4Z" fill="#f3efff"/><path fill="#ffcd00" d="m16 6 3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1Z"/></symbol>
+</defs></svg>
+<canvas id="scene" aria-label="Trójwymiarowa trasa Edka"></canvas>
+<section id="front">
+<div id="shade"></div>
+<div id="bar"><a class="dark" id="toGames" aria-label="Wróć do gier" href="/gry/"><svg class="icon"><use href="#back"/></svg><span>Gry</span></a></div>
+<div id="brand"><img src="./logo.png" alt="Edek Kids"></div>
+<div id="actions">
+<svg id="title" viewBox="0 0 600 300" role="img" aria-label="Podłoga to lawa" font-family="Lilita" text-anchor="middle" stroke-linejoin="round">
+ <defs>
+ <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff68a"/><stop offset=".39" stop-color="#ffd440"/><stop offset=".42" stop-color="#ffbf18"/><stop offset="1" stop-color="#ff5c06"/></linearGradient>
+ <linearGradient id="milk" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".51" stop-color="#fffde7"/><stop offset=".55" stop-color="#ffe2b4"/><stop offset="1" stop-color="#ffcea0"/></linearGradient>
+ <text id="a" x="300" y="91" font-size="98" textLength="513" lengthAdjust="spacingAndGlyphs">PODŁOGA TO</text>
+ <text id="b" x="300" y="269" font-size="238" textLength="570" lengthAdjust="spacingAndGlyphs">LAWA</text>
+ </defs>
+ <g fill="#321531" stroke="#321531" stroke-width="26"><use href="#a"/><use href="#b"/></g>
+ <g stroke="#c53a13" stroke-width="12" fill="#c53a13" transform="translate(0 6)"><use href="#b"/></g>
+ <use href="#a" fill="url(#milk)" stroke="#fff" stroke-width="2"/>
+ <use href="#b" fill="url(#warm)" stroke="#fff373" stroke-width="3"/>
+ <path fill="#fffbc5" d="m32 98 6 16 17 6-17 5-6 17-5-17-16-5 16-6zm504 71 4 13 12 4-12 4-4 12-4-12-13-4 13-4z"/>
+</svg>
+<button class="play" id="go"><svg class="icon"><use href="#start"/></svg><span>Graj<span class="solo"> solo</span></span></button>
+<button class="dark" id="multi"><svg class="icon"><use href="#pair"/></svg>Dwóch graczy</button>
+</div>
+<div id="foot">
+ <div class="controls"><kbd>WASD</kbd> Ruch <kbd>Spacja</kbd> Skok <kbd>2 ×</kbd> Podwójny skok</div>
+ <div class="record"><svg class="icon"><use href="#cup"/></svg>Rekord <strong id="best">0 m</strong></div>
+</div>
+</section>
+<div id="hud" hidden></div>
+<div id="tools">
+<button id="rank" aria-label="Profil i ranking" class="dark"><svg class="icon"><use href="#cup"/></svg><span>Profil i ranking</span></button>
+<button id="help" class="dark circle" aria-label="Jak grać?"><svg class="icon"><use href="#info"/></svg></button>
+<button id="sound" class="dark circle" aria-label="Wyłącz dźwięk"><svg class="icon"><use id="wave" href="#snd"/></svg></button>
+<button id="stop" class="dark circle" aria-label="Pauza" hidden><svg class="icon"><use href="#pause"/></svg></button>
+</div>
+<div id="touch" hidden><div id="pad" aria-label="Sterowanie"><i></i></div><button id="jump" aria-label="Skok"><svg class="icon"><use href="#climb"/></svg><span>Skok</span></button></div>
+<div id="veil" hidden>
+<section id="box" role="dialog" aria-modal="true" aria-labelledby="heading">
+ <h2 id="heading"></h2>
+ <p id="numbers"></p>
+ <p id="sub"></p>
+ <div id="helptext" hidden>
+ <div><b>Cel</b> • Skacz coraz wyżej. Liczy się najwyższa wyspa, na której wylądujesz.</div>
+ <div id="move"></div>
+ <div><b>Drugi skok</b> • Wciśnij skok ponownie w powietrzu. Przytrzymaj, żeby skakać przy każdym lądowaniu.</div>
+ <div><b>Gwiazdki</b> • Za 5 dostajesz tarczę na jeden upadek. Jeśli już ją masz, lawa opada o metr. Trzy gwiazdki razem dają od razu 3.</div>
+ <div><b>Magnes i skrzydła</b> • Magnes przyciąga gwiazdki przez 7 sekund. Skrzydła pozwalają skoczyć trzeci raz przez 9 sekund.</div>
+ <div><b>Śnieżynka</b> • Na 5 sekund zamienia lawę w lód. Odbijesz się od niego i wrócisz na wyspę. Tarcza zostaje!</div>
+ <div><b>Wyspy</b> • Różowa trampolina wybija na 3 m. Kiedy wokół Edka znika żółty pierścień, wyspa zaraz się rozpadnie. Skacz dalej!</div>
+ </div>
+ <button class="play" id="main"></button>
+ <div class="row"><button id="again" class="dark">Od początku</button><button id="summary" class="dark">Podsumowanie</button></div>
+ <div class="row"><button id="profile" class="dark">Profil i ranking</button><button id="share" class="dark">Udostępnij</button></div>
+ <div class="row"><button id="menu" class="dark">Menu</button><a id="exit" href="/gry/" class="dark">Wszystkie gry</a></div>
+</section></div>
+<div id="load" role="status">
+<svg class="land" viewBox="0 0 960 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <path fill="#9b2841" d="M0 16l180 139 71-80 80 114 158-15 76 32L740 60l65 76L960 4v256H0Z"/>
+ <path fill="#441942" d="M0 38l96 48 31 70 70-35 132 94 98-21 143 20 57-46 57 21 161-98 38 19 77-46v196H0Z"/>
+ <path fill="#ff5421" stroke="#ffb331" stroke-width="8" d="M0 171 Q155 230 310 201 T630 202T960 182v90H0"/>
+ <path fill="#351638" d="M0 141l100 15 50 61 78-14 145 57H0zm960 20-84 10-53 34-88 5-95 50h320Z"/>
+ <path stroke="#ffce2c" fill="none" stroke-width="6" stroke-linecap="round" d="M300 226q69-18 159 0m18 3 28 2m99-8 43-7"/>
+</svg>
+<div class="branding"><img src="./logo.png" alt="Edek Kids"><span>Podłoga to lawa</span><div class="track"><div id="fuel"></div></div></div>
+</div>
+<script>
+for(let j=0;j<39;j++){
+const spark=document.createElement('i')
+spark.className='spark'
+spark.style.cssText='left:'+((j*37)%99)+'%;animation-delay:-'+((j*1.67)%3.21)+'s;animation-duration:'+(2.6+j%7*.33)+'s'
+document.getElementById('load').append(spark)
+}
+document.querySelector('.branding img').decode().then(()=>document.getElementById('fuel').style.width='51%').catch(()=>{})
+</script>
+</main>
+<script src="./lawa.js"></script>
+</body></html>

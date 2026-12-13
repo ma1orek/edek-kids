@@ -21,7 +21,8 @@
       localStorage.setItem(k, v);
     } catch {}
   };
-  const pick = new URLSearchParams(location.search).get('lang');
+  const query = new URLSearchParams(location.search);
+  const pick = query.get('lang');
   let lang =
     [pick, get('edek.lang')].find(x => ['pl', 'en'].includes(x)) ||
     (/^pl\b/i.test(navigator.language) ? 'pl' : 'en');
@@ -969,6 +970,10 @@
     $('bb').classList.toggle('online', N.ok());
     layout();
     N.refresh();
+    // The Edek Kids duo link opens one local match. Preserve any active private room.
+    if (query.get('gracze') === '2' && scene === 'home' && !modal && !N.active() && !blocked()) {
+      start('two');
+    }
   });
   document.fonts.ready.then(layout);
   requestAnimationFrame(frame);

@@ -128,7 +128,7 @@ setInterval(()=>{
 },285)
 function tools(){
  const play=view==='play'
- $('tools').innerHTML=`<a class="brand" href="/gry/" aria-label="Gry / Games"><img src="/img/edek-kids.svg" alt="Edek Kids"></a>`+
+ $('tools').innerHTML=`<a class="brand" href="/gry/" aria-label="Gry / Games"><img src="/img/edek-world-logo.webp" alt="EDEK World"></a>`+
  (play?'':ib('history','time',T('Historia','History')))+btn('lang',lang.toUpperCase(),'',false,T('Switch to English','Zmień na polski'))+ib('mute',muted?'mute':'sound',muted?T('Włącz dźwięk','Unmute'):T('Wycisz','Mute'))+
  (play?ib('pause','pause',T('Pauza','Pause')):ib('rules','help',T('Zasady','How to play')))
 }
@@ -365,7 +365,7 @@ function popup(key){
 }
 const hide=()=>{if(sheet.open)sheet.close();modal='';audioState()}
 sheet.addEventListener('cancel',e=>{e.preventDefault();if(!blocked())hide()})
-function shareText(){return `Edek Kids · ${document.title} · ${last.score} ${pts()} · ${last.good}/${last.rows.length}${T(' poprawnych odpowiedzi',' correct answers')}`}
+function shareText(){return `EDEK World · ${document.title} · ${last.score} ${pts()} · ${last.good}/${last.rows.length}${T(' poprawnych odpowiedzi',' correct answers')}`}
 // Only the host applies moves. State is versioned per round; peers retry unacknowledged actions.
 const connected=()=>!!P?.connected&&P.players?.includes(P.me)&&P.players.includes(P.host)
 const isHost=()=>connected()&&P.me===P.host

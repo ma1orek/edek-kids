@@ -531,7 +531,7 @@ function makeLayers(){
  }))
  layers.cart=cache(1380,460,()=>{
   g.drawImage(art.cart,0,0,1380,460)
-  g.drawImage(art.logo,565,208,248,137)
+  g.drawImage(art.logo,565,214,248,124)
  })
  layers.tubs=layers.scoops.map(im=>cache(380,178,()=>{
    g.scale(1.48,1.48);g.translate(-570,28)
@@ -1196,7 +1196,7 @@ function league(){
 function share(){
  if(typeof window.EdekWorld?.share==='function'){sdkCall('share');return}
  const web=/^https?:$/.test(location.protocol)&&!['localhost','127.0.0.1'].includes(location.hostname)
- dialog('share',tr('Mój deser','My dessert'),para('Edek Kids · '+tr('Lody Gigant','Mega Scoops'))+'<div class="big">'+points(result.score)+'</div>'+para(result.detail)+para(tr('Ten sam układ','Same challenge')+' #'+result.seed)+
+ dialog('share',tr('Mój deser','My dessert'),para('EDEK World · '+tr('Lody Gigant','Mega Scoops'))+'<div class="big">'+points(result.score)+'</div>'+para(result.detail)+para(tr('Ten sam układ','Same challenge')+' #'+result.seed)+
  (web?'<input id="link" readonly><small>'+tr('Skopiuj adres, żeby zagrać na tym samym układzie.','Copy the link to play the same challenge.')+'</small>':para(tr('Pokaż wynik i wybierz rewanż na tym urządzeniu.','Show your score and play a rematch on this device.')))+choose('result',tr('Wróć','Back'),'left','primary'))
  if(web){let url=new URL(location.pathname,location.origin);url.searchParams.set('seed',String(result.seed));$('link').value=url.href;$('link').onclick=()=>$('link').select()}
 }
@@ -1409,7 +1409,7 @@ function frame(t){
  repaint();lastDraw=t
 }
 async function boot(){
- const entries=Object.entries({lemons:'terrace.webp',harbour:'diorama.webp',titles:'titles.webp',ice:'scoops.webp',chef:'chef.webp',logo:'edek-kids.png',port:'port.webp',sky:'sky.webp',fruit:'fruit.webp',cart:'cart.webp'})
+ const entries=Object.entries({lemons:'terrace.webp',harbour:'diorama.webp',titles:'titles.webp',ice:'scoops.webp',chef:'chef.webp',logo:'edek-world.webp',port:'port.webp',sky:'sky.webp',fruit:'fruit.webp',cart:'cart.webp'})
  await Promise.all(entries.map(([k,url])=>new Promise((resolve,reject)=>{
   const im=art[k]=new Image()
   im.onload=resolve;im.onerror=reject;im.src='media/'+url

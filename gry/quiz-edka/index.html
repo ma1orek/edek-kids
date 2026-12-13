@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09164e">
+<title>Edek’s Big Quiz</title>
+<link rel="canonical" href="https://edek.kids/gry/quiz-edka/">
+<meta name="description" content="Wejdź na scenę z Edkiem! Odpowiadaj na pytania, zdobywaj premie za serię i zagraj z rodziną lub znajomymi.">
+<meta property="og:url" content="https://edek.kids/gry/quiz-edka/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wielki quiz Edka | Edek Kids">
+<meta property="og:description" content="Wejdź na scenę z Edkiem! Odpowiadaj na pytania, zdobywaj premie za serię i zagraj z rodziną lub znajomymi.">
+<meta property="og:image" content="https://edek.kids/gry/quiz-edka/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Wielki quiz Edka", "alternateName": "Edek’s Big Quiz", "url": "https://edek.kids/gry/quiz-edka/", "image": "https://edek.kids/gry/quiz-edka/cover.webp", "inLanguage": ["pl", "en"], "isAccessibleForFree": true, "description": "Wejdź na scenę z Edkiem! Odpowiadaj na pytania, zdobywaj premie za serię i zagraj z rodziną lub znajomymi.", "genre": "Wiedza", "gamePlatform": "Web browser", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4}}</script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
+<link rel="icon" href="logo.png">
+<link rel="preload" href="arena.webp" as="image">
+<link rel="preload" href="icons.webp" as="image">
+<link rel="stylesheet" href="stage.css">
+</head>
+<body data-view="home">
+<div class="set" aria-hidden="true">
+ <div class="wall"></div><div class="comet"></div><div class="sparkles"></div>
+</div>
+<main id="quiz">
+ <header id="tools"></header>
+ <div id="scene">
+  <div id="actor" aria-hidden="true">
+    <div class="portal"></div>
+    <div class="gems"><i class="art i15"></i><i class="art i14"></i><i class="art i14"></i></div>
+    <canvas id="edek"></canvas>
+    <div class="desk"><img src="/img/edek-kids.svg" alt=""><i></i></div>
+  </div>
+  <section id="main"></section>
+ </div>
+</main>
+<div id="fx" aria-hidden="true"></div>
+<dialog id="sheet"></dialog>
+<div id="say" aria-live="polite"></div>
+<script src="bank.js"></script>
+<script src="quiz.js"></script>
+<script src="show.js" defer></script>
+</body></html>

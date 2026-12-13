@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#081835">
+  <title>Uratuj Edka! | Edek Kids</title>
+<link rel="canonical" href="https://edek.kids/gry/uratuj-edka/">
+<meta name="description" content="Osłoń Edka jedną kreską. Odbij drony, złap robota w locie i pokonaj trzech szefów. Stuknij w dobrym momencie, by uwolnić impuls!">
+<meta property="og:url" content="https://edek.kids/gry/uratuj-edka/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Uratuj Edka! | Edek Kids">
+<meta property="og:description" content="Osłoń Edka jedną kreską. Odbij drony, złap robota w locie i pokonaj trzech szefów. Stuknij w dobrym momencie, by uwolnić impuls!">
+<meta property="og:image" content="https://edek.kids/gry/uratuj-edka/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Uratuj Edka!", "alternateName": "Save Edek!", "url": "https://edek.kids/gry/uratuj-edka/", "image": "https://edek.kids/gry/uratuj-edka/cover.webp", "inLanguage": ["pl", "en"], "isAccessibleForFree": true, "description": "Osłoń Edka jedną kreską. Odbij drony, złap robota w locie i pokonaj trzech szefów. Stuknij w dobrym momencie, by uwolnić impuls!", "genre": "Łamigłówki", "gamePlatform": "Web browser", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 1}}</script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="game.css">
+  <script defer src="flight.js"></script>
+</head>
+<body>
+<main id="rescue">
+  <canvas id="isles" aria-hidden="true"></canvas>
+  <svg id="sketch" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="crystal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="0.5" stop-color="#a8f8ff"/><stop offset="1" stop-color="#5184d0"/></linearGradient>
+      <linearGradient id="sun" x2="1" y2="0"><stop stop-color="#ffa524"/><stop offset=".38" stop-color="#ffec66"/><stop offset="1" stop-color="#ff7427"/></linearGradient>
+    </defs>
+    <g id="paper" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="hintBack" stroke="#06397399" stroke-width="9" stroke-dasharray="2 16"/>
+      <path id="hint" stroke="#ecffff" stroke-width="5" stroke-dasharray="2 16"/>
+      <g id="ink">
+        <path id="shock" stroke="#7cfaff" stroke-width="25" opacity="0"/>
+        <path stroke="#3b99ff80" stroke-width="26"/>
+        <path stroke="#15295e" stroke-width="18" transform="translate(0 1)"/>
+        <path stroke="#006dff" stroke-width="16"/>
+        <path stroke="#00f5ff" stroke-width="11"/>
+        <path stroke="#faffff" stroke-width="5" transform="translate(0 -1)"/>
+        <path id="bolts" stroke="#fff" stroke-dasharray="12 62" stroke-width="8"/>
+      </g>
+      <g id="pointer">
+        <circle r="18" stroke="#cdffff" stroke-width="2.5" fill="#13cfff5c"/>
+        <circle r="7" fill="#fff"/>
+        <g transform="rotate(43)">
+          <path d="M0 0L-11 -22V-83Q-10 -98 0 -98Q10 -98 11 -83V-22Z" fill="url(#crystal)" stroke="#0a214c" stroke-width="4"/>
+          <path d="M-11 -24V-79H11V-24Z" fill="url(#sun)" stroke="#0a214c" stroke-width="2"/>
+          <path d="M-12 -72H12V-83H-12Z" fill="url(#crystal)" stroke="#0a214c" stroke-width="2"/>
+          <path d="M0 0L-5 -11H5Z" fill="#042649"/>
+          <path d="M-6 -66V-31" stroke="#fff6bb" stroke-width="3"/>
+        </g>
+      </g>
+      <g id="cursor"><circle r="15" stroke="#122f67" stroke-width="7"/><circle r="15" stroke="#fff" stroke-width="3"/><circle r="4" fill="#122f67"/></g>
+    </g>
+  </svg>
+  <div id="surface" tabindex="0" role="application" aria-describedby="instruction"></div>
+  <header id="hud">
+    <div id="identity"><a id="mark" href="/gry/" aria-label="Gry / Games"><img src="/img/edek-kids.svg" alt="Edek Kids"></a><h1 id="gameName"></h1></div>
+    <div id="tools">
+      <button id="sound" class="tile" data-do="sound"></button>
+      <button id="help" class="tile" data-do="help"></button>
+      <button id="pause" class="tile" data-do="pause"></button>
+    </div>
+    <div id="caption">
+      <div id="route"><span id="number"></span><span id="stage"></span></div>
+      <div id="mission"><i id="pen"></i><span id="instruction" aria-live="polite"></span><b id="timebar"></b></div>
+    </div>
+  </header>
+  <div id="reward" aria-live="polite"></div>
+  <div id="notice" role="status"></div>
+  <footer id="dock">
+    <button class="tile" id="map" data-do="levels"><i id="grid"></i><span id="level"></span></button>
+    <div id="meter">
+      <div id="inkTop"><i id="drop"></i><span id="inkTitle"></span><b id="remaining"></b></div>
+      <div id="bar"><div id="fill"></div><i class="marker s3"></i><i class="marker s2"></i><i class="marker s1"></i></div>
+    </div>
+    <button class="tile" id="dice" data-do="random"></button>
+    <button class="tile" id="redo" data-do="hint"></button>
+    <button id="pulse" data-do="pulse"><i id="bolt"></i><span id="tap"></span></button>
+  </footer>
+  <div id="curtain" hidden>
+    <section id="card" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+  </div>
+</main>
+<script src="physics.js"></script>
+<script src="levels.js"></script>
+<script src="scenery.js"></script>
+<script src="actors.js"></script>
+<script src="sound.js"></script>
+<script src="play.js"></script>
+</body>
+</html>

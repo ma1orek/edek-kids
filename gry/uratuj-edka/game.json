@@ -1,0 +1,23 @@
+{
+  "id": "uratuj-edka",
+  "title": {
+    "pl": "Uratuj Edka!",
+    "en": "Save Edek!"
+  },
+  "description": {
+    "pl": "Osłoń Edka jedną kreską. Odbij drony, złap robota w locie i pokonaj trzech szefów. Stuknij w dobrym momencie, by uwolnić impuls!",
+    "en": "Draw one line to protect Edek. Bounce bots, catch him in midair and beat three bosses. Time your tap to unleash a pulse!"
+  },
+  "category": {
+    "pl": "Łamigłówki",
+    "en": "Puzzles"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 990,
+  "accent": "#23CFFF",
+  "icon": "✏️",
+  "players": 1
+}

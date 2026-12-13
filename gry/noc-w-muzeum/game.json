@@ -1,0 +1,11 @@
+{
+  "id": "noc-w-muzeum",
+  "title": {"pl":"Noc w muzeum","en":"Museum After Dark"},
+  "description": {"pl":"Zbierz gwiazdki w trzech salach. Gdy miś zaświeci latarką, zamień Edka w eksponat!","en":"Collect stars in three galleries. When the bear shines his torch your way, turn Edek into an exhibit!"},
+  "category": {"pl":"Skradanka","en":"Stealth"},
+  "unit": {"pl":"pkt","en":"pts"},
+  "target": 2250,
+  "accent": "#55E2F8",
+  "icon": "🏛️",
+  "players": 1
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#38c5ff">
+<title>Lody Gigant | Edek Kids</title>
+<link rel="canonical" href="https://edek.kids/gry/lody-gigant/">
+<meta name="description" content="Pomóż Edkowi ułożyć wieżę lodów wyższą niż dachy. Łap gałki w rożek, uważaj na wiatr i odkryj dziewięć smaków!">
+<meta property="og:url" content="https://edek.kids/gry/lody-gigant/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lody Gigant | Edek Kids">
+<meta property="og:description" content="Pomóż Edkowi ułożyć wieżę lodów wyższą niż dachy. Łap gałki w rożek, uważaj na wiatr i odkryj dziewięć smaków!">
+<meta property="og:image" content="https://edek.kids/gry/lody-gigant/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Lody Gigant", "alternateName": "Mega Scoops", "url": "https://edek.kids/gry/lody-gigant/", "image": "https://edek.kids/gry/lody-gigant/cover.webp", "inLanguage": ["pl", "en"], "isAccessibleForFree": true, "description": "Pomóż Edkowi ułożyć wieżę lodów wyższą niż dachy. Łap gałki w rożek, uważaj na wiatr i odkryj dziewięć smaków!", "genre": "Zręcznościowe", "gamePlatform": "Web browser", "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2}}</script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
+<link rel="icon" href="media/edek-kids.png">
+<link rel="stylesheet" href="scoops.css">
+<script defer src="rig.js"></script>
+<script defer src="scoops.js"></script>
+</head>
+<body>
+<main id="game">
+ <canvas id="scene"></canvas>
+ <a id="brand" href="/gry/" aria-label="Gry / Games"><img src="/img/edek-kids.svg" alt="Edek Kids"></a>
+ <div id="tools">
+   <button id="collection" class="chip"></button>
+   <button id="mute" class="circle"></button>
+   <button id="question" class="circle">?</button>
+   <button id="pause" class="circle" hidden></button>
+ </div>
+ <div id="home">
+  <h1 id="title"></h1><p id="promise"></p>
+  <div id="actions">
+   <button class="primary" id="solo" disabled></button>
+   <button class="secondary" id="duo" disabled></button>
+   <div id="record"></div>
+  </div>
+ </div>
+ <section id="hud" hidden>
+   <div id="stats"><div id="score"></div><div id="height"></div></div>
+   <div id="weather"></div><div id="lives"></div><div id="mission"></div>
+   <div id="taste"></div>
+   <div id="turn"></div>
+   <div id="controls">
+    <div id="coach"></div>
+    <div id="pad">
+      <button id="left" class="circle"></button>
+      <button id="drop" class="primary"></button>
+      <button id="right" class="circle"></button>
+    </div>
+   </div>
+   <button id="serve" class="chip" hidden></button>
+ </section>
+ <div id="veil" hidden><section role="dialog" aria-modal="true" aria-labelledby="heading" id="card"></section></div>
+ <div id="status" role="status" aria-live="polite"></div>
+</main>
+</body>
+</html>

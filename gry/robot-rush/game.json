@@ -1,0 +1,11 @@
+{
+  "id":"robot-rush",
+  "title":{"pl":"Roboty na start!","en":"Robo Rumble Run"},
+  "description":{"pl":"Pobiegnij z Edkiem wśród chmur. Przeskakuj przeszkody, łap błyskawice i walcz o puchar w finale. Graj solo lub ze znajomymi.","en":"Race through the clouds with Edek. Leap over obstacles, collect lightning bolts and sprint for the cup in the final. Play solo or with friends."},
+  "category":{"pl":"Wyścigi","en":"Racing"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":2750,
+  "accent":"#22BDF5",
+  "icon":"🏁",
+  "players":4
+}

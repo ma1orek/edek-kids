@@ -1,0 +1,8 @@
+{
+  "id":"kanapa",
+  "title":{"pl":"Wnosimy kanapę!","en":"Couch Crew!"},
+  "description":{"pl":"Złap z Edkiem drugi koniec kanapy. Skręcajcie w ciasnych drzwiach, wskoczcie do windy i dowieźcie kota na dywan!","en":"Grab the other end of Edek’s couch. Pivot through tight doors, ride the lift and get the cat to the rug!"},
+  "category":{"pl":"Współpraca","en":"Co-op"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":1650,"accent":"#FF526A","icon":"🛋️","players":2
+}

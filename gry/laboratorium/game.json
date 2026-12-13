@@ -1,0 +1,14 @@
+{
+ "id": "laboratorium",
+ "title": {"pl":"Laboratorium Edka","en":"Edek’s Critter Lab"},
+ "description": {
+  "pl":"Połącz Puszka z piorunem i sprawdź, kto wyskoczy z chmury iskier. Łącz stworki dalej, zbieraj je w atlasie i wymieniaj się kodami odkryć.",
+  "en":"Mix Puff with a lightning bolt and see who pops out of the sparks. Mix your critters again, fill your atlas and swap discovery codes."
+ },
+ "category":{"pl":"Kreatywne","en":"Creative"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":1000,
+ "accent":"#7455F9",
+ "icon":"🧪",
+ "players":1
+}

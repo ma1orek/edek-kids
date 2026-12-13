@@ -1,0 +1,40 @@
+@font-face{font-family:Nunito;src:url('fonts/nunito-latin-800-normal.woff2');font-weight:800;font-display:swap;}
+@font-face{font-family:Nunito;src:url('fonts/nunito-latin-ext-800-normal.woff2');font-weight:800;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Baloo;src:url('fonts/baloo-2-latin-800-normal.woff2');font-weight:800;font-display:swap;}
+@font-face{font-family:Baloo;src:url('fonts/baloo-2-latin-ext-800-normal.woff2');font-weight:800;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:Lilita;src:url('fonts/lilita-one-latin-400-normal.woff2');font-weight:400;font-display:swap;}
+@font-face{font-family:Lilita;src:url('fonts/lilita-one-latin-ext-400-normal.woff2');font-weight:400;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{color-scheme:dark;--sky:#67f8ff;--gold:#ffda46;--title:Lilita,Arial,sans-serif;--copy:Nunito,Arial,sans-serif;--th:max(3vh,14px)}
+body{margin:0;color:white;background:#10092d;font:800 17px/1.26 var(--copy);overscroll-behavior:none}
+body,button{-webkit-user-select:none;user-select:none}
+button{color:inherit;font:inherit;position:relative;cursor:pointer;border:none;touch-action:manipulation;display:inline-flex;align-items:center;justify-content:center;gap:.45em;background:linear-gradient(#483092,#2d1f6c);border-radius:18px;box-shadow:inset 0 0 0 2px #c7aeff57,0 4px #180d4c,0 7px 12px #08012155;padding:10px 16px;transition:transform .15s,filter .15s;min-height:44px}
+button:focus-visible{outline:3px solid white;outline-offset:3px}
+button:disabled{opacity:.52;cursor:default}
+@media(hover:hover){button:hover:enabled{filter:brightness(1.16);transform:translateY(-2px)}}
+button:active:enabled{transform:translateY(3px) scale(.98);filter:brightness(.93)}
+svg{width:1.28em;height:1.28em;flex:none;vertical-align:middle}
+h1,h2,h3,p{margin:0}
+#fx{z-index:5}
+#fx i{position:absolute;left:var(--x);top:-24px;width:9px;height:16px;border-radius:3px;background:var(--c);transform:rotate(30deg);animation:fall var(--s) linear both}
+@keyframes fall{to{transform:translate(var(--dx),115vh) rotate(710deg)}}
+#say{position:fixed;left:50%;transform:translateX(-50%);bottom:7%;background:#100638;padding:14px;border:2px solid #c6caff;border-radius:18px;pointer-events:none;z-index:9;text-align:center}
+#say:empty{display:none}
+
+
+dialog{width:min(92vw,540px);max-height:88vh;max-height:88dvh;border:none;overscroll-behavior:contain}
+dialog::backdrop{background:#0b032beb;backdrop-filter:blur(4px)}
+dialog h2{margin-bottom:20px;padding-right:40px}
+dialog p{margin:12px 0;font-size:16px;line-height:1.42}
+dialog button[data-a=close]:first-child{float:right;position:sticky;z-index:3;top:0;padding:10px;background:#211053}
+.row{width:100%;margin-bottom:11px;text-align:left;justify-content:space-between}
+article{padding:12px;border-radius:18px;background:#1c0c53;margin:12px 0}
+article p{margin:6px 0;font-size:15px;color:#e8e2ff}
+.green{color:#66ffba}
+.shareable{user-select:text;-webkit-user-select:text}
+.starwin,.collection summary,.collection .lit{color:var(--gold)}
+.collection{margin:10px 0}
+.collection summary{padding:10px;cursor:pointer;background:#1f105e;border-radius:12px}
+.collection div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;font-size:14px;color:#d4cbff;margin-bottom:12px}
+
+

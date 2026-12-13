@@ -1,0 +1,11 @@
+{
+  "id":"edek-geo",
+  "title":{"pl":"Edek Geo","en":"Edek Geo"},
+  "description":{"pl":"Obróć globus, znajdź miejsca ze zdjęć i zbierz z Edkiem 40 pieczątek. Graj solo lub we dwoje!","en":"Spin the globe, find real places from photos and collect 40 stamps with Edek. Play solo or with a friend!"},
+  "category":{"pl":"Geografia","en":"Geography"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":4800,
+  "accent":"#21D4FA",
+  "icon":"🌍",
+  "players":2
+}

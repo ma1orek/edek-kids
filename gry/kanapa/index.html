@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#38c5fd">
+<title>Couch Crew! | Edek World</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="cc">
+<canvas id="world"></canvas>
+<section id="home" hidden>
+ <div id="brand"><img src="logo.png" alt="Edek Kids"><strong>WORLD</strong></div>
+ <div id="progress" hidden></div>
+ <h1 id="title"></h1>
+ <div id="select">
+  <div id="choose"><button id="prev" class="circle"></button><div id="label"></div><button id="next" class="circle"></button></div>
+  <div id="modes"><button class="big gold" id="solo"></button><button class="big blue" id="duo"></button><button class="big deep" id="room" hidden></button></div>
+ </div>
+</section>
+<section id="hud" hidden>
+ <div id="status"><div id="watch"></div><div id="stars"></div></div>
+ <div id="guide"></div>
+ <div id="goal"></div>
+ <div id="stress"><div></div></div>
+ <div id="tips"></div>
+ <div id="bubble" role="status" hidden></div>
+ <div id="touch"></div>
+ <canvas id="route" width="270" height="160"></canvas>
+</section>
+<div id="tools">
+ <button class="circle" id="lang" hidden></button>
+ <button class="circle" id="help" hidden>?</button>
+ <button class="circle" id="sound" hidden></button>
+ <button class="circle" id="again" hidden></button>
+ <button class="circle" id="pause" hidden></button>
+</div>
+<div id="elevator" hidden><div></div><div></div><b></b></div>
+<div id="cinema" hidden><strong></strong><button class="circle" id="skip"></button></div>
+<div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+<div id="load"><img src="logo.png" alt="Edek Kids"><div class="loader"></div></div>
+</main>
+<script defer src="game.js"></script>
+</body></html>
+

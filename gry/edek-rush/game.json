@@ -1,0 +1,15 @@
+{
+  "id": "edek-rush",
+  "title": { "pl": "Edek Rush: Tower Defence", "en": "Edek Rush: Tower Defence" },
+  "description": {
+    "pl": "Uratuj piknik Edka! Zraszaj ścieżki, łap mrówki w bańki i podmuchem odsuń królową od koszyka. Czekają trzy mapy i tryb bez końca.",
+    "en": "Save Edek’s picnic! Soak the paths, catch ants in bubbles and blow the queen away from the basket. Try three maps or play endless waves."
+  },
+  "category": { "pl": "Strategiczne", "en": "Strategy" },
+  "unit": { "pl": "pkt", "en": "pts" },
+  "target": 9700,
+  "accent": "#12C7BB",
+  "icon": "🐜",
+  "players": 1
+}
+

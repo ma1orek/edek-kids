@@ -1,0 +1,23 @@
+{
+  "id": "krolestwo-edka",
+  "title": {
+    "pl": "Królestwo Edka",
+    "en": "Edek’s Clockwork Kingdom"
+  },
+  "description": {
+    "pl": "Ułóż trójki obok zębatek, zmień kierunek spadania klejnotów i zbuduj Edkowi most przez 24 komnaty zamku.",
+    "en": "Match gems next to gears, turn gravity and build a bridge for Edek through 24 clockwork rooms."
+  },
+  "category": {
+    "pl": "Łamigłówki",
+    "en": "Puzzles"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 4800,
+  "accent": "#FFB739",
+  "icon": "🏰",
+  "players": 1
+}

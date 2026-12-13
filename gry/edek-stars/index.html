@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#111642">
+<title>Edek Stars | Edek World</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="space"><img src="assets/sky.webp" alt="" id="sky"></div>
+<div id="frame"></div><div id="field"></div>
+<canvas id="web"></canvas><canvas id="fx"></canvas>
+<main id="app">
+ <div id="brand"><svg viewBox="0 0 56 48" fill="none" stroke="currentColor" stroke-width="3"><circle cx="28" cy="24" r="20" fill="#4355ee"/><path d="M7 25C-16 46 65 21 47 17" stroke="#52efff" stroke-linecap="round"/><path d="M12 19 Q13 14 19 14H37 Q44 14 44 20V24 Q44 29 38 29H18 Q12 29 12 23Z" stroke-width="2" fill="#101437"/><path d="M18 22H26 M30 22H38" stroke="#7cfaff" stroke-width="4" stroke-linecap="round"/></svg><span>EDEK <b>WORLD</b></span></div>
+ <div id="tools">
+  <button id="achieve"></button><button id="party" hidden></button><button id="help">?</button><button id="sound"></button><button id="pause" hidden></button>
+ </div>
+ <section id="home">
+  <div id="title">
+   <h1 aria-label="Edek Stars"><span data-t="EDEK">EDEK</span><strong data-t="STARS">STARS</strong></h1>
+   <div id="pitch"></div>
+  </div>
+  <div id="dock">
+   <div id="avatars"></div>
+   <div id="skill"><div id="name"></div><div id="ability"></div><div id="description"></div></div>
+   <div id="launch">
+    <div id="arena"><button id="prev"></button><span id="map"></span><button id="next"></button></div>
+    <button class="primary" id="play"></button>
+   </div>
+  </div>
+  <button id="react"></button>
+  <div id="room" hidden></div>
+ </section>
+ <section id="match" hidden>
+  <div id="scorebar"><div id="blue"><span>★</span><b>0</b><div></div></div><div id="clock">1:00</div><div id="pink"><b>0</b><span>★</span><div></div></div></div>
+  <div id="notice"></div><div id="count"></div>
+  <div id="footer"><div id="keys"></div><span id="info"></span><div id="actions"><button id="dash"></button><button id="power"></button></div></div>
+  <div id="pad"><div id="stick"></div></div>
+ </section>
+ <div id="dialog" hidden><div id="panel" role="dialog" aria-modal="true"></div></div>
+ <div id="toast" role="status"></div>
+</main>
+<script src="stars.js"></script>
+</body></html>

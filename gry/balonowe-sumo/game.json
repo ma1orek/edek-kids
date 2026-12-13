@@ -1,0 +1,14 @@
+{
+  "id": "balonowe-sumo",
+  "title": { "pl": "Balonowe sumo", "en": "Bubble Bump" },
+  "description": {
+    "pl": "Wskocz z Edkiem do dmuchanej kuli! Odbijaj się od sprężyn, łap wiatr i wybij pięciu rywali za burtę.",
+    "en": "Hop into a bubble with Edek! Bounce off springs, ride the wind and bump five rivals overboard."
+  },
+  "category": { "pl": "Zręcznościowe", "en": "Arcade" },
+  "unit": { "pl": "pkt", "en": "pts" },
+  "target": 2000,
+  "accent": "#078BFF",
+  "icon": "🫧",
+  "players": 4
+}

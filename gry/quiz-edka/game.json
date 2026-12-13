@@ -1,0 +1,8 @@
+{
+ "id": "quiz-edka",
+ "title": {"pl": "Wielki quiz Edka", "en": "Edek’s Big Quiz"},
+ "description": {"pl": "Wejdź na scenę z Edkiem! Odpowiadaj na pytania, zdobywaj premie za serię i zagraj z rodziną lub znajomymi.", "en": "Take the stage with Edek! Answer questions, earn streak bonuses and play with family or friends."},
+ "category": {"pl": "Wiedza", "en": "Trivia"},
+ "unit": {"pl": "pkt", "en": "pts"},
+ "target": 2000, "accent": "#8555FF", "icon": "🎤", "players": 4
+}

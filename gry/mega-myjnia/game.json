@@ -1,0 +1,23 @@
+{
+  "id": "mega-myjnia",
+  "title": {
+    "pl": "Mega Myjnia",
+    "en": "Super Wash"
+  },
+  "description": {
+    "pl": "Chwyć myjkę Edka! Zmyj błoto z trzech pojazdów i znajdź ukryte naklejki.",
+    "en": "Grab Edek’s washer! Rinse the mud off three vehicles and find the hidden stickers."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1400,
+  "accent": "#15CBE5",
+  "icon": "🫧",
+  "players": 1
+}

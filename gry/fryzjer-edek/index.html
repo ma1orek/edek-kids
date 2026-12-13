@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#ffa6b7">
+<title>Edek’s Salon | Edek World</title>
+<link rel="icon" href="edek-kids.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="salon.js"></script>
+</head>
+<body>
+<main id="salon">
+ <canvas id="scene" tabindex="0"></canvas>
+ <div id="safe">
+  <div id="brand"><img src="edek-kids.png" alt="Edek Kids"><strong>EDEK WORLD</strong></div>
+  <div id="customers"></div>
+  <nav id="controls">
+    <button id="album"></button><button id="music"></button><button id="sound"></button><button id="help"></button>
+  </nav>
+  <section id="ticket">
+   <div id="order">
+    <h2 id="guest"></h2>
+    <div id="wishes"></div>
+    <div id="wild"></div>
+   </div>
+   <button id="mode"></button>
+  </section>
+  <div id="bottom">
+   <button id="undo"></button>
+   <div id="kit"><div id="tools"></div><div id="options" hidden></div></div>
+   <button id="done"></button>
+  </div>
+  <output id="hint" aria-live="polite"></output>
+ </div>
+ <div id="shade" hidden><section role="dialog" aria-modal="true" id="sheet" tabindex="-1"></section></div>
+</main>
+</body></html>

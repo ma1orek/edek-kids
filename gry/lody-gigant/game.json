@@ -1,0 +1,14 @@
+{
+  "id": "lody-gigant",
+  "title": {"pl": "Lody Gigant", "en": "Mega Scoops"},
+  "description": {
+    "pl": "Pomóż Edkowi ułożyć wieżę lodów wyższą niż dachy. Łap gałki w rożek, uważaj na wiatr i odkryj dziewięć smaków!",
+    "en": "Help Edek stack ice cream above the rooftops. Catch scoops in your cone, watch the wind and discover nine flavours!"
+  },
+  "category": {"pl": "Zręcznościowe", "en": "Arcade"},
+  "unit": {"pl": "pkt", "en": "pts"},
+  "target": 2400,
+  "accent": "#FF4278",
+  "icon": "🍦",
+  "players": 1
+}

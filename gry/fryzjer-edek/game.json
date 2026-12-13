@@ -1,0 +1,11 @@
+{
+  "id": "fryzjer-edek",
+  "title": {"pl":"Edek fryzjer","en":"Edek’s Salon"},
+  "description": {"pl":"Przytnij grzywkę, zakręć loki i wyczaruj kolorowe pasemka. Spełnij trzy życzenia zwierzaka albo wymyśl własną fryzurę!","en":"Trim bangs, curl locks and paint bright streaks. Make your pet’s three wishes come true or invent a style of your own!"},
+  "category": {"pl":"Kreatywne","en":"Creative"},
+  "unit": {"pl":"pkt","en":"pts"},
+  "target": 1200,
+  "accent": "#FF679B",
+  "icon": "✂️",
+  "players": 1
+}

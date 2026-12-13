@@ -1,0 +1,23 @@
+{
+  "id": "uratuj-edka",
+  "title": {
+    "pl": "Uratuj Edka!",
+    "en": "Save Edek!"
+  },
+  "description": {
+    "pl": "Jedną kreską odbij kulki, zatrzymaj rój albo złap spadającego Edka. Zbierz diament i oszczędzaj atrament!",
+    "en": "Draw one line to bounce marbles, stop a swarm or catch Edek. Grab the gem and save ink!"
+  },
+  "category": {
+    "pl": "Łamigłówki",
+    "en": "Puzzles"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 990,
+  "accent": "#23CFFF",
+  "icon": "✏️",
+  "players": 1
+}

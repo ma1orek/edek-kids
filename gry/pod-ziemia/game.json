@@ -1,0 +1,8 @@
+{
+  "id":"pod-ziemia",
+  "title":{"pl":"Edek pod ziemią","en":"Edek Digs Deep"},
+  "description":{"pl":"Wierć tunele, zbieraj kryształy i przywróć światło zapomnianym miastom. Ile zdążysz odkryć na jednej baterii?","en":"Drill tunnels, collect crystals and bring light back to forgotten cities. How far can you go on one charge?"},
+  "category":{"pl":"Przygoda","en":"Adventure"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":3200,"accent":"#46E4FF","icon":"💎","players":1
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><!-- EW-START --><meta charset="utf-8"><script src="/js/language.js"></script><meta name="ew-device" content="guest"><script src="/js/edek-world.js"></script><!-- EW-END -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#09133c">
+<title>Edek Digs Deep | Edek World</title>
+<link rel="icon" href="edek-kids.png">
+<link rel="stylesheet" href="art.css">
+</head>
+<body>
+<main id="game">
+ <canvas id="world" aria-hidden="true"></canvas>
+ <section id="home" hidden>
+  <div id="brand" aria-label="Edek World"><img src="edek-kids.png" alt="Edek Kids"><span>WORLD</span></div>
+  <nav id="nav"></nav>
+  <div id="start">
+   <h1><span id="name">EDEK</span><span id="title"></span></h1>
+   <div id="actions"></div>
+  </div>
+ </section>
+ <section id="play" hidden>
+  <div id="hud"></div>
+  <div id="goal"></div>
+  <div id="tip" role="status"></div>
+  <div id="pad"></div>
+  <div id="use"></div>
+ </section>
+ <div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+ <div id="note" role="status"></div>
+</main>
+<script src="mine.js"></script>
+<script src="sound.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body></html>

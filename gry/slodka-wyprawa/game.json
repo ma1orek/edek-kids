@@ -1,0 +1,23 @@
+{
+  "id": "slodka-wyprawa",
+  "title": {
+    "pl": "Słodka Wyprawa",
+    "en": "Sweet Expedition"
+  },
+  "description": {
+    "pl": "Połącz słodycze, zmień kierunek wiatru i poprowadź Edka przez sześć krain. Na szlaku czeka 48 zagadek!",
+    "en": "Match sweets, turn the wind and guide Edek through six lands filled with 48 puzzles!"
+  },
+  "category": {
+    "pl": "Logiczne",
+    "en": "Puzzle"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 12500,
+  "accent": "#FF477C",
+  "icon": "🍭",
+  "players": 1
+}

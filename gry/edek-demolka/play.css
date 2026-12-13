@@ -1,0 +1,147 @@
+@font-face{font-family:Lilita;src:url('lilita-one-latin-400-normal.woff2')}
+@font-face{font-family:Lilita;src:url('lilita-one-latin-ext-400-normal.woff2');unicode-range:U+0100-024F}
+@font-face{font-family:Baloo;src:url('baloo-2-latin-800-normal.woff2');font-weight:800}
+@font-face{font-family:Baloo;src:url('baloo-2-latin-ext-800-normal.woff2');font-weight:800;unicode-range:U+0100-024F}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none;background:#59d1ff}
+#bounce-app{position:fixed;inset:0;isolation:isolate;color:#fff;--ink:#221949;--night:#221952;--white:#fffefa;--yellow:#fff483;--dx:clamp(12px,2.1vw,36px);--u:clamp(14px,min(2.48vh,2vw),23px);--base:clamp(10px,2vh,24px);font:800 var(--u)/1.23 Baloo,sans-serif;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;touch-action:none}
+#bounce-app *{box-sizing:border-box}
+#bounce-app [hidden]{display:none!important}
+#park,#face,#popup,#safe{position:absolute;inset:0;width:100%;height:100%}
+#park{touch-action:none}
+#safe,#face,#popup{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);pointer-events:none}
+#face{inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);width:auto;height:auto;padding:0}
+#bounce-app svg{width:1.28em;height:1.28em;flex:none;vertical-align:middle}
+#bounce-app button,#bounce-app a{outline:none;font:inherit;pointer-events:auto;text-decoration:none;cursor:pointer;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:.32em;white-space:nowrap;line-height:1;border:3px solid var(--ink);border-radius:1.25em;background:linear-gradient(#574b9d,#38317a);box-shadow:inset 0 2px #ffffff57,0 .21em var(--ink),0 .34em .16em #28134933;padding:.54em .94em;min-height:43px;transition:filter .15s,transform .15s;touch-action:manipulation}
+#bounce-app button:hover,#bounce-app a:hover{filter:brightness(1.11);transform:translateY(-2px)}
+#bounce-app button:active,#bounce-app a:active{transform:translateY(3px) scale(.97)}
+#bounce-app button:focus-visible,#bounce-app a:focus-visible{outline:4px solid white;outline-offset:4px}
+#bounce-app .gold{color:var(--ink);background:linear-gradient(#fff883,#ffdf29 49%,#ffb217);box-shadow:inset 0 3px #fffcc8,inset 0 -4px #ff8e14,0 .2em var(--ink),0 .31em .2em #22155542}
+#bounce-app .pink{background:linear-gradient(#ff939c,#ff416a 60%,#ea2b5b)}
+#bounce-app .aqua{background:linear-gradient(#83ffff,#29d9e8 61%,#00abc9);color:var(--ink)}
+#bounce-app .circle{border-radius:100%;width:2.55em;height:2.55em;min-height:42px;min-width:42px;padding:0}
+#bounce-app .off{color:#d8dbeb;background:#41406f;position:relative}
+#bounce-app .off:after{content:'';position:absolute;top:8%;width:4px;height:85%;transform:rotate(-43deg);background:#ff607e;box-shadow:0 0 0 2px var(--ink);border-radius:5px}
+#bounce-app .flex{display:flex;align-items:center;justify-content:center;gap:.62em}
+#bounce-app .bar{position:absolute;top:var(--base);left:var(--dx);right:var(--dx);display:flex;align-items:flex-start;justify-content:space-between}
+#bounce-app .brand{display:grid;place-items:center;transform:rotate(-5deg);width:clamp(84px,9vw,145px);filter:drop-shadow(0 3px 1px #170f4844)}
+#bounce-app .brand img{width:100%;filter:drop-shadow(2px 0 white) drop-shadow(-2px 0 white) drop-shadow(0 2px white) drop-shadow(0 -2px white)}
+#bounce-app .brand b{font:1.04em Lilita,sans-serif;letter-spacing:.13em;margin-top:-3%;position:relative;background:var(--ink);padding:.03em .57em .08em .7em;border-radius:20px}
+#bounce-app .home{position:absolute;inset:auto 0 3.5%;display:grid;justify-items:center;gap:clamp(9px,1.9vh,21px)}
+#bounce-app .heroButton{font:clamp(26px,min(5.4vh,4.2vw),60px)/1 Lilita,sans-serif;padding:.37em 1.24em;min-width:7.22em;border-width:4px;text-transform:uppercase;letter-spacing:.025em;gap:.31em}
+#bounce-app .heroButton svg{width:1em;height:1em}
+#bounce-app .stats{font-size:.98em;color:var(--yellow);padding:.28em .92em;gap:.44em}
+#bounce-app .stats img,#bounce-app .miniIcon{width:1.56em;height:1.56em;object-fit:contain}
+#bounce-app .stats i{width:2px;height:1em;background:#ffffff4f;margin:0 .25em}
+#bounce-app .pill{display:flex;align-items:center;justify-content:center;gap:.5em;background:#231b53f5;padding:.42em .86em;border:2px solid #ffffffce;box-shadow:0 4px 0 #30205850;border-radius:2em}
+#bounce-app .home .pill{padding:.16em .80em}
+#bounce-app .meters{position:absolute;top:var(--base);left:50%;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:.44em}
+#bounce-app .meters .pill{min-height:2.8em;padding:.35em .76em}
+#bounce-app .score{font:1.4em Lilita,sans-serif;color:var(--yellow);min-width:2.2em;text-align:center}
+#bounce-app .sub{font-size:.8em;color:#a8fbff}
+#bounce-app .meters .toys{display:flex;gap:.16em}
+#bounce-app .toys img{width:2em;height:2em;border-radius:100%;background:#7261ac;box-shadow:inset 0 0 0 2px #fff6}
+#bounce-app .toys .saved{background:#80ffc9;box-shadow:0 0 0 2px #04eb95}
+#bounce-app .jumpDots{display:flex;gap:.19em}
+#bounce-app .jumpDots span{display:inline-flex;background:linear-gradient(#4efffa,#159ceb);border-radius:100%;border:2px solid #97fffe;padding:1px}
+#bounce-app .jumpDots svg{width:1em;height:1em}
+#bounce-app .used{opacity:.22}
+#bounce-app .guideLine{position:absolute;inset:auto 0 3.6%;display:grid;gap:.72em;justify-items:center;text-align:center}
+#bounce-app .guideLine .pill{max-width:96vw;padding:.38em 1.04em}
+#bounce-app .guideLine .gold,#bounce-app .guideLine .aqua{font-size:1.32em;min-width:7.2em}
+#bounce-app .tip{color:var(--yellow);font-size:1.1em}
+#bounce-app .nameplate{position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--base) + 3.42em);text-align:center;white-space:nowrap;font-size:1.04em;line-height:1.05;color:#fff;text-shadow:0 2px var(--ink),0 -2px var(--ink),2px 0 var(--ink),-2px 0 var(--ink),1px 3px 4px #1a284999}
+#bounce-app .nameplate span{color:#ffeb6d}
+#bounce-app .nameplate strong{display:block;color:white;font:1.14em Lilita;margin-top:.25em}
+#bounce-app .titleStub{display:none}
+#popup{background:#170d45a8;display:flex;align-items:center;justify-content:center;pointer-events:auto;touch-action:pan-y}
+#bounce-app .panel{border-radius:1.8em;padding:1.37em 1.46em 1.42em;background:linear-gradient(160deg,#494097,#282165 68%);border:4px solid #f7f1ff;box-shadow:0 0 0 5px #221544,0 13px #1d124d,0 16px 40px #160938aa,inset 0 5px #ffffff2e;color:white;max-height:91%;overflow:auto;touch-action:pan-y;max-width:min(91%,27em);width:100%;text-align:center;scrollbar-width:thin;position:relative;overscroll-behavior:contain}
+#bounce-app .panel>*{margin-top:0;margin-bottom:.62em}
+#bounce-app .panel>*:last-child{margin-bottom:0}
+#bounce-app h1,#bounce-app h2{font:2.2em/1.05 Lilita,sans-serif;color:#fffbd5;text-shadow:0 3px #201345;font-weight:400}
+#bounce-app h2{font-size:1.42em}
+#bounce-app .panel p{font-size:1.04em}
+#bounce-app .panel .stars{gap:0;display:flex;align-items:center;justify-content:center;margin:.18em 0}
+#bounce-app .stars img{height:3.76em;width:3.76em}
+#bounce-app .stars img:nth-child(2){height:4.7em;width:4.7em;margin:-.5em -.2em 0}
+#bounce-app .dim{opacity:.26;filter:grayscale(1)}
+#bounce-app .panel .bigScore{font:3.1em/1 Lilita;color:var(--yellow);margin:.18em 0;text-shadow:0 4px #21154e}
+#bounce-app .panel .record{color:#acfdf4}
+#bounce-app .panel .details{background:#100c383d;border-radius:1em;padding:.62em;display:flex;align-items:center;justify-content:space-evenly;gap:.5em}
+#bounce-app .details b{display:block;color:var(--yellow);font:1.4em Lilita}
+#bounce-app .panel .actions{margin-top:1em}
+#bounce-app .panel .links{margin-top:1em;flex-wrap:wrap}
+#bounce-app .panel .links button{font-size:.92em;min-height:39px;padding:.42em .68em}
+#bounce-app .panel.map{max-width:min(94%,39em)}
+#bounce-app .worlds{display:grid;grid-template-columns:repeat(4,1fr);gap:.72em}
+#bounce-app .worlds button{position:relative;display:grid;place-items:center;min-width:0;padding:.53em .15em;gap:.19em;background:linear-gradient(#47a7e7,#2956b8);border-radius:1.1em}
+#bounce-app .worlds .w1{background:linear-gradient(#f48382,#bd4385)}
+#bounce-app .worlds .w2{background:linear-gradient(#9b67eb,#5e3fc5)}
+#bounce-app .worlds .picked{border-color:#ffeb68}
+#bounce-app .worlds b{font:1.65em Lilita;text-shadow:0 2px #381456}
+#bounce-app .worlds small{font-size:.8em;white-space:normal;line-height:1.16}
+#bounce-app .worlds .stars img{width:1.42em;height:1.42em;margin:0}
+#bounce-app .worlds .stars{margin:0}
+#bounce-app .steps{display:grid;gap:.5em;text-align:left}
+#bounce-app .steps div{display:flex;align-items:center;gap:.65em}
+#bounce-app .steps svg,#bounce-app .steps img{flex:none;color:#ffed78;width:2em;height:2em}
+#bounce-app .panel input{font:inherit;color:var(--ink);padding:.65em .8em;border:none;border-radius:.72em;width:100%;user-select:text;-webkit-user-select:text}
+#bounce-app .small{font-size:.92em;color:#cef1ff}
+@media (max-aspect-ratio:93/100){
+ #bounce-app{--u:clamp(14px,min(4.3vw,2.17vh),22px);--base:clamp(11px,2.37vh,27px);--dx:3.2vw}
+ #bounce-app .home{bottom:4.1%;gap:1.8vh}
+ #bounce-app .heroButton{font-size:clamp(24px,8.75vw,39px)}
+ #bounce-app .meters{top:calc(var(--base) + 3.4em)}
+ #bounce-app .meters .pill{padding:.3em .65em;min-height:2.68em}
+ #bounce-app .nameplate{top:calc(var(--base) + 6.4em);font-size:1.13em}
+ #bounce-app .guideLine{bottom:5%;gap:1.15em}
+ #bounce-app .guideLine .pill{max-width:91vw;padding:.68em 1.23em}
+ #bounce-app .guideLine .aqua,#bounce-app .guideLine .gold{font-size:1.22em}
+ #bounce-app .titleStub{display:block;font:1.16em Lilita;text-shadow:0 2px #20224d;color:#fff;position:absolute;left:50%;transform:translateX(-50%);top:calc(var(--base) + .61em);white-space:nowrap}
+ #bounce-app .worlds{grid-template-columns:repeat(3,1fr)}
+ #bounce-app .panel{padding:1.24em .88em}
+ #bounce-app .panel .links{gap:.42em}
+ #bounce-app .panel .links button{font-size:.9em;padding:.4em .5em}
+ #bounce-app .panel .actions button{padding:.62em .7em}
+}
+@media(max-height:500px) and (min-aspect-ratio:93/100){
+ #bounce-app{--u:clamp(13px,3.8vh,17px);--base:8px;--dx:1.8vw}
+ #bounce-app .brand{width:clamp(67px,11vw,94px)}
+ #bounce-app .brand b{font-size:.88em}
+ #bounce-app .home{gap:2.3vh;bottom:2.2%}
+ #bounce-app .heroButton{font-size:clamp(20px,5.9vh,29px);min-height:36px;border-width:3px}
+ #bounce-app .home .flex button{min-height:31px;padding:.46em .78em}
+ #bounce-app .home .stats{font-size:.89em}
+ #bounce-app .nameplate{font-size:.9em;top:calc(var(--base) + 3.58em)}
+ #bounce-app .circle{min-height:36px;min-width:36px;border-width:2px}
+ #bounce-app .meters .pill{min-height:2.38em;padding:.2em .53em}
+ #bounce-app .guideLine{bottom:2.2%;gap:.46em}
+ #bounce-app .guideLine .pill{padding:.21em .7em}
+ #bounce-app .guideLine .gold,#bounce-app .guideLine .aqua{font-size:1.06em;min-height:35px}
+ #bounce-app .panel{max-width:40em;padding:.72em 1em}
+ #bounce-app .panel>*{margin-bottom:.5em}
+ #bounce-app .panel .stars{display:inline-flex;vertical-align:middle}
+ #bounce-app .panel .bigScore{display:inline-block;vertical-align:middle;margin-left:.72em;font-size:2.6em}
+ #bounce-app .panel h1{font-size:1.86em;margin-bottom:.24em}
+ #bounce-app .panel .actions,#bounce-app .panel .links{margin-top:.55em}
+ #bounce-app .panel button{min-height:35px}
+ #bounce-app .worlds button{padding:.35em}
+ #bounce-app .worlds b{font-size:1.27em}
+}
+@media(max-width:365px){
+ #bounce-app .circle{min-width:36px;min-height:36px}
+ #bounce-app .titleStub{font-size:1.02em}
+ #bounce-app .meters .pill{padding:.22em .52em}
+ #bounce-app .guideLine .gold,#bounce-app .guideLine .aqua{font-size:1.07em}
+ #bounce-app .panel .links button{font-size:.87em}
+}
+@media(prefers-reduced-motion:reduce){#bounce-app *{transition:none!important}}
+
+@media(min-aspect-ratio:93/100){
+ #bounce-app .guideLine{display:flex;align-items:center;justify-content:center;bottom:3.3%;gap:.76em}
+ #bounce-app .guideLine .pill{font-size:1.04em}
+}
+@media(min-aspect-ratio:93/100) and (max-height:500px){
+ #bounce-app .guideLine{bottom:3.8%}
+ #bounce-app .guideLine .pill{font-size:.96em}
+}
+

@@ -13,7 +13,7 @@
    window.ewLanguage = en ? 'en' : 'pl'
    document.querySelector('link[href^="/duet/gra.css"]').href = base + 'sieciowa.css?v=46c50e64'
    document.getElementById('dialog').append(document.getElementById('duetHelp').content)
-   game.src = base + 'sieciowa.js?v=002392a0'
+   game.src = base + 'sieciowa.js?v=98392d13'
    // Anulowanie otwarcia pustego pokoju powinno przywrócić aktualne wydanie gry lokalnej.
    addEventListener('DOMContentLoaded', () => {
      const dialog = document.getElementById('ew-party')?.shadowRoot?.querySelector('dialog')

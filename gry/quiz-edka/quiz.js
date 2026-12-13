@@ -204,7 +204,7 @@ function begin(mode){
 }
 function startLocal(){
  if(started===M.rid)return
- started=M.rid;pending=null;last=null;tick=0
+window.EdekParty?.hideResults?.(); started=M.rid;pending=null;last=null;tick=0
  sdk('start');jingle('start')
 }
 function move(i,action){
@@ -275,6 +275,9 @@ function finish(){
  last={...info,mode:M.mode,rows,at:Date.now(),best,stars}
  rounds=[last,...rounds].slice(0,20);set('history',rounds)
  change('result');jingle('party');burst(60)
+ if(net())party()?.showResults?.(live().map(i=>({id:M.ids[i],score:M.people[i].sum})),{
+   details:true,rematch:()=>{ack=[];begin('online')}
+ })
  sdk('finish',{score:last.score,detail:`${modeName(M.mode)} · ${last.good}/${rows.length} · ${T('seria','streak')} ${last.top}`})
 }
 function board(){

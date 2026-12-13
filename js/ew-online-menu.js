@@ -66,6 +66,16 @@
     menu.scrollTop = 0
   }
   open.addEventListener('click', show)
+  // Wejście z profilu. Po zamknięciu można wrócić do katalogu.
+  function fromProfile() {
+    if (location.hash === '#online' && !menu.open) show()
+  }
+  menu.addEventListener('close', () => {
+    if (location.hash === '#online') history.replaceState(null, '', location.pathname + location.search)
+  })
+  window.addEventListener('hashchange', fromProfile)
+  window.addEventListener('pageshow', fromProfile)
+  if (document.readyState === 'complete') fromProfile()
 
   // strefa.js builds the floating navigation after this script.
   document.addEventListener('DOMContentLoaded', () => {

@@ -47,7 +47,7 @@
      seen = performance.now()
      own = []; remote = []; other = [0,0]; pending = []; history = []
      resultSent = false
-     held = !guest
+window.EdekParty?.hideResults?.();     held = !guest
      document.body.dataset.coop = guest ? '2' : '1'
      running = true
      try { engine.begin(seed,guest) } finally { running = false }
@@ -64,6 +64,7 @@
        if (engine.finished() && !resultSent) {
          resultSent = true
          engine.result?.()
+         if(ready())party.showResults?.(party.state.players.map(id=>({id,score:engine.score()})),{team:true,details:true})
        }
      } finally { running = false }
    }

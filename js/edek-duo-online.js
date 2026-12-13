@@ -114,6 +114,7 @@ function loaded(){
  else dialog(t('Wyzwij znajomego','Challenge a friend'),t('Przejedź trasę jak najdalej. Potem wyślij znajomemu link: pojedzie obok Twojego ducha.','Ride as far as you can. Then send your friend a link: they will race your ghost.'),t('Start','Start'),start)
 }
 function close(){
+ if(mode==='net')P?.hideResults?.()
  clearInterval(countTimer);clearInterval(sendTimer);cancelAnimationFrame(frame)
  lanes.forEach(L=>L.sec.remove());lanes=[];state='off';meReady=peerReady=false
  box.hidden=true;freeze(false)
@@ -138,6 +139,7 @@ function start(){
  begin()
 }
 function begin(){
+ if(mode==='net')P?.hideResults?.()
  remote={events:mode==='ghost'&&ghost?ghost.moves.slice():[],t:0,at:performance.now(),rc:0,m:0,done:false,ended:false};local={m:0,done:false};clock=0;acc=0;moves=[];saved=null
  for(const L of lanes){L.sec.classList.remove('out');L.out.textContent='0 m';L.api.start(seed)}
  if(mode==='net'&&P?.justStarted)return play()
@@ -200,6 +202,9 @@ function finish(){
  const a=local.m
  if(mode==='net'){
   const b=remote.m
+  if(P.showResults?.([{id:st().me,score:a},{id:peer(),score:b}],{
+   unit:'m',rematch:()=>{state='ready';start()}
+  }))return
   dialog(a===b?t('Remis!','Draw!'):a>b?t('Wygrywasz!','You win!'):t('Wygrywa ','Winner: ')+peerName()+'!',
    t('Ty','You')+' · '+a+' m   /   '+peerName()+' · '+b+' m',isHost()?t('Rewanż','Rematch'):'',()=>{state='ready';start()})
   if(!isHost())rules.textContent+='   •   '+t('Rewanż włącza gospodarz.','The host starts the rematch.')

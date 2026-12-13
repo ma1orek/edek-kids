@@ -88,6 +88,10 @@
   if(!people.get(own())?.done)return
   const over=list.every(p=>p.done)
   panel.hidden=true;panel.style.display='none'
+  if(over&&P.showResults){
+   if(end.open)end.close()
+   if(P.showResults(list.map(p=>({id:p.id,score:p.value}))))return
+  }
   end.querySelector('h2').textContent=over?t('Wyniki','Results'):t('Twój wynik jest gotowy!','You finished!')
   const lines=list.map(p=>{
    const line=node('div','line'+(p.id===own()?' mine':''))
@@ -126,6 +130,7 @@
   }
  }
  function stop(){
+  P.hideResults?.()
   clearInterval(clock);round=0;people.clear();game()?.stop?.()
   if(root){end.close();root.host.remove();root=null}
  }

@@ -1,71 +1,331 @@
 <!doctype html>
 <html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mój profil | EDEK World</title><meta name="robots" content="noindex">
+<title>Mój profil | EDEK World</title><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="robots" content="noindex">
 <link rel="icon" href="/img/edek-kids.png">
-<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
 <script src="/js/ek-rounds.js?v=3"></script>
 <style>
 @font-face{font-family:Lilita;src:url(/fonts/lilita-one-latin-400-normal.woff2)}
 @font-face{font-family:Lilita;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F}
-@font-face{font-family:Nunito;font-weight:600;src:url(/fonts/nunito-latin-600-normal.woff2)}@font-face{font-family:Nunito;font-weight:600;src:url(/fonts/nunito-latin-ext-600-normal.woff2);unicode-range:U+0100-024F}@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/nunito-latin-800-normal.woff2)}@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/nunito-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:Nunito;font-weight:600;src:url(/fonts/nunito-latin-600-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:600;src:url(/fonts/nunito-latin-ext-600-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/nunito-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;src:url(/fonts/nunito-latin-ext-800-normal.woff2);unicode-range:U+0100-024F}
 *{box-sizing:border-box}
-html{background:#10163b}
-body{margin:0;min-height:100vh;background:linear-gradient(160deg,#1b3a8f,#10163b 60%) no-repeat;color:#fff;font:600 16px/1.4 Nunito,system-ui,sans-serif}
-main{max-width:760px;margin:0 auto;padding:20px 16px 60px;display:grid;gap:18px}
-h1,h2{font-family:Lilita,system-ui,sans-serif;font-weight:400;margin:0;letter-spacing:.3px}
-h1{font-size:clamp(26px,6vw,36px)}h2{font-size:22px;margin-bottom:10px}
-section{background:#ffffff12;border:1px solid #ffffff24;border-radius:24px;padding:18px}
-p{margin:0 0 8px;color:#d8e6ff}small{color:#a9bde8}
-button,select,input,a.btn{min-height:44px;border:0;border-radius:14px;font:inherit;font-weight:800;padding:9px 14px;cursor:pointer}
-button,a.btn{background:#66e8f3;color:#0c1a47;text-decoration:none;display:inline-flex;align-items:center}
-button.sun,a.sun{background:#ffd848;box-shadow:0 3px #f29116}
-button.ghost{background:#ffffff1f;color:#fff}
-select,input{background:#eef7ff;color:#0d204c}
-input{text-transform:uppercase;letter-spacing:2px;width:11ch}
-.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.av{width:var(--s,56px);height:var(--s,56px);border-radius:50%;flex:none;background:var(--c);display:inline-block;overflow:hidden;box-shadow:inset 0 -6px 0 #0002}
-.av img{width:100%;height:100%;object-fit:cover;display:block}
-.big{--s:112px}
-.pick{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:10px}
-.pick button{padding:0;min-height:0;background:none;border-radius:50%;outline:3px solid transparent}
-.pick button[aria-pressed=true]{outline-color:#ffd848}
-.pick .av{--s:100%;aspect-ratio:1;width:100%;height:auto}
-ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-li{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0b1440a8;border-radius:16px;padding:10px 12px}
-li .grow{flex:1;min-width:170px}
-li b{display:block}
-.mates{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
-.mates span{display:inline-flex;gap:5px;align-items:center;background:#ffffff14;border-radius:12px;padding:2px 8px 2px 2px;font-size:14px}
-.mates .av{--s:26px}
-.place{font-family:Lilita,system-ui;font-size:22px;color:#ffe454;min-width:3.2ch;text-align:right}
-output{font:bold 28px ui-monospace,monospace;letter-spacing:4px;color:#ffe454}
-[hidden]{display:none!important}
-.note{font-size:14px}
+:root{color-scheme:dark;--sky:#71f5ff;--light:#ccdefe;--l:Lilita,system-ui,sans-serif}
+html{background:#080f39}
+body{margin:0;min-height:100vh;isolation:isolate;position:relative;background:radial-gradient(ellipse at 90% 60%,#28216a90,transparent 58%),linear-gradient(180deg,#0f2675,#0b1552 60%,#080f39);color:white;font:600 16px/1.4 Nunito,system-ui,sans-serif}
+.land{position:absolute;inset:0 0 auto;z-index:-1;height:clamp(670px,56vw,1000px);background:linear-gradient(180deg,#070e4233,transparent 32%,#0a145039 50%,#0b1553 97%),url("/ew/lagoon.webp") center top/cover no-repeat;mask-image:linear-gradient(#000 75%,transparent);pointer-events:none}
+main{width:min(1060px,94%);margin:auto;padding:calc(12px + env(safe-area-inset-top)) 0 max(56px,env(safe-area-inset-bottom));display:grid;grid-template-columns:100%;gap:20px}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+#home{display:flex;justify-self:center;filter:drop-shadow(0 5px 5px #080a49aa)}
+#home img{width:clamp(132px,13vw,164px);height:auto}
+button,a,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,.btn,input{border:0;min-height:45px;padding:10px 17px;border-radius:16px;font:800 16px/1.15 Nunito,system-ui;letter-spacing:.03px}
+button,.btn{cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:8px;color:#fff;text-decoration:none;background:#304e9e;transition:filter .15s,transform .15s}
+button:disabled{opacity:.65;cursor:progress}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(hover:hover){button:hover:not(:disabled),.btn:hover{filter:brightness(1.13);transform:translateY(-2px)}}
+button:active:not(:disabled),a.btn:active{transform:translateY(2px) scale(.98)}
+.ghost,.close{background:linear-gradient(#334da0e8,#213677ef);border:1px solid #738cd5;box-shadow:0 3px 0 #070f45bb,inset 0 1px 0 #ffffff18}
+header .btn{font:400 18px var(--l);border-radius:24px;padding:10px 20px;min-height:46px;white-space:nowrap;letter-spacing:.3px}
+#back{justify-self:start}#online{justify-self:end}
+.gold,.aqua{font-family:var(--l);font-weight:400;font-size:18px;letter-spacing:.4px}
+.gold{background:linear-gradient(#fff584 0%,#ffda40 42%,#ffb617 100%);box-shadow:inset 0 2px 0 #fff7b4,0 4px #db6907,0 7px 12px #10083455;color:#341c4c}
+.aqua{background:linear-gradient(#99ffff,#39e6fd 62%,#23c9ef);box-shadow:inset 0 2px 0 #d9ffff,0 4px #0973bf,0 6px 12px #0c0b473d;color:#091f59}
+.ico{width:21px;height:21px;overflow:visible;flex:none;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.star,.trophy{stroke:none;filter:drop-shadow(0 3px 3px #1e074366)}
+.hero{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 46px;justify-items:center;position:relative;margin:0 auto 4px;width:min(100%,895px);padding-bottom:0}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0 -4% -8%;background:radial-gradient(ellipse at center,#05094888,#0d105340 62%,transparent 72%);pointer-events:none}
+.portrait{position:relative;display:grid;place-items:center;--size:clamp(178px,15.2vw,220px);width:var(--size);aspect-ratio:1}
+.portrait:before{content:"";position:absolute;inset:-9%;background:radial-gradient(circle,#fff7a6 20%,#ffc52566 50%,#ff78f922 60%,transparent 72%);border-radius:50%;filter:blur(8px)}
+.orb{width:100%;aspect-ratio:1;border-radius:50%;position:relative;padding:8px;background:linear-gradient(155deg,#fffadb 4%,#ffe652 30%,#fd9700 52%,#fffda5 73%,#ec7c09);box-shadow:inset 0 2px white,inset 0 -3px #de6d06,0 3px 1px 3px #502475,0 9px 16px #0a084e8a}
+.av{width:var(--s,52px);height:var(--s,52px);border-radius:50%;flex:none;display:inline-grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 42% 23%,#ffffff66,transparent 60%),var(--c);box-shadow:inset 0 -6px 0 #160b551e,inset 0 2px #fff7}
+.av img{width:100%;height:100%;display:block;object-fit:contain;object-position:bottom;filter:drop-shadow(1px 4px 3px #200f504a)}
+.big{--s:100%;border:4px solid #40205c;background:radial-gradient(circle at 45% 28%,#fff8,transparent 58%),repeating-conic-gradient(from 6deg at 50% 67%,#ffffff1d 0 13deg,transparent 14deg 26deg),var(--c)}
+.big img{width:94%;height:94%;align-self:end}
+.tw{display:block;position:absolute;z-index:1;width:13%;height:15%;background:#fffad2;clip-path:polygon(50% 0,62% 35%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 35%);animation:sparkle 3s ease-in-out infinite}
+.tw.a{left:3%;top:9%}.tw.b{left:-10%;top:27%;width:7%;height:8%;animation-delay:-.7s}.tw.c{right:-2%;bottom:16%;animation-delay:-1s}.tw.d{right:-9%;bottom:35%;width:8%;height:10%;animation-delay:-2s}
+@keyframes sparkle{50%{transform:scale(.62) rotate(15deg);opacity:.68}}@keyframes pop{0%{transform:scale(.87) rotate(-6deg)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+.score{width:clamp(205px,19.5vw,245px);min-height:103px;position:relative;padding:12px 12px 12px 4px;display:flex;align-items:center;justify-content:center;gap:8px;border:2px solid #98d7ff88;border-radius:29px;background:linear-gradient(160deg,#4036aff7,#151553f7 77%);box-shadow:inset 0 2px #ffffff28,inset 0 -5px #19105a88,0 5px 0 #121442b0,0 10px 22px #0a10475c;text-align:center}
+.score.place{justify-self:end}.score.points{justify-self:start}
+.score .ico{width:32%;height:auto;aspect-ratio:1;transform:rotate(-9deg)}
+.score.points .ico{transform:rotate(11deg)}
+.score div{display:grid;gap:4px}
+.score b{font:400 clamp(38px,3.8vw,52px)/1 var(--l);letter-spacing:.5px;color:#fff185;text-shadow:0 3px #be5c0d,0 5px #240e4f;white-space:nowrap}
+.score b.long{font-size:clamp(24px,2.4vw,36px)}.score span{font-size:16px;font-weight:800;line-height:1.15;color:white}
+h1,h2,h3{font:400 28px/1.08 var(--l);letter-spacing:.4px;margin:0}
+h1{grid-column:1/-1;font-size:clamp(42px,4.4vw,66px);text-align:center;line-height:1.12;max-width:100%;overflow-wrap:anywhere;letter-spacing:1px;padding:8px 0 5px;text-shadow:0 4px #2b125c,0 6px #16094e,0 6px 22px #09052a;-webkit-text-stroke:5px #201256;paint-order:stroke fill}
+h2{display:flex;align-items:center;gap:10px}h2 .ico{width:28px;height:28px;color:var(--sky)}h2 .trophy{width:32px;height:32px}
+h3{font-size:21px;margin:23px 0 8px}p{margin:10px 0;color:#d9e7ff}small{color:#c0d4ff}
+.card,dialog{padding:24px 26px;border-radius:29px;background:linear-gradient(140deg,#21368af7,#132462f7 75%);box-shadow:inset 0 2px #fff1,inset 0 -4px #0d15504d,0 7px 16px #04072738;border:1px solid #687ec9;min-width:0}
+.workshop{display:grid;grid-template-columns:1.35fr 1fr;gap:27px;background:radial-gradient(ellipse at 6% 0,#4754bf8c,transparent 55%),linear-gradient(127deg,#252f85fa,#101b59fa);border:2px solid #859bee;box-shadow:0 5px 0 #10103b9c,inset 0 2px #ffffff22,0 12px 32px #07062152}
+.avatarEdit,.nickEdit{min-width:0}.nickEdit{padding-left:26px;border-left:1px solid #90abec66}
+.pick{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:15px 0 12px}
+.pick button{position:relative;padding:0;aspect-ratio:1;min-height:0;border-radius:22px;background:linear-gradient(150deg,#5768c3,#2e409b);border:2px solid #728aea;box-shadow:inset 0 -4px #1010442e,0 3px 2px #0a135b94}
+.pick img{width:94%;height:94%;object-fit:contain;filter:drop-shadow(0 4px 2px #0b134672);position:absolute}
+.pick button[aria-pressed=true]{background:linear-gradient(#fff9a3,#ffb31e);border-color:#ffeb60;box-shadow:0 0 0 2px #fff7ab,0 0 16px #ffbd224a}
+.pick .tick{position:absolute;display:none;right:-5px;bottom:-6px;background:#ffe55a;color:#34235c;width:24px;height:24px;align-items:center;justify-content:center;border-radius:50%;border:2px solid #31245f}
+.pick .tick .ico{width:16px;height:16px;stroke-width:4}
+.pick [aria-pressed=true] .tick{display:flex}
+.colors{display:grid;grid-template-columns:repeat(8,1fr);align-items:center;gap:6px;max-width:100%}
+.colors button{position:relative;background:none;min-height:44px;padding:0;color:#1b2058}
+.colors button:before{content:"";position:absolute;width:min(90%,37px);aspect-ratio:1;background:radial-gradient(ellipse at 33% 16%,#fff9,transparent 40%),var(--c);border-radius:50%;box-shadow:inset 0 -4px #18002f26,0 3px 0 #060e45,0 0 0 2px #050f4d}
+.colors .ico{visibility:hidden;z-index:1;stroke-width:4}
+.colors [aria-pressed=true]:before{box-shadow:inset 0 -4px #18002f26,0 0 0 3px #191357,0 0 0 6px #fff}
+.colors [aria-pressed=true] .ico{visibility:visible}
+.words{display:grid;grid-template-columns:1.18fr 1fr;gap:9px;margin:20px 0}
+.words button,input{color:#11205c;background:linear-gradient(white,#deedff);box-shadow:0 4px #879cdd,inset 0 2px white;font-size:18px;min-width:0}
+.words button{justify-content:space-between;padding:15px 12px;gap:3px}
+.words span{overflow-wrap:anywhere}.words .ico{width:17px}
+.actions,.row,.dialogHead,#leagueForm{display:flex;align-items:center;gap:14px}
+.actions .aqua{flex:none;--dice:#74f6fe}
+#save{display:flex;align-items:center;gap:5px;color:#a6f4ce;font-size:14px;line-height:1.15}
+#save .ico{width:18px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.leagueName{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:13px 0}
+.leagueName strong,li b{display:block;font-weight:800;overflow-wrap:anywhere;font-size:18px}
+.leagueName small{display:block;font-size:14px}
+.leagueName button{font-size:14px;padding:9px 13px}.leagueName .ico{width:17px}
+.note{font-size:15px;color:#d3dfff;line-height:1.32}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+ul:not(:empty){margin-top:14px}
+li{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:linear-gradient(120deg,#0c1754,#101b51);border-radius:20px;padding:12px;box-shadow:0 1px #8099ee55}
+li .grow{flex:1;min-width:105px}li small{font-size:14px;line-height:1.25;display:block}
+li .btn{font-size:16px;min-height:40px;padding:8px 14px;gap:6px;border-radius:13px}
+li .place{font:400 25px var(--l);min-width:44px;text-align:center;color:#ffdf57}
+li .pointsN{font:400 21px var(--l);color:#7ef4ff;vertical-align:middle}
+li .ico.play{width:15px;height:15px}.wide{width:100%;margin-top:14px}em{font:400 19px var(--l);color:var(--sky);background:#101955;padding:3px 10px;border-radius:30px}
+.mates{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+.mates>span{display:inline-flex;gap:6px;align-items:center;background:#4057a075;border-radius:24px;padding:4px 10px 4px 4px;font-size:15px}.mates .av{--s:33px}
+details.card{padding:0 25px}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 0}
+summary::-webkit-details-marker{display:none}summary h2{font-size:22px}details[open] summary>.ico{transform:rotate(180deg)}details[open]{padding-bottom:24px}
+.row{flex-wrap:wrap;margin:15px 0}
+output{font:bold 26px ui-monospace,monospace;letter-spacing:3px;color:#ffe454}
+#codeIn{width:14ch;letter-spacing:2px;text-transform:uppercase}#del{color:#ffd4e3}
+dialog{background:linear-gradient(150deg,#3649aa,#111d59);color:white;width:min(580px,94%);margin:auto;max-height:88dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#03032ebe;backdrop-filter:blur(6px)}
+.dialogHead{justify-content:space-between;margin-bottom:15px}.dialogHead h2{font-size:24px}
+.close{padding:10px;min-width:44px;border-radius:100%}
+#choices{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+#choices button{background:#192966;box-shadow:inset 0 -3px #090e39;min-height:50px;padding:10px 6px;font-size:17px}
+#choices [aria-pressed=true]{background:#ffdf57;color:#1c174d;box-shadow:inset 0 -3px #f08a0c}
+#leagueForm input{flex:1}#leagueForm .gold{flex:none}
+[hidden],.note:empty{display:none!important}
+@media(max-width:980px){
+ .hero{gap:0 23px}.score{width:200px}.score span{font-size:15px}.workshop{gap:16px;grid-template-columns:1.18fr 1fr}
+ .card{padding:20px}.nickEdit{padding-left:16px}.words button{font-size:16px;padding:14px 10px}.pick{gap:7px}.pick button{border-radius:15px}
+ .cols{gap:14px}.cols .card{padding:17px}.colors button:before{width:min(82%,32px)}li{gap:8px}
+}
+@media(max-width:790px){
+ .land{height:620px;background-size:auto 100%}.workshop{grid-template-columns:1fr;gap:20px}.nickEdit{padding:18px 0 0;border:0;border-top:1px solid #84a1e66b}
+ .words{margin:13px 0 16px}.cols{grid-template-columns:1fr}.cols .card{padding:19px}
+ main{max-width:640px;gap:15px}.score{width:165px;gap:4px;min-height:84px;border-radius:24px}
+ .score span{font-size:12px}.score b{font-size:37px}.hero{gap:0 14px}.portrait{--size:155px}
+ header .btn{font-size:16px;padding:10px 14px}#home img{width:116px}.hero{margin:0}
+ .colors button:before{width:min(82%,36px)}.pick{gap:9px}
+}
+@media(max-width:570px){
+ main{width:94%;padding-top:calc(8px + env(safe-area-inset-top));gap:13px}
+ .land{height:410px;background-size:100% 100%,auto 100%;background-position:center top}
+ header .btn{min-height:43px;padding:8px 11px;font-size:14px;gap:5px;letter-spacing:.1px}header .btn .ico{width:17px;height:17px}
+ #home img{width:clamp(87px,25vw,113px)}
+ .portrait{--size:clamp(111px,32vw,155px)}.orb{padding:5px}.big{border-width:3px}
+ .hero{gap:0 10px;margin:7px 0 0}
+ .score{width:100%;display:grid;justify-items:center;gap:0;min-height:0;padding:19px 2px 9px;border-radius:19px;margin-top:15px;border-width:1px}
+ .score .ico{position:absolute;width:37px;top:-21px}
+ .score b{font-size:clamp(27px,7vw,36px);line-height:1.1}.score b.long{font-size:clamp(15px,4.7vw,24px)}
+ .score span{font-size:clamp(10.5px,2.8vw,13px)}.score div{gap:3px}
+ h1{font-size:clamp(28px,8.7vw,44px);padding:10px 0 5px;letter-spacing:.3px;-webkit-text-stroke-width:4px}
+ h2{font-size:23px;gap:8px}h2 .ico{width:23px;height:23px}
+ .card,.cols .card{border-radius:23px;padding:15px}.workshop{gap:12px}.pick{gap:6px;margin:13px 0 9px}.pick button{border-radius:13px}.pick .tick{width:19px;height:19px;border-width:1px}
+ .nickEdit{padding-top:13px}.colors{gap:0}.colors button:before{width:min(70%,33px)}.colors [aria-pressed=true]:before{box-shadow:0 0 0 2px #191357,0 0 0 4px #fff}
+ .words button{padding:11px 9px;font-size:16px;border-radius:13px}.words{margin:11px 0 14px}.actions{gap:12px;padding-bottom:4px}
+ #save{font-size:13px}.actions .aqua{font-size:16px;min-height:42px}
+ .note{font-size:14px}.leagueName strong,li b{font-size:16px}li .btn,.leagueName button{padding:8px 10px;font-size:14px;min-height:43px}
+ li .av{--s:45px}li .place{min-width:32px}li{padding:10px 8px}
+ details.card{padding:0 18px}details.card[open]{padding-bottom:15px}summary h2{font-size:20px}
+ dialog{border-radius:23px;padding:16px}#choices{grid-template-columns:repeat(2,1fr);gap:7px}#choices button{font-size:16px;min-height:45px}
+}
+@media(max-width:406px){#online span,#back span{font-size:0}#back span:after{font-size:15px;content:"Gry"}html[lang=en] #back span:after{content:"Games"}#online span:after{font-size:15px;content:"Online"}}
+@media(max-width:360px){.workshop{padding:12px}.pick{grid-template-columns:repeat(3,1fr);gap:6px}.pick button{aspect-ratio:1.58}.hero{gap:0 7px}.score span{font-size:10px}.words button{font-size:14px}.words{gap:6px}.score b{font-size:24px}#save{font-size:12px}.actions{gap:7px}#choices button{font-size:14px}.colors button:before{width:68%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Transparentne marginesy poszczególnych ujęć kończą się na różnych wysokościach. */
+.big,.av{position:relative}
+.av img{position:absolute;inset:auto 0 0;margin:auto;transform-origin:50% 0}
+.av img[src$="/0.webp"],.av img[src$="/5.webp"]{transform:scale(1.11)}
+.av img[src$="/1.webp"]{transform:scale(1.255)}
+.av img[src$="/3.webp"]{transform:scale(1.16)}
+.pick img{width:93%;height:93%;bottom:2%}
+.pick button{overflow:visible}
+.pick button[data-pose="0"] img,.pick button[data-pose="5"] img{bottom:-5%}
+.pick button[data-pose="1"] img{bottom:-11%}
+.pick button[data-pose="3"] img{bottom:-6%}
+@media(min-width:570px){.pick button[data-pose="1"] img{bottom:-12%}}
+
+.ownForm{display:flex;align-items:stretch;gap:8px;margin:12px 0 0}.ownForm input{flex:1;font-size:17px;min-height:44px;width:100%;padding:10px 12px}.ownForm input::placeholder{color:#53649f;font-weight:600;opacity:1}.ownForm .gold{font-size:17px}
+#hint{font-size:13px;font-weight:600;margin:9px 0 5px;color:#d2e3ff}#nickError{font-size:14px;color:#ffdb78;margin:4px 0}
+.or{display:flex;align-items:center;gap:8px;margin:5px 0 9px;color:#cde4ff;font-size:14px}
+.or:before,.or:after{content:'';background:#7191dc69;flex:1;height:1px}
+.words{margin:0 0 14px}.words button{padding:10px 11px;font-size:17px}
+.avatarEdit{display:flex;flex-direction:column;justify-content:center;gap:6px}
+.avatarEdit h2{margin-bottom:auto}.pick{margin:7px 0 15px}.colors{margin:auto 0 7px}.actions{padding-bottom:3px}
+#own:invalid:not(:placeholder-shown){color:#982b40}
+@media(min-width:991px){.pick{margin:16px 0 22px}.avatarEdit{padding-bottom:7px}.colors button:before{width:min(82%,42px)}}
+@media(max-width:980px){.words button{font-size:16px;padding:10px 8px}}
+@media(max-width:790px){.avatarEdit{gap:0}.pick{margin:13px 0 10px}.colors{margin:0}.nickEdit{padding-top:12px}}
+@media(max-width:390px){.words button{font-size:14px}.ownForm input{font-size:16px;padding:8px 10px}.ownForm .gold{padding:8px 13px}#hint{font-size:12px}}
+.portrait,.orb{height:var(--size);width:var(--size);flex:none;aspect-ratio:1/1}
+button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidden}
+.orb .big{display:block}
+.av img.galleryPhoto,.posePic img.galleryPhoto{width:100%;height:100%;object-fit:cover;object-position:50% 50%;inset:0;bottom:0}
+.pick button[data-pose]{border-radius:50%;align-self:center;justify-self:center;width:100%;aspect-ratio:1/1;min-width:0;min-height:0;box-shadow:none;background:none;border:0;display:grid;place-items:center}
+.posePic{position:relative;display:block;width:100%;aspect-ratio:1/1;border-radius:50%;border:2px solid #90abec;overflow:hidden;background:radial-gradient(circle at 50% 20%,#fff5,transparent 58%),linear-gradient(145deg,#7484e0,#3b4ea8);box-shadow:0 3px 4px #0e134b88,inset 0 2px 6px #fff3}
+.pick .posePic img{left:3.5%;pointer-events:none}
+.pick .posePic img.galleryPhoto{left:0;width:100%;height:100%}
+.pick button[aria-pressed=true] .posePic{background:radial-gradient(circle at 40% 15%,#fff8,transparent 50%),var(--tint);box-shadow:0 0 0 2px #ffc961,0 0 18px #ffa50799;border-color:#fff8bc}
+.pick{gap:12px;margin:6px 0 12px}.pick .tick{bottom:0;right:-2px}
+.avatarEdit h2{margin-bottom:6px}.avatarEdit{gap:5px}.avatarEdit .colors{margin:0 0 3px}
+.lookTitle{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:6px}
+#allLooks{padding:9px 14px;min-height:44px;font-size:15px;gap:8px}
+#allLooks b{display:inline-grid;place-items:center;font-weight:400;background:#103b76;border-radius:12px;color:#92fcff;padding:3px 8px;font-family:var(--l)}
+#closet{width:min(750px,96vw);padding:22px;max-height:92dvh;overflow:auto;background:radial-gradient(ellipse at 30% 0,#3454be,#172965 80%)}
+#subjects{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+#subjects button{padding:6px 12px;color:white;background:#192a6b;border:1px solid #617edb;border-radius:18px;font-size:15px;min-height:42px}
+#subjects [aria-pressed=true]{background:#ffdf53;color:#243058;border-color:#fff7c0;box-shadow:0 3px 0 #f58114}
+#shelfTitle{text-align:center;color:#ffec92;font-size:22px;margin:14px 0}
+#gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:15px 12px;align-items:start}
+#gallery button{aspect-ratio:auto;background:none;border:0;gap:6px;color:white;align-self:start;border-radius:20px;box-shadow:none;padding:0}
+#gallery button:not([aria-pressed=true]) .posePic{background:radial-gradient(circle at 50% 20%,#fff7,transparent 66%),var(--tint)}
+#gallery .tick{top:0;right:0;bottom:auto}
+.poseName{font-size:14px;line-height:1.13;overflow-wrap:anywhere;white-space:normal}
+#linkCard{display:flex;align-items:center;gap:18px;padding:17px 22px;background:linear-gradient(115deg,#273e94,#30277a);border:1px solid #8e8ef5}
+#linkCard p{margin:4px 0 0;color:#d1e4ff;line-height:1.34;font-size:15px}
+#linkCard h2{font-size:23px}
+#linkProfile{margin-left:auto;flex:none}
+@media(min-width:791px) and (max-width:970px),(max-width:510px){.pick{gap:7px}.lookTitle h2{font-size:21px;gap:5px}.lookTitle .ico{width:22px}#allLooks{font-size:13px;padding:6px 9px;gap:4px}}
+@media(max-width:670px){#linkCard{display:grid;gap:12px;padding:16px}#linkProfile{width:100%}#closet{padding:13px}#subjects{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:3px 2px 10px;scrollbar-width:thin}#subjects button{white-space:nowrap;flex:none;min-height:44px}#gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#gallery .poseName{font-size:13px}#shelfTitle{margin:6px 0 10px}#closet .dialogHead{margin-bottom:8px}#closet .dialogHead h2{font-size:21px}.lookTitle{margin-bottom:6px}}
+@media(max-width:430px){.pick{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 12px}.pick button[data-pose]{max-width:77px}.lookTitle h2 .ico{display:none}.lookTitle{flex-wrap:wrap}#gallery button[data-pose]{max-width:none}.avatarEdit{gap:2px}}
+@media(max-width:355px){.lookTitle h2{font-size:19px}#allLooks{font-size:12px}#gallery{gap:6px}.lookTitle{gap:3px}}
+.pick button[data-pose]{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;justify-items:stretch}
+.pick .posePic{min-width:0;justify-self:stretch}
+#pick .posePic{position:absolute;inset:0}
+#gallery .posePic{width:100%;height:auto;justify-self:center}
+#gallery .poseName{text-align:center}
+@media(max-width:670px){#subjects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:2px 2px 6px;overflow:visible}#subjects button{font-size:13px;white-space:normal;line-height:1.04;padding:5px 2px;border-radius:13px;min-height:40px}#closet .dialogHead{position:sticky;top:0;background:#304dab;box-shadow:0 0 0 8px #304dab;z-index:4}}
+@media(max-width:360px){#subjects button{font-size:12px}}
 </style></head>
-<body><main>
-<a href="/gry/" class="btn ghost" style="justify-self:start;background:#ffffff1f;color:#fff" id="back">← Wszystkie gry</a>
-<section class="top">
- <span class="av big" id="me"></span>
- <div style="flex:1;min-width:220px">
-  <h1 id="nick">…</h1>
-  <p id="league"></p>
-  <div class="row"><select id="w1" aria-label="Pierwsze słowo"></select><select id="w2" aria-label="Drugie słowo"></select><button id="dice" class="ghost" type="button" aria-label="Losuj nick">🎲</button></div>
+<body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<linearGradient id="gold" x1=".2" y1="0" x2=".6" y2="1"><stop stop-color="#fffad0"/><stop offset=".2" stop-color="#fff475"/><stop offset=".56" stop-color="#ffc511"/><stop offset="1" stop-color="#f17303"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#ffc727"/><stop offset=".25" stop-color="#fff788"/><stop offset=".46" stop-color="#ffc327"/><stop offset=".83" stop-color="#ed7906"/><stop offset="1" stop-color="#ffe061"/></linearGradient>
+<symbol id="i-trophy" viewBox="0 0 96 96">
+<path d="M25 25H8Q9 55 35 54M71 25H88Q87 55 61 54" fill="none" stroke="#ab5000" stroke-width="9" stroke-linejoin="round"/>
+<path d="M25 23H8Q9 52 35 52M71 23H88Q87 52 61 52" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+<path d="M43 49H53Q53 68 64 71V76H32V71Q43 68 43 49" stroke="#d4710f" stroke-width="2" fill="url(#shine)"/>
+<path d="M20 14H76C74 42 68 61 48 61S22 42 20 14" stroke="#ae4e00" stroke-width="3" fill="url(#shine)"/>
+<path d="M25 22Q27 44 38 51" fill="none" stroke="#ffffc3" stroke-width="4" stroke-linecap="round"/>
+<rect x="16" y="9" width="64" height="10" rx="5" fill="url(#gold)" stroke="#ffdf4a" stroke-width="2"/>
+<path d="M21 11H57" stroke="white" stroke-width="2" stroke-linecap="round"/>
+<path d="M48 23l4 8 9 1-7 7 2 9-8-4-8 4 2-9-7-7 9-1Z" stroke="#d17905" stroke-linejoin="round" stroke-width="3" fill="#fff689"/>
+<rect x="26" y="73" width="44" height="14" rx="3.5" fill="#6233b6" stroke="#3c146c" stroke-width="2"/>
+<rect x="32" y="74" width="32" height="9" rx="2" fill="url(#gold)"/><rect x="22" y="85" width="52" height="6" rx="2.5" fill="url(#shine)"/>
+<path fill="white" d="M75 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM12 52l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+</symbol>
+<symbol id="i-star" viewBox="0 0 96 96">
+<path id="starshape" d="M41 12q7-15 14 0L64 30 84 33q14 2 4 12L73 59l3 20q3 14-10 8L48 78 30 87q-13 6-10-8L23 59 8 45Q-2 35 12 33l20-3z" fill="#df6511" stroke="#ce5210" stroke-width="2" transform="translate(0 3)"/>
+<path d="M41 12q7-15 14 0L64 30 84 33q14 2 4 12L73 59l3 20q3 14-10 8L48 78 30 87q-13 6-10-8L23 59 8 45Q-2 35 12 33l20-3z" fill="url(#gold)" stroke="#fff591" stroke-width="2.5"/>
+<path d="M23 58l25-9 24 10-24 19z" fill="#ffa012" opacity=".3"/><path d="M47 13L36 35 15 38" stroke="#fffddc" fill="none" stroke-width="5" stroke-linecap="round"/>
+<path fill="white" d="M74 6l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM15 57l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+</symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-8 14-8 14 0M16 5a3.5 3.5 0 010 7m2 3q4 .6 4 5"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><g transform="rotate(-12 12 12)"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor"/><path stroke="var(--dice,#203067)" stroke-width="2.8" d="M7.5 7.5h.02M16.5 16.5h.02M7.5 16.5h.02M16.5 7.5h.02M12 12h.02"/></g></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-done" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="m4 15 12-12q1-1 2 0l3 3q1 1 0 2L9 20l-6 1zM14 5l5 5M4 15l5 5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4q0-2 2-1l13 8q2 1 0 2L8 21q-2 1-2-1z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-history" viewBox="0 0 24 24"><path d="M4 9a9 9 0 1 1 1 8M3 4v6h6m3-3v6l4 2"/></symbol>
+<symbol id="i-robot" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="15" rx="5"/><path d="M12 6V3M1 12v3m22-3v3M8 12h8M10 16h4"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+</defs></svg>
+<div class="land" aria-hidden="true"></div>
+<main>
+<header>
+ <a href="/gry/" class="btn ghost" id="back"><svg class="ico back" aria-hidden="true"><use href="#i-back"/></svg><span data-en="All games">Wszystkie gry</span></a>
+ <a href="/gry/" id="home"><img src="/ew/word.webp" width="448" height="224" alt="EDEK World"></a>
+ <a href="/gry/#online" class="btn gold" id="online"><svg class="ico users" aria-hidden="true"><use href="#i-users"/></svg><span data-en="Play online">Zagraj online</span></a>
+</header>
+<section class="hero">
+ <div class="score place" id="league"><svg class="ico trophy" aria-hidden="true"><use href="#i-trophy"/></svg><div><b id="rank">…</b><span data-en="League rank">Miejsce w lidze</span></div></div>
+ <div class="portrait">
+  <i class="tw a"></i><i class="tw b"></i><i class="tw c"></i><i class="tw d"></i>
+  <button class="orb" id="portraitBtn" type="button" aria-label="Wybierz awatar" data-label="Choose your avatar"><span class="av big" id="me"></span></button>
  </div>
- <div style="width:100%"><small id="pickLabel">Wybierz Edka:</small><div class="pick" id="pick"></div></div>
+ <div class="score points"><svg class="ico star" aria-hidden="true"><use href="#i-star"/></svg><div><b id="points">…</b><span data-en="League points">Punkty ligi</span></div></div>
+ <h1 id="nick" aria-live="polite">…</h1>
 </section>
-<section><h2 id="hRank">Moje miejsca w rankingach</h2><p id="rankInfo" class="note"></p><ul id="ranks"></ul><button id="more" type="button" hidden>Pokaż wszystkie gry</button></section>
-<section><h2 id="hFriends">Znajomi z gier</h2><p id="friendsInfo" class="note"></p><ul id="friends"></ul></section>
-<section><h2 id="hHist">Mecze online</h2><ul id="hist"></ul><p id="histInfo" class="note"></p></section>
-<section><h2 id="hMove">Inne urządzenie</h2>
- <p id="moveInfo">Profil jest zapisany na tym urządzeniu, bez imienia i bez maila. Żeby grać nim na tablecie albo drugim telefonie, pokaż kod przeniesienia i wpisz go tam. Kod działa raz, przez 24 godziny.</p>
- <div class="row"><button id="give" type="button" class="sun">Pokaż kod przeniesienia</button><output id="code" hidden></output></div>
- <form class="row" id="take" style="margin-top:12px"><input id="codeIn" maxlength="9" autocomplete="off" spellcheck="false" aria-label="Kod przeniesienia" placeholder="KOD"><button id="takeBtn" type="submit">Mam kod z innego urządzenia</button></form>
+<section class="card workshop">
+ <div class="avatarEdit">
+ <div class="lookTitle"><h2 id="pickLabel"><svg class="ico robot" aria-hidden="true"><use href="#i-robot"/></svg><span data-en="My Edek">Mój Edek</span></h2>
+ <button class="aqua" type="button" id="allLooks" aria-haspopup="dialog"><span data-en="All avatars">Wszystkie awatary</span><b>106</b></button></div>
+ <div class="pick" id="pick" role="group" aria-labelledby="pickLabel"></div>
+ <div class="colors" id="colors" role="group" aria-label="Kolor tła" data-label="Background colour"></div>
+ </div>
+ <div class="nickEdit">
+ <h2><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg><span data-en="My room nickname">Mój nick w pokoju</span></h2>
+ <form id="ownForm" class="ownForm">
+  <input id="own" maxlength="16" minlength="2" required autocomplete="off" spellcheck="false" aria-label="Wpisz swój nick" data-label="Type your nickname" placeholder="Wpisz swój nick" aria-describedby="hint">
+  <button id="ownSave" type="submit" class="gold" data-en="Save">Zapisz</button>
+ </form>
+ <p id="hint" data-en="2 to 13 letters and up to 3 digits at the end. No personal details.">Od 2 do 13 liter i do 3 cyfr na końcu. Bez danych osobowych.</p>
+ <p id="nickError" role="status" class="note"></p>
+ <div class="or"><span data-en="or pick two words">lub wybierz dwa słowa</span></div>
+ <div class="words"><button id="w1" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button><button id="w2" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></div>
+ <div class="actions"><button id="dice" class="aqua"><svg class="ico dice" aria-hidden="true"><use href="#i-dice"/></svg><span data-en="Shuffle">Losuj nick</span></button><span id="save" role="status"></span></div>
+ </div>
+</section>
+<div class="cols">
+ <section class="card" id="ranking">
+ <h2 id="hRank"><svg class="ico trophy" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="My rankings">Moje rankingi</span></h2>
+ <div class="leagueName"><div><small data-en="League nickname">Nick w lidze</small><strong id="rankInfo">…</strong></div><button id="rename" class="ghost"><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg><span data-en="Change">Zmień</span></button></div>
+ <div id="rankingError" class="note" role="status"></div><ul id="ranks"></ul>
+ <button id="more" class="ghost wide" hidden><span data-en="Check all games">Sprawdź wszystkie gry</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button>
+ </section>
+ <section class="card"><h2 id="hFriends"><svg class="ico users" aria-hidden="true"><use href="#i-users"/></svg><span data-en="Game friends">Znajomi z gier</span><em id="friendsN" hidden></em></h2>
+ <p id="friendsInfo" class="note"></p><ul id="friends"></ul><button id="moreFriends" class="ghost wide" hidden><span data-en="All friends">Wszyscy znajomi</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></section>
+</div>
+<section class="card" id="linkCard">
+ <div><h2 data-en="Your Edek on another device">Twój Edek na drugim urządzeniu</h2>
+ <p data-en="Keep your nickname, avatar, league and friends when you switch devices. A grown-up can help you use a private one-time code.">Zabierz ze sobą nick, awatar, wyniki ligi i znajomych. Poproś dorosłego o pomoc z jednorazowym kodem.</p></div>
+ <button type="button" class="aqua" id="linkProfile" data-en="Transfer profile">Przenieś profil</button>
+</section>
+<details class="card"><summary><h2 id="hHist"><svg class="ico history" aria-hidden="true"><use href="#i-history"/></svg><span data-en="Online matches">Mecze online</span></h2><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary><ul id="hist"></ul><p id="histInfo" class="note"></p></details>
+<details class="card"><summary><h2><svg class="ico settings" aria-hidden="true"><use href="#i-settings"/></svg><span data-en="Profile settings">Ustawienia profilu</span></h2><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+ <h3 id="hMove" data-en="Transfer to another device">Przenieś na inne urządzenie</h3>
+ <p id="moveInfo" data-en="Your profile is stored on this device. To use it elsewhere, enter your one-time code on the other device within 24 hours. Keep the code private.">Profil jest zapisany na tym urządzeniu. Żeby przenieść go na inne, wpisz tam jednorazowy kod w ciągu 24 godzin. Zachowaj kod dla siebie.</p>
+ <div class="row"><button id="give" class="gold" data-en="Show transfer code">Pokaż kod przeniesienia</button><output id="code" hidden></output></div>
+ <form class="row" id="take"><input id="codeIn" maxlength="9" autocomplete="off" spellcheck="false" aria-label="Kod przeniesienia" data-label="Transfer code" placeholder="KOD"><button id="takeBtn" class="aqua" type="submit" data-en="Use my code">Użyj mojego kodu</button></form>
  <p role="status" id="moveStatus" class="note"></p>
-</section>
-<section><h2 id="hDel">Usuń profil</h2><p id="delInfo" class="note">Usuwa historię meczów, znajomych i wyniki w rankingach z serwera, a na tym urządzeniu zaczyna nowy profil.</p><button id="del" type="button" class="ghost">Usuń mój profil</button></section>
+ <h3 id="hDel" data-en="Delete profile">Usuń profil</h3><p id="delInfo" class="note" data-en="This removes your match history, friends and league scores, then starts a new profile on this device.">Usuwa historię meczów, znajomych i wyniki w rankingach z serwera, a na tym urządzeniu zaczyna nowy profil.</p><button id="del" type="button" class="ghost" data-en="Delete my profile">Usuń mój profil</button>
+</details>
 </main>
+<dialog id="closet" aria-labelledby="galleryTitle">
+ <div class="dialogHead"><h2 id="galleryTitle" data-en="Choose your Edek">Wybierz swojego Edka</h2><button class="close" aria-label="Zamknij" data-label="Close"><svg class="ico cross" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div id="subjects" role="group" aria-label="Kategorie" data-label="Categories"></div>
+ <h3 id="shelfTitle" aria-live="polite"></h3><div class="pick" id="gallery" role="group" aria-labelledby="shelfTitle"></div>
+</dialog>
+<dialog id="picker" aria-labelledby="chooseTitle">
+ <div class="dialogHead"><h2 id="chooseTitle"></h2><button class="close" aria-label="Zamknij" data-label="Close"><svg class="ico cross" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div id="choices"></div>
+</dialog>
+<dialog id="leagueBox" aria-labelledby="leagueTitle">
+ <div class="dialogHead"><h2 id="leagueTitle" data-en="League nickname">Nick w lidze</h2><button class="close" aria-label="Zamknij" data-label="Close"><svg class="ico cross" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <p data-en="Choose 2 to 13 letters, optionally followed by up to 3 digits. Avoid personal details. This changes your name on the leaderboards only.">Wpisz od 2 do 13 liter. Na końcu możesz dodać do 3 cyfr. Bez danych osobowych. To zmienia tylko nazwę w rankingach.</p>
+ <form id="leagueForm"><input type="text" id="leagueIn" aria-label="Nick w lidze" data-label="League nickname" required maxlength="16" autocomplete="off" spellcheck="false"><button class="gold" id="storeLeague" data-en="Save">Zapisz</button></form>
+ <button id="copyName" class="ghost wide"></button>
+ <p id="leagueStatus" class="note" role="status"></p>
+</dialog>
 <script>
 (()=>{
 'use strict'
@@ -81,97 +341,317 @@ const WORDS=[
  ['Fox','Cat','Dog','Bear','Hedgehog','Beaver','Elephant','Tiger','Dolphin','Penguin','Rabbit','Turtle','Wolf','Eagle','Dragon','Robot']]
 const COLORS=['#ffd848','#66e8f3','#ff8fb1','#9be86a','#b69cff','#ff9d4d','#4da3ff','#f4f4f4']
 const GAMES={'robot-rush':['Mayhem Dash','Mayhem Dash'],'farma-edka':['Farma Edka','Edek’s Farm'],'dziki-do-lasu':['Dziki do lasu!','Boars to the Woods!'],'turbo-deska':['Turbo Deska','Turbo Board'],'turbo-wozek':['Turbo Wózek','Turbo Cart'],'glebia':['Ocean Światła','Ocean of Light'],'dino-wyprawa':['Dino Wyprawa','Dino Expedition'],'kaucjomat':['Król Kaucjomatów','Bottle King'],'mega-magnes':['Mega Magnes','Mega Magnet'],'gitara-edka':['Gitara Edka','Edek’s Guitar'],'misja-kosmos':['Misja Kosmos','Space Mission'],'odlot':['ODLOT','ODLOT'],'odlotowy-garaz':['Odlotowy Garaż','Flying Garage'],'kontra-ges':['Edek kontra Gęś','Edek vs Goose'],'podloga-to-lawa':['Podłoga to lawa','The Floor Is Lava'],'kanapa':['Wnosimy razem!','Carry Crew!'],'fryzjer-edek':['Edek fryzjer','Edek’s Salon'],'bar-mleczny':['Bar mleczny Edka','Edek’s Polish Diner'],'wyspy-przyjazni':['Wyspy Przyjaźni','Friendship Islands'],'turbo-gol':['Turbo Gol','Turbo Goal'],'kolorowy-szal':['Kolorowy Szał','Colour Rush'],'mega-myjnia':['Mega Myjnia','Super Wash'],'na-rybach':['Edek na rybach','Fishing with Edek'],'balonowe-sumo':['Balonowe sumo','Bubble Bump'],'rozmontuj-edka':['Edek w rozsypce','Edek Goes to Pieces'],'laboratorium':['Laboratorium Edka','Edek’s Critter Lab'],'edek-rush':['Edek Rush','Edek Rush'],'edek-stars':['Edek Stars','Edek Stars'],'wodna-arena':['Wodna arena','Splash Squad'],'pod-ziemia':['Edek pod ziemią','Edek Digs Deep'],'edek-geo':['Edek Geo','Edek Geo'],'noc-w-muzeum':['Noc w muzeum','Museum After Dark'],'quiz-edka':['Wielki quiz Edka','Edek’s Big Quiz'],'lody-gigant':['Lody Gigant','Mega Scoops'],'uratuj-edka':['Uratuj Edka!','Save Edek!'],'sciana-nadchodzi':['Ściana nadchodzi!','The Wall Is Coming!']}
-const ONLINE=['quiz-edka','kolorowy-szal','turbo-deska','turbo-wozek','balonowe-sumo','wodna-arena','edek-stars','edek-geo']
+const ONLINE=["quiz-edka","kolorowy-szal","turbo-deska","turbo-wozek","balonowe-sumo","robot-rush","wodna-arena","edek-stars","turbo-gol","kanapa","wyspy-przyjazni","sciana-nadchodzi","edek-geo","kontra-ges","podloga-to-lawa","mega-magnes","bar-mleczny","noc-w-muzeum","lody-gigant","glebia","fryzjer-edek","mega-myjnia","na-rybach","rozmontuj-edka","edek-rush","pod-ziemia"]
 const title=g=>GAMES[g]?.[pl?0:1]||g
 const name=n=>Array.isArray(n)&&n.length===2?(pl?WORDS[0][n[0]]+' '+WORDS[1][n[1]]:WORDS[2][n[0]]+' '+WORDS[3][n[1]]):t('Gracz','Player')
 const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
 const hex=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>b.toString(16).padStart(2,'0')).join('')
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
 const day=ms=>new Date(ms).toLocaleDateString(pl?'pl-PL':'en-GB',{day:'numeric',month:'short'})
-function avatar(n,cls){const s=el('span','', 'av'+(cls?' '+cls:''));const v=Number.isInteger(n)&&n>=0?n:0;s.style.setProperty('--c',COLORS[v%8]);const i=new Image();i.src='/profil/av/'+Math.floor(v/8)+'.webp';i.alt='';s.append(i);return s}
+function avatar(n,cls){const s=el('span','', 'av'+(cls?' '+cls:''));const v=Number.isInteger(n)&&n>=0&&n<848?n:0;s.style.setProperty('--c',COLORS[v%8]);const i=new Image();i.src='/profil/av/'+Math.floor(v/8)+'.webp';i.alt='';if(v>=48)i.className='galleryPhoto';s.append(i);return s}
 
 // Profil z urządzenia: ten sam klucz i awatar, z których korzysta pokój gry (edek-party-online.js).
 let me=read('edek.profile.v1')
-if(!me||!/^[a-f0-9]{64}$/.test(me.pid)){me={pid:hex(32),avatar:Math.floor(Math.random()*48)};localStorage.setItem('edek.profile.v1',JSON.stringify(me))}
-let nick=(localStorage.getItem('ew.party.nick')||'').split(',').map(Number)
-if(nick.length!==2||!nick.every(x=>Number.isInteger(x)&&x>=0&&x<16)){nick=[Math.floor(Math.random()*16),Math.floor(Math.random()*16)];localStorage.setItem('ew.party.nick',nick.join(','))}
+if(!me||!/^[a-f0-9]{64}$/.test(me.pid)){me={pid:hex(32),avatar:Math.floor(Math.random()*48)};try{localStorage.setItem('edek.profile.v1',JSON.stringify(me))}catch{}}
+let nick=[];try{nick=(localStorage.getItem('ew.party.nick')||'').split(',').map(Number)}catch{}
+if(nick.length!==2||!nick.every(x=>Number.isInteger(x)&&x>=0&&x<16)){nick=[Math.floor(Math.random()*16),Math.floor(Math.random()*16)];try{localStorage.setItem('ew.party.nick',nick.join(','))}catch{}}
 const endpoint=document.querySelector('meta[name=ew-party]').content
 const api=(()=>{const u=new URL(endpoint,location.href);u.protocol=u.protocol==='ws:'?'http:':'https:';u.pathname=u.pathname.replace(/party$/,'profile');return u.href})()
 async function call(body){
- const r=await fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'})
+ const r=await fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),credentials:'omit',keepalive:body.op==='set',signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(14000):undefined,cache:'no-store',referrerPolicy:'no-referrer'})
  if(!r.ok)throw Object.assign(Error(await r.text()),{status:r.status})
  return r.json()
 }
 
-// Teksty w wybranym języku.
+function cleanNick(raw){
+ if(typeof raw!=='string'||raw.length>32)return ''
+ const v=raw.normalize('NFC').trim()
+ if(!/^[A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż]{2,13}[0-9]{0,3}$/.test(v))return ''
+ const k=v.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[0-9]+$/,'').replace(/(.)\1+/g,'$1')
+ if(/kurw|kurew|chuj|huj|jeb|pierd|pizd|cipa|cipo|cipka|ciota|dupa|duren|debil|idiot|szmat|pedal|gown|suka|suki|dziwk|ruchac|kutas|fuck|shit|bitch|dick|cunt|suck|sex|seks|porn|porno|penis|nig[ae]|niger|nazi|hitler|gaysex|rape|slut|whore|as[h]+ole|nudes|onlyfans|whatsap|snapchat|telegram|discord|instagram|tiktok|admin|moderator|sup+ort|oficjalny/.test(k))return ''
+ return v
+}
+const langId=pl?'pl':'en',R=window.EKRound
+document.documentElement.lang=langId
 if(!pl){
- document.documentElement.lang='en';document.title='My profile | EDEK World'
- const T={back:'← All games',pickLabel:'Pick your Edek:',hRank:'My places in the rankings',hFriends:'Friends from games',hHist:'Online matches',hMove:'Another device',moveInfo:'Your profile lives on this device, with no name and no email. To play with it on a tablet or another phone, show the transfer code and enter it there. The code works once, for 24 hours.',give:'Show transfer code',takeBtn:'I have a code from another device',hDel:'Delete profile',delInfo:'Deletes your match history, friends and ranking scores from the server and starts a new profile on this device.',del:'Delete my profile',more:'Show all games'}
- for(const[k,v]of Object.entries(T))if($(k))$(k).textContent=v
+ document.title='My profile | EDEK World'
+ for(const e of document.querySelectorAll('[data-en]'))e.textContent=e.dataset.en
+ for(const e of document.querySelectorAll('[data-label]'))e.setAttribute('aria-label',e.dataset.label)
+ $('codeIn').placeholder='CODE'
 }
-
-function head(){
- $('me').replaceWith(Object.assign(avatar(me.avatar,'big'),{id:'me'}))
- $('nick').textContent=name(nick)
- $('w1').value=nick[0];$('w2').value=nick[1]
- for(const b of $('pick').children)b.setAttribute('aria-pressed',String(+b.dataset.v===me.avatar))
+$('back').href=$('home').href='/gry/?lang='+langId
+$('online').href='/gry/?lang='+langId+'#online'
+const number=n=>new Intl.NumberFormat(pl?'pl-PL':'en-GB',{useGrouping:'always'}).format(n)
+const icon=k=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','ico '+k);s.setAttribute('aria-hidden','true');s.innerHTML='<use href="#i-'+k+'"/>';return s}
+let custom=''
+try{custom=cleanNick(localStorage.getItem('ew.party.custom'))}catch{}
+const shown=()=>custom||name(nick)
+const storedName=n=>cleanNick(n?.custom)||name(n?.pair||n)
+if(!pl)$('own').placeholder='Type your nickname'
+const poses=t(['Edek wita','Magik','Gracz','Reżyser','Puzzle','W kinie'],['Waving','Magician','Gamer','Director','Puzzle','Cinema'])
+const shades=t(['Żółty','Turkusowy','Różowy','Zielony','Fioletowy','Pomarańczowy','Niebieski','Biały'],['Yellow','Turquoise','Pink','Green','Purple','Orange','Blue','White'])
+const validNick=n=>Array.isArray(n)&&n.length===2&&n.every(v=>Number.isInteger(v)&&v>=0&&v<16)
+const validAv=n=>Number.isInteger(n)&&n>=0&&n<848
+if(!validAv(me.avatar))me.avatar=0
+let saving=false,seq=0,pending=null,retry=false,paused=false
+function note(mode){
+ $('save').replaceChildren()
+ if(mode==='ok')$('save').append(icon('done'))
+ $('save').append(({ok:t('Zapisano','Saved'),wait:t('Zapisuję…','Saving…'),offline:t('Zapis na urządzeniu','Saved on this device'),local:t('Tylko w tej karcie','This tab only')})[mode])
 }
-for(const[i,sel]of[[0,$('w1')],[1,$('w2')]])WORDS[pl?i:i+2].forEach((w,j)=>sel.append(Object.assign(el('option',w),{value:j})))
-for(let v=0;v<48;v++){const b=el('button');b.type='button';b.dataset.v=v;b.setAttribute('aria-label',t('Edek ','Edek ')+(v+1));b.append(avatar(v));b.onclick=()=>{me.avatar=v;save()};$('pick').append(b)}
+function head(animate=false){
+ const portrait=avatar(me.avatar,'big')
+ portrait.id='me'
+ $('me').replaceWith(portrait)
+ if(animate)portrait.style.animation='pop .34s ease-out'
+ $('nick').textContent=shown()
+ if(document.activeElement!==$('own')&&!$('own').dataset.draft)$('own').value=custom
+ for(let i=0;i<2;i++){
+  const w=WORDS[pl?i:i+2][nick[i]],b=$('w'+(i+1))
+  b.firstElementChild.textContent=w
+  b.setAttribute('aria-label',(i?t('Drugie słowo','Second word'):t('Pierwsze słowo','First word'))+', '+w)
+ }
+ const pose=Math.floor(me.avatar/8)
+ const quick=$('pick').lastElementChild
+ if(quick&&Number(quick.dataset.pose)!==Math.max(5,pose))quick.replaceWith(poseButton(Math.max(5,pose)))
+ for(const b of $('pick').children){b.setAttribute('aria-pressed',String(+b.dataset.pose===pose));b.style.setProperty('--tint',COLORS[me.avatar%8])}
+ for(const b of $('colors').children)b.setAttribute('aria-pressed',String(+b.dataset.color===me.avatar%8))
+}
+async function sendUpdates(){
+ if(saving||paused)return
+ saving=true
+ while(pending&&!paused){
+   const item=pending;pending=null
+   try{
+    await call(item)
+    retry=false
+    if(!pending)note('ok')
+   }catch{
+    retry=true
+    if(!pending)note('offline')
+   }
+ }
+ saving=false
+}
 function save(sync=true){
- localStorage.setItem('edek.profile.v1',JSON.stringify(me));localStorage.setItem('ew.party.nick',nick.join(','))
- head()
- if(sync)call({op:'set',pid:me.pid,nick,avatar:me.avatar}).catch(()=>{})
+ seq++
+ head(sync)
+ try{
+  localStorage.setItem('edek.profile.v1',JSON.stringify(me))
+  localStorage.setItem('ew.party.custom',custom)
+  localStorage.setItem('ew.party.nick',nick.join(','))
+ }catch{note('local');return}
+ if(!sync||paused)return
+ note('wait')
+ pending={op:'set',pid:me.pid,nick:custom?{custom,pair:[...nick]}:[...nick],avatar:me.avatar}
+ sendUpdates()
 }
-$('w1').onchange=()=>{nick[0]=+$('w1').value;save()}
-$('w2').onchange=()=>{nick[1]=+$('w2').value;save()}
-$('dice').onclick=()=>{nick=[Math.floor(Math.random()*16),Math.floor(Math.random()*16)];save()}
+window.addEventListener('online',()=>{if(retry)save()})
+window.addEventListener('storage',e=>{
+ if(e.key!=='ew.party.custom'&&e.key!=='ew.party.nick'&&e.key!=='edek.profile.v1')return
+ const other=read('edek.profile.v1')
+ if(other?.pid!==me.pid)return
+ const pair=(localStorage.getItem('ew.party.nick')||'').split(',').map(Number)
+ if(validNick(pair))nick=pair
+ custom=cleanNick(localStorage.getItem('ew.party.custom'))
+ if(validAv(other.avatar))me.avatar=other.avatar
+ seq++;head()
+})
+const allPoses=poses.concat(t('Dinozaur|Ziemia|Rakieta|Saturn|Księżyc|Mars|Astronauta|Kometa|Teleskop|UFO|Rekin|Ośmiornica|Żółw|Wieloryb|Konik morski|Perła|Krab|Meduza|Nurek|Łódź podwodna|Lew|Panda|Kot|Pies|Papuga|Sowa|Kameleon|Motyl|Pszczoła|Mrówka|Wulkan|Burza|Deszcz|Tęcza|Śnieg|Tornado|Słońce|Wiatr|Kiełek|Muchołówka|Magnes|Żarówka|Mikroskop|Atom|Pryzmat|Kryształ|Klepsydra|Kompas|Lupa|Globus|Pociąg|Samolot|Wyścigówka|Koparka|Straż pożarna|Traktor|Balon|Statek|Rower|Helikopter|Gitara|Bębny|Mikrofon|Słuchawki|Trąbka|Malarz|Aparat|Kino|Czarodziej|Książka|Piłka nożna|Koszykówka|Tenis|Pływanie|Puchar|Medal|Pad|Klocki|Układanka|Kostka|Pizza|Lody|Arbuz|Tort|Ciastko|Sok|Marchewka|Jabłko|Banan|Kucharz|Prezent|Serce|Spójrz|Zachwyt|Cisza|Zamyślenie|Piątka|Super|Detektyw|Skarb','Dinosaur|Earth|Rocket|Saturn|Moon|Mars|Astronaut|Comet|Telescope|UFO|Shark|Octopus|Turtle|Whale|Seahorse|Pearl|Crab|Jellyfish|Diver|Submarine|Lion|Panda|Cat|Dog|Parrot|Owl|Chameleon|Butterfly|Bee|Ant|Volcano|Storm|Rain|Rainbow|Snow|Tornado|Sun|Wind|Sprout|Flytrap|Magnet|Light bulb|Microscope|Atom|Prism|Crystal|Hourglass|Compass|Magnifier|Globe|Train|Plane|Race car|Digger|Fire engine|Tractor|Balloon|Ship|Bicycle|Helicopter|Guitar|Drums|Microphone|Headphones|Trumpet|Painter|Camera|Movie|Magic|Book|Football|Basketball|Tennis|Swimming|Trophy|Medal|Controller|Blocks|Jigsaw|Cube|Pizza|Ice cream|Watermelon|Cake|Cookie|Juice|Carrot|Apple|Banana|Chef|Present|Heart|Look|Wow|Quiet|Thinking|High five|Great|Detective|Treasure').split('|'))
+const subjects=t('Klasyczne|Kosmos|Ocean|Zwierzęta|Przyroda|Nauka|Pojazdy|Muzyka i sztuka|Sport i zabawa|Przysmaki|Niespodzianki','Classics|Space|Ocean|Animals|Nature|Science|Vehicles|Music and art|Sports and games|Snacks|Surprises').split('|')
+function poseButton(i,gallery=false){
+ const v=allPoses[i]
+ const b=el('button');b.type='button';b.dataset.pose=i;b.setAttribute('aria-label',v);b.title=v
+ const im=new Image();im.src='/profil/av/'+i+'.webp';im.alt=''
+ const pic=el('span','','posePic');pic.append(im)
+ if(i>=6)im.className='galleryPhoto'
+ const tick=el('span','','tick');tick.append(icon('done'));b.append(pic,tick)
+ b.style.setProperty('--tint',COLORS[me.avatar%8])
+ b.setAttribute('aria-pressed',String(i===Math.floor(me.avatar/8)))
+ if(gallery)b.append(el('span',v,'poseName'))
+ b.onclick=()=>{me.avatar=i*8+me.avatar%8;save();if(gallery)$('closet').close()}
+ return b
+}
+poses.forEach((_,i)=>$('pick').append(poseButton(i)))
+function showGroup(idx){
+ const start=idx?6+(idx-1)*10:0
+ $('gallery').replaceChildren(...Array.from({length:idx?10:6},(_,i)=>poseButton(start+i,true)))
+ for(const b of $('subjects').children)b.setAttribute('aria-pressed',String(+b.dataset.group===idx))
+ $('shelfTitle').textContent=subjects[idx]
+ $('gallery').scrollTop=0
+}
+subjects.forEach((s,i)=>{const b=el('button',s);b.type='button';b.dataset.group=i;b.onclick=()=>showGroup(i);$('subjects').append(b)})
+function openGallery(){
+ const i=Math.floor(me.avatar/8)
+ showGroup(i>=6?1+Math.floor((i-6)/10):3)
+ $('closet').showModal()
+ $('subjects').querySelector('[aria-pressed=true]').scrollIntoView({block:'nearest',inline:'center'})
+}
+$('allLooks').onclick=$('portraitBtn').onclick=openGallery
+$('linkProfile').onclick=()=>{
+ const details=$('hMove').closest('details')
+ details.open=true
+ $('give').focus({preventScroll:true})
+ $('hMove').scrollIntoView({block:'center'})
+}
+shades.forEach((v,i)=>{
+ const b=el('button');b.type='button';b.dataset.color=i;b.setAttribute('aria-label',v);b.title=v
+ b.style.setProperty('--c',COLORS[i]);b.append(icon('done'))
+ b.onclick=()=>{me.avatar=8*Math.floor(me.avatar/8)+i;save()}
+ $('colors').append(b)
+})
+const choose=i=>{
+ $('chooseTitle').textContent=i?t('Wybierz drugie słowo','Choose the second word'):t('Wybierz pierwsze słowo','Choose the first word')
+ $('choices').replaceChildren(...WORDS[i+(pl?0:2)].map((s,k)=>{
+   const b=el('button',s);b.type='button';b.dataset.value=k;b.setAttribute('aria-pressed',String(k===nick[i]))
+   b.onclick=()=>{custom='';delete $('own').dataset.draft;$('own').value='';$('nickError').textContent='';nick[i]=k;$('picker').close();save()}
+   return b
+ }))
+ $('picker').showModal()
+ $('choices').children[nick[i]].focus({preventScroll:true})
+ $('choices').children[nick[i]].scrollIntoView({block:'nearest'})
+}
+for(const dlg of document.querySelectorAll('dialog')){
+ dlg.querySelector('.close').onclick=()=>dlg.close()
+ dlg.addEventListener('click',e=>{if(e.target!==dlg)return;const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()})
+}
+$('w1').onclick=()=>choose(0)
+$('w2').onclick=()=>choose(1)
+$('choices').onkeydown=e=>{
+ const cols=getComputedStyle($('choices')).gridTemplateColumns.split(' ').length
+ const d=({ArrowUp:-cols,ArrowDown:cols,ArrowLeft:-1,ArrowRight:1})[e.key];if(d===undefined)return
+ e.preventDefault();$('choices').children[(+e.target.dataset.value+d+16)%16]?.focus()
+}
+$('dice').onclick=()=>{
+ custom='';delete $('own').dataset.draft;$('own').value='';$('nickError').textContent=''
+ const next=(nick[0]*16+nick[1]+1+Math.floor(Math.random()*255))%256
+ nick=[Math.floor(next/16),next%16];save()
+}
+$('ownForm').onsubmit=e=>{
+ e.preventDefault()
+ const n=cleanNick($('own').value)
+ if(!n){
+  $('nickError').textContent=t('Wybierz inny nick. Użyj liter i ewentualnie cyfr na końcu, bez spacji.','Choose another nickname. Use letters and optional digits at the end, without spaces.')
+  $('own').focus();return
+ }
+ custom=n;delete $('own').dataset.draft;$('own').value=n;$('own').blur();$('nickError').textContent='';save()
+}
+$('own').oninput=()=>{$('own').dataset.draft='1';$('nickError').textContent='';$('save').replaceChildren()}
 head()
-
-// Historia i znajomi z serwera pokoi.
-function mates(list){const d=el('div','', 'mates');for(const m of list){const s=el('span');s.append(avatar(m.av),name(m.nick));d.append(s)}return d}
+function playLink(g,again=false){
+ const a=el('a',again?t('Zagraj znowu','Play again'):t('Graj','Play'),'btn '+(again?'gold':'aqua'))
+ if(!again)a.prepend(icon('play'))
+ a.href='/gry/'+encodeURIComponent(g)+'/?lang='+langId+(again?'#nowy-pokoj':'')
+ if(again)a.title=t('Tworzy pokój. Wyślij znajomemu link z zaproszeniem.','Creates a room. Send your friend the invite link.')
+ return a
+}
+function mates(list){
+ const d=el('div','', 'mates')
+ for(const m of list){const s=el('span');s.append(avatar(m.av),storedName(m.nick));d.append(s)}
+ return d
+}
+function badge(n){const e=$('friendsN');e.hidden=!n;e.textContent=number(n)}
+let best={}
 async function load(){
  let p
- try{p=await call({op:'get',pid:me.pid})}catch{ $('histInfo').textContent=t('Nie udało się wczytać historii. Sprawdź internet.','Could not load your history. Check the connection.');return}
- // Profil z serwera wygrywa tylko wtedy, gdy na urządzeniu go jeszcze nie ustawiono (np. po przeniesieniu).
- if(p.nick&&me.fromServer){nick=p.nick;me.avatar=p.avatar??me.avatar;delete me.fromServer;save(false)}
- else if(!p.nick)call({op:'set',pid:me.pid,nick,avatar:me.avatar}).catch(()=>{})
- $('hist').replaceChildren(...p.history.slice(0,30).map(h=>{const li=el('li');const g=el('div','', 'grow');g.append(el('b',title(h.game)),el('small',day(h.t)+' · '+t('z: ','with: ')),mates(h.with));li.append(g);return li}))
- $('histInfo').textContent=p.history.length?'':t('Tu pojawią się mecze w pokojach online, gdy zagrasz z kimś dłużej niż pół minuty.','Online room matches appear here after you play with someone for half a minute.')
- $('friends').replaceChildren(...p.friends.slice(0,40).map(f=>{
-  const li=el('li');li.append(avatar(f.av))
-  const g=el('div','', 'grow');g.append(el('b',name(f.nick)),el('small',t('Wspólne mecze: ','Matches together: ')+f.n+' · '+day(f.last)+' · '+f.games.slice(0,3).map(title).join(', ')))
-  const again=f.games.find(x=>ONLINE.includes(x))
-  li.append(g)
-  if(again){const a=el('a',t('Zagraj znowu','Play again'),'btn sun');a.href='/gry/'+again+'/#nowy-pokoj';a.title=t('Tworzy nowy pokój. Link do niego wyślij koledze tak jak wcześniej.','Creates a new room. Send the link to your friend like before.');li.append(a)}
-  return li}))
- $('friendsInfo').textContent=p.friends.length?t('Gracze z Twoich meczów online. Bez czatu: żeby zagrać znowu, stwórz pokój i wyślij link tak jak poprzednio.','Players you played online with. No chat: to play again, create a room and send the link like before.'):t('Zagraj z kimś w pokoju online, a pojawi się tutaj.','Play with someone in an online room and they will show up here.')
- return p
+ const stamp=seq
+ try{p=await call({op:'get',pid:me.pid})}catch{
+   $('friendsInfo').textContent=$('histInfo').textContent=t('Nie udało się połączyć. Sprawdź internet i odśwież profil.','Connection failed. Check your internet and refresh your profile.')
+   return
+ }
+ if(seq===stamp){
+  if(me.fromServer&&validNick(p.nick?.pair||p.nick)){nick=p.nick?.pair||p.nick;custom=cleanNick(p.nick?.custom);me.avatar=validAv(p.avatar)?p.avatar:me.avatar;delete me.fromServer;save(false)}
+  else if(!p.nick){delete me.fromServer;save()}
+ }
+ const history=p.history||[],friends=p.friends||[]
+ best=p.best||{}
+ $('hist').replaceChildren(...history.slice(0,30).map(h=>{
+   const li=el('li'), g=el('div','', 'grow')
+   g.append(el('b',title(h.game)),el('small',day(h.t)),mates(h.with||[]));li.append(g)
+   if(ONLINE.includes(h.game))li.append(playLink(h.game,true))
+   return li
+ }))
+ $('histInfo').textContent=history.length?'':t('Tutaj zobaczysz mecze online trwające ponad pół minuty.','Online matches longer than half a minute will show up here.')
+ badge(friends.length)
+ const friendRows=friends.slice(0,40).map(f=>{
+  const li=el('li'),g=el('div','', 'grow');li.append(avatar(f.av),g)
+  const again=(f.games||[]).find(x=>ONLINE.includes(x))
+  g.append(el('b',storedName(f.nick)),el('small',t('Razem ','Together ')+number(f.n)+' × · '+day(f.last)),el('small',(f.games||[]).slice(0,3).map(title).join(', ')))
+  if(again)li.append(playLink(again,true))
+  return li
+ })
+ $('friends').replaceChildren(...friendRows.slice(0,4))
+ $('moreFriends').hidden=friendRows.length<=4
+ $('moreFriends').onclick=()=>{$('friends').replaceChildren(...friendRows);$('moreFriends').hidden=true}
+ $('friendsInfo').textContent=friends.length?t('Wybierz „Zagraj znowu” i wyślij znajomemu link do pokoju.','Choose “Play again” and send your friend the room link.'):t('Zagraj online ze znajomym. Po wspólnej rundzie znajdziesz go tutaj.','Play online with a friend. After a round together, you’ll find them here.')
 }
-
-// Rankingi: liga edek.kids (merarobotics.com), klucz gracza z ek-rounds.js.
-const R=window.EKRound
-let best={}
-async function ranks(all){
- if(!R){$('rankInfo').textContent=t('Rankingi są chwilowo niedostępne.','Rankings are unavailable right now.');return}
- $('rankInfo').textContent=t('W rankingach występujesz jako ','In the rankings you appear as ')+R.name(R.member)+'.'
- try{const a=await R.leaders('all');$('league').textContent=a.own?t('Liga Edka: ','Edek League: ')+a.own.score+t(' pkt · miejsce ',' pts · place ')+a.rank:t('Zagraj w dowolną grę, żeby wejść do Ligi Edka.','Play any game to join the Edek League.')}catch{}
+function score(id,n){
+ const s=$(id);s.textContent=n==null?'–':(id==='rank'?'#':'')+number(n)
+ s.classList.toggle('long',s.textContent.length>6)
+}
+async function league(){
+ $('rename').hidden=!R?.rename
+ $('rankInfo').textContent=R?.member?R.name(R.member):t('Liga niedostępna','League unavailable')
+ try{
+  const a=await R.leaders('all')
+  score('points',a.own?.score??0);score('rank',a.own?a.rank:null)
+  if(a.own?.name)$('rankInfo').textContent=a.own.name
+  if(!a.own)$('rankingError').textContent=t('Zagraj w pierwszą grę, żeby zdobyć punkty w lidze.','Play your first game to earn league points.')
+ }catch{
+  score('points',null);score('rank',null)
+  $('rankingError').textContent=t('Nie udało się wczytać ligi. Sprawdź połączenie.','The league could not load. Check your connection.')
+ }
+}
+$('rename').onclick=()=>{
+ const text=shown().replace(/\s/g,'')
+ $('leagueIn').value=R.member.nick||'';$('leagueIn').placeholder=R.name(R.member)
+ $('leagueStatus').textContent=''
+ $('copyName').hidden=!cleanNick(text)
+ $('copyName').textContent=t('Użyj ','Use ')+text
+ $('copyName').onclick=()=>{$('leagueIn').value=text;$('leagueIn').focus()}
+ $('leagueBox').showModal();$('leagueIn').focus()
+}
+$('leagueForm').onsubmit=async e=>{
+ e.preventDefault()
+ const value=$('leagueIn').value.trim().normalize('NFC')
+ if(!/^\p{L}{2,13}[0-9]{0,3}$/u.test(value)){
+  $('leagueStatus').textContent=t('Użyj od 2 do 13 liter i maksymalnie 3 cyfr na końcu.','Use 2 to 13 letters and up to 3 digits at the end.');return
+ }
+ $('storeLeague').disabled=true
+ try{
+  await R.rename(value)
+  $('rankInfo').textContent=value;$('leagueBox').close()
+ }catch(err){$('leagueStatus').textContent=err.message==='nick'?t('Wybierz inny pseudonim.','Choose a different nickname.'):t('Nie udało się zapisać. Spróbuj ponownie.','Could not save. Try again.')}
+ finally{$('storeLeague').disabled=false}
+}
+async function ranks(all=false){
+ if(!R)return
  const list=Object.keys(GAMES).filter(g=>all||best[g])
- $('more').hidden=all
+ $('more').hidden=true
  const rows=[]
+ let failed=false
+ $('ranks').setAttribute('aria-busy','true')
+ if(all)$('rankingError').textContent=t('Sprawdzam wyniki…','Looking up scores…')
  for(let i=0;i<list.length;i+=4){
   const part=await Promise.all(list.slice(i,i+4).map(g=>R.leaders(g).then(d=>[g,d]).catch(()=>[g,null])))
-  for(const[g,d]of part)if(d?.own){
-   const li=el('li');li.append(el('span',String(d.rank||'-'),'place'))
-   const x=el('div','', 'grow');x.append(el('b',title(g)),el('small',d.own.score+t(' pkt',' pts')+' · '+t('graczy: ','players: ')+(d.total||'?')))
-   const a=el('a',t('Graj','Play'),'btn');a.href='/gry/'+g+'/';li.append(x,a);rows.push(li)
+  for(const [g,d]of part){
+   if(!d){failed=true;continue}
+   if(!d.own)continue
+   const li=el('li');li.append(el('span',d.rank?'#'+number(d.rank):'–','place'))
+   const x=el('div','', 'grow'),label=el('small','')
+   label.append(el('span',number(d.own.score)+t(' pkt',' pts'),'pointsN'),d.total?' · '+t('graczy ','players ')+number(d.total):'')
+   x.append(el('b',title(g)),label);li.append(x,playLink(g));rows.push(li)
   }
   $('ranks').replaceChildren(...rows)
  }
- if(!rows.length)$('ranks').replaceChildren(el('li',all?t('Jeszcze nie masz wyników w rankingach.','No ranking scores yet.'):t('Twoje rekordy pojawią się tutaj. Sprawdź wszystkie gry przyciskiem poniżej.','Your records will show up here. Check every game with the button below.')))
+ if(!rows.length&&!failed)$('ranks').replaceChildren(el('li',all?t('W lidze nie ma jeszcze Twoich wyników.','No league scores yet.'):t('Tutaj pojawią się Twoje rekordy.','Your records will appear here.')))
+ if(all||failed)$('rankingError').textContent=failed?t('Część wyników jest niedostępna. Spróbuj ponownie.','Some results are unavailable. Try again.'):''
+ $('more').hidden=all&&!failed
+ $('ranks').removeAttribute('aria-busy')
 }
 $('more').onclick=()=>ranks(true)
-load().then(p=>{best=p?.best||{};return ranks(false)})
+league()
+load().then(()=>ranks())
 
 // Przeniesienie profilu: kod z serwera pokoi, jednorazowy, 24 h. Razem z profilem przechodzi klucz ligi.
 $('give').onclick=async()=>{
@@ -192,8 +672,9 @@ $('take').onsubmit=async e=>{
 }
 $('del').onclick=async()=>{
  if(!confirm(t('Usunąć profil, historię meczów, znajomych i wyniki w rankingach? Tego nie da się cofnąć.','Delete your profile, match history, friends and ranking scores? This cannot be undone.')))return
- try{await call({op:'forget',pid:me.pid});if(R)await R.remove().catch(()=>{})}catch{}
- localStorage.removeItem('edek.profile.v1');localStorage.removeItem('ew.party.nick');localStorage.removeItem('edek.scores.v3')
+ paused=true;pending=null
+ try{if(R)await R.remove();await call({op:'forget',pid:me.pid})}catch{paused=false;$('moveStatus').textContent=t('Nie udało się dokończyć usuwania. Sprawdź połączenie.','Unable to finish deleting. Check the connection.');return}
+ localStorage.removeItem('edek.profile.v1');localStorage.removeItem('ew.party.nick');localStorage.removeItem('ew.party.custom');localStorage.removeItem('edek.scores.v3')
  location.reload()
 }
 })()

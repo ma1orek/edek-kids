@@ -14,6 +14,7 @@
 
   function clear() {
     clearInterval(timer)
+    if (overlay) party.hideResults?.()
     overlay?.remove()
     overlay = null
     delete document.body.dataset.ewSeat
@@ -28,6 +29,10 @@
     const m = match
     m.done = true
     const scores = m.final || game.scores()
+    if (!failed && party.showResults) {
+      overlay = party.showResults([{id:m.host,score:scores[0]}, {id:m.guest,score:scores[1]}], {unit:game.unit})
+      if (overlay) return
+    }
     const win = scores[m.seat] > scores[1 - m.seat]
     overlay = document.createElement('section')
     overlay.id = 'ew-results'

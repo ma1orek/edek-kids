@@ -316,6 +316,7 @@
     A.reset();
   }
   function lobby() {
+    window.EdekParty?.hideResults?.();
     scene = 'home';
     kind = 'party';
     match = null;
@@ -372,6 +373,7 @@
     }
   }
   function round(m, i) {
+    if (kind === 'party') window.EdekParty?.hideResults?.();
     if (replay) stopReplay();
     ring = [];
     clip = [];
@@ -594,6 +596,15 @@
     try {
       window.EdekWorld?.finish?.({ score: p.score, detail });
     } catch {}
+    if (kind === 'party') {
+      const ids = N.list();
+      if (ids.length === match.ps.length) {
+        window.EdekParty?.showResults?.(
+          match.ps.map(q => ({ id: ids[q.i], score: q.score })),
+          { winnerId: ids[match.winner], details: true, rematch: () => N.start(stage) }
+        );
+      }
+    }
   }
 
   function toggle(b) {

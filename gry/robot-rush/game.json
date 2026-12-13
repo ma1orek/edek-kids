@@ -1,0 +1,23 @@
+{
+  "id": "robot-rush",
+  "title": {
+    "pl": "Mayhem Dash",
+    "en": "Mayhem Dash"
+  },
+  "description": {
+    "pl": "Wybierz jednego z 12 robotów i ruszaj po puchar! Omiń wahadło w porcie, przeskocz nad wodospadami i ścigaj się w lunaparku. Graj solo lub we dwoje na jednym ekranie.",
+    "en": "Pick one of 12 robots and race for the cup! Dodge the pendulum at the port, leap over waterfalls and dash through Neon Park. Race solo or play split-screen."
+  },
+  "category": {
+    "pl": "Wyścigi",
+    "en": "Racing"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2750,
+  "accent": "#22BDF5",
+  "icon": "🏁",
+  "players": 2
+}

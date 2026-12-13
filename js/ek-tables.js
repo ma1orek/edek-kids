@@ -3,6 +3,7 @@
 const api=window.EKRound
 if(!api)return
 const games={
+ 'robot-rush':['Mayhem Dash','pkt',2750],
  'farma-edka':['Farma Edka','pkt',12010,'farma?level=0&league=1'],
  'dziki-do-lasu':['Dziki do lasu!','dzików',22,'dziki'],
  'turbo-deska':['Turbo Deska','pkt',1300,'turbo'],

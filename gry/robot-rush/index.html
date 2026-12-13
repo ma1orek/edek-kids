@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#263a97">
+<title>Mayhem Dash | Edek World</title>
+<link rel="icon" href="assets/edek-kids.png">
+<link rel="stylesheet" href="game.css">
+<link rel="canonical" href="https://edek.kids/gry/robot-rush/">
+<meta name="description" content="Wybierz jednego z 12 robotów i ruszaj po puchar! Omiń wahadło w porcie, przeskocz nad wodospadami i ścigaj się w lunaparku. Graj solo lub we dwoje na jednym ekranie.">
+<meta property="og:url" content="https://edek.kids/gry/robot-rush/">
+<meta property="og:title" content="Mayhem Dash | Edek World">
+<meta property="og:description" content="Wybierz jednego z 12 robotów i ruszaj po puchar! Omiń wahadło w porcie, przeskocz nad wodospadami i ścigaj się w lunaparku. Graj solo lub we dwoje na jednym ekranie.">
+<meta property="og:image" content="https://edek.kids/gry/robot-rush/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ranking-names.js?v=4"></script><script defer src="/js/ek-tables.js?v=6-mayhem"></script>
+</head><body>
+<canvas id="world" aria-hidden="true"></canvas>
+<main id="rr">
+ <div id="shade"></div>
+ <div id="ui"></div>
+ <div id="top"></div>
+ <div id="hud" hidden>
+   <div id="meter"><div id="rank"></div><div class="raceBar"><div id="route"></div><div class="track"><div id="progress"></div><div id="rivals"></div><b id="flag"></b></div></div><div id="tally"></div></div>
+   <div id="signal"></div><div id="effects"></div>
+   <div id="keys"></div>
+   <button id="wings" aria-label="Turbo"></button><div id="joystick"><div class="arrows"><button id="left"></button><button id="right"></button></div><button id="jump"></button></div>
+   <div id="hint"></div>
+ </div>
+ <div id="split" hidden></div>
+ <div id="veil" hidden></div>
+ <div id="boot"><img src="assets/edek-kids.png" alt="Edek Kids"><span>EDEK WORLD</span><i></i></div>
+</main>
+<script src="run.js"></script>
+</body></html>

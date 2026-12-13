@@ -1,0 +1,23 @@
+#dash{--inset:20%;--color:#2c1d83;--accent:#4bf7fa;--plate:#2a2170;--ink:#180e45;--night:#100831;--light:#63ffea;background:radial-gradient(ellipse at 30% 42%,#38188c33,transparent 58%),var(--night)}
+#dash h1{transform:rotate(-5deg) skew(-7deg);text-shadow:none}
+#dash h1 b{font-size:1.24em;color:#ffe94b;text-shadow:none}
+#dash .facts{background:linear-gradient(122deg,#322282ee,#263993f2);border:1px solid #6d64cc;box-shadow:0 12px 0 #07042050}
+#dash .facts b{color:#61fff5}
+#dash .track{border:3px solid #7064eb;border-radius:26px;box-shadow:0 12px 36px #06022180;aspect-ratio:16/9;background:linear-gradient(transparent 62%,#091444c9 94%),url(prezentacja/lot.jpg) center/cover;display:flex;align-items:end;justify-content:center}
+.meter{background:#130f3c;width:88%;height:clamp(23px,6cqw,38px);position:relative;margin:0 auto 6%;border-radius:24px;box-shadow:0 2px 6px #000b;border:3px solid #fff}
+#target{position:absolute;background:repeating-linear-gradient(130deg,#40fa93 0 9px,#26dd7a 9px 18px);left:50%;width:28%;inset-block:0;box-shadow:0 0 17px #41ff98a8}
+#cursor{display:block;position:absolute;left:0;top:-30%;height:160%;width:clamp(10px,2.4cqw,18px);border:3px solid white;box-shadow:0 2px 9px #0f0b3e;background:#ff477f;border-radius:16px;translate:-50% 0}
+#try{margin:18px auto 0;min-width:12rem;justify-content:center}
+.pair{display:grid;grid-template-columns:37% 57%;gap:6%;align-items:center}
+.pair img{border-radius:24px;border:2px solid #a692ff52}
+.pair h2,.note h2{margin:12px 0 16px}
+.pair p,.note p{line-height:1.52;color:#e3e5ff}
+.pair .gold{margin-top:22px}
+.notes main{background:radial-gradient(ellipse at 80% 0,#452aa6,transparent 55%)}
+.note{max-width:790px;margin:6vw auto 3vw}
+#dash .note h1{font-size:clamp(32px,7vw,80px);margin-top:12px;transform:skew(-6deg)}
+.note h2{font-size:clamp(24px,3vw,34px);color:var(--light)}
+.note article{margin-top:36px}
+.note .gold{margin-top:38px}
+@media(min-width:801px){#dash .intro p{max-width:100%}#dash .hero:before{background-position:49% 42%}#dash .intro{padding-top:5vw}}
+@media(max-width:800px){#dash .pair{display:flex;flex-direction:column;gap:24px;text-align:center}#dash .pair img{order:-1}body#dash .hero:before{inset:54px 0 auto;height:67vw;background-position:center 38%}#dash .intro{width:100%;margin-inline:auto}#dash .note{padding:10px 8px}#dash #try{margin-bottom:6px}}

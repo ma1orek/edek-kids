@@ -1,0 +1,33 @@
+Edek World | Mayhem Dash
+MERA Robotics, Edek Kids
+
+Edek Kids character rig, mesh, LED visor, chest logo, animation base
+and Edek Kids mark supplied by MERA Robotics.
+Track, other robots, gameplay, UI, music and sound effects created for this game.
+Spoken cues and wordless reactions from the Edek game recordings supplied by MERA Robotics.
+Themed scenery, island data, ocean shader and animation adapted from Odlotowy garaż.
+Volumetric flowers, hedges and trees along the route generated for this game.
+Road surface from Poly Haven, Asphalt 02 (CC0), supplied with Dziki do lasu.
+https://polyhaven.com/a/asphalt_02
+The following scenery models are included in the team's shared library.
+
+Sceneria 3D • modele CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Quaternius • Medieval Village Pack • https://quaternius.com/packs/medievalvillage.html
+House_1, House_2, Inn, Bell_Tower, Mill i MarketStand_1 oraz MarketStand_2.
+Quaternius • Ultimate Nature Pack • https://quaternius.com/packs/ultimatenature.html
+CommonTree_4 i 5, PalmTree_1, 3 i 4, Bush_2, BushBerries_1, Plant_3, Rock_4, Rock_Moss_3.
+Źródło plików GLB
+https://github.com/trebeljahr/quaternius-showcase/tree/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb
+Foldery medieval_village_pack i nature_pack. Wykorzystano wyłącznie modele.
+
+Kenney • Pirate Kit 2.1 • https://kenney.nl/assets/pirate-kit
+Źródło archiwum https://opengameart.org/content/pirate-kit
+Modele ship-large, ship-medium, ship-small, boat-row-large, barrel, crate,
+structure-platform-dock i paleta kolorów materiałów z zestawu.
+
+Three.js and fflate are bundled in run.js.
+Their MIT licenses are in assets/three-LICENSE.txt and assets/fflate-LICENSE.txt.
+Lilita One and Nunito are bundled locally.
+See assets/lilita-one-LICENSE.txt and assets/nunito-LICENSE.txt for the OFL licenses.

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mayhem Dash • Jak grać? | Edek Kids</title>
+<meta name="description" content="Przed Tobą wirująca belka, za plecami jedenaście robotów. Skocz w ostatniej chwili i leć po puchar!"><meta name="theme-color" content="#161653">
+<link rel="canonical" href="https://edek.kids/gry/robot-rush/prezentacja/">
+<meta property="og:url" content="https://edek.kids/gry/robot-rush/prezentacja/">
+<meta property="og:title" content="Mayhem Dash • Jak grać? | Edek Kids">
+<meta property="og:description" content="Przed Tobą wirująca belka, za plecami jedenaście robotów. Skocz w ostatniej chwili i leć po puchar!">
+<meta property="og:image" content="https://edek.kids/gry/robot-rush/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/przygoda.css?v=4"><link rel="stylesheet" href="/sceny.css?v=4">
+<link rel="stylesheet" href="../park.css">
+<script src="../locale.js"></script>
+<script defer src="/js/przygoda.js?v=4"></script><script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ranking-names.js?v=4"></script><script defer src="/js/ek-tables.js?v=6-mayhem"></script><script defer src="trening.js"></script>
+</head>
+<body id="dash" class="right short" style="--art:url(/gry/robot-rush/cover.webp)">
+<main>
+<section class="hero"><div class="wrap"><header><a href="/"><img src="/img/edek-kids.svg" alt="Edek Kids"></a><nav><a href="/gry/"><span lang="pl">Gry</span><span lang="en">Games</span></a><a href="#warsztat"><span lang="pl">Trening</span><span lang="en">Practice</span></a><a href="#kroki"><span lang="pl">Jak grać?</span><span lang="en">How to play</span></a><a href="#podium"><span lang="pl">Ranking</span><span lang="en">Scores</span></a><button id="locale">EN</button></nav></header>
+<div class="intro"><h1><em>Mayhem</em> <b>Dash</b></h1>
+<p><span lang="pl">Przed Tobą wirująca belka, za plecami jedenaście robotów. Skocz w ostatniej chwili i leć po puchar!</span><span lang="en">A spinning bar ahead. Eleven robots on your heels. Time your jump and fly for the cup!</span></p>
+<div class="actions"><a class="gold" href="/gry/robot-rush/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><a class="ghost" href="#film"><span lang="pl">Zobacz wyścig</span><span lang="en">Watch the race</span> ↓</a></div>
+</div></div></section>
+<div class="wrap"><div class="facts"><div><b>12</b><span lang="pl">robotów</span><span lang="en">robots</span></div><div><b>3</b><span lang="pl">trasy</span><span lang="en">courses</span></div><div><b>2</b><span lang="pl">osoby na ekranie</span><span lang="en">players on one screen</span></div></div>
+<section id="warsztat" aria-labelledby="temat"><div class="lesson"><small><span lang="pl">Trening Edka</span><span lang="en">Edek’s practice track</span></small>
+<h2 id="temat"><span lang="pl">Teraz skok!</span><span lang="en">Time your jump!</span></h2>
+<p><span lang="pl">Włącz trening. Gdy wskaźnik znajdzie się na zielonym polu, naciśnij „Skok”. Trafisz trzy razy z rzędu?</span><span lang="en">Start the drill. When the marker reaches the green zone, tap Jump. Can you land three in a row?</span></p>
+<output id="result" aria-live="polite"></output></div>
+<div class="toy"><div class="track"><div class="meter" aria-hidden="true"><div id="target"></div><i id="cursor"></i></div></div>
+<button type="button" class="gold" id="try"><span lang="pl">Zacznij trening</span><span lang="en">Start practice</span></button></div></section>
+<section id="film"><div><small><span lang="pl">Film z gry</span><span lang="en">Gameplay</span></small><h2><span lang="pl">Trzy trasy w 13 sekund</span><span lang="en">Three tracks in 13 seconds</span></h2>
+<p><span lang="pl">Zobacz, co się stanie, gdy Edek nie ominie wahadła. Potem Foks i Bzz pokażą Ci, jak latać.</span><span lang="en">See what happens when Edek gets caught by the pendulum. Then watch Foks and Bzz take flight.</span></p>
+<div class="chapters"><button data-seek="0"><time>0:00</time><span lang="pl">Wahadło w porcie</span><span lang="en">Port pendulum</span></button><button data-seek="4.5"><time>0:04</time><span lang="pl">Skok nad wiatrakiem</span><span lang="en">Jump the spinner</span></button><button data-seek="9"><time>0:09</time><span lang="pl">Lot w Lunaparku</span><span lang="en">Neon Park flight</span></button></div></div>
+<video preload="none" playsinline controls poster="port.jpg" aria-label="Mayhem Dash" src="../gameplay.mp4"><track kind="captions" label="Polski" srclang="pl" src="../gameplay.vtt"><track kind="captions" label="English" srclang="en" src="../gameplay.en.vtt"></video></section>
+<section id="kroki"><small><span lang="pl">Poradnik Edka</span><span lang="en">Edek’s guide</span></small><h2><span lang="pl">Od startu do lotu</span><span lang="en">From the start line to the sky</span></h2>
+<div class="grid"><button class="step"><img loading="lazy" src="port.jpg" alt=""><i>1</i><strong><span lang="pl">Wybierz stronę</span><span lang="en">Pick a side</span></strong><span class="tip"><span lang="pl">Edek biegnie sam. Skręcaj strzałkami lub przeciągnij palcem po torze. Na rozwidleniu celuj w złotą obręcz.</span><span lang="en">Edek runs on his own. Steer with the arrow keys or drag on the track. At a fork, aim for a golden ring.</span></span></button><button class="step"><img loading="lazy" src="skok.jpg" alt=""><i>2</i><strong><span lang="pl">Wybij się</span><span lang="en">Take off</span></strong><span class="tip"><span lang="pl">Przeskocz nad belką spacją lub przyciskiem „Skok”. Naciśnij ponownie w powietrzu, żeby wykonać zryw.</span><span lang="en">Press Space or tap Jump to clear a bar. Jump again in the air for a dash.</span></span></button><button class="step"><img loading="lazy" src="lot.jpg" alt=""><i>3</i><strong><span lang="pl">Rozłóż skrzydła</span><span lang="en">Spread your wings</span></strong><span class="tip"><span lang="pl">Złota obręcz napełnia pasek lotu. Wciśnij Shift lub dotknij „Lot”. W locie naciśnij „W dół”, żeby wylądować.</span><span lang="en">A golden ring fills your flight meter. Press Shift or tap Fly. Tap Dive to land.</span></span></button></div></section>
+<section class="pair"><div><small><span lang="pl">Podzielony ekran</span><span lang="en">Split-screen</span></small><h2><span lang="pl">Ścigajcie się we dwoje</span><span lang="en">Race a friend</span></h2>
+<p><span lang="pl">Wybierzcie „2 graczy” i swoje roboty. Każdy ma własną kamerę. Na telefonie dotykajcie przycisków po swojej stronie. Na klawiaturze pierwsza osoba używa A i D, W do skoku i S do lotu. Druga używa strzałek.</span><span lang="en">Pick 2 Players and choose your robots. Each racer gets a camera. On a phone, use the buttons on your half. On a keyboard, player one steers with A and D, jumps with W and flies with S. Player two uses the arrow keys.</span></p>
+<a class="gold" href="../?gracze=2"><span lang="pl">Grajcie we dwoje</span><span lang="en">Play together</span></a></div><img loading="lazy" src="duet.jpg" alt=""></section>
+<section id="test"><div><small><span lang="pl">Pytanie Edka</span><span lang="en">Edek asks</span></small><h2><span lang="pl">Co daje złota obręcz?</span><span lang="en">What does a golden ring do?</span></h2></div>
+<div class="answers"><button value="no"><span lang="pl">Zatrzymuje wahadło</span><span lang="en">Stops the pendulum</span></button><button value="yes"><span lang="pl">Ładuje skrzydła</span><span lang="en">Recharges your wings</span></button></div>
+<output id="feedback" aria-live="polite" hidden><span id="yes"><span lang="pl">Brawo!</span><span lang="en">Well done!</span></span><span id="no"><span lang="pl">Spróbuj jeszcze raz!</span><span lang="en">Try again!</span></span> <span lang="pl">Skok przez obręcz daje pełny pasek lotu.</span><span lang="en">Jump through a ring for a full flight meter.</span></output></section>
+<section id="podium"><div><small>Edek World</small><h2><span lang="pl">Ranking</span><span lang="en">Leaderboard</span></h2>
+<p><span lang="pl">Graj bez konta. Po finale wynik trafia do rankingu pod pseudonimem. W grze we dwoje każda osoba ma osobny wynik.</span><span lang="en">Play as a guest. After the final, your score goes on the leaderboard under an alias. In split-screen, each player gets a separate score.</span></p>
+<div class="row"><a class="gold" href="/gry/robot-rush/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><button class="ghost" data-ek-open="robot-rush"><span lang="pl">Cały ranking</span><span lang="en">All scores</span></button></div></div><div data-ek-table="robot-rush"><p role="status">…</p><ol data-limit="5"></ol></div></section>
+<footer><a href="/gry/"><span lang="pl">Strefa gier</span><span lang="en">Games</span></a><a href="../pomoc/"><span lang="pl">Sterowanie</span><span lang="en">Controls</span></a><a href="../prywatnosc/"><span lang="pl">Dane w grze</span><span lang="en">Privacy</span></a><a href="/">Edek Kids</a></footer></div></main>
+<dialog id="photo"><img id="big" alt=""><div class="row"><button id="back" aria-label="Wstecz / Back">←</button><span id="label"></span><button id="next" aria-label="Dalej / Next">→</button><button id="close" aria-label="Zamknij / Close">×</button></div><p id="caption"></p></dialog>
+</body></html>

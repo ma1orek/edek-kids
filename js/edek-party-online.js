@@ -13,7 +13,7 @@ if(!['en','pl'].includes(lang)){try{lang=localStorage.getItem('edek.lang')}catch
 const pl=lang?lang==='pl':navigator.language.startsWith('pl')
 const t=(a,b)=>pl?a:b
 const blank=()=>Object.freeze({connected:false,room:'',me:'',host:'',players:Object.freeze([]),game:'',locked:false,capacity:0,nicks:Object.freeze({}),online:false})
-let state=blank(), hush=6000, ws=null, want='', going=false, retry=0, timer=0, quiet=0, message='', shadow, modal, pane, bar, bubbles, allowed=null
+let state=blank(), hush=6000, ws=null, want='', lastJoin='', going=false, retry=0, timer=0, quiet=0, message='', shadow, modal, pane, bar, bubbles, allowed=null
 const code=x=>String(x||'').trim().toUpperCase().replace(/[- ]/g,'')
 const valid=s=>/^[A-HJ-NP-Z2-9]{12}$/.test(s)
 const incoming=(h=>code(new URLSearchParams(h).get('party')||(/^[A-Za-z0-9]{12}$/.test(h)?h:'')))(location.hash.slice(1))
@@ -68,7 +68,7 @@ function cancel(){
   if(prev)prev.close(1000)
 }
 function leave(){
-  want=''
+  want='';lastJoin=''
   if(state.room){store(state.room,null);store('auto.'+state.room,null)}
   send({type:'leave'})
   cancel()
@@ -76,6 +76,7 @@ function leave(){
   message='';update(blank());modal?.close()
 }
 function fail(reason){
+  lastJoin=(reason==='full'||reason==='offline'||reason==='limit')&&valid(want)?want:''
   cancel();want=''
   const labels={limit:t('Spróbuj ponownie za chwilę.','Try again in a moment.'),full:t('Pokój jest pełny albo zamknięty.','This room is full or locked.'),expired:t('Nie ma takiego pokoju. Poproś o nowy kod.','Room not found. Ask for a new code.'),removed:t('Pokój jest teraz zamknięty.','The room is closed.')}
   message=labels[reason]||t('Pokój jest niedostępny. Nadal możesz zagrać na tym urządzeniu.','Room unavailable. You can still play on this device.')
@@ -117,7 +118,7 @@ function connect(join='',game=page,again=false){
     }
     if(m.type!=='state'||!valid(m.room)||!Object.hasOwn(games,m.game))return
     clearTimeout(timer);clearTimeout(quiet);quiet=0;retry=0;message=''
-    store(m.room,m.token)
+    lastJoin='';store(m.room,m.token)
     if(Array.isArray(m.games))allowed=new Set(m.games)
     // Klient milknie krócej, niż serwer trzyma gracza na liście, żeby gospodarz i gość zawsze widzieli to samo.
     if(Number.isFinite(m.soft))hush=Math.max(0,Math.min(6000,m.soft-2000))
@@ -372,7 +373,23 @@ function shelf(){
  const l=action('left',t('Poprzednie gry','Previous games'),()=>step(-1),'arrow',true)
  const r=action('right',t('Następne gry','More games'),()=>step(1),'arrow',true)
  function edges(){l.disabled=strip.scrollLeft<2;r.disabled=strip.scrollLeft+strip.clientWidth>=strip.scrollWidth-2}
- box.append(l,strip,r);strip.onscroll=edges;requestAnimationFrame(edges);return box
+ box.append(l,strip,r);strip.onscroll=edges;requestAnimationFrame(edges)
+ const row=element('div','','pickHead')
+ const toggle=button('',()=>{
+  const expanded=box.classList.toggle('all')
+  label(expanded)
+  if(!expanded){strip.scrollLeft=0;requestAnimationFrame(edges)}
+  row.scrollIntoView({block:'nearest'})
+ },'allGames')
+ function label(on){
+  toggle.textContent=on?t('Zwiń','Show less'):t('Wszystkie','All games')+' ('+keys.length+')'
+  toggle.setAttribute('aria-expanded',String(on))
+ }
+ strip.id='gameChoices';toggle.setAttribute('aria-controls',strip.id);label(false)
+ row.append(element('h3',t('Wybierz grę','Choose a game')),toggle)
+ pane.append(row)
+ if(state.players.length>2)pane.append(element('p',t('Widać tylko gry dla całej waszej ekipy.','Only games that fit your group are shown.')))
+ return box
 }
 function paintStatus(){
  for(const dot of shadow?.querySelectorAll('[data-peer]')||[]){
@@ -451,6 +468,12 @@ function entry(){
  input.placeholder=t('Kod pokoju','Room code');input.maxLength=14;input.autocomplete='off'
  input.setAttribute('aria-label',input.placeholder);input.autocapitalize='characters';input.spellcheck=false
  input.oninput=()=>{input.value=code(input.value).replace(/[^A-Z0-9]/g,'').slice(0,12).match(/.{1,4}/g)?.join(' ')||''}
+ if(lastJoin){input.value=lastJoin;input.oninput()}
+ input.onpaste=e=>{
+  const raw=e.clipboardData?.getData('text')?.trim()||''
+  const m=raw.match(/#(?:party=)?([A-HJ-NP-Z2-9]{12})$/i)
+  if(m){e.preventDefault();input.value=m[1];input.oninput()}
+ }
  const go=button(t('Dołącz','Join'),null,'aqua');go.type='submit';go.disabled=!!ws;form.append(input,go)
  form.onsubmit=e=>{e.preventDefault();if(!valid(code(input.value)))return speak(t('Wpisz 12 znaków z zaproszenia.','Enter 12 characters from the invite.'));connect(input.value)}
  pane.append(element('h3',game?t('Masz kod?','Have a code?'):t('Wpisz kod od znajomego','Enter your friend’s code')),form)
@@ -490,8 +513,7 @@ function draw(){
   const h=element('h3',t('Gracze','Players')+' '+st.players.length+'/'+st.capacity)
   pane.append(h,roster());paintStatus()
   if(lead){
-   const gamesTitle=element('h3',t('Wybierz grę','Choose a game'))
-   pane.append(gamesTitle,shelf())
+   pane.append(shelf())
    if(st.online)pane.append(nickRow())
    const lock=action('lock',t('Zamknij wejście','Lock room'),()=>send({type:'lock',value:!st.locked}),'lock')
    lock.setAttribute('role','switch');lock.setAttribute('aria-checked',String(st.locked))
@@ -604,6 +626,15 @@ function mount(){
  .players[style*="4"] strong{font-size:14px}
  .players[style*="4"] .avatar,.nickrow .avatar{width:42px}
  .shelf{min-width:0;gap:5px}
+ .pickHead{display:flex;align-items:center;justify-content:space-between;gap:4px;margin:-3px 0 -5px}
+ .pickHead h3{margin:0}
+ .allGames{font-size:14px;color:#75f9ff;padding:6px 12px;border:1px solid #78eaff66;white-space:nowrap}
+ .shelf.all{display:block}
+ .shelf.all .arrow{display:none}
+ .shelf.all .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));scroll-snap-type:none;overflow:visible}
+ .shelf.all .tile{min-width:0}
+ @media(max-width:640px){.shelf.all .strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+ @media(max-width:470px){.shelf.all .strip{grid-template-columns:repeat(2,minmax(0,1fr))}.pickHead h3{font-size:19px}.allGames{font-size:13px}}
  .strip{display:flex;align-items:stretch;gap:9px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;touch-action:pan-x pan-y;scrollbar-width:none;padding:3px;scroll-padding:3px}
  .arrow{min-height:56px;width:48px}
  .arrow:disabled{opacity:.42}
@@ -794,6 +825,12 @@ function boot(){
  else if(location.hash==='#kod'||location.hash==='#online')show()
  // „Zagraj znowu” z profilu: /gry/<gra>/#nowy-pokoj otwiera okienko i od razu tworzy pokój.
  else if(location.hash==='#nowy-pokoj'&&endpoint&&Object.hasOwn(games,page)){history.replaceState(null,'',location.pathname+location.search);show();connect()}
+ window.addEventListener('hashchange',()=>{
+  if(state.connected||ws||going||!endpoint)return
+  const hash=location.hash.slice(1)
+  const id=code(new URLSearchParams(hash).get('party')||hash)
+  if(valid(id))connect(id)
+ })
  document.addEventListener('click',e=>{if(e.target.closest?.('[data-ew-party]'))show()})
 }
 for(const type of ['keydown','keyup','keypress'])window.addEventListener(type,e=>{if(modal?.open){e.stopImmediatePropagation();if(e.code==='Escape'){e.preventDefault();if(e.type==='keydown')dismiss()}}},true)

@@ -1,0 +1,21 @@
+EDEK Geo 2.0 | MERA Robotics / EDEK World • 2026
+Orlik 40, pins, flight, animation, original score and game code created for EDEK World.
+Edek model, name, voice, cloud texture and branding supplied by MERA Robotics.
+Edek dialogue • ElevenLabs eleven_v3. Local recordings and subtitles in voice/credits.json.
+Additional local ElevenLabs recordings from MERA Robotics, indexed in voice/geo/pl.json and voice/geo/en.json.
+Edek • MERA Robotics, published EDEK Geo / Edek Rush / Mega Myjnia / Edek Stars rig and visor shaders.
+Rear helmet surface from the original MERA Robotics Blender model (edek_model.py).
+Original logo and some interface icons from EDEK Geo. Cover captured from the game.
+Natural Earth Shaded Relief Basic 1:50m v3.2.0, derived from SRTM Plus. Resampled to WebP.
+https://www.naturalearthdata.com/downloads/50m-raster-data/50m-shaded-relief/
+
+27 spherical images • panos/credits.json. Poly Haven CC0 and Wikimedia Commons.
+40 photographs • photos/credits.json. Authors, individual licences and original URLs in that file.
+Photos and panoramas were resized and converted to WebP. Adaptations retain the licences of their sources.
+Natural Earth • data in the public domain. https://www.naturalearthdata.com/
+NASA Goddard Space Flight Center • Blue Marble, Reto Stöckli and Robert Simmon.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
+Blue Marble via three-globe, Vasco Asturiano. No endorsement by NASA.
+https://github.com/vasturiano/three-globe/blob/master/example/img/earth-blue-marble.jpg
+MIT • Three.js, three-globe assets, fflate • see *-LICENSE.txt.
+SIL OFL • Nunito, Lilita One, Baloo 2 • see fonts/*-LICENSE.txt.

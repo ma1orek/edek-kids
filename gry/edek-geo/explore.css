@@ -3,7 +3,7 @@
 #home{background:#64c9ff;overflow:hidden;isolation:isolate;--ink:#08296b;--sticker:0 6px 0 #10356b,0 11px 15px #132f6d4d}
 #home[hidden],.home-on #arena{display:none}
 #home:focus{outline:none}
-.art{z-index:-1;background:url(journey.webp) center center/cover no-repeat}
+.art{z-index:-1;background:url(panos/00.webp) center center/cover no-repeat}
 .art:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0b62c924,transparent 23%,transparent 85%,#074ca44d)}
 .deck-top,.deck-bottom{position:absolute;left:var(--edge);right:var(--edge);display:flex;align-items:center;justify-content:space-between;z-index:4;pointer-events:none}
 .deck-top{top:var(--top)}
@@ -147,7 +147,7 @@
 #advice{color:var(--text);background:linear-gradient(160deg,#fff 38%,#e0f6ff);border:2px solid white;box-shadow:0 0 0 2px #113675ce,0 5px #0b316eab,0 10px 24px #07264466;backdrop-filter:none}
 #advice p{color:#294669;font-weight:800}
 #edek{border-color:white;box-shadow:0 0 0 2px #0e3471,0 5px 0 #08255dd9,0 9px 13px #00133e38;background-image:radial-gradient(at center,#e1fcff,#4ac9ff 60%,#0d7ae5)}
-#edek:empty{background:#71c5ff url('welcome.webp') 57% 16%/183% auto no-repeat}
+#edek:empty{display:none}
 .hint{background:linear-gradient(#fff290,#ffcc34 54%,#ffb61b);color:#623100;box-shadow:inset 0 2px 0 #fff8cc,inset 0 -3px 0 #ee9112,0 2px 1px #b5741b;border:1px solid #f59c19}
 #tools>.circle,#tools>div{border-radius:999px}
 #tools .circle{border-radius:50%}
@@ -222,7 +222,7 @@
 .receipt div strong{font:17px/1 Lilita,Nunito;color:#00854c}
 #sheet .progress-link{font-size:14px;color:#0f518b;margin:11px 0 4px}
 #sheet .progress-link i{width:32px}
-#sheet .atlas-banner{display:flex;align-items:center;gap:16px;text-align:left;background:linear-gradient(90deg,#103878 1%,#0c52aaa6 56%,#0d409100),url(journey.webp) right 42%/cover;color:#fff;padding:19px 16px;border-radius:20px;margin-bottom:14px;min-height:117px}
+#sheet .atlas-banner{display:flex;align-items:center;gap:16px;text-align:left;background:linear-gradient(90deg,#103878 1%,#0c52aaa6 56%,#0d409100),url(panos/00.webp) right 42%/cover;color:#fff;padding:19px 16px;border-radius:20px;margin-bottom:14px;min-height:117px}
 .atlas-banner .decal{width:86px;filter:drop-shadow(0 3px 5px #0428669c)}
 .atlas-banner b{font:28px/1.1 Lilita,Nunito;display:block;margin-bottom:4px}
 .atlas-banner span{font-size:15px;display:block;max-width:255px;text-shadow:0 1px 2px #031748}
@@ -277,14 +277,14 @@
  #geo:not(.expanded) #edek{width:42px;height:42px}
  #geo:not(.expanded) #advice b{font-size:14px}
 }
-#traveller:empty{background:url(welcome.webp) center center/contain no-repeat}
+
 @media(prefers-reduced-motion:reduce){.launch:before,.glint{display:none}}
 
 .lesson{display:flex;align-items:center;text-align:left;gap:15px;margin-bottom:12px;padding:12px;background:white;border-radius:20px;box-shadow:inset 0 0 0 1px #bfdff7,0 3px 0 #dceefc}
 .lesson b{font:21px/1.1 Lilita,Nunito;color:#0b488d}
 .lesson span{display:block;font:600 15px/1.27 Nunito;margin-top:5px}
 .example{width:26%;flex:none;aspect-ratio:1.04;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:13px;font-size:32px;background:#1585de;box-shadow:inset 0 0 0 1px #02234c2b}
-.ex-turn{background:url(journey.webp) 60% 50%/auto 145%;animation:look 8s ease-in-out alternate infinite}
+.ex-turn{background:url(panos/00.webp) 60% 50%/auto 145%;animation:look 8s ease-in-out alternate infinite}
 .ex-turn svg{color:white;background:#093574e6;border-radius:50%;padding:7%;width:57%;height:auto}
 .ex-drop{background:linear-gradient(28deg,transparent 58%,white 59% 64%,#edd69e 65%),linear-gradient(120deg,#afda87 0% 40%,white 41% 47%,#79cdf7 48% 60%,#9ee3a8 61%)}
 .ex-drop svg{fill:#fe3048;stroke:white;stroke-width:1.4px;width:62%;height:auto;filter:drop-shadow(0 3px 1px #09245466);animation:drop 3s ease-in-out infinite}
@@ -308,4 +308,3 @@
 .ticket{padding-bottom:.47em}
 @media(min-aspect-ratio:1.001) and (max-height:550px){.ticket{padding-bottom:.37em}}
 #geo .paused *{animation-play-state:paused!important}
-

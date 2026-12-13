@@ -1,11 +1,23 @@
 {
- "id":"edek-geo",
- "title":{"pl":"Edek Geo","en":"Edek Geo"},
- "description":{"pl":"Gdzie jesteś? Rozejrzyj się w panoramie 360°, postaw pinezkę na mapie i sprawdź odległość. Pięć rund solo lub w duecie.","en":"Where are you? Explore a 360° panorama, drop a pin on the map and see how close you got. Five rounds solo or with a friend."},
- "category":{"pl":"Geografia","en":"Geography"},
- "unit":{"pl":"pkt","en":"pts"},
- "target":21500,
- "accent":"#12C69A",
- "icon":"🌍",
- "players":2
+ "id": "edek-geo",
+ "title": {
+  "pl": "EDEK Geo 2.0",
+  "en": "EDEK Geo 2.0"
+ },
+ "description": {
+  "pl": "Gdzie jesteś? Rozejrzyj się w panoramie 360°, postaw pinezkę na mapie i sprawdź odległość. Pięć rund solo lub w duecie.",
+  "en": "Where are you? Explore a 360° panorama, drop a pin on the map and see how close you got. Five rounds solo or with a friend."
+ },
+ "category": {
+  "pl": "Geografia",
+  "en": "Geography"
+ },
+ "unit": {
+  "pl": "pkt",
+  "en": "pts"
+ },
+ "target": 21500,
+ "accent": "#12C69A",
+ "icon": "🌍",
+ "players": 2
 }

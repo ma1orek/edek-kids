@@ -1,0 +1,151 @@
+/* EDEK Geo 2.0 • Flight deck */
+[hidden]{display:none!important}
+#geo{background:#041738}
+#orbit{display:none;position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#orbit:active{cursor:grabbing}
+.home-on #orbit,.inflight #orbit{display:block}
+.inflight #orbit{z-index:10;pointer-events:none}
+.inflight #arena{pointer-events:none}
+#boarding{z-index:11;position:absolute;inset:0;display:grid;place-items:end center;padding-bottom:max(7vh,var(--bottom));background:linear-gradient(transparent 65%,#001c4777)}
+#boarding>div,#boarding button{font:clamp(20px,4vmin,38px) Lilita,Nunito;background:#051e47da;border-radius:60px;border:2px solid #fff9;padding:.4em 1em;color:white}
+#boarding button{position:absolute;top:var(--top);right:var(--edge);font-size:17px;min-height:44px}
+#home{background:transparent;pointer-events:none}
+#home .art{display:none}
+.lite #home .art{display:block}
+#home .world-logo{transform:none;filter:drop-shadow(0 3px 4px #04112855)}
+#home .world-logo img{display:block;width:clamp(78px,11vw,158px)}
+#home .deck-top{align-items:flex-start}
+#home .deck-top button,#home .deck-bottom button{background:linear-gradient(168deg,#214f9acc,#0a2b65cc);border:1.6px solid #cceeffab;box-shadow:inset 0 2px 0 #67c9ff55,0 4px 0 #020e3e55,0 6px 12px #020e3e22}
+#home .home-panel{left:24.5%;top:48.6%;width:40vw;translate:-50% -50%;flex-direction:column;display:flex;gap:0;align-items:center}
+#home .title-art{position:relative;inset:auto;translate:0 0;width:min(30vw,37vh);margin:0 0 1.7vh;filter:drop-shadow(0 6px 0 #08194488) drop-shadow(0 12px 19px #06183e55)}
+#home .launch,#home .duel{position:relative;inset:auto;translate:0 0;width:min(34vw,45vh);height:clamp(48px,8.6vh,100px);border:3px solid white;box-shadow:inset 0 .07em 0 #daffbc,inset 0 -.13em 0 #008444,0 0 0 2px #063164,0 .17em 0 #043966,0 .32em .45em #00143855;font:clamp(22px,min(3vw,4.65vh),54px)/1 Lilita,Nunito;white-space:nowrap;letter-spacing:0;border-radius:100px}
+#home .duel{height:clamp(44px,7.3vh,84px);margin-top:2.05vh;font-size:clamp(19px,min(2.26vw,3.54vh),44px);color:white;background:linear-gradient(180deg,#52dcff,#159bf5 48%,#0983eb 49%,#0964c6);box-shadow:inset 0 .09em 0 #94f5ff,inset 0 -.14em 0 #0749aa,0 0 0 2px #062d6f,0 .21em 0 #02275a,0 .32em .46em #001b4744;text-shadow:0 2px #074797;animation:swoop .48s .12s both}
+#home .duel svg{width:1.18em;height:1.18em}
+#home .tickets{position:relative;inset:auto;translate:0 0;display:flex;flex-direction:row;margin:6.2vh 0 0;width:100%;gap:min(1.25vw,2.1vh)}
+#home .ticket{width:min(12vw,16vh);height:clamp(45px,8.5vh,100px);border-radius:clamp(13px,2vh,28px);font:clamp(14px,min(1.58vw,2.28vh),29px)/1 Lilita,Nunito;padding:0 1px .52em;gap:0}
+#home .ticket .decal{position:absolute;top:-50%;left:50%;translate:-50% 0;width:clamp(38px,min(7.5vw,8.5vh),108px);rotate:0deg}
+#home .deck-bottom{left:var(--edge);right:var(--edge);bottom:var(--bottom);flex-direction:row}
+#home .deck-bottom button{min-height:40px}
+#home .deck-bottom .credit-link{background:#06193655;border-color:#94cfff50;font-size:clamp(12px,1.7vh,19px)}
+#home .deck-bottom .how{font:clamp(16px,2.25vh,26px) Lilita,Nunito}
+#home .deck-bottom .how svg{color:#61edf9}
+@media(min-aspect-ratio:1.001) and (max-height:570px){
+ #home .title-art{width:min(19vw,26vh);margin-bottom:1vh}
+ #home .deck-top nav button{width:39px;height:39px}
+ #home .deck-top nav .travelbook{width:auto}
+ #home .home-panel{top:48%;width:44vw;left:25%}
+ #home .launch,#home .duel{width:min(36vw,57vh);height:12vh;min-height:35px;font-size:min(3.2vw,6.2vh);border-width:2px}
+ #home .duel{height:11vh;margin-top:2.4vh;font-size:min(2.72vw,5.3vh)}
+ #home .ticket{width:13vw;height:12vh;min-height:37px;font-size:min(2.2vw,4.2vh)}
+ #home .ticket .decal{width:11vh;top:-51%}
+ #home .deck-bottom button{min-height:31px;padding:.3em .65em}
+ #home .deck-bottom .credit-link{font-size:11px}
+ #home .world-logo img{width:9vw}
+ #home .deck-top .round-back{font-size:13px}
+}
+@media(max-aspect-ratio:1/1){
+ #home .home-panel{left:50%;top:auto;bottom:calc(var(--bottom) + clamp(44px,7.1vh,75px));translate:-50% 0;width:96vw}
+ #home .title-art{position:fixed;top:auto;left:auto;align-self:start;margin:0 0 0 1vw;width:min(40vw,20.5vh);bottom:calc(76vh - var(--bottom) - clamp(44px,7.1vh,75px))}
+ #home .launch,#home .duel{width:min(80vw,43vh);height:clamp(44px,7.5vh,94px);font-size:min(8vw,4.15vh)}
+ #home .duel{height:clamp(42px,6.55vh,84px);font-size:min(6.7vw,3.2vh);margin-top:1.64vh}
+ #home .tickets{margin-top:5.8vh;gap:3vw}
+ #home .ticket{width:min(28vw,15vh);height:clamp(44px,7.4vh,90px);font-size:min(4.45vw,2.4vh)}
+ #home .ticket .decal{width:min(15vw,8.1vh);top:-54%}
+ #home .world-logo img{width:21vw;max-width:123px}
+ #home .deck-top nav{gap:7px}
+ #home .deck-top nav button{height:clamp(38px,5.6vh,58px);width:clamp(38px,5.6vh,58px)}
+ #home .deck-top nav .travelbook{width:auto;padding:0 .5em 0 .14em;margin-right:0}
+ #home .travelbook .decal{width:min(13vw,7.5vh);margin-left:-.6em}
+ #home .travelbook span{display:flex;font-size:10px}
+ #home .travelbook b{font-size:16px}
+ #home .deck-bottom button{font-size:13px;padding:.5em .7em}
+}
+@media(max-aspect-ratio:1/1) and (max-height:650px){
+ #home .home-panel{bottom:calc(var(--bottom) + 43px)}
+ #home .title-art{bottom:calc(74vh - var(--bottom) - 43px)}
+ #home .deck-bottom button{min-height:34px}
+}
+@media(max-width:375px){
+ #home .deck-top nav{gap:5px}
+ #home .deck-top nav button{height:38px;width:38px}
+ #home .deck-top nav .travelbook{width:auto}
+}
+/* Co-pilot and score comparison */
+.paired #tools{left:auto;right:var(--edge);bottom:auto;top:calc(var(--top) + var(--bar) + 15px);gap:6px}
+.paired #tools [data-do=help]{display:none}
+#peer{position:absolute;left:var(--edge);top:calc(var(--top) + var(--bar) + 16px);border-radius:17px;padding:5px;display:flex;align-items:center;background:var(--nav);z-index:2;box-shadow:var(--shadow);border:1px solid #ffffffbe;font-size:13px;color:white;gap:8px;pointer-events:none}
+#peer canvas{border-radius:12px;width:91px;height:52px;display:block}
+#peer b,#peer small{display:block}
+#peer div{padding:0 8px 0 3px}
+#peer small{color:#abebff;font-size:12px}
+#peer.answered small{color:#8bffc5}
+.expanded #peer,.landed #peer{display:none}
+#answer h1{margin:0 0 5px}
+#answer h1 i{display:inline-grid;place-items:center;background:#00876a;color:white;border-radius:50%;width:1.42em;height:1.42em;font-style:normal;font-size:.81em}
+.routes{display:grid;gap:5px;max-width:560px}
+.track{display:grid;grid-template-columns:22px minmax(60px,1fr) minmax(76px,.86fr) minmax(79px,.9fr) 22%;gap:6px;align-items:center;font-size:15px;--team:#e73446}
+.theirs{--team:#7842c5}
+.track i{border-radius:50%;color:white;background:var(--team);font-style:normal;text-align:center;line-height:21px}
+.track b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.track span,.track strong{white-space:nowrap;text-align:right}
+.track strong{color:var(--team);font-size:16px}
+.track em{border-radius:55px;background:#d4e5f6;overflow:hidden}
+.track u{display:block;min-width:2px;background:var(--team);height:10px;border-radius:55px;transform-origin:left;animation:team .9s cubic-bezier(.15,.83,.3,1)}
+@keyframes team{from{transform:scaleX(0)}}
+.versus{display:flex;justify-content:center;gap:8px}
+.versus div{flex:1;background:var(--Team);color:white;padding:10px 0;border-radius:16px}
+.versus strong{display:block;font:clamp(20px,4vh,32px) Lilita}
+.legs{padding:0;margin:13px 0;list-style:none;display:grid;gap:6px}
+.legs li{display:grid;grid-template-columns:14% 1fr 19% 19%;align-items:center;background:white;border-radius:11px;gap:4px;padding:5px;box-shadow:0 2px 4px #04204917;font-size:14px}
+.legs img{width:100%;height:38px;object-fit:cover;border-radius:9px}
+.legs b{text-align:left}
+.legs span{font-size:17px}
+.legs small{display:block;color:#567491;font-size:11px}
+.legs .lead{color:#008b63}
+@media(max-aspect-ratio:1/1){
+ .paired #peer{top:calc(var(--top) + var(--bar) + 115px);left:var(--edge);gap:3px;max-width:69vw}
+ .paired #peer canvas{width:68px;height:39px}
+ .paired #tools{top:calc(var(--top) + var(--bar) + 115px)}
+ .paired #tools .circle{width:38px;height:38px}
+}
+@media(max-width:850px),(max-height:540px){
+ .track{grid-template-columns:19px minmax(35px,1fr) 25% 28%;font-size:13px;gap:4px}
+ .track strong{font-size:14px}
+ .track em{display:none}
+ #answer p{font-size:12px}
+ .paired #peer{font-size:12px;padding:4px}
+}
+@media(min-aspect-ratio:1.001) and (max-height:550px){
+ .paired #tools{flex-direction:row}
+ .paired #tools>div{display:flex}
+ .paired #peer canvas{height:34px;width:62px}
+ .paired #peer{top:calc(var(--top) + var(--bar) + 9px)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+.track strong{color:#006646}
+@media(min-width:851px) and (min-height:541px){
+ .track{font-size:17px;grid-template-columns:23px 1.3fr minmax(100px,1fr) minmax(108px,1fr) 21%;gap:11px}
+ .track span,.track strong{font:21px Lilita,Nunito}
+}
+@media(max-aspect-ratio:1/1){
+ #home .title-art{bottom:calc(75vh - var(--bottom) - clamp(44px,7.1vh,75px))}
+}
+
+#caption{background:#041e47ee;color:white;border:1px solid #fff9;border-radius:20px;box-shadow:0 3px 8px #01154044;padding:.58em .93em;font:800 clamp(14px,2.1vh,20px)/1.22 Nunito,sans-serif;text-align:center;pointer-events:none}
+#geo>#caption{position:absolute;z-index:18;top:calc(var(--top) + var(--bar) + 22px);left:50%;translate:-50% 0;width:max-content;max-width:min(66vw,560px)}
+#sheet #caption{border:0;border-radius:0;background:#103679}
+#geo.inflight>#caption{top:auto;bottom:22%}
+@media(max-aspect-ratio:1/1){
+ #geo>#caption{top:40%;max-width:76vw}
+ #geo.landed>#caption{top:calc(var(--top) + var(--bar) + 26px);max-width:56vw}
+}
+@media(min-aspect-ratio:1.001) and (max-height:550px){
+ #geo>#caption{max-width:43vw;top:34%}
+ #geo.inflight>#caption{top:auto;bottom:26%;max-width:75vw}
+}
+
+#caption>div{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:.4em;pointer-events:auto}
+#caption>div>button{padding:5px 10px;min-height:44px;background:white;color:#083568;border:0;border-radius:13px;font:800 14px/1.1 Nunito,sans-serif;cursor:pointer}
+#caption>div>button:first-child{background:#95ffdc}

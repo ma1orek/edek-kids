@@ -1,0 +1,9 @@
+Wielka Zjeżdżalnia | Mega Slide
+© EDEK World. Postać Edka, modele, animacje, grafika i efekty dźwiękowe EDEK World.
+Głos Edka w wersji polskiej i angielskiej powstał w ElevenLabs.
+Three.js i dodatki (MIT), Lilita One i Nunito (SIL OFL 1.1). Licencje w licenses.txt.
+Litery w modelu 3D wykonano przy użyciu Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1).
+Materiały Poly Haven (CC0)
+https://polyhaven.com/a/wood_planks_grey Rob Tuytel
+https://polyhaven.com/a/rock_face_03 Dario Barresi i Rico Cilliers
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky Greg Zaal i Jarod Guest

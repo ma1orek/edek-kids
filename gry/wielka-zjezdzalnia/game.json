@@ -1,0 +1,23 @@
+{
+  "id": "wielka-zjezdzalnia",
+  "title": {
+    "pl": "Wielka Zjeżdżalnia",
+    "en": "Mega Slide"
+  },
+  "description": {
+    "pl": "Wskakuj z Edkiem na koło! Łap gwiazdki, przeskakuj piłki i wybierz odnogę na pięciu wodnych trasach.",
+    "en": "Race with Edek on five water slides. Grab stars, hop over beach balls and pick your route to the pool."
+  },
+  "category": {
+    "pl": "Wyścigi",
+    "en": "Racing"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1500,
+  "accent": "#12bfe1",
+  "icon": "🌊",
+  "players": 4
+}

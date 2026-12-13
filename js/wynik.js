@@ -53,13 +53,21 @@ body[data-state=end] article:has(#ekShare){gap:.74em}
 dialog#ekSheet{position:fixed;inset:0;margin:auto;background:#111b43;padding:0;border:2px solid #839de3;border-radius:24px;color:#fff;width:min(94vw,670px);max-width:94vw;max-height:92vh;max-height:92dvh;box-sizing:border-box;box-shadow:0 22px 110px #020515ab;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;z-index:2147483646}
 dialog#ekSheet::backdrop{background:#040b22cb}
 `
+css.textContent+='#dialog .ek-round-actions{display:flex;align-items:center;justify-content:center;gap:.45em;width:100%;margin-top:.78em}#dialog.complete .ek-round-actions #ekShare,#dialog.complete .ek-round-actions .ek-result-rank{min-width:0;margin:0;padding:.58em .76em;white-space:nowrap;letter-spacing:normal;line-height:1.2;font-family:nunito,system-ui,sans-serif;font-weight:900;font-size:max(11px,.76em);border-radius:8em}#dialog.complete .ek-round-actions .ek-result-rank{background:linear-gradient(#8248df,#5529ab);color:white;box-shadow:0 .15em #351571;border:2px solid #fff9c8;cursor:pointer}'
 document.head.append(css)
 function attach(){
  const dock=farm?(document.querySelector('#dialog.victory .victoryBase')||document.querySelector('#dialog.details .scorePanel')):boars?document.querySelector('article .finalTools'):id('result')
  if(!dock||id('ekShare'))return
  const b=el('button','');b.type='button';b.id='ekShare';b.innerHTML=icon('share')+' Udostępnij wynik'
  b.addEventListener('click',()=>show(current(),false))
- if(farm)dock.append(b)
+ if(farm&&dock.classList.contains('victoryBase')){
+  const actions=el('div','ek-round-actions')
+  const board=el('button','ek-result-rank')
+  board.type='button'
+  board.textContent=document.documentElement.lang==='en'?'Scores · Nickname':'Ranking · Nick'
+  board.onclick=()=>window.EKRound?.open('farma-edka')
+  actions.append(b,board);dock.append(actions)
+ }else if(farm)dock.append(b)
  else if(boars)dock.before(b)
  else dock.after(b)
 }

@@ -1,25 +1,43 @@
 <!doctype html>
 <html lang="pl"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Edek i Ocean Światła | Edek i Ocean Światła | Edek Kids</title>
-<meta name="description" content="Uratuj Lumi w podwodnej grze 3D. Zbieraj gwiazdki, przepływaj przez bramy i odkryj 12 map. W Oceanarium obejrzysz zwierzęta z bliska.">
-<meta name="theme-color" content="#05264c">
-<link rel="canonical" href="https://edek.kids/gry/glebia/prezentacja/"><meta property="og:url" content="https://edek.kids/gry/glebia/prezentacja/">
-<meta property="og:title" content="Edek i Ocean Światła | Edek i Ocean Światła"><meta property="og:image" content="https://edek.kids/gry/glebia/cover.webp">
-<link rel="icon" href="../cover.webp"><style>
-@font-face{font-family:Bay;src:url(../latin-ext.woff2);unicode-range:U+0100-024F,U+1E00-1EFF;font-weight:900}@font-face{font-family:Bay;src:url(../latin.woff2);font-weight:900}
-*{box-sizing:border-box}body{margin:0;color:white;background:radial-gradient(ellipse at 68% 0%,#106682,transparent 58%),linear-gradient(#032654,#020c27);min-height:100vh;font:18px/1.53 system-ui,sans-serif}
-main{width:min(94%,952px);margin:auto;padding:16px 8px 36px}header,footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-a{color:#93fff4}a:hover{color:white}header a,footer a,h1,h2,.play{font:900 1em Bay,sans-serif;text-decoration:none}
-h1{font-size:clamp(29px,5vw,52px);line-height:1.04;letter-spacing:-.03em;margin:28px 0 20px;text-shadow:0 4px 0 #031438}
-h2{font-size:1.35em;color:#9af7ee;margin:1.1em 0 .4em}p{margin:.5em 0 1em}b{color:#ffe067}
-.play{color:#472300;background:linear-gradient(#fff896,#ffbd24);padding:11px 22px;display:inline-flex;border-radius:32px;box-shadow:0 4px 0 #bc5817}.play:hover{color:#1c1536}
-video{display:block;width:100%;height:auto;border-radius:21px;background:#011230;box-shadow:0 12px 30px #01061975}
-footer{justify-content:flex-start;gap:16px;font-size:16px;margin-top:27px;border-top:1px solid #82d8f549;padding-top:22px}
-@media(max-width:520px){body{font-size:16px}.play{padding:10px 15px}main{width:97%}}
-</style></head>
-<body><main><header><a href="/gry/">← Gry Edek Kids</a><a class="play" href="../">▶ Uratuj Lumi</a></header>
-<h1>Edek i Ocean Światła</h1>
-<video playsinline controls width="1280" height="720" preload="metadata" poster="../cover.webp" src="../gameplay.mp4" aria-label="Fragmenty podwodnej przygody Edka"><track default kind="captions" label="Polski" srclang="pl" src="../lumi.vtt"></video>
-<p>Wypatruj mechanicznej piranii i mamy Lumi. Zobacz, jak Edek wyciąga małego wieloryba z bańki.</p>
-<footer><a href="../pomoc/">Jak grać?</a><a href="../prezentacja/">Film z gry</a><a href="../?okaz=1">Oceanarium 3D</a><a href="../prywatnosc/">Prywatność</a><a href="../CREDITS.txt">Twórcy i licencje</a></footer></main></body></html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ocean Światła • Jak grać? | Edek Kids</title>
+<meta name="description" content="Lumi utknęła w bańce! Popłyń z Edkiem w głąb oceanu i pomóż jej odnaleźć mamę."><meta name="theme-color" content="#064887">
+<link rel="canonical" href="https://edek.kids/gry/glebia/prezentacja/">
+<meta property="og:url" content="https://edek.kids/gry/glebia/prezentacja/">
+<meta property="og:title" content="Ocean Światła • Edek Kids">
+<meta property="og:description" content="Lumi utknęła w bańce! Popłyń z Edkiem w głąb oceanu i pomóż jej odnaleźć mamę.">
+<meta property="og:image" content="https://edek.kids/gry/glebia/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/przygoda.css?v=1">
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
+<script defer src="/js/przygoda.js?v=1"></script><script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ranking-names.js?v=4"></script><script defer src="/js/ek-tables.js?v=3"></script>
+</head>
+<body class="short" style="--art:url(/gry/glebia/cover.webp);--color:#064887;--accent:#57f4f4">
+<main>
+<section class="hero"><div class="wrap">
+<header><a href="/"><img src="/img/edek-kids.png" alt="Edek Kids"></a>
+<nav><a href="/gry/"><span lang="pl">Gry</span><span lang="en">Games</span></a><a href="#film"><span lang="pl">Film z gry</span><span lang="en">Watch</span></a><a href="#kroki"><span lang="pl">Jak grać?</span><span lang="en">How to play</span></a><a href="#podium"><span lang="pl">Ranking</span><span lang="en">Scores</span></a><button id="locale">EN</button></nav>
+</header>
+<div class="intro"><small><span lang="pl">Podwodna wyprawa</span><span lang="en">Underwater adventure</span></small><h1>Ocean <b>Światła</b></h1>
+<p><span lang="pl">Lumi utknęła w bańce! Popłyń z Edkiem w głąb oceanu i pomóż jej odnaleźć mamę.</span><span lang="en">Lumi is trapped in a bubble! Dive with Edek and reunite her with her mum.</span></p>
+<div class="actions"><a class="gold" href="/gry/glebia/">▶ <span lang="pl">Zagraj</span><span lang="en">Play</span></a><a class="ghost" href="#film"><span lang="pl">Zobacz film</span><span lang="en">Watch video</span> ↓</a></div>
+</div></div></section>
+<div class="wrap">
+<div class="facts"><div><b>8</b><span lang="pl">bram</span><span lang="en">gates</span></div><div><b>3</b><span lang="pl">serca</span><span lang="en">hearts</span></div><div><b>2</b><span lang="pl">graczy</span><span lang="en">players</span></div></div>
+<section id="film"><div><small><span lang="pl">Film z gry</span><span lang="en">Gameplay</span></small><h2><span lang="pl">Jak grać?</span><span lang="en">How to play</span></h2><p><span lang="pl">Płyń palcem, myszą lub strzałkami.</span><span lang="en">Steer by touch, mouse or arrow keys.</span></p></div>
+<video preload="none" playsinline controls poster="runda.jpg" aria-label="Ocean Światła" src="/gry/glebia/gameplay.mp4"><track kind="captions" label="Polski" srclang="pl" src="/gry/glebia/lumi.vtt"></video></section>
+<section id="kroki"><small><span lang="pl">Poradnik Edka</span><span lang="en">Edek’s guide</span></small><h2><span lang="pl">Trzy kroki na start</span><span lang="en">Your first three steps</span></h2>
+<div class="grid"><button class="step"><img loading="lazy" src="runda.jpg" alt="Wypatrz Lumi"><i>1</i><strong><span lang="pl">Wypatrz Lumi</span><span lang="en">Spot Lumi</span></strong><span class="tip"><span lang="pl">Płyń palcem, myszą lub strzałkami.</span><span lang="en">Steer by touch, mouse or arrow keys.</span></span></button><button class="step"><img loading="lazy" src="ruch.jpg" alt="Między skałami"><i>2</i><strong><span lang="pl">Między skałami</span><span lang="en">Between the rocks</span></strong><span class="tip"><span lang="pl">Przepłyń przez 8 bram i dotrzyj do Lumi z sercem.</span><span lang="en">Pass 8 gates and reach Lumi with a heart left.</span></span></button><button class="step"><img loading="lazy" src="cel.jpg" alt="Spotkanie z mamą"><i>3</i><strong><span lang="pl">Spotkanie z mamą</span><span lang="en">Back together</span></strong><span class="tip"><span lang="pl">Na mecie wybierz „Pojedynek” i zamieńcie się.</span><span lang="en">Pick Pojedynek at the finish and take turns.</span></span></button></div></section>
+<section id="test"><div><small><span lang="pl">Pytanie od Edka</span><span lang="en">Edek asks</span></small><h2><span lang="pl">Co musi ci zostać na mecie?</span><span lang="en">What must you keep until the finish?</span></h2></div>
+<div class="answers"><button value="yes"><span lang="pl">Jedno serce</span><span lang="en">One heart</span></button><button value="no"><span lang="pl">Pusta bańka</span><span lang="en">An empty bubble</span></button></div>
+<output id="feedback" aria-live="polite" hidden><span id="yes"><span lang="pl">Brawo!</span><span lang="en">Well done!</span></span><span id="no"><span lang="pl">Spróbuj jeszcze raz!</span><span lang="en">Try again!</span></span> <span lang="pl">Omijaj przeszkody. Do Lumi musisz dotrzeć z co najmniej jednym sercem.</span><span lang="en">Steer around obstacles and reach Lumi with at least one heart.</span></output></section>
+<section id="podium"><div><small>Edek World</small><h2><span lang="pl">Ranking</span><span lang="en">Leaderboard</span></h2>
+<p><span lang="pl">Graj bez konta. Każda ukończona runda zapisuje się online pod pseudonimem. Nick możesz zmienić w rankingu.</span><span lang="en">Play as a guest. Every finished round is saved online under an alias. Change your nickname on the leaderboard.</span></p>
+<div class="row"><a class="gold" href="/gry/glebia/">▶ <span lang="pl">Zagraj</span><span lang="en">Play</span></a><button class="ghost" data-ek-open="glebia"><span lang="pl">Cały ranking</span><span lang="en">All scores</span></button></div>
+</div><div data-ek-table="glebia"><p role="status">…</p><ol data-limit="3"></ol></div></section>
+<footer><a href="/gry/">← <span lang="pl">Strefa gier</span><span lang="en">Games</span></a><a href="../pomoc/"><span lang="pl">Więcej wskazówek</span><span lang="en">More tips</span></a><a href="../?okaz=1">Oceanarium</a><a href="../CREDITS.txt"><span lang="pl">Twórcy</span><span lang="en">Credits</span></a><a href="../prywatnosc/"><span lang="pl">Dane w grze</span><span lang="en">Privacy</span></a><a href="/">Edek Kids</a></footer>
+</div></main>
+<dialog id="photo"><img id="big" alt=""><div class="row"><button id="back" aria-label="Wstecz / Back">←</button><span id="label"></span><button id="next" aria-label="Dalej / Next">→</button><button id="close" aria-label="Zamknij / Close">×</button></div></dialog>
+</body></html>

@@ -97,6 +97,7 @@
  }
  const hashId=()=>location.hash==='#jak-grac'?'all':byAnchor.get(location.hash.slice(1))
  function navigate(id,replace=false){
+  if(id!=='all'&&Object.hasOwn(guides,id)){location.assign('/gry/'+id+'/prezentacja/');return}
   if(!dialog.open)opener=document.activeElement
   const hash=id==='all'?'jak-grac':prefix+guides[id].anchor
   const state={...history.state,edekHelp:replace?!!history.state?.edekHelp:true}
@@ -115,6 +116,7 @@
  })
  function sync(){
   const id=hashId()
+  if(id&&id!=='all'){location.replace('/gry/'+id+'/prezentacja/'+location.search);return}
   if(id)show(id)
   else if(dialog.open)dialog.close()
  }

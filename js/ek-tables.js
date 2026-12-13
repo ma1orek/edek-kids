@@ -1,0 +1,174 @@
+(()=>{
+'use strict'
+const api=window.EKRound
+if(!api)return
+const games={
+ 'farma-edka':['Farma Edka','pkt',12010,'farma?level=0&league=1'],
+ 'dziki-do-lasu':['Dziki do lasu!','dzików',22,'dziki'],
+ 'turbo-deska':['Turbo Deska','pkt',1300,'turbo'],
+ 'turbo-wozek':['Turbo Wózek','pkt',2350],
+ 'glebia':['Ocean Światła','pkt',3420],
+ 'dino-wyprawa':['Dino Wyprawa','gat.',8],
+ 'kaucjomat':['Król Kaucjomatów','pkt',1420],
+ 'mega-magnes':['Mega Magnes','pkt',3570],
+ 'gitara-edka':['Gitara Edka','pkt',1720],
+ 'misja-kosmos':['Misja Kosmos','m',24660],
+ 'odlotowy-garaz':['Odlotowy Garaż','m',210],
+ 'kontra-ges':['Edek kontra Gęś','pkt',980],
+ 'podloga-to-lawa':['Podłoga to lawa','m',39]
+}
+const en=()=>document.documentElement.lang==='en'
+const t=(pl,eng)=>en()?eng:pl
+const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]
+const num=n=>n.toLocaleString(en()?'en-GB':'pl-PL')
+const dom=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt!=null)a.textContent=txt;if(cls)a.className=cls;return a}
+const fallback=(k,i)=>{
+ const seed=Object.keys(games).indexOf(k)+Math.floor(Date.now()/86400000)
+ const scale=[.86,.62,.35][i]+((seed*19+37*i)%11)/100
+ const nick=['Olek','Maja','Leo','Zosia','Nela','Filip','Tomek','Sara','Lena','Antek','Max','Ada','Ola']
+ return {name:nick[(seed*5+4*i)%nick.length]+(3+((seed+9)*(i+4))%85),bot:true,score:Math.max(1,Math.floor((k==='farma-edka'?7:games[k][2])*scale))}
+}
+const official=k=>!!games[k][3]
+const main=k=>official(k)?'official':'best'
+function legacyName(kind,n){
+ const a=kind==='dziki'?'Złoty Szybki Bystry Leśny Śmiały Sprytny Zwinny Mały Wesoły Dzielny':'Szybki Wesoły Złoty Cichy Sprytny Zwinny Kosmiczny Śmiały Tęczowy Bystry'
+ const b=kind==='dziki'?'Lis Jeż Dzik Miś Kot Smok Wilk Królik Sokół Ryś':'Lis Tygrys Ryś Królik Miś Jeż Delfin Smok Sokół Kot'
+ return a.split(' ')[n%10]+' '+b.split(' ')[Math.floor(n/10)%10]+' '+String(Math.floor(n/100)).padStart(kind==='dziki'?2:4,'0')
+}
+async function load(k,tab){
+ if(tab==='official'||tab==='metres'){
+  const endpoint=games[k][3],kind=endpoint.split('?')[0]
+  const res=await fetch('https://merarobotics.com/.netlify/functions/edek-'+endpoint,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(12000),referrerPolicy:'no-referrer'})
+  if(!res.ok)throw Error('offline')
+  const json=await res.json(),mine=parseInt(api.profile(kind),10)
+  const rows=(kind==='dziki'?json[tab==='metres'?'metres':'boars']:json.leaders).map(r=>{
+   const bot=window.edekComputerName?.(kind==='farma'?'farm':kind,r)
+   const name=bot||r.name||r.nick||legacyName(kind,r.number??r.badge)
+   return {...r,scoreTotal:r.score,bot:!!bot,name,mine:mine===r.badge,score:kind==='dziki'?(tab==='metres'?r.metres:r.boars):kind==='farma'?r.totalWins??r.wins:r.score}
+  })
+  const actual=rows.filter(v=>!v.bot)
+  return {rows:actual.length?actual:rows}
+ }
+ const result=await api.leaders(k,tab==='week'?'week':'all')
+ return tab==='last'?{rows:result.latest||[]}:result
+}
+function list(k,tab,data,limit,detail=false){
+ const farm=k==='farma-edka',verified=tab==='official',distance=tab==='metres',last=tab==='last'
+ const board=dom('ol')
+ const sample=!last&&!data.rows.length
+ const rows=sample?[0,1,2].map(i=>fallback(k,i)):data.rows.slice(0,limit)
+ if(detail&&data.own&&data.rank>limit)rows.push({...data.own,index:data.rank})
+ for(const [i,row] of rows.entries()){
+  const li=dom('li',null,row.mine?'mine':'')
+  const label=dom('span',row.name)
+  const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k))
+  if(row.bot)label.append(dom('small','BOT','ek-bot'))
+  if(row.mine&&detail)label.append(dom('small',t('Ty','You'),'ek-you'))
+  if(detail){
+   let extra=''
+   if(last)extra=new Date(row.at).toLocaleString(en()?'en-GB':'pl-PL',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+(farm?' · '+(row.level?t('Poziom ','Level ')+row.level:t('Puchar','Cup'))+(row.won?t(' · Wygrana',' · Win'):t(' · Koniec rundy',' · Round over')):'')
+   else if(farm&&verified&&!row.bot)extra=t('Poziomy ','Levels ')+row.wins+t(' · Mapy ',' · Maps ')+row.maps+' · '+num(row.scoreTotal||row.points||0)+' '+unit(k)
+   else if(distance&&row.boars!=null)extra=num(row.boars)+' '+unit(k)
+   else if(verified&&row.metres!=null)extra=num(row.metres)+' m'
+   if(extra)label.append(dom('small',extra,'ek-sub'))
+  }
+  li.append(dom('b',last?'•':row.index||i+1),label,dom('strong',value));board.append(li)
+ }
+ return board
+}
+const host=dom('div');host.id='ek-board-root';document.body.append(host)
+const root=host.attachShadow({mode:'open'})
+root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small>EDEK WORLD</small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a href="/wyniki/"></a></footer></dialog>'
+const $=s=>root.querySelector(s), dialog=$('dialog')
+let current,tab,seq=0
+$('#close').onclick=()=>dialog.close()
+dialog.addEventListener('close',()=>{seq++;$('#rows').replaceChildren()})
+dialog.addEventListener('click',e=>{if(e.target===dialog&&e.clientX<dialog.getBoundingClientRect().left)dialog.close()})
+for(const event of ['keyup','keydown','keypress'])window.addEventListener(event,e=>{if(dialog.open){e.stopImmediatePropagation();if(e.key==='Escape')dialog.close()}},true)
+function local(){
+ dialog.close()
+ api.old?.open?.('profile')
+}
+async function show(k,type=main(k)){
+ if(!games[k])return
+ const id=++seq
+ current=k;tab=type
+ $('#ek-title').textContent=games[k][0]
+ $('#close').ariaLabel=t('Zamknij','Close')
+ const tabs=[...(official(k)?[['official',k==='farma-edka'?t('Wygrane','Wins'):k==='dziki-do-lasu'?t('Dziki','Boars'):t('Przejazdy','Runs')]]:[]),...(k==='dziki-do-lasu'?[['metres',t('Dystans','Distance')]]:[]),['best',t('Rekordy','Best')],['week',t('Tydzień','Week')],['last',t('Ostatnie','Latest')]]
+ $('nav').replaceChildren(...tabs.map(([code,label])=>{const b=dom('button',label);b.setAttribute('aria-pressed',String(code===tab));b.onclick=()=>show(k,code);return b}))
+ $('#mine').textContent=t('Mój nick','My nickname')
+ $('#mine').onclick=()=>show(k,'nick')
+ $('#local').hidden=!api.old?.open||api.old.embeddedBoard
+ $('#local').textContent=t('Profil gry','Game profile')
+ $('#local').onclick=local
+ $('footer a').textContent=t('Dane','Data')
+ $('#rows').replaceChildren()
+ $('form').hidden=tab!=='nick'
+ const msg=$('p')
+ if(!dialog.open)dialog.showModal()
+ $('section').scrollTop=0
+ if(tab==='nick'){
+  msg.textContent=t('Nick w Edek World','Edek World nickname')+' · '+api.name(api.member)
+  $('label').textContent=t('Wybierz pseudonim','Choose a nickname')
+  $('#nick').placeholder=api.alias(api.member.alias);$('#nick').value=api.member.nick||''
+  $('#hint').textContent=t('Użyj 2 do 13 liter i opcjonalnie do 3 cyfr na końcu. Bez danych osobowych. Puste pole przywraca losowy nick. Zmiana obejmuje rekordy i ostatnie rundy Edek World.','Use 2 to 13 letters and up to 3 digits at the end. No personal details. Leave blank for a random nickname. Applies to Edek World records and recent rounds.')
+  if(official(k))$('#hint').textContent+=t(' W osobnej tabeli zweryfikowanych wyników nick wybierzesz w grze po rundzie.',' For the separate verified leaderboard, choose your nickname in the game after a round.')
+  $('form button').textContent=t('Zapisz nick','Save nickname');$('output').textContent=''
+  return
+ }
+ msg.textContent=t('Pobieram wyniki…','Loading scores…')
+ try{
+  const data=await load(k,tab)
+  if(id!==seq||!dialog.open)return
+  const demo=!data.rows.length&&tab!=='last'||data.rows.some(x=>x.bot)
+  msg.textContent=demo?t('Wyniki pokazowe botów. Pierwszy gracz otworzy ranking!','Practice scores from bots. The first player opens the leaderboard!'):
+   tab==='last'?data.rows.length?t('Ostatnie rozgrywki, także poniżej rekordu.','Recent rounds, including scores below a personal best.'):t('Tu zobaczysz nowe rozgrywki.','New rounds will appear here.'):
+   tab==='official'&&k==='farma-edka'?t('Wygrane na planszach, także powtórki. 20 różnych poziomów tworzy mapę.','Story wins including repeats. 20 different levels make a map.'):
+   data.rank?t('Twoje miejsce','Your place')+' · '+data.rank+' / '+data.total:
+   tab==='official'||tab==='metres'?t('Najlepsze zweryfikowane wyniki','Best verified results'):t('Najlepszy wynik każdego gracza','Each player’s personal best')
+  $('#rows').replaceChildren(list(k,tab,data,50,true))
+ }catch{if(id===seq){msg.textContent=t('Brak połączenia.','Connection unavailable.');const retry=dom('button',t('Spróbuj ponownie','Try again'));retry.onclick=()=>show(k,tab);$('#rows').replaceChildren(retry)}}
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault()
+ const button=$('form button')
+ button.disabled=true
+ try{
+  await api.rename($('#nick').value)
+  $('output').textContent=t('Zapisano!','Saved!')
+  $('p').textContent='Edek World · '+api.name(api.member)
+ }catch(e){$('output').textContent=e.message==='nick'?t('Wybierz inny pseudonim.','Choose a different nickname.'):t('Nie udało się zapisać. Spróbuj ponownie.','Unable to save. Try again.')}
+ finally{button.disabled=false}
+}
+const cards=new Map()
+async function update(card){
+ const view=cards.get(card)
+ if(!view||view.busy)return
+ const {k,status,ol}=view
+ view.busy=true
+ try{
+  const data=await load(k,main(k))
+  view.data=data
+  ol.replaceChildren(...list(k,main(k),data,Number(ol.dataset.limit)||3).children)
+  status.hidden=true
+ }catch{
+  status.hidden=false;status.textContent=t('Nie udało się odświeżyć.','Could not update.')
+ }finally{view.busy=false}
+}
+const observer=new IntersectionObserver(items=>{for(const {target,isIntersecting} of items){cards.get(target).active=isIntersecting;if(isIntersecting)update(target)}},{rootMargin:'280px'})
+for(const el of document.querySelectorAll('[data-ek-table]')){
+ const k=el.dataset.ekTable
+ if(!games[k])continue
+ cards.set(el,{k,ol:el.querySelector('ol'),status:el.querySelector('p')})
+ observer.observe(el)
+}
+for(const button of document.querySelectorAll('[data-ek-open]'))button.onclick=event=>{event.preventDefault();show(button.dataset.ekOpen)}
+const refresh=()=>{if(!document.hidden){for(const [card,state] of cards)if(state.active)update(card);if(dialog.open&&tab!=='nick')show(current,tab)}}
+for(const ev of ['online','pageshow','ek:refresh','ek:saved'])addEventListener(ev,refresh)
+document.addEventListener('visibilitychange',refresh)
+new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+setInterval(()=>{if(!document.hidden&&!dialog.open)refresh()},35000)
+window.EKBoard={show,get visible(){return dialog.open}}
+dispatchEvent(new Event('ek:ready'))
+})()

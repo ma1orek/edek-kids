@@ -1,0 +1,30 @@
+@font-face{font-family:ek-nunito;font-weight:900;src:url(/gry/misja-kosmos/nunito-latin-ext-900-normal.woff2);unicode-range:U+0100-024F,U+1E00-1EFF;font-display:swap}
+@font-face{font-family:ek-nunito;font-weight:900;src:url(/gry/misja-kosmos/nunito-latin-900-normal.woff2);font-display:swap}
+:host{font:900 16px/1.35 ek-nunito,system-ui,sans-serif;letter-spacing:normal;color-scheme:light;pointer-events:auto}
+*{box-sizing:border-box}[hidden]{display:none!important}
+dialog{position:fixed;inset:0;width:min(94vw,540px);max-width:96vw;max-height:92dvh;border:3px solid #fff9;border-radius:26px;padding:0;background:#f6f7ff;color:#1b2352;box-shadow:0 12px 0 #19196177,0 20px 70px #0808288c;margin:auto;font:inherit;text-align:left;text-shadow:none;pointer-events:auto}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#0b0d389a;backdrop-filter:blur(4px)}
+header,nav,footer{display:flex;align-items:center;gap:6px;flex-shrink:0}
+header{background:linear-gradient(120deg,#5633ca,#194ac1 70%,#247ae8);justify-content:space-between;color:#fff;padding:19px 22px 15px}
+header small{font-size:11px;letter-spacing:2px;color:#a6f5ff}h2{font-size:clamp(21px,5vw,29px);line-height:1.15;margin:2px 0}
+a,button,input{font:inherit;cursor:pointer;touch-action:manipulation;letter-spacing:normal}
+button,a{color:#302679;font-size:14px;text-decoration:none;padding:9px 13px;border:0;border-radius:14px;background:#e6e9ff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fc9e1d;outline-offset:1px}
+button:hover,a:hover{filter:brightness(.95)}
+header button{background:#fff2;color:white;font-size:26px;padding:0;width:40px;height:40px}
+nav{padding:10px 12px 0;flex-wrap:wrap}
+nav button{flex:1;padding:10px 7px;font-size:clamp(12px,3vw,14px)}
+nav [aria-pressed=true],footer #mine{background:#4b34c5;color:#fff}
+section{padding:6px 17px 15px;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;min-height:84px}
+p{font-size:14px;margin:6px 0 11px;color:#575889}
+ol{list-style:none;padding:0;margin:0}li{display:grid;align-items:center;grid-template-columns:30px minmax(0,1fr) max-content;gap:9px;background:white;border-radius:14px;margin:6px 0;padding:10px;border:1px solid #e6e9ff}
+li.mine{background:#e2fff0;border-color:#00bda3}
+li span{overflow-wrap:anywhere}li b{background:#ebeaff;text-align:center;padding:5px 0;border-radius:11px;font-size:14px}
+li:nth-child(1) b{background:#ffd450}li:nth-child(2) b{background:#cfdeed}li:nth-child(3) b{background:#ffbf92}
+strong{font-size:clamp(13px,3vw,16px);color:#4031b9}
+.ek-bot,.ek-you{color:#47488e;background:#e8e9ff;border-radius:8px;font-size:10px;padding:2px 5px;margin-left:5px}
+.ek-sub{display:block;color:#686e90;margin-top:3px;font-size:12px}
+footer{padding:12px 15px;border-top:1px solid #d5d9ef;justify-content:center;flex-wrap:wrap}footer button,footer a{font-size:13px}
+form{display:grid;gap:10px}input{min-width:0;background:white;cursor:text;border:2px solid #b6bce0;border-radius:13px;padding:12px;color:#1c174d;user-select:text;touch-action:auto}
+form small{font-size:13px;color:#565b86}.gold{background:#ffcf33;color:#332256;font-size:17px}
+@media(max-height:500px){header{padding:6px 14px}header small{display:none}h2{font-size:20px}header button{height:32px;width:32px}nav{padding-top:6px}nav button,footer button,footer a{padding:6px 9px}footer{padding:7px}li{padding:6px}p{margin:0 0 5px}}

@@ -44,8 +44,8 @@
 <link rel="stylesheet" href="/home-games.css?v=2">
 <link rel="stylesheet" href="/gry/strefa.css?v=2">
 <link rel="stylesheet" href="/game-help.css?v=1">
-<script defer src="/js/game-help.js?v=1"></script>
-</head>
+<script defer src="/js/game-help.js?v=3"></script>
+<style>#gry .game-scores ol li .ek-bot{display:inline-block;margin-left:6px;padding:1px 5px;background:#eceafb;border-radius:6px;color:#514783;font:900 10px/1.5 Nunito,sans-serif}#gry.zone .game-heading h3{overflow-wrap:anywhere}#gry.zone .game-heading .game-top{border:0;cursor:pointer}</style></head>
 <body class="collection pad games">
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="-8 -8 454 254" xmlns="http://www.w3.org/2000/svg">
 <defs><filter id="keyline" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
@@ -97,34 +97,28 @@
    </div>
   </div>
  <div class="games-grid">
-  <article data-categories="przygody zrecznosciowe we-dwoje" class="game-tile" id="ocean-swiatla">
+  <article data-categories="przygody zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="ocean-swiatla">
    <div class="cover">
     <a class="game-preview" href="/gry/glebia/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/glebia/podglad.mp4" poster="/gry/glebia/cover.webp" tabindex="-1" aria-hidden="true"></video></a>
     <span class="game-duo"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 graczy · na zmianę</span><span data-l="en" lang="en">2 players · take turns</span></span>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Ocean Światła</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Przepłyń przez świetlne bramy i uwolnij małego wieloryba.</span><span data-l="en" lang="en">Swim through glowing gates and free the little whale.</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/glebia/prezentacja/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Film z gry</span><span data-l="en" lang="en">Gameplay</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#ocean-instr" aria-haspopup="dialog" data-guide="glebia"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Ocean Światła</span></a>
+    <div class="game-heading"><h3>Ocean Światła</h3><button class="game-top" type="button" data-ek-open="glebia" aria-haspopup="dialog" aria-label="Ocean Światła · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="glebia"><p role="status">…</p><ol data-limit="5" aria-label="Ocean Światła · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/glebia/prezentacja/" data-page-guide="glebia"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Ocean Światła</span></a>
     <a class="game-start cta gold" href="/gry/glebia/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Ocean Światła</span></a></div>
    </div>
   </article>
-  <article data-categories="przygody" class="game-tile" id="dino-wyprawa">
+  <article data-categories="przygody rankingi" class="game-tile has-scores" id="dino-wyprawa">
    <div class="cover">
     <a class="game-preview" href="/gry/dino-wyprawa/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/dino-wyprawa/podglad.mp4" poster="/gry/dino-wyprawa/cover.webp" tabindex="-1" aria-hidden="true"></video></a>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Dino Wyprawa</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Złap w kadr 36 gatunków i zbierz 108 odznak!</span><span data-l="en" lang="en">Photograph 36 species and collect 108 badges!</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/dino-wyprawa/prezentacja/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Film z gry</span><span data-l="en" lang="en">Gameplay</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#dino-instr" aria-haspopup="dialog" data-guide="dino-wyprawa"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Dino Wyprawa</span></a>
+    <div class="game-heading"><h3>Dino Wyprawa</h3><button class="game-top" type="button" data-ek-open="dino-wyprawa" aria-haspopup="dialog" aria-label="Dino Wyprawa · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="dino-wyprawa"><p role="status">…</p><ol data-limit="5" aria-label="Dino Wyprawa · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/dino-wyprawa/prezentacja/" data-page-guide="dino-wyprawa"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Dino Wyprawa</span></a>
     <a class="game-start cta gold" href="/gry/dino-wyprawa/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Dino Wyprawa</span></a></div>
    </div>
   </article>
@@ -135,13 +129,9 @@
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Turbo Wózek</h3><a class="game-top" href="/gry/turbo-wozek/?ranking" aria-label="Turbo Wózek · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
-    <div class="game-detail game-scores" id="wozek-ranking">
-     <p id="wozek-ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en" lang="en">Looking for records…</span></p>
-     <ol id="wozek-ek-leaders" data-limit="5" aria-label="Turbo Wózek · Ranking"></ol>
-     <a class="game-versus" href="/gry/turbo-wozek/?gracze=2"><span data-l="pl">Ścigajcie się we dwójkę</span><span data-l="en" lang="en">Race with a friend</span> ›</a>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#instr" aria-haspopup="dialog" data-guide="turbo-wozek"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Turbo Wózek</span></a>
+    <div class="game-heading"><h3>Turbo Wózek</h3><button class="game-top" type="button" data-ek-open="turbo-wozek" aria-haspopup="dialog" aria-label="Turbo Wózek · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="turbo-wozek"><p role="status">…</p><ol data-limit="5" aria-label="Turbo Wózek · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/turbo-wozek/prezentacja/" data-page-guide="turbo-wozek"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Turbo Wózek</span></a>
     <a class="game-start cta gold" href="/gry/turbo-wozek/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Turbo Wózek</span></a></div>
    </div>
   </article>
@@ -151,12 +141,9 @@
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Turbo Deska</h3><button class="game-top" type="button" id="expand" aria-haspopup="dialog" aria-label="Turbo Deska · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
-    <div class="game-detail game-scores" id="ranking">
-     <p id="ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en" lang="en">Looking for records…</span></p>
-     <ol id="ek-leaders" data-limit="5" aria-label="Turbo Deska · Ranking"></ol>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#deska-instr" aria-haspopup="dialog" data-guide="turbo-deska"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Turbo Deska</span></a>
+    <div class="game-heading"><h3>Turbo Deska</h3><button class="game-top" type="button" data-ek-open="turbo-deska" aria-haspopup="dialog" aria-label="Turbo Deska · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="turbo-deska"><p role="status">…</p><ol data-limit="5" aria-label="Turbo Deska · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/turbo-deska/prezentacja/" data-page-guide="turbo-deska"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Turbo Deska</span></a>
     <a class="game-start cta gold" href="/gry/turbo-deska/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Turbo Deska</span></a></div>
    </div>
   </article>
@@ -166,12 +153,9 @@
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Dziki do lasu!</h3><button class="game-top" type="button" id="dziki-expand" aria-haspopup="dialog" aria-label="Dziki do lasu! · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
-    <div class="game-detail game-scores" id="dziki-ranking">
-     <p id="dziki-ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en" lang="en">Looking for records…</span></p>
-     <ol id="dziki-ek-leaders" data-limit="5" aria-label="Dziki do lasu! · Ranking"></ol>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#dziki-instr" aria-haspopup="dialog" data-guide="dziki-do-lasu"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Dziki do lasu!</span></a>
+    <div class="game-heading"><h3>Dziki do lasu!</h3><button class="game-top" type="button" data-ek-open="dziki-do-lasu" aria-haspopup="dialog" aria-label="Dziki do lasu! · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="dziki-do-lasu"><p role="status">…</p><ol data-limit="5" aria-label="Dziki do lasu! · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/dziki-do-lasu/prezentacja/" data-page-guide="dziki-do-lasu"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Dziki do lasu!</span></a>
     <a class="game-start cta gold" href="/gry/dziki-do-lasu/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Dziki do lasu!</span></a></div>
    </div>
   </article>
@@ -181,121 +165,97 @@
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Farma Edka</h3><button class="game-top" type="button" id="farm-expand" aria-haspopup="dialog" aria-label="Farma Edka · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
-    <div class="game-detail game-scores" id="farm-ranking">
-     <p id="farm-ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en" lang="en">Looking for records…</span></p>
-     <ol id="farm-ek-leaders" data-limit="5" aria-label="Farma Edka · Ranking"></ol>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#farma-instr" aria-haspopup="dialog" data-guide="farma-edka"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Farma Edka</span></a>
+    <div class="game-heading"><h3>Farma Edka</h3><button class="game-top" type="button" data-ek-open="farma-edka" aria-haspopup="dialog" aria-label="Farma Edka · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="farma-edka"><p role="status">…</p><ol data-limit="5" aria-label="Farma Edka · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/farma-edka/prezentacja/" data-page-guide="farma-edka"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Farma Edka</span></a>
     <a class="game-start cta gold" href="/gry/farma-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Farma Edka</span></a></div>
    </div>
   </article>
-  <article data-categories="muzyka" class="game-tile" id="gitara-edka">
+  <article data-categories="muzyka rankingi" class="game-tile has-scores" id="gitara-edka">
    <div class="cover">
     <a class="game-preview" href="/gry/gitara-edka/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/klipy/gitara-edka.mp4" poster="/gry/gitara-edka/cover.webp" tabindex="-1" aria-hidden="true"></video></a>
     <button class="ge-song" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="ge-muted" d="m16 9 6 6m-6 0 6-6"/><path class="ge-on" d="M16 9q4 3 0 6m3-10q7 7 0 14"/></svg><span data-l="pl">Posłuchaj</span><span data-l="en">Listen</span></button>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Gitara Edka</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Trafiaj w nuty, nagraj własny riff i rzuć wyzwanie znajomym.</span><span data-l="en" lang="en">Hit the notes, record your own riff and challenge a friend.</span></p>
-     <button class="game-film" type="button" id="ge-concert" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Zobacz koncert</span><span data-l="en" lang="en">Watch concert</span></button>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#gitara-instr" aria-haspopup="dialog" data-guide="gitara-edka"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Gitara Edka</span></a>
+    <div class="game-heading"><h3>Gitara Edka</h3><button class="game-top" type="button" data-ek-open="gitara-edka" aria-haspopup="dialog" aria-label="Gitara Edka · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="gitara-edka"><p role="status">…</p><ol data-limit="5" aria-label="Gitara Edka · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/gitara-edka/prezentacja/" data-page-guide="gitara-edka"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Gitara Edka</span></a>
     <a class="game-start cta gold" href="/gry/gitara-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Gitara Edka</span></a></div>
    </div>
   </article>
-  <article data-categories="zrecznosciowe przygody we-dwoje" class="game-tile" id="mega-magnes">
+  <article data-categories="zrecznosciowe przygody we-dwoje rankingi" class="game-tile has-scores" id="mega-magnes">
    <div class="cover">
     <a class="game-preview" href="/gry/mega-magnes/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/mega-magnes/podglad.mp4" poster="/gry/mega-magnes/cover.webp" tabindex="-1" aria-hidden="true"></video></a>
     <span class="game-duo"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 graczy</span><span data-l="en" lang="en">2 players</span></span>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Mega Magnes</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Z nieba lecą pralki! Łap metal, ratuj kaczki i zbuduj rakietę.</span><span data-l="en" lang="en">Watch for falling washers! Grab metal, rescue ducks and build a rocket.</span></p>
-     <a class="game-film" data-guide="mega-magnes" aria-haspopup="dialog" href="#mega-magnes-film"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Zobacz rozgrywkę</span><span data-l="en" lang="en">Watch gameplay</span></a>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#mega-magnes-film" aria-haspopup="dialog" data-guide="mega-magnes"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Mega Magnes</span></a>
+    <div class="game-heading"><h3>Mega Magnes</h3><button class="game-top" type="button" data-ek-open="mega-magnes" aria-haspopup="dialog" aria-label="Mega Magnes · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="mega-magnes"><p role="status">…</p><ol data-limit="5" aria-label="Mega Magnes · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/mega-magnes/prezentacja/" data-page-guide="mega-magnes"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Mega Magnes</span></a>
     <a class="game-start cta gold" href="/gry/mega-magnes/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Mega Magnes</span></a></div>
    </div>
   </article>
-  <article data-categories="budowanie przygody" class="game-tile" id="gra-misja-kosmos">
+  <article data-categories="budowanie przygody rankingi" class="game-tile has-scores" id="gra-misja-kosmos">
    <div class="cover">
     <a class="game-preview" href="/gry/misja-kosmos/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/klipy/kosmos.mp4" poster="/gry/misja-kosmos/podglad.jpg" tabindex="-1" aria-hidden="true"></video></a>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Misja Kosmos</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Zbuduj rakietę i sprawdź, jak daleko polecisz z Edkiem.</span><span data-l="en" lang="en">Build a rocket and see how far you can fly with Edek.</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/misja-kosmos/prezentacja/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Film z gry</span><span data-l="en" lang="en">Gameplay</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#misja-kosmos" aria-haspopup="dialog" data-guide="misja-kosmos"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Misja Kosmos</span></a>
+    <div class="game-heading"><h3>Misja Kosmos</h3><button class="game-top" type="button" data-ek-open="misja-kosmos" aria-haspopup="dialog" aria-label="Misja Kosmos · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="misja-kosmos"><p role="status">…</p><ol data-limit="5" aria-label="Misja Kosmos · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/misja-kosmos/prezentacja/" data-page-guide="misja-kosmos"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Misja Kosmos</span></a>
     <a class="game-start cta gold" href="/gry/misja-kosmos/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Misja Kosmos</span></a></div>
    </div>
   </article>
-  <article data-categories="zrecznosciowe" class="game-tile" id="gra-kaucjomat">
+  <article data-categories="zrecznosciowe rankingi" class="game-tile has-scores" id="gra-kaucjomat">
    <div class="cover">
     <a class="game-preview" href="/gry/kaucjomat/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/klipy/kaucjomat.mp4" poster="/gry/kaucjomat/podglad.jpg" tabindex="-1" aria-hidden="true"></video></a>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Król Kaucjomatów</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Oddaj butelki i puszki szybciej niż roboty. Zdobądź koronę!</span><span data-l="en" lang="en">Return bottles and cans before the robots do. Win the crown!</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/kaucjomat/o-grze/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Film z gry</span><span data-l="en" lang="en">Gameplay</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#kaucjomat" aria-haspopup="dialog" data-guide="kaucjomat"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Król Kaucjomatów</span></a>
+    <div class="game-heading"><h3>Król Kaucjomatów</h3><button class="game-top" type="button" data-ek-open="kaucjomat" aria-haspopup="dialog" aria-label="Król Kaucjomatów · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="kaucjomat"><p role="status">…</p><ol data-limit="5" aria-label="Król Kaucjomatów · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/kaucjomat/prezentacja/" data-page-guide="kaucjomat"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Król Kaucjomatów</span></a>
     <a class="game-start cta gold" href="/gry/kaucjomat/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Król Kaucjomatów</span></a></div>
    </div>
   </article>
-  <article data-categories="wyscigi zrecznosciowe we-dwoje" class="game-tile" id="gra-kontra-ges">
+  <article data-categories="wyscigi zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="gra-kontra-ges">
    <div class="cover">
     <a class="game-preview" href="/gry/kontra-ges/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/klipy/kontra-ges.mp4" poster="/gry/kontra-ges/podglad.jpg" tabindex="-1" aria-hidden="true"></video></a>
     <span class="game-duo"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 graczy</span><span data-l="en" lang="en">2 players</span></span>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Edek kontra Gęś</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Odzyskaj kapelusz Edka! Wskakuj w kałuże i ochlap gęś.</span><span data-l="en" lang="en">Get Edek’s hat back! Jump in puddles to splash the goose.</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/kontra-ges/zwiastun/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Zwiastun</span><span data-l="en" lang="en">Trailer</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#kontra-ges" aria-haspopup="dialog" data-guide="kontra-ges"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Edek kontra Gęś</span></a>
+    <div class="game-heading"><h3>Edek kontra Gęś</h3><button class="game-top" type="button" data-ek-open="kontra-ges" aria-haspopup="dialog" aria-label="Edek kontra Gęś · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="kontra-ges"><p role="status">…</p><ol data-limit="5" aria-label="Edek kontra Gęś · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/kontra-ges/prezentacja/" data-page-guide="kontra-ges"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Edek kontra Gęś</span></a>
     <a class="game-start cta gold" href="/gry/kontra-ges/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Edek kontra Gęś</span></a></div>
    </div>
   </article>
-  <article data-categories="zrecznosciowe we-dwoje" class="game-tile" id="gra-podloga-to-lawa">
+  <article data-categories="zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="gra-podloga-to-lawa">
    <div class="cover">
     <a class="game-preview" href="/gry/podloga-to-lawa/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/klipy/lawa.mp4" poster="/gry/podloga-to-lawa/podglad.jpg" tabindex="-1" aria-hidden="true"></video></a>
     <span class="game-duo"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 graczy · PC</span><span data-l="en" lang="en">2 players · PC</span></span>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Podłoga to lawa</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Skacz coraz wyżej, zanim dogoni Cię lawa!</span><span data-l="en" lang="en">Jump higher and higher before the lava catches up!</span></p>
-     <div class="game-guides"><a class="game-film" href="/gry/podloga-to-lawa/zwiastun/"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Zwiastun</span><span data-l="en" lang="en">Trailer</span></a></div>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#podloga-to-lawa" aria-haspopup="dialog" data-guide="podloga-to-lawa"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Podłoga to lawa</span></a>
+    <div class="game-heading"><h3>Podłoga to lawa</h3><button class="game-top" type="button" data-ek-open="podloga-to-lawa" aria-haspopup="dialog" aria-label="Podłoga to lawa · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="podloga-to-lawa"><p role="status">…</p><ol data-limit="5" aria-label="Podłoga to lawa · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/podloga-to-lawa/prezentacja/" data-page-guide="podloga-to-lawa"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Podłoga to lawa</span></a>
     <a class="game-start cta gold" href="/gry/podloga-to-lawa/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Podłoga to lawa</span></a></div>
    </div>
   </article>
-  <article data-categories="budowanie wyscigi" class="game-tile" id="odlotowy-garaz">
+  <article data-categories="budowanie wyscigi rankingi" class="game-tile has-scores" id="odlotowy-garaz">
    <div class="cover">
     <a class="game-preview" href="/gry/odlotowy-garaz/" tabindex="-1" aria-hidden="true"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/odlotowy-garaz/podglad.mp4" poster="/gry/odlotowy-garaz/cover.webp" tabindex="-1" aria-hidden="true"></video></a>
     <button class="stop" type="button" aria-label="Pauza / Pause" aria-pressed="false"></button>
    </div>
    <div class="game-body">
-    <div class="game-heading"><h3>Odlotowy Garaż</h3></div>
-    <div class="game-detail game-story">
-     <p><span data-l="pl">Zbuduj auto ze skrzydłami i przeskocz nad wyspami.</span><span data-l="en" lang="en">Build a car with wings and jump across islands.</span></p>
-     <a class="game-film" data-guide="odlotowy-garaz" aria-haspopup="dialog" href="#lot-garaz"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-2l6 4V5l-6 4V7a3 3 0 0 0-3-3z"/></svg><span data-l="pl">Zobacz skok Edka</span><span data-l="en" lang="en">Watch Edek jump</span></a>
-    </div>
-    <div class="zone-play"><a class="zone-help" href="#lot-garaz" aria-haspopup="dialog" data-guide="odlotowy-garaz"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Odlotowy Garaż</span></a>
+    <div class="game-heading"><h3>Odlotowy Garaż</h3><button class="game-top" type="button" data-ek-open="odlotowy-garaz" aria-haspopup="dialog" aria-label="Odlotowy Garaż · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="odlotowy-garaz"><p role="status">…</p><ol data-limit="5" aria-label="Odlotowy Garaż · Ranking"></ol></div>
+    <div class="zone-play"><a class="zone-help" href="/gry/odlotowy-garaz/prezentacja/" data-page-guide="odlotowy-garaz"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1v14"/></svg><span data-l="pl">Jak grać?</span><span data-l="en" lang="en">How to play</span><span class="game-sr"> · Odlotowy Garaż</span></a>
     <a class="game-start cta gold" href="/gry/odlotowy-garaz/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Odlotowy Garaż</span></a></div>
    </div>
   </article>
@@ -325,19 +285,12 @@
   followHash()
  })()
  </script>
- <dialog id="scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Turbo Deska</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
- <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Dystans</span><span data-l="en">Distance</span><span data-l="pl">Punkty</span><span data-l="en">Score</span></div><ol id="all-scores"></ol><p role="status" id="feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
- <div class="again"><a class="cta gold" href="/gry/turbo-deska/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
-<dialog id="dziki-scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Dziki do lasu!</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
- <div class="boar-order"><button type="button" aria-pressed="true" data-order="boars"><span data-l="pl">Najwięcej dzików</span><span data-l="en">Most boars</span></button><button type="button" aria-pressed="false" data-order="metres"><span data-l="pl">Najdłuższy bieg</span><span data-l="en">Longest run</span></button></div>
- <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Dystans</span><span data-l="en">Distance</span><span data-l="pl">Dziki</span><span data-l="en">Boars</span></div><ol id="dziki-all-scores"></ol><p role="status" id="dziki-feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
- <div class="again"><a class="cta gold" href="/gry/dziki-do-lasu/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
-<dialog id="farm-scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Farma Edka</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
- <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Wygrane</span><span data-l="en">Wins</span><span data-l="pl">Mapy</span><span data-l="en">Maps</span></div><ol id="farm-all-scores"></ol><p role="status" id="farm-feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
- <div class="again"><a class="cta gold" href="/gry/farma-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
+
+
+
  <script src="/js/ranking-names.js?v=4" defer></script>
- <script src="/js/turbo-ranking.js?v=k9" defer></script>
- <script src="/js/wozek-ranking.js?v=2" defer></script>
+ <script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=3"></script>
+
 
 </main>
 <footer><div class="wrap">

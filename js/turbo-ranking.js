@@ -56,7 +56,7 @@ function render(){
    return li
   }
   const computer=window.edekComputerName?.(farm?'farm':'turbo',x)
-  item('b',i+1);item('span',computer||x.nick||alias(x.badge))
+  item('b',i+1);item('span',computer?computer+' · BOT':x.nick||alias(x.badge))
   if(expanded)item('small',farm?fmt(x.wins):fmt(x.metres)+' m')
   else if(last.length<=3){
    const sub=document.createElement('small')
@@ -85,7 +85,8 @@ async function load(){
    last=data.boars;distance=data.metres
   }else{
    if(!Array.isArray(data.leaders))throw Error('rows')
-   last=data.leaders
+   const people=data.leaders.filter(r=>!window.edekComputerName?.(farm?'farm':'turbo',r))
+   last=(people.length?people:data.leaders).map(r=>farm?{...r,wins:r.totalWins??r.wins}:r)
   }
   fail=false
  }catch{fail=true}finally{first=false;clearTimeout(timer);inFlight=false;render()}

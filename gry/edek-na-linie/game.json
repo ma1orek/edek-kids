@@ -1,0 +1,7 @@
+{
+"id":"edek-na-linie",
+"title":{"pl":"Edek na linie","en":"Edek on a Line"},
+"description":{"pl":"Wystrzel linkę i puść ją na wznoszeniu. Jak daleko dolecisz bez upadku? Solo lub online dla 2-4 osób.","en":"Shoot your rope and release on the upswing. Fly as far as you can without falling. Solo or online for 2-4 players."},
+"category":{"pl":"Zręcznościowe","en":"Arcade"},
+"unit":{"pl":"m","en":"m"},"target":1400,"accent":"#22ECD8","icon":"⚡","players":4
+}

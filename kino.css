@@ -1,5 +1,5 @@
 @font-face{font-family:Show;src:url(/fonts/lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Show;src:url(/fonts/lilita-one-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:Show;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F}
 @font-face{font-family:Nunito;src:url(/fonts/nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:Nunito;src:url(/fonts/nunito-latin-ext-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0100-024F}
 :root{--ink:#191a43;--sky:#a5e3fc;--green:#008c59;--cream:#fff9ea;--cherry:#ed254a;--tangerine:#ff682d;--sun:#ffda35;--indigo:#5136c8;--radius:clamp(18px,2.1vw,34px);--gap:clamp(15px,2vw,36px);--pad:clamp(48px,5.3vw,100px);--font:Show,Impact,'Arial Black',sans-serif}

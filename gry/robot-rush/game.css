@@ -1,5 +1,5 @@
 @font-face{font-family:Pop;src:url(assets/lilita-one-latin-400-normal.woff2)}
-@font-face{font-family:Pop;src:url(assets/lilita-one-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:Pop;src:url(assets/lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F}
 @font-face{font-family:Body;src:url(assets/nunito-latin-800-normal.woff2);font-weight:800}
 @font-face{font-family:Body;src:url(assets/nunito-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-024F}
 :root{--ink:#172554;--sky:#55def8;--gold:#ffdf40;--lt:max(16px,env(safe-area-inset-left));--rt:max(16px,env(safe-area-inset-right));--bt:max(18px,env(safe-area-inset-bottom));--tp:max(14px,env(safe-area-inset-top));--edge:clamp(42px,6.6vmin,56px);background:#38c9ff;color:white;font:800 16px/1.26 Body,Arial,sans-serif}

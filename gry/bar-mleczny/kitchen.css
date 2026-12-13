@@ -1,7 +1,7 @@
 @font-face{font-family:Baloo;src:url(fonts/baloo-2-latin-800-normal.woff2);font-weight:800;font-display:swap}
 @font-face{font-family:Baloo;src:url(fonts/baloo-2-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-024F;font-display:swap}
 @font-face{font-family:Lilita;src:url(fonts/lilita-one-latin-400-normal.woff2);font-display:swap}
-@font-face{font-family:Lilita;src:url(fonts/lilita-one-latin-ext-400-normal.woff2);unicode-range:U+0100-024F;font-display:swap}
+@font-face{font-family:Lilita;src:url(fonts/lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F;font-display:swap}
 @font-face{font-family:Nunito;src:url(fonts/nunito-latin-800-normal.woff2);font-weight:800;font-display:swap}
 @font-face{font-family:Nunito;src:url(fonts/nunito-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-024F;font-display:swap}
 #diner{--a:#163251;--red:#ed3544;--gold:#ffb20e;--pad:max(10px,2.1vmin);--top:max(env(safe-area-inset-top,0px),var(--cut-top,0px),var(--pad));--left:max(env(safe-area-inset-left,0px),var(--pad));--right:max(env(safe-area-inset-right,0px),var(--pad));--bottom:max(env(safe-area-inset-bottom,0px),var(--pad));--unit:min(1vh,.5625vw);position:absolute;inset:0;overflow:hidden;background:#ffcd70;color:var(--a);font:800 17px/1.26 Nunito,Arial,sans-serif;isolation:isolate;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:contain}

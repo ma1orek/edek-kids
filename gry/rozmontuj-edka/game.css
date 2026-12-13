@@ -1,5 +1,5 @@
 @font-face{font-family:Lilita;src:url(lilita-one-latin-400-normal.woff2)}
-@font-face{font-family:Lilita;src:url(lilita-one-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:Lilita;src:url(lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F}
 @font-face{font-family:Nunito;src:url(nunito-latin-800-normal.woff2);font-weight:800}
 @font-face{font-family:Nunito;src:url(nunito-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-024F}
 :root{--ink:#122751;--edge:#17346a;--sun:#ffda35;--lime:#9dff59;--cyan:#62f5fb;--paper:#f6fdff;--safeT:max(14px,env(safe-area-inset-top));--safeB:max(14px,env(safe-area-inset-bottom));--safeX:max(17px,env(safe-area-inset-left),env(safe-area-inset-right))}

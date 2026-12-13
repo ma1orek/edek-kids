@@ -1337,6 +1337,7 @@ function localLeague(){
  let top=store.get('best',[0,0,0,0])
  modal('<h1>'+t('Rekordy na urządzeniu','Device records')+'</h1><ul class="scores">'+pets.map((p,i)=>'<li><img src="'+portraits[i]+'" alt="">'+p.name+'<b>'+(+top[i]||0)+' '+unit+'</b></li>').join('')+'</ul><div class="row">'+btn('back',t('Wróć','Back'))+'</div>',{},'',result)
 }
+let roomSalon=false
 function finish(){
  if(finished||paused())return
  if(!active||!undoStack.length){note(t('Najpierw dotknij włosów narzędziem','Use a tool on the hair first'));return}
@@ -1347,6 +1348,7 @@ function finish(){
  let top=store.get('best',[0,0,0,0]);if(!Array.isArray(top))top=[0,0,0,0]
  top[animal]=max(Number(top[animal])||0,score);store.set('best',top);store.set('next',(seed+1)>>>0)
  audio.fanfare(true)
+ if(roomSalon)return
  try{E()?.finish?.({score,detail})}catch{}
  result()
 }
@@ -1384,7 +1386,7 @@ function reset(n,style='order',rival=null){
 function startRound(){
  if(active||finished)return
  active=true
- try{E()?.start?.()}catch{}
+ if(!roomSalon)try{E()?.start?.()}catch{}
 }
 function state(){return {hair:locks.map(l=>[l.len,l.dye,l.curl,l.dxtra,l.wet,l.dry,l.combed,l.washed,l.grown,l.lift||0]),pins:pins.map(p=>({...p})),skills:trophies.slice()}}
 function restore(list,s){
@@ -1676,6 +1678,36 @@ window.addEventListener('pagehide',()=>{clearInputs();audio.pause();wasBlocked=t
 window.addEventListener('resize',scale)
 Promise.allSettled([document.fonts.ready,lagoon.decode(),utensils.decode(),charms.decode(),robot.decode()]).then(()=>{
  setupUI();reset(firstSeed);scale();requestAnimationFrame(frame)
+ const live=$('salonOnline')
+ live.textContent=t('Zagraj online','Play online')
+ live.hidden=!window.EdekParty?.available
+ live.onclick=()=>window.EdekParty.open()
+ const compactMenu=matchMedia('(max-aspect-ratio:11/10)')
+ const placeButton=()=>$(compactMenu.matches?'ticket':'safe').append(live)
+ compactMenu.addEventListener('change',placeButton);placeButton()
+ window.EWLiveGame={
+  start(n){
+   roomSalon=true
+   clearInputs();hide();reset(n,'order')
+   $('customers').inert=true
+   $('mode').disabled=true
+   live.hidden=true
+   $('mode').textContent=t('Wspólne zlecenie','Shared order')
+   scale()
+  },
+  stop(){
+   if(!roomSalon)return
+   roomSalon=false;clearInputs();hide()
+   $('customers').inert=false;live.hidden=false
+   reset(firstSeed);scale()
+  },
+  sample(){
+   const st=stats(), p=drag||(usingKeys?cursor:hover)
+   return {score:finished?last.score:st.score,done:finished,
+    progress:finished?1:st.vals.reduce((sum,v)=>sum+v,0)/3,
+    x:clip((p.x+270)/540,0,1),y:clip((p.y-24)/527,0,1)}
+  }
+ }
 })
 
 

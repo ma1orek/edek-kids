@@ -1174,6 +1174,7 @@ function reportCard(){
   choose(first?'pass':'rematch',first?tr('Gracz 2','Player 2'):tr('Rewanż','Rematch'),first?'people':'retry','primary')+
   (first?'':extra)+row(!first&&supplied===null?choose('again',tr('Nowy układ','New mix'),'play'):'',choose('menu',tr('Menu','Menu'),'home')))
 }
+let scoopRace=false
 function results(s){
  if(!inRound())return
  mode='result'
@@ -1184,6 +1185,7 @@ function results(s){
  try{list=JSON.parse(read(prefix+'board')||'[]').filter(v=>Number.isSafeInteger(v.score)&&Number.isSafeInteger(v.height))}catch{}
  list.push({score:s.score,height:s.list.length})
  save(prefix+'board',JSON.stringify(list.sort((a,b)=>b.score-a.score).slice(0,5)))
+ if(scoopRace)return
  reportCard()
  sdkCall('finish',{score:s.score,detail})
 }
@@ -1242,7 +1244,7 @@ function start(seed,two=false,next=false){
  page(true)
  unlock();tone('tap')
  hud(session);measure()
- sdkCall('start')
+ if(!scoopRace)sdkCall('start')
 }
 function hud(s){
  const n=s.list.length
@@ -1297,6 +1299,7 @@ function act(name){
    break
  case 'question':instructions();break
  case 'collection':shelf();break
+ case 'scoopOnline':window.EdekParty.open();break
  case 'solo':case 'duo':start(newSeed(),name==='duo');break
  case 'pass':start(result.seed,true,true);break
  case 'rematch':start(result.seed,!!duel);break
@@ -1416,6 +1419,18 @@ async function boot(){
  })))
  try{rig=window.LodyChef?.()||null}catch{rig=null}
  makeLayers();loadVoices();initUI();resize();ready=true;home();repaint()
+ $('scoopOnline').textContent=tr('Zagraj online','Play online')
+ $('scoopOnline').hidden=!window.EdekParty?.available
+ window.EWLiveGame={
+  start(n){scoopRace=true;closeCard();start(n)},
+  stop(){if(!scoopRace)return;scoopRace=false;clearInputs();closeCard();home()},
+  sample(){
+   const s=session,done=mode==='result'
+   if(!s)return {score:0,progress:0,x:.5,y:1,done:false}
+   const height=clip(s.list.length/MAX)
+   return {score:s.score,progress:done?1:height,done,x:clip(.5+s.base/(2*LIMIT)),y:1-height}
+  }
+ }
  document.fonts.ready.then(()=>{resize();repaint()})
  lastTick=performance.now()
  requestAnimationFrame(frame)

@@ -448,3 +448,8 @@ article{border-color:#ffcf74;background:linear-gradient(153deg,#0c4759,#052632);
 }
 @media(pointer:coarse){.selectFish .tip span{display:none}}
 
+
+.adventure .plan:has(.fishLive){display:grid;grid-template-columns:1fr auto;gap:clamp(8px,2vh,16px)}
+.adventure .plan .fishLive{grid-row:2;grid-column:1/-1;min-height:44px;border:2px solid white;border-radius:20px;background:linear-gradient(#a0fff9,#24dee8);color:#082e4f;text-shadow:none;box-shadow:0 .18em #07638a;font-size:clamp(15px,2.4vmin,25px)}
+@media(orientation:portrait){.adventure:has(.fishLive) .location{bottom:calc(var(--bt) + min(9vh,73px) + 86px)}}
+@media(orientation:landscape) and (max-height:530px){.adventure .plan .fishLive{min-height:38px;padding:.3em .6em}}

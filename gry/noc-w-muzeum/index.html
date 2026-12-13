@@ -17,7 +17,25 @@
 <script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
 <link rel="icon" href="./media/edek-kids.png">
 <link rel="stylesheet" href="./style.css">
-<script defer src="https://merarobotics.com/mera-site.js"></script></head>
+<script defer src="https://merarobotics.com/mera-site.js"></script><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script defer src="/js/ew-live.js?v=b8bba6a4"></script>
+<style>
+#museum .actions #ewPlay{margin-top:clamp(11px,2.7vh,25px);width:100%;padding:8px;min-height:44px;background:linear-gradient(#7ffff5,#23d6f1);color:#142458;font:400 clamp(18px,3.8vh,26px)/1 Lilita,Nunito,sans-serif;box-shadow:0 4px #166394;border:2px solid white;text-shadow:none}
+#museum .actions:has(#ewPlay) .row{margin-top:13px}
+@media(orientation:landscape){
+ body:has(#ew-live) #museum #tip{top:var(--top);bottom:auto;left:35%;width:43%;line-height:1.12}
+ body:has(#ew-live) #museum #tip :is(strong,small){padding:.23em .54em}
+ body:has(#ew-live) #museum:has(#toast.show:not(.low)) #tip{visibility:hidden}
+}
+@media(orientation:landscape) and (max-width:640px){
+ body:has(#ew-live) #museum #tip{left:40%;width:39%}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #museum .start:has(#ewPlay){gap:2.5vh}
+ #museum .actions #ewPlay{min-height:38px;margin-top:8px}
+ #museum .actions:has(#ewPlay) .record{display:none}
+}
+</style>
+</head>
 <body>
 <main id="museum">
 <canvas id="gallery"></canvas>
@@ -30,6 +48,6 @@
 <div id="sheet" hidden></div>
 <div id="load">EDEK World <span>✦</span></div>
 </main>
-<script src="./museum.js"></script>
+<script src="./museum.js?v=live1"></script>
 </body>
 </html>

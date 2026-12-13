@@ -225,7 +225,20 @@ p{margin:0}
 #guide.aim:before{content:'';height:.82em;width:.82em;flex-shrink:0;margin-right:.56em;border-radius:0 62% 55% 62%;background:radial-gradient(circle at 35% 65%,white 0 13%,#33dfff 17% 47%,#10abfa 68%);transform:rotate(45deg);border:1.5px solid white}
 @media(max-height:460px) and (min-aspect-ratio:11/10){#guide.aim{font-size:clamp(11px,3.8vh,16px);max-width:43vw;white-space:normal;height:auto;padding:.45em .75em}}
 </style>
-<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script></head>
+<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script src="/js/ew-match.js?v=153287e4"></script>
+<style>
+.ewChoices{display:flex;gap:8px;align-items:stretch;justify-content:center}
+.ewChoices #duel,.ewChoices #ewPlay{flex:1;min-height:44px;font-size:clamp(14px,2.1vmin,22px);padding:7px 10px;white-space:nowrap;line-height:1.15}
+#ewPlay{background:linear-gradient(#66fff2,#09c8de);color:#082c5a;text-shadow:none;box-shadow:0 4px #096782;border:2px solid #fff}
+#ewPlay[hidden]{display:none!important}
+body[data-ew-seat] #hud.duo #pad{display:flex;pointer-events:none}
+body[data-ew-seat] #pad button{pointer-events:auto}
+body[data-ew-seat] #hud.duo #guide{bottom:calc(18vmin + 6vh)}
+body[data-ew-seat] .player span{border-radius:1em;width:auto;min-width:1.45em;padding-inline:.18em}
+body[data-ew-seat="0"] .blueP,body[data-ew-seat="1"] .mangoP{outline:2px solid #ffe257}
+@media(max-height:500px){body[data-ew-seat] #hud.duo #guide{display:none}}
+</style>
+</head>
 <body>
 <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
@@ -256,7 +269,7 @@ p{margin:0}
  <h1 aria-label="Edek kontra Gęś"><span>EDEK</span><b>kontra</b><span>GĘŚ</span></h1>
  <div id="actions">
   <div class="row"><button id="start" class="primary"><svg><use href="#play"/></svg>Graj solo</button><button class="help" aria-label="Jak grać?">?</button></div>
-  <button id="duel" class="primary"><svg><use href="#pair"/></svg>2 graczy</button>
+  <div class="ewChoices"><button id="duel" class="primary"><svg><use href="#pair"/></svg>2 graczy</button><button type="button" class="dark primary" hidden id="ewPlay" data-ew-party>Zagraj online</button></div>
   <div class="row mini"><button class="best" id="today"><svg><use href="#cup"/></svg><span class="bestN">0</span></button><button class="turbo" aria-pressed="false"><svg><use href="#bolt"/></svg>Turbo<i></i></button></div>
  </div>
 </section>
@@ -333,5 +346,5 @@ p{margin:0}
 <div id="toast" role="status" hidden></div>
 </div>
 <script src="./edek-world.js"></script>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./gra.js"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./gra.js?v=pair1"></script>
 </body></html>

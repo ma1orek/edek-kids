@@ -5,7 +5,7 @@
 <meta name="description" content="Skacz między wyspami, zbieraj gwiazdki i otwieraj mosty. Pokonaj 12 etapów z przyjacielem lub pomocnikiem sterowanym przez komputer."><meta name="theme-color" content="#03655c">
 <meta property="og:url" content="https://edek.kids/gry/wyspy-przyjazni/"><meta property="og:title" content="Wyspy Przyjaźni | Edek World"><meta property="og:image" content="https://edek.kids/gry/wyspy-przyjazni/cover.webp">
 <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('edek.lang'))==='en')document.documentElement.lang='en'}catch{}</script>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=archipelago7"></script><script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=archipelago7"></script><script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><link rel="stylesheet" href="/gry/turbo-gol/duet/menu.css?v=9e1269c3"></head>
 <body data-game="1" data-mode="load"><canvas id="world"></canvas>
 <div id="load"><div><img src="/ew/word.webp" alt="Edek World">Przygotowuję grę…<span></span></div></div>
 <script>addEventListener('error',function(){if(document.body.dataset.mode==='load'){const l=document.getElementById('load');l.classList.add('failed');l.innerHTML='<div>Nie udało się uruchomić grafiki 3D.<br><a href="">Spróbuj ponownie</a> · <a href="/gry/">Wróć do gier</a></div>'}},{once:true})</script>
@@ -19,6 +19,9 @@
  <div id="hud"><div class="hud team0"><em id="meter0"></em><i id="one">1</i> <b id="sc0">0</b></div><div class="middle"><b id="clock"></b><small id="rule"></small></div><div class="hud team1"><em id="meter1"></em><b id="sc1">0</b><i id="two">2</i></div></div>
 <div id="salute" hidden></div><div id="touch"><div class="ctrl team0" data-i="0"><div class="pad" aria-label="Ruch gracza 1"><b></b></div><button class="boost" aria-label="Skok gracza 1"><span>SKOK</span></button></div><div class="ctrl team1" data-i="1"><div class="pad" aria-label="Ruch gracza 2"><b></b></div><button class="boost" aria-label="Skok gracza 2"><span>SKOK</span></button></div></div>
 <dialog id="dialog"></dialog>
+<template id="duetHelp"><h2 id="head"></h2><p id="info"></p><div id="tips"><p>Zbierajcie gwiazdki. Każdy włącza most w swoim kolorze. Skocz drugi raz w powietrzu, aby doskoczyć dalej. Portal czeka na was oboje.</p><p id="tipsSolo"><strong>Gra z komputerem</strong><br>Jesteś niebieskim Edkiem. Użyj strzałek lub WASD oraz spacji. Pomarańczowy Edek pomoże Ci przejść wyspy.</p><p id="tipsDuo"><strong>Gracz 1</strong> &nbsp;A D + spacja<br><strong>Gracz 2</strong> &nbsp;← → + Enter</p><p>Pod wynikiem widać zapas skoków. Na ekranie dotykowym użyjcie swoich drążków i przycisku „Skok”. Solo sterujesz drążkiem po lewej i przyciskiem po prawej.</p></div>
+<button class="play" id="resume">Wracamy</button><div class="row"><button id="again" class="pill">Od nowa</button><button id="toMenu" class="pill">Menu</button></div>
+<div id="extra"><button class="pill" id="share">Udostępnij wynik</button><button class="pill" id="league">Liga Edka</button></div></template>
 <script>
 (()=>{
  const en=document.documentElement.lang==='en',q=id=>document.getElementById(id)
@@ -35,4 +38,4 @@
  })
 })()
 </script>
-<script src="wyspy.js"></script></body></html>
+<script src="/gry/turbo-gol/duet/start.js?v=e0de0364" data-local="wyspy.js"></script></body></html>

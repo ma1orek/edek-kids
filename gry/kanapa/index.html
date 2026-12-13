@@ -1,7 +1,7 @@
 <!doctype html>
 <html data-ew-game="kanapa" lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#142144">
 <title>Wnosimy razem! | Edek World</title>
@@ -24,7 +24,11 @@
  @media(min-aspect-ratio:106/100){#cc #progress{right:calc(var(--right) + 4.78 * var(--s))}}
  #cc .webGuide{color:#a7efff;font-size:.95em;display:inline-block;margin:7px 0}
  </style>
-<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><style>
+#cc #modes #room{color:#0e2448;background:linear-gradient(#b3fff5,#30e9dc 88%,#16c3c4 88%);text-shadow:none}
+#cc #modes:has(#room:not([hidden])) .big{min-width:0;font-size:min(2.22vw,3.8vh);white-space:nowrap;min-height:44px}
+@media(max-aspect-ratio:105/100){#cc #modes:has(#room:not([hidden])) .big{font-size:min(4.4vw,3.8vh);padding-inline:.42em}}
+</style></head>
 <body>
 <main id="cc">
 <canvas id="world"></canvas>
@@ -63,6 +67,6 @@
 <div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
 <div id="load"><img src="/ew/word.webp" alt="Edek World"><div class="loader"></div></div>
 </main>
-<script defer src="game.js"></script>
+<script defer src="game.js?v=7b6837d0"></script>
 <script defer src="kids.js"></script>
 </body></html>

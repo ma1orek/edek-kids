@@ -1,0 +1,25 @@
+#intro #duetOnline{
+ display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+ min-height:48px;min-width:9em;padding:.35em 1.15em .4em;border:3px solid #affffa;
+ background:linear-gradient(#69fff3,#20dbec 80%);color:#082453;
+ border-radius:1em;font:900 clamp(19px,min(3.1vw,3.8vh),37px)/1 Nunito,Arial,sans-serif;
+ text-decoration:none;box-shadow:0 .14em #008dbd,0 .25em #021733;touch-action:manipulation;
+ pointer-events:auto;transition:filter .15s,transform .15s
+}
+#intro #duetOnline:before{
+ content:"";width:1.04em;height:1.04em;background:currentColor;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke='black' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='10'/%3E%3Cpath d='M2 12h20'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat
+}
+#intro #duetOnline:hover{filter:brightness(1.09)}
+#intro #duetOnline:active{transform:translateY(.12em)}
+#intro #duetOnline:focus-visible{outline:4px solid white;outline-offset:6px}
+.cup #intro #duetOnline{border-radius:8px;transform:skew(-6deg);font-style:italic}
+.ink #intro #duetOnline{border-radius:.87em .39em;transform:rotate(-1deg);border-color:#201139;box-shadow:.12em .17em #201139}
+@media(max-aspect-ratio:105/100){
+ #intro .choices:has(#duetOnline){gap:clamp(10px,1.9vh,18px)}
+ #intro #duetOnline{font-size:clamp(18px,5.15vw,24px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #intro .choices:has(#duetOnline){gap:9px;margin-top:3vh}
+ #intro #duetOnline{font-size:clamp(16px,4.35vh,21px);min-height:40px;padding-block:.3em}
+}

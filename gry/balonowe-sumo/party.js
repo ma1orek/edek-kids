@@ -86,6 +86,7 @@ const BubbleParty = (() => {
     peers = list();
     vers = Date.now();
     game = P.init(stage, peers.length);
+    if (window.EdekParty?.justStarted) game.t = 0;
     cb.round(game, 0);
   }
   function input(i) {

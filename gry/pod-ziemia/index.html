@@ -14,8 +14,22 @@
 <meta property="og:image" content="https://edek.kids/gry/pod-ziemia/cover.webp">
 <script src="/js/ek-rounds.js?v=4-rooms"></script>
 <script defer src="/js/ek-tables.js?v=odlot-online1"></script>
-<script src="/js/edek-party.js?v=geo1"></script>
-<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
+
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script defer src="/js/ew-live.js?v=b8bba6a4"></script>
+<style>
+#actions #ewPlay{min-height:46px;min-width:80%;background:linear-gradient(#fff089,#ffbc30);color:#14204b;font:900 clamp(17px,3vmin,25px)/1 Nunito,system-ui,sans-serif;box-shadow:0 4px #a84a0f;border:2px solid white;border-radius:22px;padding:8px 14px;text-shadow:none}
+@media(max-height:500px) and (orientation:landscape){
+ #actions #ewPlay{min-height:40px}
+ #actions:has(#ewPlay) #record{display:none}
+}
+@media(orientation:landscape){
+ body:has(#ew-live) :is(#tip,#note).active{bottom:calc(var(--b) + 92px)}
+}
+@media(orientation:landscape) and (max-height:540px){
+ body:has(#ew-live) :is(#tip,#note).active{bottom:calc(var(--b) + 44px)}
+}
+</style>
+</head>
 <body>
 <main id="game">
  <canvas id="world" aria-hidden="true"></canvas>
@@ -41,5 +55,5 @@
 </main>
 <script src="glimmers.js"></script>
 <script src="sound.js"></script>
-<script src="flight.js"></script>
+<script src="flight.js?v=live1"></script>
 </body></html>

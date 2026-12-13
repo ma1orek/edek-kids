@@ -1,6 +1,6 @@
 <!doctype html>
 <html data-ew-game="glebia" lang="pl">
-<head>
+<head><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script defer src="/js/ew-live.js?v=b8bba6a4"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#041d42">
@@ -416,7 +416,32 @@ button svg,button i,a svg,a i{pointer-events:none}
 }
 @media(max-width:350px){.ppRow>div{gap:7px}#diagram .ppGoal{gap:3px}#diagram kbd{width:19px;height:19px}}
 </style>
-<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><style>
+
+#ewOnline{font-size:clamp(18px,3.4vh,30px);margin-top:17px;min-width:11.5em;background:linear-gradient(#8ffffc,#05e5e3);color:#081c35;border:2px solid #b0ffff;box-shadow:0 4px #087681,0 7px #102747,inset 0 3px #ddfffa;padding:.46em 1em;text-shadow:none}
+.ew-swim #restart{display:none}
+@media(max-width:540px) and (orientation:portrait){
+ .ew-swim #guide,.ew-swim #snack{left:calc(50% - 44px);width:calc(100% - 110px);font-size:clamp(16px,5vw,20px)}
+ .ew-swim #guide{top:max(22%,calc(var(--top) + 127px))}
+}
+@media(min-aspect-ratio:109/100) and (max-height:540px){
+ .ew-swim #guide{width:calc(100% - 222px);font-size:clamp(16px,3vw,26px)}
+}
+
+@media(min-aspect-ratio:109/100){
+ #actions{top:51%}
+ #actions .links{margin-top:10px}
+ #best{padding-top:.95em;height:1.75em}
+ #best:empty{height:.25em}
+}
+@media(min-aspect-ratio:109/100) and (max-height:565px){
+ #actions{top:53%;width:56%;display:flex;flex-flow:row wrap;justify-content:center;gap:6px;left:1%}
+ #mission{flex:1 0 100%;max-width:100%;margin-bottom:3px}
+ #start,#ewOnline{min-width:0;font-size:clamp(14px,2.4vw,18px);padding:.43em .72em;margin-top:0;min-height:44px}
+ #best{position:absolute;bottom:-1.55em;left:auto;white-space:nowrap}
+ #actions .links{margin-top:10px;justify-content:center;flex-basis:100%}
+}
+</style></head>
 <body>
 <canvas id="sea" aria-label="Podwodna wyprawa Edka"></canvas>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -463,6 +488,7 @@ button svg,button i,a svg,a i{pointer-events:none}
 <div id="actions">
 <div id="mission">Przepłyń przez 8 bram. Masz 3 życia!</div>
 <button class="primary" id="start"><i data-icon="play"></i><span id="startword">Uratuj Lumi</span></button>
+<button class="chip" id="ewOnline"><i data-icon="send-icon"></i><span>Zagraj online</span></button>
 <div id="best"></div>
 <div class="row links"><button class="flat maps"><i data-icon="map-icon"></i><span id="mapword">12 map</span></button><button class="flat profile"><i data-icon="prize"></i>Profil i ranking</button></div>
 </div>
@@ -522,5 +548,5 @@ button svg,button i,a svg,a i{pointer-events:none}
 </main>
 
 <script src="./rekordy.js"></script>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./ocean.js?v=5.1"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./ocean.js?v=4d05d652"></script>
 </body></html>

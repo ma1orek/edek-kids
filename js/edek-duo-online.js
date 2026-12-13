@@ -140,6 +140,7 @@ function start(){
 function begin(){
  remote={events:mode==='ghost'&&ghost?ghost.moves.slice():[],t:0,at:performance.now(),rc:0,m:0,done:false,ended:false};local={m:0,done:false};clock=0;acc=0;moves=[];saved=null
  for(const L of lanes){L.sec.classList.remove('out');L.out.textContent='0 m';L.api.start(seed)}
+ if(mode==='net'&&P?.justStarted)return play()
  state='count';let n=3;dialog('3',t('Sterowanie: ← ↑ → albo A W D','Controls: ← ↑ → or A W D'))
  countTimer=setInterval(()=>{if(--n)title.textContent=n;else{clearInterval(countTimer);play()}},850)
 }

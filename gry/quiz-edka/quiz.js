@@ -140,7 +140,7 @@ const back=()=>btn('home',icon('back')+T('Wróć','Back'))
 function homepage(){
  return `<div class="home"><h1>${art(14)}${art(14)}${T('<span>Wielki</span><span>quiz Edka</span>','<span>Edek’s</span><span>Big Quiz</span>')}</h1>
  <div class="picker"><h3>${T('Wybierz wiek','Choose your age group')}</h3>${picker(age)}</div>${go('solo',T('Graj solo','Play solo'))}
- <div class="modes">${btn('family',icon('people')+T('Z rodziną','Family'))}${party()?btn('online',icon('net')+T('Ze znajomymi','Friends')):''}</div></div>`
+ <div class="modes">${btn('family',icon('people')+T('Z rodziną','Family'))}${party()?.available?btn('online',icon('net')+T('Zagraj online','Play online')):''}</div></div>`
 }
 function family(){
  return `<div class="panel setup"><h2>${art(1)} ${T('Z rodziną','Family quiz')}</h2><p>${T('Grajcie na zmianę. Każdy dostaje 4 pytania.','Take turns on one device. Each player gets 4 questions.')}</p>
@@ -493,7 +493,7 @@ function act(a){
  if(a==='online'||a==='room'){
   ignoreRoom=false
   if(a==='online'&&connected())join(P)
-  else party()?.open()
+  party()?.open()
   return
  }
  if(a==='solo'||a==='pass'||a==='startNet'||a==='again'){

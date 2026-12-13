@@ -219,7 +219,36 @@ h2,p{margin:0}
 #game.app #bar,#game.app #exit{display:none!important}
 #game.app{--top:max(var(--s),env(safe-area-inset-top),var(--cut-top,0px));--bot:max(var(--s),env(safe-area-inset-bottom),var(--cut-bottom,0px));--l:max(var(--s),env(safe-area-inset-left),var(--cut-left,0px));--r:max(var(--s),env(safe-area-inset-right),var(--cut-right,0px))}
 </style>
-<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script></head><body>
+<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script src="/js/ew-match.js?v=153287e4"></script>
+<style>
+.ewChoices{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:clamp(14px,3vh,28px);width:100%}
+.ewChoices #multi,.ewChoices #ewPlay{margin:0;width:auto;padding:7px 13px;font-size:clamp(14px,2vmin,20px);min-height:44px;white-space:nowrap}
+#game #ewPlay{background:linear-gradient(#ffeb74,#ffbf1d);color:#302047;box-shadow:0 4px #ad4911;border:2px solid #fff}
+#ewPlay[hidden]{display:none!important}
+body[data-ew-seat] #game #touch:not([hidden]){display:block}
+body[data-ew-seat] .unit .note{font-size:13px;max-width:90%;width:max-content;white-space:normal;bottom:calc(var(--bot) + 145px)}
+body[data-ew-seat="0"] #u0 .climbcard,body[data-ew-seat="1"] #u1 .climbcard{border-color:#ffdd4a}
+body[data-ew-seat] .unit.out .note{bottom:50%}
+@media(max-width:800px){
+  body[data-ew-seat] .readout,body[data-ew-seat] .subhud{font-size:11px;left:4px}
+  body[data-ew-seat] .starcard,body[data-ew-seat] .next,body[data-ew-seat] .scale{display:none}
+  body[data-ew-seat] .climbcard{min-width:0;height:3.3em;padding:3px 6px}
+  body[data-ew-seat] .digits{font-size:1.64em}
+  body[data-ew-seat] .subhud{top:calc(var(--top) + 4em)}
+  body[data-ew-seat] #sound{display:none}
+  body[data-ew-seat] #tools{right:4px}
+}
+@media(max-height:500px){
+  body[data-ew-seat] .unit:not(.out) .note{display:none}
+  #actions .ewChoices{margin-top:9px}
+}
+@media(max-aspect-ratio:94/100){
+  .ewChoices{position:absolute;bottom:calc(var(--bot) + 8.6vh);left:0}
+  #game #go:has(+.ewChoices #ewPlay:not([hidden])){bottom:calc(var(--bot) + 8.6vh + 58px)}
+  #game #ewPlay{width:min(72vw,310px);font-size:20px;min-height:48px}
+}
+</style>
+</head><body>
 <main id="game">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="back" viewBox="0 0 24 24"><path d="M11 3 2 12l9 9 2.8-2.8L9.5 14H22v-4H9.5l4.3-4.2Z"/></symbol>
@@ -262,7 +291,7 @@ h2,p{margin:0}
  <path fill="#fffbc5" d="m32 98 6 16 17 6-17 5-6 17-5-17-16-5 16-6zm504 71 4 13 12 4-12 4-4 12-4-12-13-4 13-4z"/>
 </svg>
 <button class="play" id="go"><svg class="icon"><use href="#start"/></svg><span>Graj<span class="solo"> solo</span></span></button>
-<button class="dark" id="multi"><svg class="icon"><use href="#pair"/></svg>Dwóch graczy</button>
+<div class="ewChoices"><button class="dark" id="multi"><svg class="icon"><use href="#pair"/></svg>Dwóch graczy</button><button type="button" class="dark primary" hidden id="ewPlay" data-ew-party>Zagraj online</button></div>
 </div>
 <div id="foot">
  <div class="controls"><kbd>WASD</kbd> Ruch <kbd>Spacja</kbd> Skok <kbd>2 ×</kbd> Podwójny skok</div>
@@ -316,5 +345,5 @@ document.getElementById('load').append(spark)
 document.querySelector('.branding img').decode().then(()=>document.getElementById('fuel').style.width='51%').catch(()=>{})
 </script>
 </main>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./lawa.js"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./lawa.js?v=pair1"></script>
 </body></html>

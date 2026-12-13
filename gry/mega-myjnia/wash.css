@@ -387,3 +387,9 @@ h1 em{position:absolute;width:.25em;height:.25em;right:5%;top:-19%;background:ra
 @media(min-aspect-ratio:11/10) and (max-width:700px){.summary div{font-size:.83em}}
 @media(min-aspect-ratio:20/9){.curtain{padding-left:9vw}}
 
+
+#wash .main-menu .row:has(.liveWash){display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,2vh,18px)}
+#wash .main-menu .row .liveWash{grid-column:1/-1;min-height:44px;background:linear-gradient(#8dfbff,#22d2e3);color:#082853;border-color:white;text-shadow:none;font-size:clamp(15px,2.4vmin,25px);box-shadow:0 .18em #046796}
+#wash .liveWash svg{color:#084e74}
+@media(max-aspect-ratio:9/10){#wash .main-menu:has(.liveWash) .primary{bottom:calc(var(--bottom) + 116px)}#wash:has(.liveWash) .pick{bottom:calc(var(--bottom) + 116px + 12vh)}}
+@media(orientation:landscape) and (max-height:530px){#wash .main-menu:has(.liveWash){top:53%;gap:3vh}#wash .main-menu .row .liveWash{min-height:37px;padding:.42em .65em}}

@@ -15,9 +15,18 @@
 <meta property="og:image" content="https://edek.kids/gry/rozmontuj-edka/cover.webp">
 <script src="/js/ek-rounds.js?v=4-rooms"></script>
 <script defer src="/js/ek-tables.js?v=odlot-online1"></script>
-<script src="/js/edek-party.js?v=geo1"></script>
-<script defer src="game.js"></script>
-<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=a87d7c69"></script><script defer src="/js/ew-live.js?v=b8bba6a4"></script>
+<script defer src="game.js?v=c1f0deea"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><style>
+
+.titleScene .selection{gap:clamp(10px,2vh,18px)}
+.titleScene .ewOnline{font-size:clamp(19px,3.8vh,29px);height:clamp(42px,7.5vh,68px);min-width:clamp(218px,24vw,334px);background:linear-gradient(#80fff4,#18e2df);color:#082449;box-shadow:0 4px #147a9b,0 7px #102747,inset 0 3px #ddfffa;border:3px solid #102747;border-radius:4em;justify-content:center}
+.ew-pieces [data-cmd=restart]{display:none}
+@media(min-aspect-ratio:109/100) and (max-height:515px){
+.titleScene .selection{top:73%;gap:11px}
+.titleScene .ewOnline{height:39px;font-size:17px}
+}
+</style></head>
 <body>
 <canvas id="stage"></canvas>
 <main id="ui"></main>

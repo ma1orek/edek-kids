@@ -1,0 +1,40 @@
+#ewCoopStatus{position:fixed;left:50%;top:24%;transform:translate(-50%,-50%);z-index:16;max-width:90%;pointer-events:none;color:white;background:#102757ed;border:2px solid #65ecff;border-radius:20px;padding:8px 15px;font:900 clamp(14px,3vmin,22px) Nunito,Arial,sans-serif}
+#ewCoopStatus[hidden],.ewChef[hidden]{display:none!important}
+#diner #ewOnline{--hi:#a1fff1;--c:#27eaca;--lo:#04979a;--edge:#17345d;--text:#102750;text-shadow:none;width:95%;min-height:44px;font-size:min(3.55vh,2.4vw);padding:.46em .38em}
+#diner .entryButtons:has(#ewOnline){gap:min(1.7vh,16px)}
+#diner .entryButtons:has(#ewOnline) .record{margin-top:.21em}
+#diner .ewChef{position:fixed;z-index:5;pointer-events:none;color:#152457;background:#77ffef;border:2px solid white;box-shadow:0 3px #162353;font:900 clamp(12px,2.3vmin,22px) Nunito,Arial,sans-serif;border-radius:1em;padding:.35em .6em;transform:translate(-50%,-100%);white-space:nowrap;max-width:27vw;text-overflow:ellipsis;overflow:hidden}
+#diner #ewChef1{background:#ffcf72;transform:translate(-50%,-178%)}
+#menu #ewOnline{--face:var(--pad-ocean);line-height:1;font-size:.81em;min-height:2.55em;padding:.08em 1em .2em;color:white;text-shadow:0 .09em #081442;white-space:nowrap;filter:hue-rotate(-34deg)}
+#modes:has(#ewOnline){display:grid;grid-template-columns:auto auto;gap:.45em;justify-items:center}
+#menu #ewOnline{grid-column:span 2}
+body[data-coop="1"] #power2,body[data-coop="2"] #power{visibility:hidden}
+body[data-coop="1"] #one,body[data-coop="2"] #two{outline:2px solid white}
+@media(max-aspect-ratio:103/100){
+ #diner .entryButtons:has(#ewOnline){flex-wrap:wrap;gap:12px 2vw}
+ #diner .entryButtons:has(#ewOnline) #solo,#diner .entryButtons:has(#ewOnline) #duo{width:47%;min-height:48px}
+ #diner #ewOnline{font-size:clamp(18px,5.1vw,30px);width:70%;min-height:48px}
+ #menu #ewOnline{font-size:1em;min-height:48px}
+}
+@media(min-aspect-ratio:104/100) and (max-height:520px){
+ #diner .entryButtons:has(#ewOnline) .btn{font-size:clamp(14px,4.1vh,20px);padding:.26em .32em;min-height:36px}
+ #diner .entryButtons:has(#ewOnline) .record{font-size:11px}
+}
+#menu #modes{width:max-content;margin-inline:auto;max-width:95vw;grid-template-columns:max-content max-content}
+#menu #modes #start,#menu #modes #duo {position:relative;translate:none}
+@media(max-aspect-ratio:103/100) {
+ #menu .intro{bottom:calc(max(9.4%,env(safe-area-inset-bottom)) + clamp(117px,30vw,145px));font-size:min(4.4vw,2.4vh)}
+ #menu #modes{font-size:min(5vw,3.55vh);bottom:max(9.5%,env(safe-area-inset-bottom))}
+ #menu #profile{font-size:0;gap:0;overflow:hidden;padding:0}
+ #menu #profile svg{width:24px;height:24px;flex-shrink:0}
+}
+@media(min-aspect-ratio:104/100) and (max-height:440px){
+ #menu #modes{font-size:min(2.42vw,3.95vh)}
+ #menu h1{margin-bottom:1.04em}
+ #diner .entryButtons:has(#ewOnline){top:53%;gap:8px}
+}
+@media (min-aspect-ratio:109/100) and (max-height:520px) {
+ #menu #ewOnline{font-size:clamp(14px,3.8vh,19px);min-height:44px;padding-inline:1.55em}
+ #diner .entryButtons:has(#ewOnline) #ewOnline{min-height:42px}
+}
+

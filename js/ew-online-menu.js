@@ -1,0 +1,83 @@
+(() => {
+  'use strict'
+  const menu = document.getElementById('ew-online')
+  const open = document.getElementById('ew-online-open')
+  const grid = document.getElementById('ew-online-games')
+  const join = document.getElementById('ew-online-join')
+  if (!menu || !open || !grid || !join) return
+
+  // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
+  const games = {
+    'kanapa': [2, 'Wnosimy razem!', 'Carry Crew!'],
+    'balonowe-sumo': [4, 'Balonowe sumo', 'Bubble Bump'],
+    'turbo-gol': [2, 'Turbo Gol', 'Turbo Goal'],
+    'robot-rush': [4, 'Mayhem Dash', 'Mayhem Dash'],
+    'wodna-arena': [4, 'Wodna arena', 'Splash Squad'],
+    'edek-stars': [4, 'Edek Stars', 'Edek Stars'],
+    'wyspy-przyjazni': [2, 'Wyspy Przyjaźni', 'Friendship Islands'],
+    'quiz-edka': [4, 'Wielki quiz Edka', 'Edek’s Big Quiz'],
+    'kolorowy-szal': [2, 'Kolorowy Szał', 'Colour Rush'],
+    'turbo-deska': [2, 'Turbo Deska', 'Turbo Board'],
+    'turbo-wozek': [2, 'Turbo Wózek', 'Turbo Cart'],
+    'edek-geo': [2, 'Edek Geo', 'Edek Geo'],
+    'kontra-ges': [2, "Edek kontra Gęś", "Edek vs Goose"],
+    'podloga-to-lawa': [2, "Podłoga to lawa", "The Floor Is Lava"],
+    'mega-magnes': [2, "Mega Magnes", "Mega Magnet"],
+    'bar-mleczny': [2, "Bar mleczny Edka", "Edek’s Polish Diner"],
+    'noc-w-muzeum': [4, "Noc w muzeum", "Museum After Dark"],
+    'lody-gigant': [4, "Lody Gigant", "Mega Scoops"],
+    'glebia': [4, "Ocean Światła", "Ocean of Light"],
+    'fryzjer-edek': [4, "Edek fryzjer", "Edek’s Salon"],
+    'mega-myjnia': [4, "Mega Myjnia", "Super Wash"],
+    'na-rybach': [4, "Edek na rybach", "Fishing with Edek"],
+    'rozmontuj-edka': [4, "Edek w rozsypce", "Edek Goes to Pieces"],
+    'edek-rush': [4, "Edek Rush", "Edek Rush"],
+    'pod-ziemia': [4, "Edek pod ziemią", "Edek Digs Deep"],
+    'sciana-nadchodzi': [2, 'Ściana nadchodzi!', 'Strike a Pose!']
+  }
+  const lang = () => document.documentElement.lang === 'pl' ? 'pl' : 'en'
+  const label = (pl, en) => '<span data-l="pl">' + pl + '</span><span data-l="en">' + en + '</span>'
+
+  for (const [slug, [max, pl, en]] of Object.entries(games)) {
+    const tile = document.createElement('a')
+    tile.href = '/gry/' + slug + '/?lang=' + lang() + '#nowy-pokoj'
+    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : 'cover.webp'
+    const count = max === 2 ? '2' : '2–' + max
+    const badge = '<span class="ew-player-count">' + label(count + ' graczy', count + ' players') + '</span>'
+    tile.innerHTML = '<img loading="lazy" src="/gry/' + slug + '/' + cover + '" width="320" height="180" alt="">' +
+      '<span class="ew-game-name">' + label(pl, en) + '</span>' + badge
+    grid.append(tile)
+
+    // The catalog's language switcher (/ew/links.js) keeps all /gry/ links up to date.
+    const play = document.querySelector('.game-tile .zone-play a.game-start[href^="/gry/'+slug+'/"]')?.closest('.zone-play')||document.getElementById(slug)?.querySelector('.zone-play')
+    if (!play) continue
+    const shortcut = document.createElement('a')
+    shortcut.className = 'ew-game-online'
+    shortcut.href = tile.getAttribute('href')
+    shortcut.append(open.querySelector('svg').cloneNode(true))
+    shortcut.insertAdjacentHTML('beforeend', label('Zagraj online', 'Play online') + badge +
+      '<span class="game-sr">' + label(pl, en) + '</span>')
+    play.after(shortcut)
+  }
+
+  function show() {
+    join.href = '/graj/?lang=' + lang() + '#kod'
+    menu.showModal()
+    menu.scrollTop = 0
+  }
+  open.addEventListener('click', show)
+
+  // strefa.js builds the floating navigation after this script.
+  document.addEventListener('DOMContentLoaded', () => {
+    const quick = document.querySelector('#gry .zone-quick')
+    if (!quick) return
+    const online = document.createElement('button')
+    online.type = 'button'
+    online.className = 'ew-quick-online'
+    online.setAttribute('aria-haspopup', 'dialog')
+    online.setAttribute('aria-controls', menu.id)
+    online.append(open.querySelector('svg').cloneNode(true), 'Online')
+    online.addEventListener('click', show)
+    quick.querySelector('button').after(online)
+  }, { once: true })
+})()

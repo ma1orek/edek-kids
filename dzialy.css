@@ -258,3 +258,7 @@ footer details{margin-top:1.25em}
 .lava-run .game-name em{color:#ffb12e;font-size:1.15em}
 .lava-run .to-game{background:linear-gradient(90deg,rgba(60,14,40,.74),transparent 60%)}
 @media(max-width:500px){.lava-run .game-name{font-size:clamp(33px,10.5vw,51px)}}
+.space-run .game-name{font-size:clamp(50px,5.25vw,96px);text-shadow:0 .075em #0a1a45}
+.space-run .game-name em{color:#6fffff}
+.space-run .to-game{background:linear-gradient(90deg,rgba(8,16,52,.78),transparent 60%)}
+@media(max-width:500px){.space-run .game-name{font-size:clamp(33px,10.5vw,51px)}}

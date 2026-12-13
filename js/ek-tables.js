@@ -20,9 +20,11 @@ const games={
  'kanapa':['Wnosimy razem!','pkt',1650],
  'fryzjer-edek':['Edek fryzjer','pkt',1200],
  'bar-mleczny':['Bar mleczny Edka','pkt',4640],
+ 'turbo-gol':['Turbo Gol','pkt',2800],
+ 'kolorowy-szal':['Kolorowy Szał','pkt',1200],
  'mega-myjnia':['Mega Myjnia','pkt',1400]
 }
-const englishTitles={"fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!"}
+const englishTitles={"kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!"}
 const en=()=>document.documentElement.lang==='en'
 const t=(pl,eng)=>en()?eng:pl
 const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]

@@ -1,0 +1,23 @@
+{
+  "id": "turbo-gol",
+  "title": {
+    "pl": "Turbo Gol",
+    "en": "Turbo Goal"
+  },
+  "description": {
+    "pl": "Pędź z Edkiem na bramkę, zrób zryw i strzel gola! Zagraj z komputerem albo z drugą osobą na jednym ekranie.",
+    "en": "Race to goal with Edek. Dash to power up your kick and score! Play the computer or a friend on the same screen."
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sports"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2800,
+  "accent": "#123b80",
+  "icon": "⚽",
+  "players": 2
+}

@@ -1,0 +1,23 @@
+{
+  "id": "kolorowy-szal",
+  "title": {
+    "pl": "Kolorowy Szał",
+    "en": "Colour Rush"
+  },
+  "description": {
+    "pl": "Ścigaj się po kartce w kratkę! Zamykaj pętle, żeby zalać środek farbą i zdobyć podwójne punkty.",
+    "en": "Race across the paper! Draw closed loops to flood the inside with paint and earn double points."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1200,
+  "accent": "#5e1884",
+  "icon": "🎨",
+  "players": 2
+}

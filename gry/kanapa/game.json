@@ -1,0 +1,8 @@
+{
+  "id":"kanapa",
+  "title":{"pl":"Wnosimy razem!","en":"Carry Crew!"},
+  "description":{"pl":"Z Edkiem na lodowisko, do cyrku i w kosmos! Wybierz jedną z 10 tras i 5 ładunków. Dowieź oba kotki na zielony dywan!","en":"Join Edek at the ice rink, the circus and even in space! Choose from 10 routes and 5 loads. Get both kittens to the green rug!"},
+  "category":{"pl":"Współpraca","en":"Co-op"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":1650,"accent":"#FF526A","icon":"🛋️","players":2
+}

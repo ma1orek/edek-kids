@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#142144">
+<title>Wnosimy razem! | Edek World</title>
+<link rel="canonical" href="https://edek.kids/gry/kanapa/">
+<meta name="description" content="Wnieście wannę, lodówkę albo pianino. Zmieścicie się w drzwiach? Graj solo lub we dwoje. Na każdej z 10 tras czeka szary kotek.">
+<meta property="og:url" content="https://edek.kids/gry/kanapa/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wnosimy razem! | Edek Kids">
+<meta property="og:description" content="Wnieście wannę, lodówkę albo pianino. Zmieścicie się w drzwiach? Graj solo lub we dwoje. Na każdej z 10 tras czeka szary kotek.">
+<meta property="og:image" content="https://edek.kids/gry/kanapa/cover.webp">
+<meta property="og:image:width" content="1664">
+<meta property="og:image:height" content="936">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Wnosimy razem!","alternateName":"Carry Crew!","url":"https://edek.kids/gry/kanapa/","image":"https://edek.kids/gry/kanapa/cover.webp","inLanguage":["pl","en"],"isAccessibleForFree":true,"description":"Wnieście wannę, lodówkę albo pianino. Zmieścicie się w drzwiach? Graj solo lub we dwoje. Na każdej z 10 tras czeka szary kotek.","gamePlatform":"Web browser","numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":2}}</script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=5-kanapa"></script>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<style>
+ #brand{text-decoration:none}#trophy svg{width:60%;height:60%}
+ @media(min-aspect-ratio:106/100){#cc #progress{right:calc(var(--right) + 4.78 * var(--s))}}
+ #cc .webGuide{color:#a7efff;font-size:.95em;display:inline-block;margin:7px 0}
+ </style>
+</head>
+<body>
+<main id="cc">
+<canvas id="world"></canvas>
+<div id="poster" hidden><i></i><i></i><i></i></div>
+<section id="home" hidden>
+ <a id="brand" href="/gry/" aria-label="Gry / Games"><img src="logo.png" alt="Edek Kids"><strong>WORLD</strong></a>
+ <div id="progress" hidden></div>
+ <div id="headline"><h1 id="title"></h1><p id="mission"></p></div>
+ <div id="select">
+  <div id="rack"></div>
+  <div id="choose"><button id="prev" class="circle"></button><div id="label"></div><button id="next" class="circle"></button></div>
+  <div id="modes"><button class="big gold" id="solo"></button><button class="big blue" id="duo"></button><button class="big deep" id="room" hidden></button></div>
+ </div>
+</section>
+<section id="hud" hidden>
+ <div id="status"><div id="watch"></div><div id="stars"></div></div>
+ <div id="guide"></div>
+ <div id="goal"></div>
+ <div id="stress"><div></div></div>
+ <div id="tips"></div>
+ <div id="bubble" role="status" hidden></div>
+ <div id="touch"></div>
+ <canvas id="route" width="270" height="160"></canvas>
+</section>
+<div id="boom" hidden><div><i></i><b></b></div></div>
+<div id="tools">
+ <button class="circle" id="trophy" data-ek-open="kanapa" aria-label="Ranking / Scores" hidden><svg viewBox="0 0 24 24" fill="#ffdb3a" aria-hidden="true"><path d="M5 2h14v2h4v3q0 6-7 7-1 1-2.7 1.5V19H18v3H6v-3h4.7v-3.5Q9 15 8 14 1 13 1 7V4h4Zm0 4H3v1q0 3 3.2 4.3Q5 9 5 6Zm14 0q0 3-1.2 5.3Q21 10 21 7V6Z"/></svg></button>
+ <button class="circle" id="lang" hidden></button>
+ <button class="circle" id="help" hidden>?</button>
+ <button class="circle" id="sound" hidden></button>
+ <button class="circle" id="again" hidden></button>
+ <button class="circle" id="pause" hidden></button>
+</div>
+<div id="elevator" hidden><div></div><div></div><b></b></div>
+<div id="cinema" hidden><strong></strong><button class="circle" id="skip"></button></div>
+<div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+<div id="load"><img src="logo.png" alt="Edek Kids"><div class="loader"></div></div>
+</main>
+<script defer src="game.js"></script>
+<script defer src="kids.js"></script>
+</body></html>

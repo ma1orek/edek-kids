@@ -15,7 +15,8 @@ const games={
  'misja-kosmos':['Misja Kosmos','m',24660],
  'odlotowy-garaz':['Odlotowy Garaż','m',210],
  'kontra-ges':['Edek kontra Gęś','pkt',980],
- 'podloga-to-lawa':['Podłoga to lawa','m',39]
+ 'podloga-to-lawa':['Podłoga to lawa','m',39],
+ 'kanapa':['Wnosimy razem!','pkt',1650]
 }
 const en=()=>document.documentElement.lang==='en'
 const t=(pl,eng)=>en()?eng:pl
@@ -93,7 +94,7 @@ async function show(k,type=main(k)){
  if(!games[k])return
  const id=++seq
  current=k;tab=type
- $('#ek-title').textContent=games[k][0]
+ $('#ek-title').textContent=k==='kanapa'?t('Wnosimy razem!','Carry Crew!'):games[k][0]
  $('#close').ariaLabel=t('Zamknij','Close')
  const tabs=[...(official(k)?[['official',k==='farma-edka'?t('Wygrane','Wins'):k==='dziki-do-lasu'?t('Dziki','Boars'):t('Przejazdy','Runs')]]:[]),...(k==='dziki-do-lasu'?[['metres',t('Dystans','Distance')]]:[]),['best',t('Rekordy','Best')],['week',t('Tydzień','Week')],['last',t('Ostatnie','Latest')]]
  $('nav').replaceChildren(...tabs.map(([code,label])=>{const b=dom('button',label);b.setAttribute('aria-pressed',String(code===tab));b.onclick=()=>show(k,code);return b}))

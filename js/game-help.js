@@ -30,6 +30,7 @@
  const guides={
   "glebia": {"anchor":"ocean-instr","title":"Ocean Światła","video":"/gry/glebia/gameplay.mp4","captions":"/gry/glebia/lumi.vtt","poster":"/gry/glebia/cover.webp","help":true,"privacy":true,"steps":[["waves","Płyń palcem, myszą lub strzałkami.","Steer by touch, mouse or arrow keys."],["star","Przepłyń przez 8 bram i dotrzyj do Lumi z sercem.","Pass 8 gates and reach Lumi with a heart left."],["duo","Na mecie wybierz „Pojedynek” i zamieńcie się.","Pick Pojedynek at the finish and take turns."]]},
   "dino-wyprawa": {"anchor":"dino-instr","title":"Dino Wyprawa","video":"/gry/dino-wyprawa/gameplay.mp4","captions":"/gry/dino-wyprawa/gameplay.vtt","poster":"/gry/dino-wyprawa/cover.webp","help":true,"privacy":true,"steps":[["paw","Idź po tropach. Użyj drążka lub strzałek.","Follow tracks using the joystick or arrow keys."],["camera","Wybierz „Aparat” i „Zrób zdjęcie” lub naciśnij dwa razy spację.","Tap Aparat and Zrób zdjęcie, or press Space twice."],["star","Każdy nowy gatunek na zdjęciu daje punkt.","Earn one point for each new species you photograph."]]},
+  "kanapa": {"anchor":"kanapa","title":"Wnosimy razem!","titleEN":"Carry Crew!","video":"/gry/kanapa/gameplay.mp4","captions":"/gry/kanapa/gameplay.vtt","poster":"/gry/kanapa/cover.webp","help":false,"privacy":false,"steps":[["steer","Ruszaj drążkiem lub klawiszami WASD. Obróć ładunek klawiszami Q i E.","Move with the stick or WASD. Use Q and E to turn the load."],["jump","Spacja lub Hop! pozwala przeskoczyć karton. Gdy tracisz chwyt, użyj tego samego przycisku.","Press Space or tap Hop! to jump over a box. Use the same button to catch a slipping load."],["duo","Zabierz szarego kotka z różowej maty. Dowieź oba kotki na zielony dywan.","Pick the grey kitten up from the pink mat. Bring both kittens to the green rug."]]},
   "turbo-wozek": {"anchor":"instr","title":"Turbo Wózek","video":"/gry/turbo-wozek/gameplay.mp4","captions":"/gry/turbo-wozek/gameplay.vtt","poster":"/gry/turbo-wozek/cover.webp","help":false,"privacy":false,"steps":[["steer","Steruj strzałkami. Skacz spacją lub przyciskiem „Skok”.","Steer with arrows. Press Space or tap Skok to jump."],["bolt","Na zakręcie przytrzymaj Shift lub „Drift”. Puść, żeby przyspieszyć.","Hold Shift or Drift in a corner. Release to boost."],["duo","Podzielcie ekran. Gracz 1 używa WASD, gracz 2 strzałek.","Split the screen. Use WASD for player 1 and arrows for player 2."]]},
   "turbo-deska": {"anchor":"deska-instr","title":"Turbo Deska","video":"/gry/turbo-deska/jazda.mp4","captions":"/gry/turbo-deska/jazda.vtt","poster":"/gry/turbo-deska/okladka.jpg","help":true,"privacy":true,"steps":[["side","Przesuń palcem lub użyj strzałek, żeby ominąć krzyżyki.","Swipe or press an arrow key to dodge crosses."],["jump","Dotknij trasy lub naciśnij spację, żeby skoczyć.","Tap the track or press Space to jump."],["drop","Zbierz 14 kropli. Turbo potroi punkty!","Collect 14 drops. Turbo triples your points!"]]},
   "dziki-do-lasu": {"anchor":"dziki-instr","title":"Dziki do lasu!","video":"/gry/dziki-do-lasu/bieg.mp4","captions":"/gry/dziki-do-lasu/bieg.vtt","poster":"/gry/dziki-do-lasu/okladka.jpg","help":true,"privacy":true,"steps":[["side","Zmieniaj pas palcem lub strzałkami.","Swipe or use the arrow keys to change lanes."],["paw","Podbiegnij do dzika. Za rodzinkę dostaniesz 3 punkty.","Run up to a boar. A family earns 3 points."],["jump","Dotknij trasy lub naciśnij spację, żeby skoczyć. Auta omijaj.","Tap or press Space to jump. Steer around cars."]]},
@@ -74,7 +75,7 @@
    for(const [key,game] of Object.entries(guides)){
     const el=document.createElement('button')
     el.type='button'
-    el.innerHTML='<img alt="" src="'+game.poster+'"><span>'+game.title+'</span>'
+    el.innerHTML='<img alt="" src="'+game.poster+'"><span>'+(isEN()&&game.titleEN||game.title)+'</span>'
     el.onclick=()=>navigate(key,true)
     pick.append(el)
    }
@@ -97,7 +98,7 @@
  }
  const hashId=()=>location.hash==='#jak-grac'?'all':byAnchor.get(location.hash.slice(1))
  function navigate(id,replace=false){
-  if(id!=='all'&&Object.hasOwn(guides,id)){location.assign('/gry/'+id+'/prezentacja/');return}
+  if(id!=='all'&&Object.hasOwn(guides,id)){location.assign('/gry/'+id+'/prezentacja/'+(id==='kanapa'?'?lang='+document.documentElement.lang:''));return}
   if(!dialog.open)opener=document.activeElement
   const hash=id==='all'?'jak-grac':prefix+guides[id].anchor
   const state={...history.state,edekHelp:replace?!!history.state?.edekHelp:true}

@@ -1,0 +1,23 @@
+{
+  "id": "magiczna-kolorowanka",
+  "title": {
+    "pl": "Magiczna kolorowanka",
+    "en": "Magic Colours"
+  },
+  "description": {
+    "pl": "Maluj z Edkiem! Rozłóż książkę i ożyw trzy zwierzaki. Samodzielnie lub razem ze znajomymi.",
+    "en": "Paint with Edek! Open the pop-up book and bring three little animals to life. Play solo or with friends."
+  },
+  "category": {
+    "pl": "Twórcze",
+    "en": "Creative"
+  },
+  "unit": {
+    "pl": "pól",
+    "en": "parts"
+  },
+  "target": 18,
+  "accent": "#17645a",
+  "icon": "🎨",
+  "players": 4
+}

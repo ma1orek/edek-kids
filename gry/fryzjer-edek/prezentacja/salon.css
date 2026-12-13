@@ -1,0 +1,78 @@
+/* The hero, comparison mirror and gallery use frames from the approved salon. */
+#salon{--ink:#421538;--night:#231632;--color:#682048;--plate:#542446;--light:#9cffe2;--yellow:#fff1b1;--inset:30%;--copy:#ffeaf1}
+#salon .hero{background:radial-gradient(ellipse at 12% 65%,#a83354 0%,transparent 52%),#5c174c}
+#salon .hero:before{inset:0 0 0 29%;background-position:59% 50%;mask-image:linear-gradient(90deg,transparent 0%,black 17%)}
+#salon .hero:after{background:linear-gradient(0deg,#231632 1%,transparent 22%),linear-gradient(90deg,#461436 0%,#8f244c 30%,#7a214aab 37%,transparent 52%)}
+#salon .intro{padding-block:clamp(34px,4.4vw,82px)}
+#salon header nav{background:#3a1032dd}
+#salon h1{font:800 clamp(66px,8.35vw,144px)/.8 Baloo;transform:rotate(-5deg);filter:drop-shadow(0 .035em #851739) drop-shadow(0 .045em 4px #32001873);letter-spacing:-.047em}
+#salon h1 em,#salon h1 b{display:block;width:fit-content;padding:.08em .06em .14em;line-height:.75;filter:drop-shadow(0 .044em #cf516b)}
+#salon h1 em{background-image:linear-gradient(#fff 36%,#ffcbe2 92%)}
+#salon h1 b{margin-top:-.15em;background-image:linear-gradient(#fffecb 6%,#ffec92 40%,#ffa121 98%);filter:drop-shadow(0 .05em #e96328)}
+#salon h2{font:800 clamp(35px,3.8vw,64px)/1 Baloo;letter-spacing:-.035em}
+#salon #test h2{font-size:clamp(27px,2.7vw,46px)}
+#salon .intro p{max-width:414px;margin-top:22px}
+#salon .gold{color:#052f33;border:2px solid #fff9db;background:linear-gradient(#c4ffda,#42eabf);box-shadow:inset 0 3px #fff9,0 6px #009689,0 11px 20px #390f2d55}
+#salon .gold,#salon .ghost{border-radius:38px}
+#salon .facts{background:#ffefd2;color:#632544;box-shadow:inset 0 4px #fff,0 7px #cc8a52,0 15px 25px #10071d49;transform:rotate(-1deg);border-radius:45px 24px}
+#salon .facts b{font:800 clamp(35px,4.5vw,81px)/1 Baloo;color:#d0295b;text-shadow:0 3px white}
+#salon .facts div:nth-child(2) b{color:#007968}
+#salon .facts div+div{border:0;border-left:2px dashed #e2b474}
+.salon-stars i{position:absolute;top:calc(12% + mod(var(--i)*23%,67%));right:calc(3% + mod(var(--i)*17%,55%));width:clamp(11px,1.9vw,38px);aspect-ratio:1;animation:ping 2.4s ease-in-out infinite alternate calc(var(--i)*-.69s);background:#fffad2;clip-path:polygon(50% 0,61% 36%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 36%)}
+.salon-stars i:nth-child(2n){border-radius:50%;width:clamp(18px,2.8vw,47px);background:linear-gradient(135deg,#fff8,transparent 58%,#5affff7a);clip-path:none;box-shadow:inset 2px 3px 4px #fff9,inset -2px -3px 4px #ff808e;animation:rise 7s infinite calc(-.82s*var(--i))}
+#salon #warsztat{grid-template-columns:37% minmax(0,1fr)}
+.frame{padding:clamp(11px,2vw,24px);background:linear-gradient(140deg,#ffd997 0%,#ab5218 28%,#f29855 51%,#ffe4a3 61%,#8c3404);border:2px solid #ffdfa9;box-shadow:inset 0 0 6px 2px #fff7c0,0 9px #94331e,0 15px 32px #0e001c59;border-radius:38% 38% 10% 10%/27% 27% 12% 12%;position:relative}
+.mirror{position:relative;overflow:hidden;border-radius:inherit;aspect-ratio:1.55;border:4px solid #743622;background:#3a1329;--left:44%}
+.look{position:absolute;inset:0;background-size:220% auto;background-position:49% 26.5%;background-repeat:no-repeat}
+.before{background-image:url(start.jpg)}.after[style*="teczowe"]{background-position:49% 27.5%}.after{background-image:url(mieta.jpg);clip-path:inset(0 0 0 var(--left))}
+.handle{position:absolute;left:var(--left);top:0;bottom:0;background:white;box-shadow:0 0 7px #3300259e;width:4px;translate:-50%}
+.handle b{position:absolute;top:51%;left:50%;width:clamp(40px,7cqw,65px);aspect-ratio:1;translate:-50% -50%;border-radius:100%;display:grid;place-items:center;background:#be1856;color:white;font:900 1.4rem/1 Nunito;border:3px solid white;box-shadow:0 4px #6c114b;white-space:nowrap}
+.mirror>span{position:absolute;bottom:5%;border-radius:35px;background:#3e0c30e3;padding:3px 13px;color:white;font-size:clamp(13px,3cqw,19px)}
+.tag-left{left:5%}.tag-right{right:5%}
+#reveal{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+.mirror:focus-within{outline:4px solid #fff68a;outline-offset:3px}
+.tints{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+.tints button{background:#391333;border-radius:2em;padding:8px 17px;border:2px solid #ffffff3b;display:flex;gap:.45em;align-items:center;font-size:clamp(14px,1.35vw,22px)}
+.tints button[aria-pressed=true]{border-color:#ffe8b1;background:#762446;box-shadow:0 4px #391131}
+.tints button:before{content:'';width:1.45em;height:1.45em;border-radius:50%;box-shadow:inset 0 2px 2px #fffa,inset 0 -2px 2px #04201a6e;background:linear-gradient(110deg,#8af4c5,#00a294)}
+.tints button:nth-child(2):before{background:linear-gradient(135deg,#f56279,#ffb92a,#fcf968,#53e491,#6abfff,#b37cff)}
+.tints button:last-child:before{background:radial-gradient(ellipse at 27% 28%,white 14%,#b0effb 18%,#818fff 70%,#fff)}
+#salon .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+#salon .step{background:linear-gradient(#fff,#fff0cf);--light:#a11852;--copy:#482542;border-radius:23px;border:3px solid #fff;box-shadow:0 6px #be7745}
+#salon .step i{background:#ce2163;color:white;top:9px;left:9px;font-size:18px;width:35px;height:35px}
+#salon .step .tip{font-size:16px}
+#salon #film video{border-color:#ffd79c}
+details{border-bottom:1px solid #ffffff38;padding-block:16px}
+details:first-of-type{margin-top:42px}
+summary{cursor:pointer;font-size:clamp(18px,1.7vw,26px);color:var(--light)}
+details p{max-width:938px;margin:12px 0 4px;color:#ffedf3}
+@media(min-width:801px) and (max-width:1160px){
+ #salon .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #salon .hero:before{inset:0 0 0 28%;background-position:54% 46%;background-size:120% auto}
+ #salon .toy .tints{gap:7px}
+ #salon .tints button{padding:8px 11px}
+ #salon .intro p{width:37vw}
+}
+@media(max-width:800px){
+ #salon .hero:before{inset:57px 0 auto;height:62vw;background-size:cover;background-position:center;mask-image:linear-gradient(transparent,black 16%,black 73%,transparent)}
+ #salon .hero{background:#681b43}
+ #salon .hero:after{background:linear-gradient(0deg,#231632 2%,transparent 40%)}
+ #salon .intro{padding:calc(50vw - 24px) 0 16px}
+ #salon .intro p{margin:14px auto 17px}
+ #salon h1{font-size:clamp(53px,14vw,88px)}
+ #salon h2{font-size:clamp(30px,7vw,45px)}
+ #salon #warsztat{grid-template-columns:100%}
+ #salon .facts{border-radius:24px;padding:13px 3px}
+ #salon .facts div{gap:0}
+ #salon .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #salon .tints{gap:6px;margin-top:22px}
+ #salon .tints button{padding:8px 12px}
+ #salon .salon-stars{position:absolute;inset:85px 0 auto;height:49vw}
+}
+@media(max-width:580px){
+ #salon .grid{grid-template-columns:1fr}
+ #salon .step img{aspect-ratio:16/9}
+ #salon .tints button{padding:8px;gap:5px}
+ #salon .tints button:before{width:1.1em;height:1.1em}
+}
+@media(prefers-reduced-motion:reduce){.salon-stars i:nth-child(n){animation:none}}

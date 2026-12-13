@@ -1,0 +1,23 @@
+{
+  "id": "mega-myjnia",
+  "title": {
+    "pl": "Mega Myjnia",
+    "en": "Super Wash"
+  },
+  "description": {
+    "pl": "Przygotuj terenówkę do rajdu! Zmywaj błoto z Edkiem, ładuj superpianę i odkrywaj nowe lakiery.",
+    "en": "Get the truck ready to race! Wash away mud with Edek, charge up super foam and unlock new paint colors."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1400,
+  "accent": "#15CBE5",
+  "icon": "🫧",
+  "players": 1
+}

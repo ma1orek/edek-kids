@@ -1,0 +1,14 @@
+{
+  "id": "bar-mleczny",
+  "title": {"pl": "Bar mleczny Edka", "en": "Edek’s Polish Diner"},
+  "description": {
+    "pl": "Ulep pierogi, podrzuć naleśnik i nalej pomidorowej. Nakarm zwierzaki na trzech zmianach, w pojedynkę lub we dwoje.",
+    "en": "Pinch pierogi, flip pancakes and pour tomato soup. Feed a hungry crowd across three shifts on your own or with a friend."
+  },
+  "category": {"pl": "Gotowanie", "en": "Cooking"},
+  "unit": {"pl": "pkt", "en": "pts"},
+  "target": 4640,
+  "accent": "#FF9541",
+  "icon": "🥟",
+  "players": 1
+}

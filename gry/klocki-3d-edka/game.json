@@ -1,0 +1,23 @@
+{
+  "id": "klocki-3d-edka",
+  "title": {
+    "pl": "Klocki 3D Edka",
+    "en": "Edek Bricks"
+  },
+  "description": {
+    "pl": "Zbuduj maszynę z Edkiem i przeleć przez złote obręcze. Buduj samodzielnie lub razem ze znajomymi.",
+    "en": "Build a flying machine with Edek and soar through the golden hoops. Play solo or with friends."
+  },
+  "category": {
+    "pl": "Budowanie",
+    "en": "Building"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1050,
+  "accent": "#ffac14",
+  "icon": "🚁",
+  "players": 4
+}

@@ -1,0 +1,61 @@
+#tunnel .hero:before{inset:0 0 0 29%;background-position:center}
+@media(min-width:801px){#tunnel .hero:before{mask-image:linear-gradient(90deg,transparent,black 18%)}}
+#tunnel .hero:after{background:linear-gradient(0deg,var(--night) 0%,transparent 22%),linear-gradient(90deg,var(--color) 29%,color-mix(in srgb,var(--color) 88%,transparent) 34%,transparent 55%)}
+#tunnel .intro{padding:clamp(54px,5vw,110px) 0 32px}
+#tunnel .intro p{max-width:min(440px,36vw);margin:26px 0}
+#tunnel .facts{gap:4px}
+#tunnel .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+#tunnel .step i{top:9px;left:9px;font-size:19px;width:36px;height:36px}
+#tunnel .step .tip{font-size:16px}
+#tunnel .step strong{line-height:1.13}
+#tunnel .more{border-radius:29px;font-size:clamp(15px,3.8cqw,24px);background:linear-gradient(#fff688,#ffb326);color:#32234a;box-shadow:0 5px #b65411,inset 0 3px #fffbd9;padding:.48em .95em}
+details{border-bottom:1px solid #ffffff38;padding-block:16px}
+details:first-of-type{margin-top:42px}
+summary{cursor:pointer;font-size:clamp(18px,1.7vw,26px);color:var(--light)}
+details p{max-width:938px;margin:12px 0 4px;color:#fff3ec}
+@media(min-width:801px) and (max-width:1160px){
+ #tunnel .hero:before{inset:0 0 0 33%;background-position:45% center}
+ #tunnel .actions{gap:12px}
+ #tunnel .intro .actions a{padding:14px 17px;font-size:16px}
+}
+@media(max-width:1160px){#tunnel .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){
+ #tunnel .hero:before{inset:57px 0 auto;height:62vw;background-size:cover;background-position:center;mask-image:linear-gradient(transparent,black 16%,black 73%,transparent)}
+ @media(min-width:801px){#tunnel .hero:before{mask-image:linear-gradient(90deg,transparent,black 18%)}}
+#tunnel .hero:after{background:linear-gradient(0deg,var(--night) 2%,transparent 40%)}
+ #tunnel .intro{padding:calc(50vw - 20px) 0 14px}
+ #tunnel .intro p{margin:18px auto 17px;max-width:100%}
+ #tunnel h2{font-size:clamp(30px,7vw,45px)}
+ #tunnel #warsztat{grid-template-columns:100%}
+ #tunnel .facts{border-radius:19px;padding:13px 3px}
+ #tunnel .facts div{gap:0}
+ #tunnel .effects{inset:85px 0 auto;height:49vw}
+}
+@media(max-width:580px){
+ #tunnel .grid{grid-template-columns:1fr}
+ #tunnel .step img{aspect-ratio:16/9}
+}
+@media(prefers-reduced-motion:reduce){#tunnel .effects i,#tunnel .toy *{animation:none;transition:none}}
+
+#tunnel{--night:#0c1032;--ink:#131435;--color:#14224c;--light:#63faff;--plate:#172f5b;--copy:#dcecff;--yellow:#ffbd45}
+#tunnel h1{font:900 clamp(35px,4.35vw,90px)/1 Lilita;letter-spacing:-.02em;transform:rotate(-5deg);filter:drop-shadow(0 .058em #284b9b) drop-shadow(0 .04em #001537);text-transform:uppercase}
+#tunnel h1 em{font-size:1.55em}
+#tunnel h1 b{display:block;font-size:.96em;padding:.03em .05em .08em}
+#tunnel .facts{background:linear-gradient(155deg,#224382,#1e184f);border:2px solid #6ad8ff;box-shadow:0 6px #0e2049,0 18px 25px #0005}
+#tunnel .effects i{background:linear-gradient(75deg,#48a5fc,#92fcff 49%,#24cafa 50%,#98fcff);clip-path:polygon(47% 0,87% 35%,100% 70%,50% 100%,0 68%,10% 27%)}
+#tunnel .toy{border:3px solid #3c72bc;background:#091534;border-radius:26px;box-shadow:0 7px #080829;overflow:hidden;padding:0 0 15px;text-align:center}
+#tunnel .digmap{position:relative;isolation:isolate;aspect-ratio:2;background:linear-gradient(90deg,#0d112399,#0a143949),url(../cave.webp) center/cover}
+#tunnel .digmap svg{width:100%;height:100%;position:absolute;inset:0;fill:none;stroke-width:3;stroke-linecap:round;stroke:#0b1539}
+#tunnel .digmap path+path{stroke:#5beaff;stroke-dasharray:3;stroke-dashoffset:3;transition:stroke-dashoffset .32s;stroke-width:1}
+#tunnel [data-stage="1"] path+path{stroke-dashoffset:2}
+#tunnel [data-stage="2"] path+path{stroke-dashoffset:1}
+#tunnel [data-stage="3"] path+path{stroke-dashoffset:0}
+#tunnel .digmap button{position:absolute;transform:translate(-50%,-50%);border-radius:100%;cursor:pointer;color:white;background:radial-gradient(circle at 30% 20%,#fff9,#3791f9aa 44%,#092c85);width:clamp(50px,16%,96px);aspect-ratio:1;box-shadow:0 0 15px #00eaff8c,inset 0 0 9px #8ae8ff;border:2px solid #6ffeff;font:clamp(19px,3vw,34px) Lilita;text-shadow:0 3px #00124e}
+#tunnel .digmap [data-dig="1"]{top:29%;left:29%}
+#tunnel .digmap [data-dig="2"]{top:70%;left:54%}
+#tunnel .digmap [data-dig="3"]{top:36%;left:82%}
+#tunnel .digmap button:disabled{background:radial-gradient(circle at 40% 40%,#27d3ac,#099c94);color:#fff;cursor:default;border-color:#96ffd2}
+#tunnel .toy output{color:white;display:block;font:19px Lilita;padding:14px 5px 9px}
+#tunnel #return{border:0;border-radius:32px;padding:8px 25px;font:18px Lilita;background:#ffca43;color:#151639;cursor:pointer;box-shadow:0 4px #c3690e}
+#tunnel #return:disabled{opacity:.55;cursor:default}
+@media(max-width:800px){#tunnel h1{font-size:clamp(34px,10vw,65px)}}

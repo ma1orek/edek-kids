@@ -1,0 +1,8 @@
+{
+  "id":"pod-ziemia",
+  "title":{"pl":"Edek pod ziemią","en":"Edek Digs Deep"},
+  "description":{"pl":"Uratuj Lumiki! Wierć tunele, przebijaj kolce z turbo i doprowadź całą trójkę do bramy zaginionego miasta.","en":"Rescue the Glimmers! Carve tunnels, boost through spikes and lead all three friends to the lost city gate."},
+  "category":{"pl":"Przygoda","en":"Adventure"},
+  "unit":{"pl":"pkt","en":"pts"},
+  "target":12000,"accent":"#46E4FF","icon":"💎","players":1
+}

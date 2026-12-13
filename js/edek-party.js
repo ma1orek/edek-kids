@@ -1,10 +1,11 @@
-// Invite-only Sumo rooms. Only encrypted setup messages pass through the rendezvous service.
+// Invite-only Sumo, Edek Stars and Splash Squad rooms. Only encrypted setup messages pass through the rendezvous service.
 // Positions and controls stay on direct, data-only connections to the host.
 (()=>{
 'use strict'
 const page=location.pathname.split('/')[2],endpoint=document.querySelector('meta[name=ew-party]')?.content
-if(window.EdekParty || !endpoint || page!=='balonowe-sumo')return
-const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump']}
+if(window.EdekParty || !endpoint || !['balonowe-sumo','edek-stars','wodna-arena'].includes(page))return
+const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump'],'edek-stars':[4,'Edek Stars','Edek Stars'],'wodna-arena':[4,'Wodna arena','Splash Squad']}
+const stars=page==='edek-stars',water=page==='wodna-arena',channelName=water?'edek-splash':stars?'edek-stars':'edek-sumo',namespace=water?'water/':stars?'stars/':''
 function t(a,b){return document.documentElement.lang==='pl'?a:b}
 const code=x=>String(x||'').trim().toUpperCase().replace(/[- ]/g,'')
 const valid=s=>/^[A-HJ-NP-Z2-9]{12}$/.test(s)
@@ -46,6 +47,7 @@ function end(msg='',reopen=false){
  const s=session
  session=null
  if(s){
+  s.resumePoll?.()
   if(s.owner&&s.created)signal(s,'close').catch(()=>{})
   for(const p of s.peers.values()){clearTimeout(p.timer);p.pc.close()}
   s.peers.clear()
@@ -59,6 +61,7 @@ function fail(s,e){
  if(s!==session)return
  const msg=e.message==='404'?t('Pokój wygasł. Poproś o nowy kod.','Room expired. Ask for a new code.'):
  ['423','429','full'].includes(e.message)?t('Pokój jest pełny albo zamknięty.','Room full or locked.'):
+ water?t('Nie udało się połączyć. Spróbuj w tej samej sieci Wi-Fi lub zagraj solo.','Connection failed. Try the same Wi-Fi or play solo.'):
  t('Nie udało się połączyć. Spróbuj w tej samej sieci Wi-Fi lub zagraj we dwoje na jednym urządzeniu.','Connection failed. Try the same Wi-Fi or play on one device.')
  end(msg,true)
 }
@@ -86,6 +89,7 @@ function drop(s,p){
  if(s!==session||s.peers.get(p.id)!==p)return
  clearTimeout(p.timer);s.peers.delete(p.id);p.pc.close()
  if(!s.owner)return fail(s,Error('lost'))
+ if(!s.locked)s.resumePoll?.()
  if(p.joined)publish(s)
 }
 function slot(s,id){
@@ -95,7 +99,7 @@ function slot(s,id){
  pc.onconnectionstatechange=()=>{if(['closed','failed'].includes(pc.connectionState))drop(s,p)}
  p.timer=setTimeout(()=>drop(s,p),24500)
  const bind=channel=>{
-  if(p.channel||channel.label!=='edek-sumo'){channel.close();return}
+  if(p.channel||channel.label!==channelName){channel.close();return}
   p.channel=channel
   channel.onclose=()=>drop(s,p)
   channel.onopen=()=>{
@@ -116,12 +120,12 @@ function slot(s,id){
     const a=m.players
     if(a[0]!=='host'||!a.includes(s.me)||a.length>4||!a.slice(1).every(v=>typeof v==='string'&&/^[a-f0-9]{24}$/.test(v)))return
     clearTimeout(p.timer);p.joined=true;connected(s,a,!!m.locked)
-   }else if(p.joined&&m.type==='game'&&m.payload?.bb===1){
+   }else if(p.joined&&m.type==='game'&&(stars?m.payload?.tag==='stars2':water?m.payload?.g==='wa26wave':m.payload?.bb===1)){
     emit({type:'message',from:s.owner?p.id:'host',payload:m.payload})
    }
   }
  }
- if(!s.owner)bind(pc.createDataChannel('edek-sumo'))
+ if(!s.owner)bind(pc.createDataChannel(channelName))
  else pc.ondatachannel=e=>bind(e.channel)
  return p
 }
@@ -149,7 +153,14 @@ async function host(s){
  publish(s)
  let errors=0
  while(session===s){
-  await sleep(s.locked||s.peers.size===3?18000:1800)
+  if(s.locked||s.peers.size===3){
+   // A seat can reopen before the next keepalive. Wake up before the guest gives up.
+   await new Promise(resolve=>{
+    const timer=setTimeout(resolve,18000)
+    s.resumePoll=()=>{clearTimeout(timer);resolve()}
+   })
+   s.resumePoll=null
+  }else await sleep(1800)
   if(session!==s)return
   try{
    const r=await signal(s,'poll')
@@ -181,8 +192,8 @@ async function connect(room=''){
   code:room?code(room):Array.from(bytes(12),v=>alphabet[v&31]).join('')}
  message=t('Łączę…','Connecting…');draw()
  try{
-  s.slot=hex(await hash('ew/room/v1/'+s.code))
-  s.cipher=await crypto.subtle.importKey('raw',await hash('ew/rtc/v1/'+s.code),'AES-GCM',false,['encrypt','decrypt'])
+  s.slot=hex(await hash('ew/room/v1/'+namespace+s.code))
+  s.cipher=await crypto.subtle.importKey('raw',await hash('ew/rtc/v1/'+namespace+s.code),'AES-GCM',false,['encrypt','decrypt'])
   if(s!==session)return
   if(s.owner)await host(s);else await join(s)
  }catch(e){fail(s,e)}
@@ -198,7 +209,7 @@ function send(m){
  if(!s.owner)return false
  if(m.type==='lock'||m.type==='remove'){
   s.locked=m.type==='remove'||!!m.value
-  signal(s,'lock',{locked:s.locked}).catch(()=>{})
+  signal(s,'lock',{locked:s.locked}).then(()=>{if(!s.locked)s.resumePoll?.()}).catch(()=>{})
   if(m.type==='remove'&&s.peers.has(m.id))drop(s,s.peers.get(m.id))
   else publish(s)
   return true

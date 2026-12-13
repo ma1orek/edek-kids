@@ -1,0 +1,14 @@
+{
+ "id": "edek-stars",
+ "title": {"pl":"Edek Stars","en":"Edek Stars"},
+ "description": {
+   "pl":"Wybierz robota i zagraj 2 na 2. Przejmij kometę, podaj ją partnerowi i zdobądź gola. Odkryj 8 mocy, 6 aren i 3 tryby solo, we dwoje lub ze znajomymi.",
+   "en":"Pick a robot and play 2v2. Steal the comet, pass to your teammate and score. Try 8 powers, 6 arenas and 3 modes solo, on one screen or with friends."
+ },
+ "category":{"pl":"Drużynowe","en":"Team games"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":2800,
+ "accent":"#32DAFF",
+ "icon":"🌟",
+ "players":4
+}

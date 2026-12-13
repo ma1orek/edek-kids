@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wodna arena • Jak grać? | Edek Kids</title>
+<meta name="description" content="Spójrz oczami Edka. Celuj, chlap rywali i uzupełniaj wodę w fontannie. Kto wygra mecz 2 na 2 w minutę?">
+<meta name="theme-color" content="#122347">
+<link rel="canonical" href="https://edek.kids/gry/wodna-arena/prezentacja/">
+<meta property="og:url" content="https://edek.kids/gry/wodna-arena/prezentacja/">
+<meta property="og:title" content="Wodna arena • Splash Squad">
+<meta property="og:image" content="https://edek.kids/gry/wodna-arena/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/przygoda.css?v=4"><link rel="stylesheet" href="/sceny.css?v=4"><link rel="stylesheet" href="splash.css">
+<script defer src="splash.js"></script>
+<script defer src="/js/przygoda.js?v=4"></script>
+<script src="/js/ek-rounds.js?v=4-rooms"></script><script defer src="/js/ek-tables.js?v=duet3"></script>
+</head>
+<body id="splash" style="--art:url(/gry/wodna-arena/cover.webp)">
+<main>
+<section class="hero"><div class="effects" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></div>
+<div class="wrap"><header>
+<a href="/"><img src="/img/edek-kids.svg" alt="Edek Kids"></a>
+<nav><a href="/gry/"><span lang="pl">Gry</span><span lang="en">Games</span></a><a href="#warsztat"><span lang="pl">Fontanna</span><span lang="en">Fountain</span></a><a href="#kroki"><span lang="pl">Jak grać?</span><span lang="en">How to play</span></a><a href="#podium"><span lang="pl">Ranking</span><span lang="en">Scores</span></a><button id="locale">EN</button></nav>
+</header>
+<div class="intro">
+<h1><em><span lang="pl">Wodna</span><span lang="en">Splash</span></em> <b><span lang="pl">arena</span><span lang="en">Squad</span></b></h1>
+<p><span lang="pl">Kto tu kogo ochlapie? Schowaj się za dmuchanym kołem, wypatrz drugą parę i ruszaj po złotą perłę!</span><span lang="en">Who will get soaked first? Duck behind a pool float, spot the other pair and race for the golden pearl!</span></p>
+<div class="actions"><a class="gold" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><a class="ghost" href="#film"><span lang="pl">Zobacz mecz</span><span lang="en">Watch a match</span> ↓</a></div>
+</div></div></section>
+<div class="wrap">
+<div class="facts"><div><b>2</b><span lang="pl">drużyny</span><span lang="en">teams</span></div><div><b>4</b><span lang="pl">graczy</span><span lang="en">players</span></div><div><b>60</b><span lang="pl">sekund</span><span lang="en">seconds</span></div></div>
+<section id="warsztat" aria-labelledby="temat">
+<div class="lesson"><small><span lang="pl">Trening przy basenie</span><span lang="en">Poolside practice</span></small><h2 id="temat"><span lang="pl">Dwie krople i trzy koła</span><span lang="en">Two drops, three rings</span></h2><p><span lang="pl">Strąć wszystkie koła do wody. Gdy zabraknie Ci kropli, odwiedź fontannę. W meczu znajdziesz ją po niebieskim kolorze.</span><span lang="en">Knock every ring into the water. When you run out of drops, visit the fountain. Look for blue fountains in the match.</span></p></div>
+<div class="toy"><div class="pool"><button></button><button></button><button></button></div><div id="supply" aria-hidden="true"><i></i><i></i></div><output id="drops" aria-live="polite"></output><button type="button" id="fill"></button></div></section>
+<section id="film"><div><small><span lang="pl">Film z gry</span><span lang="en">Gameplay</span></small><h2><span lang="pl">Wskakuj na arenę!</span><span lang="en">Dive into the arena!</span></h2>
+<p><span lang="pl">Popatrz na serca nad rywalami. Po każdym chlapnięciu gaśnie jedno pole. Gdy zniknie czwarte, Twoja para zdobywa punkt.</span><span lang="en">Look at the hearts above your rivals. Each splash clears one segment. When the fourth one disappears, your team scores.</span></p><div class="chapters">
+<button data-seek="0"><time>0:00</time><span lang="pl">Pierwsza kropla</span><span lang="en">First splash</span></button>
+<button data-seek="2"><time>0:02</time><span lang="pl">Punkt dla pary</span><span lang="en">Team point</span></button>
+<button data-seek="6"><time>0:06</time><span lang="pl">Bieg przez basen</span><span lang="en">Across the pool</span></button>
+</div></div>
+<video preload="none" playsinline controls poster="step0.jpg" aria-label="Wodna arena • Splash Squad" src="film.mp4"><track kind="captions" label="Polski" srclang="pl" src="splash.pl.vtt"><track kind="captions" label="English" srclang="en" src="splash.en.vtt"></video></section>
+<section id="kroki"><small><span lang="pl">Poradnik Edka</span><span lang="en">Edek’s guide</span></small><h2><span lang="pl">Od startu do perły</span><span lang="en">From kick-off to the pearl</span></h2>
+<div class="grid"><button class="step"><img loading="lazy" src="step0.jpg" alt=""><i>1</i><strong><span lang="pl">Traf w rywala</span><span lang="en">Splash a rival</span></strong><span class="tip"><span lang="pl">Żółty celownik oznacza, że widzisz rywala na wprost. Przytrzymaj kroplę i przeciągaj palcem. Na komputerze użyj myszy lub spacji.</span><span lang="en">The crosshair turns yellow when you face a rival. Hold the drop and slide to aim. On a computer, use the mouse or Space.</span></span></button>
+<button class="step"><img loading="lazy" src="step1.jpg" alt=""><i>2</i><strong><span lang="pl">Chroń swoją parę</span><span lang="en">Look out for your team</span></strong><span class="tip"><span lang="pl">Gracie we dwoje przeciwko drugiej parze. Szukaj gwiazdki nad swoim partnerem. Dmuchane koła zatrzymują strumienie wody.</span><span lang="en">It’s two against two. Find the star above your teammate. Pool floats block splashes.</span></span></button>
+<button class="step"><img loading="lazy" src="step2.jpg" alt=""><i>3</i><strong><span lang="pl">Zrób unik</span><span lang="en">Dodge</span></strong><span class="tip"><span lang="pl">Biegnij lewym drążkiem lub klawiszami WASD. Żółty przycisk albo Shift pozwoli zrobić szybki unik. Gdy przemokniesz, poszukaj słońca.</span><span lang="en">Move with the left stick or WASD. Dodge with the yellow button or Shift. If you get soaked, look for sunshine.</span></span></button>
+<button class="step"><img loading="lazy" src="step3.jpg" alt=""><i>4</i><strong><span lang="pl">Wypatrz perłę</span><span lang="en">Find the pearl</span></strong><span class="tip"><span lang="pl">Pierwsza perła pojawi się po ośmiu sekundach na środku basenu. Dostaniesz za nią 60 punktów i pełny zbiornik na pięć sekund.</span><span lang="en">The first pearl appears in the center after eight seconds. It gives you 60 points and a full tank for five seconds.</span></span></button>
+</div>
+<details><summary><span lang="pl">Co zrobić, jeśli skończy mi się woda?</span><span lang="en">What if I run out of water?</span></summary><p><span lang="pl">Puść przycisk na chwilę. Jeśli masz blisko do niebieskiej fontanny, pobiegnij do niej. Tam zbiornik napełnia się szybciej.</span><span lang="en">Let go for a moment. If you are near a blue fountain, run to it. Your tank fills up faster there.</span></p></details>
+<details><summary><span lang="pl">Jak zagrać ze znajomymi?</span><span lang="en">How do I play with friends?</span></summary><p><span lang="pl">Wybierz „Ze znajomymi”, utwórz pokój i wyślij zaproszenie tylko osobom, które znasz. Kiedy druga osoba dołączy, gospodarz może zacząć mecz. Każdy gra na swoim ekranie.</span><span lang="en">Select With friends, create a room and share your invite only with people you know. Once a second person joins, the host can start the match. Each player needs their own screen.</span></p></details>
+</section>
+<section id="test"><div><small><span lang="pl">Pytanie Edka</span><span lang="en">Edek asks</span></small><h2><span lang="pl">Gdzie najszybciej uzupełnisz wodę?</span><span lang="en">Where can you fill up fastest?</span></h2></div>
+<div class="answers"><button value="no"><span lang="pl">Przy słońcu</span><span lang="en">In the sun</span></button><button value="yes"><span lang="pl">W fontannie</span><span lang="en">At a fountain</span></button></div>
+<output id="feedback" aria-live="polite" hidden><span id="yes"><span lang="pl">Brawo!</span><span lang="en">Well done!</span></span><span id="no"><span lang="pl">Spróbuj jeszcze raz!</span><span lang="en">Try again!</span></span> <span lang="pl">Niebieska fontanna napełnia zbiornik. Słońce pomaga wyschnąć.</span><span lang="en">Blue fountains refill your tank. Sunshine helps you dry off.</span></output></section>
+<section id="podium"><div><small>Edek World</small><h2><span lang="pl">Ranking pływaków</span><span lang="en">Pool leaderboard</span></h2>
+<p><span lang="pl">Każda seria chlapnięć daje Ci dodatkowe punkty. Po zakończeniu meczu gra zapisuje Twój wynik osobisty. W lidze możesz wybrać nick.</span><span lang="en">Consecutive splashes earn bonus points. The game saves your individual score when the match ends. Pick a nickname on the leaderboard.</span></p>
+<div class="actions"><a href="../" class="gold"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><button class="ghost" data-ek-open="wodna-arena"><span lang="pl">Cały ranking</span><span lang="en">All scores</span></button></div>
+</div><div data-ek-table="wodna-arena"><p role="status">…</p><ol data-limit="5"></ol></div></section>
+<footer><a href="/gry/">← <span lang="pl">Strefa Gier</span><span lang="en">Games</span></a><a href="/wyniki/"><span lang="pl">Dane i wyniki</span><span lang="en">Scores and data</span></a><a href="/">Edek Kids</a></footer>
+</div></main>
+<dialog id="photo"><img id="big" alt=""><div class="row"><button id="back" aria-label="Wstecz / Back">←</button><span id="label"></span><button id="next" aria-label="Dalej / Next">→</button><button id="close" aria-label="Zamknij / Close">×</button></div><p id="caption"></p></dialog>
+</body></html>

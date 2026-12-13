@@ -1,0 +1,11 @@
+{
+  "id": "wodna-arena",
+  "title": {"pl": "Wodna arena", "en": "Splash Squad"},
+  "description": {"pl": "Spójrz oczami Edka. Celuj, chlap rywali i uzupełniaj wodę w fontannie. Kto wygra mecz 2 na 2 w minutę?", "en": "Play in first person as Edek. Aim, splash your rivals and refill at a fountain. Win a 2-on-2 match in 60 seconds!"},
+  "category": {"pl": "Sport", "en": "Sports"},
+  "unit": {"pl": "pkt", "en": "pts"},
+  "target": 3000,
+  "accent": "#12CCF3",
+  "icon": "💦",
+  "players": 4
+}

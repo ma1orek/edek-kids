@@ -1,0 +1,15 @@
+{
+  "id": "edek-rush",
+  "title": { "pl": "Edek Rush: Tower Defence", "en": "Edek Rush: Tower Defence" },
+  "description": {
+    "pl": "Wskakuj z Edkiem między mrówki i zbieraj truskawki! Połącz zraszacze z wentylatorami, złap królową w bańkę i ocal piknik na trzech mapach.",
+    "en": "Jump into the swarm with Edek and collect strawberries! Pair sprinklers with fans, trap the queen in a bubble and save the picnic on three maps."
+  },
+  "category": { "pl": "Strategiczne", "en": "Strategy" },
+  "unit": { "pl": "pkt", "en": "pts" },
+  "target": 9700,
+  "accent": "#12C7BB",
+  "icon": "🐜",
+  "players": 1
+}
+

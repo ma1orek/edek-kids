@@ -1,0 +1,34 @@
+#gry .mm-card{align-items:stretch;isolation:isolate;scroll-margin-top:96px}
+#gry .mm-card .cover{min-height:0;border-radius:var(--radius);background:#4cb5fc;box-shadow:0 6px #101e53}
+#gry .mm-card .rides{height:auto;min-height:0}
+#gry .mm-card video{object-fit:cover}
+.mm-hit{position:absolute;inset:0}
+.mm-info{background-color:#173789;background-image:linear-gradient(90deg,#ffffff09 50%,transparent 50%),linear-gradient(0deg,#ffffff08 50%,transparent 50%),linear-gradient(150deg,#0948ae,#0b1655);background-size:35px 35px,35px 35px,auto;border-radius:var(--radius);padding:clamp(15px,2vw,32px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:0 6px #091640;color:white}
+#gry .mm-info h3{margin:0;color:white;text-shadow:0 .085em #081442;transform:rotate(-4deg);font:400 clamp(36px,3.8vw,68px)/1 var(--font);letter-spacing:-.03em}
+.mm-info em{color:#ffde19;font-style:normal}
+#gry .mm-info p{max-width:31ch;margin:1.04em auto;color:#fff;font:900 clamp(16px,1.3vw,22px)/1.35 Nunito,Arial,sans-serif}
+.mm-ctas{display:flex;align-items:center;justify-content:center;gap:.88em}
+#gry .mm-ctas a{display:inline-flex;gap:.4em;align-items:center;justify-content:center;text-decoration:none;white-space:nowrap;line-height:1;height:auto}
+#gry .mm-ctas .cta{font-size:clamp(19px,1.76vw,30px);padding:.66em 1.17em}
+.mm-ctas svg{width:1em;height:1em}
+#gry .mm-ctas .mm-movie{font:900 clamp(15px,1.28vw,21px)/1 Nunito,Arial,sans-serif;color:white;background:#0b1c54;border-radius:3em;border:2px solid #65ceff;padding:.86em .98em}
+#gry .mm-ctas .mm-movie:hover{background:#0868dc}
+#gry .mm-info small{color:#9df8ff;font:900 clamp(13px,1.1vw,18px)/1.2 Nunito,Arial,sans-serif;margin:1.34em 0 0}
+#mega-magnes-film{scroll-margin-top:92px}
+@media(max-width:1040px){
+ #gry .mm-card{display:grid;grid-template-columns:100%;gap:0;box-shadow:0 5px #08134a;border-radius:var(--radius)}
+ #gry .mm-card .rides{width:100%;aspect-ratio:16/9}
+ #gry .mm-card .cover{border-radius:var(--radius) var(--radius) 0 0;box-shadow:none}
+ #gry .mm-info{border-radius:0 0 var(--radius) var(--radius);box-shadow:none;display:grid;grid-template-columns:1fr auto;column-gap:12px;padding:1.2rem 5%;text-align:left}
+ #gry .mm-info p{display:none}
+ #gry .mm-info h3{font-size:clamp(24px,4.05vw,39px);justify-self:start}
+ #gry .mm-info small{margin-top:.7em}
+ .mm-ctas{grid-column:2;grid-row:1/3;gap:8px}
+}
+@media(max-width:600px){
+ #gry .mm-info{display:flex;text-align:center;gap:13px}
+ #gry .mm-info h3{font-size:clamp(30px,7vw,39px)}
+ #gry .mm-info small{margin:0}
+ #gry .mm-ctas .cta{font-size:19px}
+ #gry .mm-ctas .mm-movie{font-size:15px}
+}

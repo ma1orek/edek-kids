@@ -1,0 +1,71 @@
+EDEK KIDS / MEGA MAGNES
+
+Edek i znak graficzny to materiały własne MERA Robotics z zasobów
+projektu Edek Kids. Model Edka to wokselizacja oryginalnego edek.bin,
+wykonana lokalnie z 62 części siatki na szkielecie Edka. Z projektu
+pochodzą też animacja hero.js, logo.png i core.js.
+Prawa do tych materiałów pozostają przy właścicielach. Użycie na potrzeby Edek Kids.
+
+Miasto, pojazdy, przedmioty, rakieta, pozostałe modele 3D, rysunki interfejsu,
+efekty, krój Magnes Pixel z polskimi znakami oraz muzyka generowana przez Web Audio
+powstały dla tej gry. Plik fontu zbudowano lokalnie przy użyciu fontTools (MIT).
+Okładka to kadr z gry.
+
+Tekstury powierzchni ulic i chodników (mapy Diffuse 1K, konwersja do WebP)
+Asphalt 02, Rob Tuytel: https://polyhaven.com/a/asphalt_02
+Concrete Pavement 02, Charlotte Baglioni: https://polyhaven.com/a/concrete_pavement_02
+Poly Haven, CC0 1.0: https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js: https://github.com/mrdoob/three.js (MIT)
+fflate: https://github.com/101arrowz/fflate (MIT)
+Narzędzia do budowy i testów, niewysyłane z grą: esbuild (MIT), FFmpeg oraz Playwright.
+
+
+three 0.187.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+fflate 0.8.4
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+Profil lokalny, grafiki mark.png i pad.webp oraz integracja mobilna pochodzą z projektu Edek World, MERA Robotics.

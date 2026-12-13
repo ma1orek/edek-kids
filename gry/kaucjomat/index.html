@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#103652">
+<title>Król Kaucjomatów | Gra 3D z Edkiem • EDEK Kids</title>
+<meta name="description" content="Zbieraj z Edkiem butelki i puszki, oddawaj je do kaucjomatów i zdobądź koronę. 36 opakowań w 3 minuty. Gra 3D na telefon i komputer, bez reklam.">
+<link rel="canonical" href="https://edek.kids/gry/kaucjomat/">
+<meta property="og:url" content="https://edek.kids/gry/kaucjomat/">
+<meta property="og:title" content="Król Kaucjomatów • EDEK Kids">
+<meta property="og:description" content="Zbieraj z Edkiem butelki i puszki, oddawaj je do kaucjomatów i zdobądź koronę. 36 opakowań w 3 minuty.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="EDEK Kids">
+<meta property="og:image" content="https://edek.kids/gry/kaucjomat/podglad.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="./gra.css">
+<link rel="preload" href="./logo.png" as="image">
+<link rel="preload" href="./tytul.svg" as="image">
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="bag" viewBox="0 0 32 32"><path d="M12 9V5q0-5 8-2v6" stroke="#92b3ca"/><rect x="3" y="12" width="26" height="15" rx="4" fill="#14192a" stroke="#64758a"/><rect x="6" y="5" width="20" height="24" rx="6" fill="#09121d" stroke="#bce5ef"/><rect x="9" y="11" width="14" height="6" rx="2" fill="#083846" stroke="none"/><path stroke="#39ffdd" d="M11 14h2m4 0h1"/><path stroke="#45566e" d="M10 22h12"/></symbol>
+<symbol id="sack" viewBox="0 0 32 32"><path fill="#16af90" stroke="#03495b" d="M12 8 9 2l7 2 7-2-3 6c5 7 11 11 7 18-3 4-20 4-22 0C1 19 7 14 12 8Z"/><path d="M12 8h8" stroke="#ffe649"/><path d="m14 14-4 9h12l-4-9" stroke="#bcff90"/></symbol>
+<symbol id="stopwatch" viewBox="0 0 32 32"><circle cx="16" cy="18" r="11.5"/><path d="M13 2h6m-3 0v4m9 2 2-2M16 11v7l5 3"/></symbol>
+<symbol id="coin" viewBox="0 0 32 32"><circle cx="16" cy="17" r="13" fill="#ff9026" stroke="#d5721e"/><circle cx="16" cy="15" r="12" fill="#ffd52b" stroke="#fff58b"/><path d="M16 7l2.4 5 5.7.9-4 4 .9 5.5-5-2.6-5 2.6 1-5.5-4-4 5.6-.9z" fill="#f6971c" stroke="none"/></symbol>
+<symbol id="crown" viewBox="0 0 32 32"><path d="M5 23 2 7l8 6 6-10 6 10 8-6-3 16z" fill="#ffdc39" stroke="#fffaab"/><path d="M6 27h20" stroke="#ffa128" stroke-width="4"/><path fill="#f0584c" stroke="none" d="M16 11l3 5-3 4-3-4z"/></symbol>
+<symbol id="vol" viewBox="0 0 32 32"><path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor"/><path d="M21 11q5 5 0 10m4-15q9 10 0 20"/></symbol>
+<symbol id="muted" viewBox="0 0 32 32"><path d="M4 12h5l7-6v20l-7-6H4z" fill="currentColor"/><path d="M22 12l7 8m-7 0 7-8"/></symbol>
+<symbol id="prize" viewBox="0 0 32 32"><path d="M8 5h16v6q0 9-8 9t-8-9zM8 7H3q0 9 7 9M24 7h5q0 9-7 9M16 20v7m-6 0h12"/></symbol>
+<symbol id="back" viewBox="0 0 32 32"><path d="M27 16H5m9-9-9 9 9 9"/></symbol>
+<symbol id="share" viewBox="0 0 32 32"><path d="M16 21V3l-6 6m6-6 6 6M6 15v12h20V15"/></symbol>
+<symbol id="play" viewBox="0 0 32 32"><path d="M8 5l19 11L8 27z" fill="currentColor"/></symbol>
+<symbol id="pa" viewBox="0 0 32 32"><path d="M10 7v18M22 7v18" stroke-width="6"/></symbol>
+<symbol id="store" viewBox="0 0 32 32"><path d="M5 15v12h22V15M6 5h20l4 9q-3 5-9 0-5 5-10 0-6 5-9 0zM13 27v-7h6v7"/></symbol>
+<symbol id="map" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M10 22l3-9 9-3-3 9z" fill="currentColor"/></symbol>
+<symbol id="jump" viewBox="0 0 32 32"><path d="M5 17 16 6l11 11M5 26l11-11 11 11" stroke-width="4"/></symbol>
+<symbol id="mag" viewBox="0 0 32 32"><path d="M7 6v11a9 9 0 0018 0V6" stroke="#fb543e" stroke-width="7"/><path d="M7 5v4m18-4v4" stroke="#d2f3ff" stroke-width="7"/></symbol>
+<symbol id="speed" viewBox="0 0 32 32"><path d="M18 2 5 18h10l-2 12 14-18H16z" fill="#ffcb2c" stroke="#fffaab"/></symbol>
+<symbol id="direction" viewBox="0 0 32 32"><path d="M16 2 29 28 16 22 3 28z" fill="#8ffa9b" stroke="#095551"/></symbol>
+<linearGradient id="kkGold" x2="0" y2="1"><stop stop-color="#fff68a"/><stop offset=".45" stop-color="#ffce25"/><stop offset="1" stop-color="#f78b0d"/></linearGradient>
+<linearGradient id="kkWater" x2="1" y2=".2"><stop stop-color="#a0ffff"/><stop offset=".48" stop-color="#2ab6f6"/><stop offset="1" stop-color="#076cd6"/></linearGradient>
+<linearGradient id="kkGreen" x2=".6" y2="1"><stop stop-color="#4ef4ae"/><stop offset="1" stop-color="#00a288"/></linearGradient>
+<symbol id="collect" viewBox="0 0 80 68">
+<g transform="rotate(-16 24 34)" stroke="#08447b" stroke-width="2.4">
+ <path d="M19 11h13v6q0 3 6 8t3 13v15q0 8-7 8H16q-7 0-7-8V38q-3-8 3-13t7-8z" fill="url(#kkWater)"/>
+ <rect x="16" y="5" width="19" height="9" rx="3" fill="#3261eb"/>
+ <path d="M9 33h32v18H9z" fill="#1551b1" stroke="none"/>
+ <path d="M24 18q-8 6-9 10M15 54v2" stroke="#dcffff" stroke-width="4"/>
+ <path d="M25 47s-11-6-6-10q3-2 6 1 4-4 7 0 3 4-7 9" stroke="none" fill="#fff"/>
+</g>
+<g transform="rotate(15 56 41)" stroke="#9e293a" stroke-width="2.5">
+ <rect x="41" y="24" width="28" height="37" rx="6" fill="#ff5441"/>
+ <path fill="#fff" stroke="none" d="M42 43q12 4 26-11v8Q56 52 42 51Z"/>
+ <path d="M44 24h22m-22 37h22" stroke="#354d71" stroke-width="7"/><path d="M44 23h22m-22 37h22" stroke="#e5faff" stroke-width="4"/>
+ <path d="M47 31v7" stroke="#ffa58f" stroke-width="4"/>
+</g><path fill="#ffdb33" stroke="#f08b0d" stroke-width="1.5" d="m51 3 3 6 6 3-6 2-3 6-3-6-6-2 6-3z"/></symbol>
+<symbol id="returner" viewBox="0 0 80 68">
+<path fill="#007167" stroke="#064e53" d="M13 8 59 4l10 8v45l-10 6H14z"/>
+<rect x="10" y="4" width="50" height="59" rx="6" stroke="#075060" fill="url(#kkGreen)"/>
+<rect x="13" y="17" width="44" height="40" rx="4" fill="#fffde7" stroke="none"/>
+<path d="M22 11h26" stroke="#e3ffff" stroke-width="4"/>
+<circle cx="29" cy="33" r="13" fill="#06284e" stroke="#87db30" stroke-width="3"/>
+<path d="M22 33a7 7 0 0 1 6-7" stroke="#69adf5" stroke-width="3"/>
+<rect x="45" y="22" width="9" height="13" rx="2" fill="#1e4053" stroke="none"/>
+<path d="M48 26h3" stroke="#5dffbb"/><path d="M22 51h15" stroke="#137588"/>
+<circle cx="58" cy="50" r="14" fill="#08b578" stroke="#06684d"/><path d="m51 50 5 5 9-10" stroke="white" stroke-width="4.3"/>
+</symbol>
+<symbol id="royal" viewBox="0 0 80 68">
+<path d="M15 41Q5 15 26 16Q40 0 54 16Q75 15 65 41" fill="#e52b51" stroke="#962443"/>
+<path d="M16 39Q8 10 38 14M64 39Q72 10 42 14M40 11v22" stroke="#ffa611" stroke-width="4"/>
+<path d="M14 48 6 20l19 13 15-21 15 21 19-13-8 28z" fill="url(#kkGold)" stroke="#b75b10"/>
+<g fill="#ffea51" stroke="#dc7c10"><circle cx="7" cy="20" r="4"/><circle cx="40" cy="10" r="5"/><circle cx="73" cy="20" r="4"/></g>
+<rect x="12" y="47" width="56" height="12" rx="5" fill="#ffbd16" stroke="#bf6a0a"/>
+<path d="M17 51H63M26 37l10-13" stroke="#fff4af" stroke-width="3.3"/>
+<path d="m40 26 8 10-8 9-8-9z" stroke="#fffa98" fill="#dc1741"/>
+<path d="m40 30-4 6 4-1" stroke="none" fill="#ffb5ab"/>
+<g stroke="#fff5a2" fill="#06d7ce"><circle cx="20" cy="40" r="4"/><circle cx="60" cy="40" r="4"/></g>
+</symbol>
+<symbol id="goldFind" viewBox="0 0 80 68">
+<path fill="url(#kkGold)" stroke="#ad6508" d="M33 8h14v8c0 5 10 6 10 16v23q0 7-7 7H30q-7 0-7-7V32c0-10 10-11 10-16z"/><rect x="31" y="4" width="18" height="9" rx="2" fill="#ff9d16" stroke="#ae5d08"/>
+<path d="M25 32h30v20H25z" fill="#df790a" stroke="none"/><path fill="#fff68a" stroke="none" d="m40 33 3 6 6 1-5 5 1 5-5-3-5 3 1-5-5-5 6-1z"/>
+<path d="M37 18q-6 5-7 10" stroke="#fffbc0" stroke-width="4"/>
+<path d="M11 20v12m-6-6h12m46-11h11m-5-5v11m-1 22v8m-4-4h8" stroke="#ffab00" stroke-width="4"/>
+</symbol>
+<symbol id="joystickArt" viewBox="0 0 40 40"><circle cx="20" cy="22" r="15" stroke="#78b7ca" fill="#d5ecf1"/><circle cx="20" cy="14" r="11" stroke="#0a4367" fill="#216090"/><path d="M15 12q2-4 6-4" stroke="#87ecff"/></symbol>
+<symbol id="swipe" viewBox="0 0 40 40"><path d="M3 9h34M8 4 3 9l5 5M32 4l5 5-5 5" stroke="#057976" stroke-width="3.5"/><path d="m16 36-9-11q-2-5 3-4l5 4v-9q0-5 6-2v8q2-5 6-1 6-1 5 6l-3 9z" stroke="#0b466d" fill="#fff"/></symbol>
+<symbol id="mouse" viewBox="0 0 32 32"><rect x="7" y="2" width="18" height="28" rx="9" fill="#fff"/><path d="M16 3v9M7 13h18"/></symbol>
+<symbol id="resetGame" viewBox="0 0 32 32"><path d="M6 14a11 11 0 1 1 1 9M6 5v10h10" stroke-width="3.4"/></symbol>
+<symbol id="house" viewBox="0 0 32 32"><path d="M3 14 16 3l13 11M6 12v16h7V18h6v10h7V12" stroke-width="3"/></symbol>
+<symbol id="nextStep" viewBox="0 0 28 28"><path d="M3 14h21m-9-9 9 9-9 9" stroke-width="4"/></symbol></defs>
+</svg>
+<canvas id="city" aria-label="Trójwymiarowe miasto Edka"></canvas>
+<div id="load" role="status" aria-live="polite">
+ <div class="splash">
+  <img src="./logo.png" class="kids" alt="Edek Kids">
+  <img src="./tytul.svg" class="titleArt" alt="Król Kaucjomatów">
+  <div id="bootTrack"><div id="bootFill"></div><i data-i="coin"></i></div>
+  <div id="bootText">Otwieram rynek…</div>
+ </div>
+</div>
+<main id="menu" hidden>
+ <header><a href="/gry/"><i data-i="back"></i>Gry</a><img class="kids" src="./logo.png" alt="Edek Kids"><div class="row"><button class="profile" aria-label="Profil i ranking"><i data-i="prize"></i>Profil i ranking</button><button class="volume square" aria-label="Dźwięk"><i data-i="vol"></i></button></div></header>
+ <section class="intro">
+  <h1><img class="titleArt" src="./tytul.svg" alt="Król Kaucjomatów"></h1>
+  <div class="actions">
+   <p id="mission">Oddaj <b>36</b> butelek i puszek w <b>3 minuty</b></p>
+   <button id="go" class="sun"><i data-i="crown"></i>Graj o koronę</button>
+   <button id="roam" class="mint"><i data-i="map"></i>Swobodny spacer</button>
+   <div id="best"><i data-i="prize"></i><span>Rekord</span> <b id="high">0</b> pkt</div>
+  </div>
+ </section>
+</main>
+<div id="hud" hidden>
+ <div id="resources">
+  <div class="stat meter" id="packStat"><i data-i="bag"></i><div><b id="space"></b><div class="track"><div id="packFill"></div></div></div></div>
+  <div class="stat meter" id="sackStat" hidden><i data-i="sack"></i><div><b id="sackSpace"></b><div class="track"><div id="sackFill"></div></div></div></div>
+  <div class="stat"><i data-i="coin"></i><b id="money"></b></div>
+ </div>
+ <div id="goal">
+  <div id="timer"><i data-i="stopwatch"></i><div><small id="clockLabel">Czas</small><strong id="clock">3:00</strong></div></div>
+  <i data-i="crown"></i><div id="goalData"><div class="goalLine"><span id="objective">Zwroty</span><b id="sum"></b></div><div id="bar"><span></span><i id="carried"></i></div></div>
+  <div class="points"><b id="points">0</b> pkt</div>
+ </div>
+ <div id="tools" class="row"><button id="shop" aria-label="Ulepszenia"><i data-i="store"></i><span>Ulepszenia</span></button><button id="pause" aria-label="Pauza" class="square"><i data-i="pa"></i></button></div>
+ <div id="guide" hidden><i data-i="direction"></i><span></span></div>
+ <div id="toast" role="status" hidden></div>
+ <div id="payout" hidden></div>
+ <div id="hint"></div>
+ <div id="radar"><div id="goldStat"><span>★</span><b id="goldCount"></b></div><canvas width="288" height="260" id="mini"></canvas><div id="contest"><span>Tola <b id="rival0">0</b></span><span>Maks <b id="rival1">0</b></span></div></div>
+ <div id="joystick"><div></div></div><button id="leap" aria-label="Skok"><i data-i="jump"></i></button>
+ <button id="sumUp" hidden>Podsumowanie</button>
+</div>
+<div class="overlay" id="paused" hidden>
+ <section class="sheet" aria-label="Pauza">
+  <div class="pauseTop"><h2><i data-i="pa"></i>Pauza</h2><button class="volume square" aria-label="Dźwięk"><i data-i="vol"></i></button></div>
+  <div class="pauseInfo">
+   <div id="modeHelp">
+    <strong id="targetText"></strong>
+    <span><i id="timeArt"></i><b id="timeLeft"></b></span>
+   </div>
+   <div class="steps">
+    <div><i data-i="collect"></i>Podbiegnij</div>
+    <i data-i="nextStep"></i>
+    <div><i data-i="returner"></i>Oddaj</div>
+    <i data-i="nextStep"></i>
+    <div><i id="winArt"></i><span id="winText"></span></div>
+   </div>
+   <div id="controls" aria-label="Sterowanie">
+    <div><div class="pc" aria-label="WASD lub strzałki"><kbd>WASD</kbd><b>↔ ↕</b></div><i class="pad" data-i="joystickArt"></i>Bieg</div>
+    <div><div class="pc"><kbd>Spacja</kbd></div><i class="pad" data-i="jump"></i>Skok</div>
+    <div><div class="pc" aria-label="Przeciągnij myszą albo użyj Q i E"><i data-i="mouse"></i><kbd>Q E</kbd></div><i class="pad" data-i="swipe"></i>Obrót</div>
+    <div><div class="pc"><kbd>U</kbd></div><i class="pad" data-i="store"></i>Sklep</div>
+   </div>
+  </div>
+  <div class="pauseActs">
+   <button id="resume" class="sun"><i data-i="play"></i>Wracam do gry</button>
+   <div class="row split"><button id="retry"><i data-i="resetGame"></i>Od początku</button><button id="exit"><i data-i="house"></i>Menu gry</button></div>
+   <div class="pauseLinks"><button class="profile" aria-label="Profil i ranking"><i data-i="prize"></i>Profil i ranking</button><a href="/gry/"><i data-i="back"></i>Wszystkie gry</a></div>
+  </div>
+ </section>
+</div>
+<div class="overlay" id="upgrades" hidden>
+ <section class="sheet">
+ <div class="row"><h2>Ulepszenia</h2><div class="stat"><i data-i="coin"></i><b id="budget"></b></div></div>
+ <p id="shopSize"></p>
+ <div id="list"></div>
+ <button id="close" class="sun">Wracam do gry</button>
+ </section>
+</div>
+<div class="overlay" id="end" hidden><div id="confetti"></div>
+ <section class="sheet">
+ <i data-i="crown"></i><h2 id="title"></h2>
+ <div id="total"></div><b id="record"></b><p id="detail"></p><div id="golden"></div>
+ <button id="again" class="sun"><i data-i="play"></i>Jeszcze raz</button>
+ <div class="row split"><button class="profile" aria-label="Profil i ranking">Profil i ranking</button><button id="shareBtn"><i data-i="share"></i>Udostępnij</button></div>
+ <button id="home">Menu gry</button><a href="/gry/"><i data-i="back"></i>Wszystkie gry</a>
+ </section>
+</div>
+<div id="speech" hidden><b>EDEK</b><span></span></div>
+
+<script src="./gra.js"></script>
+</body></html>

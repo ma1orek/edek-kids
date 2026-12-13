@@ -262,3 +262,7 @@ footer details{margin-top:1.25em}
 .space-run .game-name em{color:#6fffff}
 .space-run .to-game{background:linear-gradient(90deg,rgba(8,16,52,.78),transparent 60%)}
 @media(max-width:500px){.space-run .game-name{font-size:clamp(33px,10.5vw,51px)}}
+.deposit-run .game-name{font-size:clamp(46px,4.6vw,86px);text-shadow:0 .075em #0b3a33}
+.deposit-run .game-name em{color:#ffd52b;font-size:.82em}
+.deposit-run .to-game{background:linear-gradient(90deg,rgba(8,46,44,.74),transparent 60%)}
+@media(max-width:500px){.deposit-run .game-name{font-size:clamp(31px,9.4vw,46px)}}

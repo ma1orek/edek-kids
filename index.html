@@ -25,7 +25,7 @@
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://edek.kids/#website","url":"https://edek.kids/","name":"EDEK Kids","inLanguage":["pl","en"],"description":"Polskie filmy edukacyjne z animowanym robotem Edkiem, czytanki i rodzinne quizy dla dzieci w wieku 3–7 lat.","publisher":{"@id":"https://edek.kids/#organization"}},{"@type":"Organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/","https://www.facebook.com/edekkids"],"@id":"https://edek.kids/#organization"}]}
 </script>
 <link rel="stylesheet" href="/kino.css?v=6">
-<link rel="stylesheet" href="/dzialy.css?v=11">
+<link rel="stylesheet" href="/dzialy.css?v=12">
 <script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="stylesheet" href="/gry/gitara-edka/preview.css">
 <script defer src="/gry/gitara-edka/preview.js"></script>
@@ -161,6 +161,20 @@
     <a class="more" href="/gry/misja-kosmos/pomoc/"><span data-l="pl">Jak grać?</span><span data-l="en">How to play</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
    </aside>
   </div>
+  <div class="featured deposit-run">
+   <div class="rides">
+    <div class="cover"><video class="preview race" data-src="/klipy/kaucjomat.mp4" poster="/gry/kaucjomat/podglad.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
+     <a class="to-game" href="/gry/kaucjomat/" aria-label="Król Kaucjomatów"><span class="game-name">Król<br><em>Kaucjomatów</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
+     <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
+    </div>
+   </div>
+   <aside class="game-note">
+    <h3><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Nowa gra!</span><span data-l="en">New game!</span> <small><span data-l="pl">36 w 3 minuty</span><span data-l="en">36 in 3 minutes</span></small></h3>
+    <p><span data-l="pl">Zbieraj z Edkiem butelki i puszki, oddawaj je do kaucjomatów szybciej niż roboty i zdobądź koronę!</span><span data-l="en">Collect bottles and cans with Edek, return them to deposit machines faster than the robots and win the crown!</span></p>
+    <a class="cta berry" href="/gry/kaucjomat/o-grze/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zobacz film z gry</span><span data-l="en">Watch gameplay</span><small>0:54</small></a>
+    <a class="more" href="/gry/kaucjomat/pomoc/"><span data-l="pl">Jak grać?</span><span data-l="en">How to play</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+   </aside>
+  </div>
   <div class="featured">
    <div class="rides">
     <div class="cover"><video class="preview race" data-src="/gry/turbo-wozek/podglad.mp4" poster="/gry/turbo-wozek/cover.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
@@ -265,6 +279,7 @@
       <li>Farma Edka zapisuje na urządzeniu postęp, rekordy, wybrany nick, losowy identyfikator i pliki gry offline. Serwer przydziela numer próby. Po wybraniu „Dodaj do rankingu” gra wysyła ruchy do sprawdzenia i opcjonalny nick. W tabelach widać wpisany nick lub losowy pseudonim, punkty i combo. Wybierz nick bez danych osobowych. Liga farmerów zlicza różne wygrane poziomy i całe mapy. Jedna mapa to 20 poziomów.</li>
 <li>Gra „Dziki do lasu!” zapisuje na urządzeniu rekord, ustawienia dźwięku, wybrany nick i wyniki. Serwer przydziela identyfikator biegu. Po wybraniu „Dodaj online” gra przesyła nick, identyfikator gracza i ruchy do sprawdzenia wyniku. Inni widzą nick, liczbę dzików i dystans. Wybierzcie wymyślony nick bez danych osobowych. Z tego samego urządzenia możecie usunąć swoje wyniki z obu rankingów w zakładce „Online”.</li>
 <li>„Edek kontra Gęś” zapisuje rekordy, ustawienie dźwięku i lokalny profil tylko w przeglądarce na tym urządzeniu. Gra nie wysyła wyników ani profilu na serwer, nie ma rankingu online, reklam ani zakupów.</li>
+<li>„Król Kaucjomatów” zapisuje w przeglądarce tylko rekord rundy, rekord spaceru i ustawienie dźwięku. Gra nie wysyła wyników na serwer, nie ma profilu, rankingu online ani reklam.</li>
 <li>„Misja Kosmos” zapisuje w przeglądarce rekord, 10 najlepszych lotów, gwiazdki, kupione części, kolory rakiety i ustawienia dźwięku. Gra nie wysyła wyników na serwer, nie ma rankingu online, reklam ani zakupów za pieniądze.</li>
 <li>„Podłoga to lawa” zapisuje w przeglądarce tylko rekord wysokości i ustawienie dźwięku. Gra nie wysyła wyników na serwer, nie ma rankingu online, reklam ani zakupów. Udostępnianie kopiuje do schowka tekst z wynikiem.</li>
 <li>Turbo Deska zapamiętuje w przeglądarce rekord, dźwięk, nick i identyfikator gracza. Po kliknięciu „Dodaj do rankingu” gra wysyła nick i ruchy do sprawdzenia wyniku. Ranking pokazuje nick, punkty i dystans. Wybierzcie wymyślony nick albo zostawcie losowy.</li>
@@ -279,6 +294,7 @@
       <li>Farma Edka stores progress, scores, your chosen nickname, a random identifier and offline files on the device. The server assigns a round ID. Choosing “Dodaj do rankingu” sends your moves for verification and an optional nickname. Other players see your chosen or random nickname, points and combos. Leave personal information out of your nickname. The league counts unique levels and completed maps of 20 levels.</li>
 <li>Dziki do lasu! saves your record, sound, nickname and scores on the device. The server assigns a run ID. Choosing “Dodaj online” sends your nickname, player ID and moves for score verification. Other players see your nickname, boar count and distance. Pick a nickname without personal details. Use the Online tab to remove your scores from both online tables on the same device.</li>
 <li>Edek kontra Gęś keeps records, the sound setting and a local profile only in the browser on this device. The game sends no scores or profile data to a server and has no online leaderboard, ads or purchases.</li>
+<li>Król Kaucjomatów saves only the round record, the free-walk record and the sound setting in the browser. The game sends no scores to a server and has no profile, online leaderboard or ads.</li>
 <li>Misja Kosmos saves the record, the 10 best flights, stars, bought parts, rocket colours and sound settings in the browser. The game sends no scores to a server and has no online leaderboard, ads or real-money purchases.</li>
 <li>Podłoga to lawa saves only the height record and the sound setting in the browser. The game sends no scores to a server and has no online leaderboard, ads or purchases. Sharing copies a short score text to the clipboard.</li>
 <li>Turbo Deska saves a player ID, nickname, sound setting and high score in your browser. Choosing “Dodaj do rankingu” sends your nickname and moves for score verification. Other players see the nickname, score and distance. Use a made-up nickname or keep the suggested one.</li>

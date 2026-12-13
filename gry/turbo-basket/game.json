@@ -1,0 +1,23 @@
+{
+  "id": "turbo-basket",
+  "title": {
+    "pl": "Turbo Basket",
+    "en": "Turbo Basket"
+  },
+  "description": {
+    "pl": "Ograj rywala zwodem, traf za trzy albo zakończ akcję wsadem. Pierwsze 7 punktów wygrywa!",
+    "en": "Cross over, hit a three or finish with a dunk. First to 7 wins!"
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sport"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 7,
+  "accent": "#ff9516",
+  "icon": "🏀",
+  "players": 2
+}

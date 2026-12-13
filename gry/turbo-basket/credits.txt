@@ -1,0 +1,16 @@
+TURBO BASKET • EDEK World • 2026-12-13
+MERA Robotics / projekt kanal-edek. Gra przygotowana na zlecenie Bartosza.
+
+Kod gry, scenografia, kosz, piłka, stroje, trybuny, parkiet, bloki, ogrodzenie, animacja, projekty drużyn, asfalt oraz sitodruk, efekty i dźwięki syntetyzowane w grze są oryginalnymi elementami tej realizacji. Opracowanie i implementacja Codex dla MERA Robotics. Wykorzystanie w obrębie projektu EDEK World. Nie nadano odrębnej licencji publicznej.
+
+Robot Edek i nazwa EDEK World, znak /ew/word.webp, /ew/icon.webp, edek_model.py i ruchy.py oraz biblioteka głosu są materiałami projektu MERA Robotics / kanal-edek. Model w stroju sportowym przystosowano do animacji szkieletowej. API pokojów /js/edek-party-online.js należy do wspólnej platformy EDEK World.
+
+Głos we wszystkich dziesięciu plikach to Edek z projektu kanal-edek, nagrania ElevenLabs eleven_v3, ustawienia glos3d.py i dub.py. Dwa wycinki z k09_02_tgv/hak (PL i EN), jeden z 06_zabawa/koniec (PL), pozostałe siedem kwestii zarejestrowano do Turbo Basket. Dźwięk jest odtwarzany lokalnie. Prawa do głosu i możliwość użycia wynikają z uprawnień właściciela projektu oraz jego umowy ElevenLabs. Nagrania nie są udostępniane jako publiczna biblioteka głosów.
+
+Three.js 0.180.0, GLTFLoader, SkeletonUtils, RoomEnvironment • Three.js Authors • MIT • three-LICENSE.txt
+Lilita One i Nunito • SIL Open Font License 1.1 • /fonts/lilita-one-LICENSE.txt oraz /fonts/nunito-LICENSE.txt. Użyto plików czcionek z EDEK World, w tym polskiego rozszerzenia Lilita.
+Barlow Condensed ExtraBold • © 2017 The Barlow Project Authors • SIL OFL 1.1 • barlow-LICENSE.txt • pakiet @fontsource/barlow-condensed.
+Narzędzia produkcyjne bez zależności wykonawczej w grze: Blender 5.3, esbuild, Python, FFmpeg i Playwright.
+
+English
+An original EDEK World game produced for MERA Robotics. Edek, his ElevenLabs voice, the wordmark and the shared party client belong to the EDEK project. No third-party game assets are included. Three.js is licensed under MIT. The fonts are used under the SIL OFL.

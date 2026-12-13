@@ -32,12 +32,28 @@ const roll=()=>[Math.floor(Math.random()*16),Math.floor(Math.random()*16)]
 let nick=(keep('nick')||'').split(',').map(Number)
 // Nick losujemy raz na urządzeniu: ten sam w każdej grze i w duchach przejazdów.
 if(nick.length!==2||!nick.every(n=>Number.isInteger(n)&&n>=0&&n<16)){nick=roll();keep('nick',nick.join(','))}
+// Profil na urządzeniu: losowy klucz (bez danych osobowych) i awatar Edka. Strona /profil/ pokazuje historię,
+// znajomych z gier i rankingi, a kodem przenosi profil na inne urządzenie.
+const profile=(()=>{let p;try{p=JSON.parse(localStorage.getItem('edek.profile.v1'))}catch{}
+ if(!p||!/^[a-f0-9]{64}$/.test(p.pid)){p={pid:Array.from(crypto.getRandomValues(new Uint8Array(32)),b=>b.toString(16).padStart(2,'0')).join(''),avatar:Math.floor(Math.random()*48)};try{localStorage.setItem('edek.profile.v1',JSON.stringify(p))}catch{}}
+ if(!(Number.isInteger(p.avatar)&&p.avatar>=0&&p.avatar<48))p.avatar=0
+ return p})()
+const api=online&&(()=>{try{const u=new URL(endpoint,location.href);u.protocol=u.protocol==='ws:'?'http:':'https:';u.pathname=u.pathname.replace(/party$/,'profile');u.search='';return u.href}catch{return ''}})()
 const name=n=>Array.isArray(n)&&n.length===2?(pl?WORDS[0][n[0]]+' '+WORDS[1][n[1]]:WORDS[2][n[0]]+' '+WORDS[3][n[1]]):''
+function me(){return online?{pid:profile.pid,avatar:profile.avatar}:{}}
+// Po 30 s wspólnej gry online prosimy serwer o wpis do historii meczów (raz na grę w pokoju).
+let together=0
+const played=new Set()
+function track(){
+ const key=state.room+'/'+state.game,on=state.connected&&state.online&&state.players.length>1&&!played.has(key)
+ if(!on){clearTimeout(together);together=0;return}
+ if(!together)together=setTimeout(()=>{together=0;if(state.connected&&state.players.length>1&&state.room+'/'+state.game===key&&send({type:'played'}))played.add(key)},30000)
+}
 function emit(data){window.dispatchEvent(new CustomEvent('edek:party',{detail:data}))}
 function update(next){
   state=next
   emit({type:'state',state})
-  draw();dock()
+  draw();dock();track()
 }
 function send(m){
   if(ws?.readyState!==1||ws.bufferedAmount>98304)return false
@@ -81,7 +97,7 @@ function connect(join='',game=page,again=false){
   let active
   try{ws=active=new WebSocket(uri)}catch{return fail('offline')}
   timer=setTimeout(()=>{if(ws===active){active.onclose=null;active.close();lost(active)}},10000)
-  active.onopen=()=>{if(ws===active)send(join?{type:'join',room:join,token:store(join),nick}:{type:'create',game,nick})}
+  active.onopen=()=>{if(ws===active)send(join?{type:'join',room:join,token:store(join),nick,...me()}:{type:'create',game,nick,...me()})}
   active.onmessage=e=>{
     if(ws!==active)return
     let m
@@ -110,9 +126,10 @@ function connect(join='',game=page,again=false){
     }
     if(location.hash!=='#party='+m.room)history.replaceState(null,'','#party='+m.room)
     const first=!state.connected
-    const nicks={}
+    const nicks={},avatars={}
     if(m.nicks&&typeof m.nicks==='object')for(const id of m.players)if(Array.isArray(m.nicks[id]))nicks[id]=Object.freeze(m.nicks[id].slice(0,2))
-    update(Object.freeze({connected:true,me:m.me,host:m.host,room:m.room,players:Object.freeze(m.players.slice()),game:m.game,locked:m.locked,capacity:m.capacity,nicks:Object.freeze(nicks),online}))
+    if(m.avatars&&typeof m.avatars==='object')for(const id of m.players)if(Number.isInteger(m.avatars[id])&&m.avatars[id]>=0&&m.avatars[id]<48)avatars[id]=m.avatars[id]
+    update(Object.freeze({connected:true,me:m.me,host:m.host,room:m.room,players:Object.freeze(m.players.slice()),game:m.game,locked:m.locked,capacity:m.capacity,nicks:Object.freeze(nicks),avatars:Object.freeze(avatars),online}))
     if(first&&!again&&m.players.length>1)modal?.close()
   }
   active.onclose=e=>{
@@ -153,9 +170,11 @@ function nickRow(){
   const row=element('div','','row')
   row.append(element('span',t('Twój nick: ','Your name: ')+name(nick),'nick'),button(t('🎲 Inny','🎲 Change'),()=>{
     nick=roll();keep('nick',nick.join(','))
-    if(state.connected)send({type:'nick',nick})
+    if(state.connected)send({type:'nick',nick,avatar:profile.avatar})
+    if(api)fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'set',pid:profile.pid,nick})}).catch(()=>{})
     draw()
   },'ghost'))
+  if(api){const a=element('a',t('Mój profil','My profile'),'ghost link');a.href='/profil/';a.target='_blank';a.rel='noopener';row.append(a)}
   return row
 }
 function draw(){
@@ -247,6 +266,7 @@ function mount(){
  output{letter-spacing:2px;font:bold clamp(18px,5vw,25px)/1.2 ui-monospace,monospace;color:#ffe454;user-select:all}
  p{margin:0;color:#d8e6ff;font-size:14px;font-weight:600}
  .nick{font-size:15px;color:#fff}
+ .link{display:inline-flex;align-items:center;min-height:44px;padding:10px 13px;border-radius:14px;text-decoration:none;font-size:14px}
  .sun{background:#ffd848;box-shadow:0 3px #f29116;font-size:17px}
  .ghost,.pills span{background:#ffffff1a;color:white;font-size:14px}
  .pills span{padding:9px 13px;border-radius:14px}
@@ -279,15 +299,21 @@ window.EdekParty=Object.freeze({
  send(payload){return state.connected&&send({type:'data',game:state.game,payload})},
  emote(i){return state.online&&Number.isInteger(i)&&i>=0&&i<EMOTES.length&&send({type:'emote',e:i})},
  nameOf(id){return name(state.nicks?.[id])},
+ avatarOf(id){return state.avatars?.[id]??-1},
+ get profile(){return {avatar:profile.avatar,nick:nick.slice()}},
  nickName(n){return Array.isArray(n)&&n.every(x=>Number.isInteger(x)&&x>=0&&x<16)?name(n):''},
  switchGame(game){if(state.me===state.host&&state.connected&&Object.hasOwn(games,game)&&(!allowed||allowed.has(game)))return send({type:'game',game});return false}
 })
 function boot(){
  if(online)mount()
  if(valid(incoming)&&endpoint)connect(incoming)
+ // „Zagraj znowu” z profilu: /gry/<gra>/#nowy-pokoj otwiera okienko i od razu tworzy pokój.
+ else if(location.hash==='#nowy-pokoj'&&endpoint&&Object.hasOwn(games,page)){history.replaceState(null,'',location.pathname+location.search);show();connect()}
  document.addEventListener('click',e=>{if(e.target.closest?.('[data-ew-party]'))show()})
 }
 for(const type of ['keydown','keyup','keypress'])window.addEventListener(type,e=>{if(modal?.open){e.stopImmediatePropagation();if(e.code==='Escape'){e.preventDefault();modal.close()}}},true)
+// Rekord z ligi edek.kids (ek-rounds.js) trafia też do profilu, żeby był widoczny na innym urządzeniu.
+window.addEventListener('ek:saved',e=>{const d=e.detail;if(api&&d&&typeof d.slug==='string'&&Number.isInteger(d.score)&&d.score>0)fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'best',pid:profile.pid,game:d.slug,score:d.score}),keepalive:true}).catch(()=>{})})
 window.addEventListener('pagehide',()=>{going=true;cancel()})
 window.addEventListener('pageshow',e=>{if(e.persisted){going=false;if(state.room)connect(state.room,page,true)}})
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()

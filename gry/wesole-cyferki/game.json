@@ -1,0 +1,7 @@
+{
+ "id":"wesole-cyferki",
+ "title":{"pl":"Wesołe cyferki","en":"Happy Numbers"},
+ "description":{"pl":"Policz z Edkiem owoce, autka i zwierzątka w pracowni nad chmurami. Obróć pokrętło z tańczącą cyfrą i zbierz gwiazdki!","en":"Count fruit, cars and little animals with Edek in a workshop above the clouds. Turn the dial with a dancing number and earn stars!"},
+ "category":{"pl":"Dla najmłodszych","en":"Early learning"},
+ "unit":{"pl":"gwiazdki","en":"stars"},"target":12,"players":2,"accent":"#7060F6","icon":"🔢"
+}

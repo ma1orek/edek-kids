@@ -150,9 +150,14 @@
       if (event.target===dialog && (event.clientX<r.left || event.clientX>r.right || event.clientY<r.top || event.clientY>r.bottom)) dialog.close()
     })
     dialog.addEventListener('close',()=>{
+      if(dialog.open)return
       for (const video of dialog.querySelectorAll('video')) video.pause()
       if (dialog===player) $('#stage').replaceChildren()
-      if (dialog===guide) $('#guide-content').replaceChildren()
+      if (dialog===guide){
+        $('#guide-content').replaceChildren()
+        const key=location.hash.slice(1)
+        if(games.some(g=>g.id===key||g.anchors?.includes(key)))history.replaceState(null,'',location.pathname+location.search)
+      }
     })
   }
   function show(dialog) {
@@ -354,7 +359,8 @@
     }
     guides.onchange = () => {
       const game = games.find(g=>g.id===guides.value)
-      if (game) details(game)
+      if (!game && guide.open) guide.close()
+    if (game) details(game)
       guides.value=''
     }
     // Keep the four independent game boards and their production data adapters.
@@ -427,6 +433,7 @@
     }
     if (home&&key.startsWith('g-')) limit=games.length
     updateCards()
+    if (!game && guide.open) guide.close()
     if (game) details(game)
     else if (key==='zwiastun') trailer()
     else if (key.startsWith('g-')) document.getElementById(key)?.scrollIntoView({block:'center'})

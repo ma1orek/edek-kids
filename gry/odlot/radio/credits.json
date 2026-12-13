@@ -1,0 +1,51 @@
+{
+  "owner": "MERA Robotics",
+  "origin": "Edek Kids • Turbo Deska / Dziki do lasu!",
+  "clips": {
+    "high.mp3": {
+      "caption": "Łooo! Ale wysoko!",
+      "source": "game/assets/35.mp3",
+      "sha256": "a8891e5821b823c56052d8622119ba044f8385b9dce8ffe60235f9f020365da2"
+    },
+    "look.mp3": {
+      "caption": "Łoł! Ale tu pięknie!",
+      "source": "game/assets/30.mp3",
+      "sha256": "405dde6036239d0bd3867503e418ccf2eeb9e9701537ab16634263483bd6acc6"
+    },
+    "record.mp3": {
+      "caption": "Jest rekord!",
+      "source": "game/assets/31.mp3",
+      "sha256": "4509c9a1f65c7ead4bd3c43c46309ed6d5c266de787844fe53920860504557b5"
+    },
+    "record2.mp3": {
+      "caption": "Mamy nowy rekord!",
+      "source": "dziki/assets/v14.mp3",
+      "sha256": "3ec411204bdcfa06769d56e1c8458d41167721225d0ea390fbc3b057c7d844d1"
+    },
+    "reflex.mp3": {
+      "caption": "Ale masz refleks!",
+      "source": "game/assets/47.mp3",
+      "sha256": "23924e782346ae4ed1a976213d6910f6b6fd155421939d37bac42c6366a301c5"
+    },
+    "speed.mp3": {
+      "caption": "Ale prędkość!",
+      "source": "game/assets/26.mp3",
+      "sha256": "5dfb25069ab98c0b81d92c20290ab1ccdf766f4d95be5b9a82add7d94b5c8f0c"
+    },
+    "start.mp3": {
+      "caption": "No to lecimy!",
+      "source": "game/assets/10.mp3",
+      "sha256": "3a04bf949c0541dffec59174207efd9713761adcf3c7560cd81b5b0287a20e64"
+    },
+    "start2.mp3": {
+      "caption": "Juhuuu! Lecimy!",
+      "source": "game/assets/49.mp3",
+      "sha256": "9236d413cb9dcd7f3a634cc3a6814a1221dd3232514cba444434f1d89de5a006"
+    },
+    "start3.mp3": {
+      "caption": "Łooo! Lecę!",
+      "source": "game/assets/45.mp3",
+      "sha256": "64f37ff7dc846bff602327abd521c621cbccd9e9d9a9d0f1058283c47d233c89"
+    }
+  }
+}

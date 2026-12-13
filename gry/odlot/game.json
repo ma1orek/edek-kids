@@ -1,0 +1,11 @@
+{
+ "id": "odlot",
+ "title": {"pl":"ODLOT","en":"ODLOT"},
+ "description":{"pl":"Wybierz Edka, Rudą lub Falę i leć nad oceanem. Zbieraj gwiazdy, przelatuj przez obręcze i włącz turbo! W hangarze zaprojektuj własny hydroplan.","en":"Soar over the ocean with Edek, Ruby or Piper. Collect stars and fly through rings to kick in turbo! Design your own seaplane in the hangar."},
+ "category":{"pl":"Zręcznościowe","en":"Arcade"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":4200,
+ "accent":"#ffb900",
+ "icon":"✈️",
+ "players":1
+}

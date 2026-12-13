@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 278">
+<defs>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fffdd5"/><stop offset=".25" stop-color="#ffed62"/><stop offset=".52" stop-color="#ffcf16"/><stop offset=".535" stop-color="#ffb400"/><stop offset=".86" stop-color="#ff9600"/><stop offset="1" stop-color="#ff7200"/></linearGradient>
+ <linearGradient id="shine" x2="0" y2="1"><stop stop-color="white"/><stop offset=".5" stop-color="#fffded"/><stop offset="1" stop-color="#ffd867"/></linearGradient>
+ <linearGradient id="rim" x2="0" y2="1"><stop stop-color="#23d8ff"/><stop offset=".49" stop-color="#1586f6"/><stop offset="1" stop-color="#052778"/></linearGradient>
+ <g id="type" fill-rule="evenodd">
+  <path id="o" d="M75 0C128 0 149 31 149 80S128 161 75 161 1 131 1 80 22 0 75 0ZM76 38C58 38 54 54 54 80S58 122 76 122 96 107 96 80 93 38 76 38Z"/>
+  <path transform="translate(155)" d="M2 5Q38 1 63 2C120 2 146 24 146 78 146 136 120 159 56 159L2 158ZM54 41V119C87 120 92 107 92 78 92 50 86 41 54 41Z"/>
+  <path transform="translate(311)" d="M0 4H52V114H96V158H0Z"/>
+  <use xlink:href="#o" x="410"/>
+  <path transform="translate(552)" d="M0 4H136V47H94V158H42V47H0Z"/>
+ </g>
+ <path id="spark" d="M0 -25Q2 -3 19 0Q2 3 0 25Q-2 3 -19 0Q-2 -3 0 -25Z"/>
+</defs>
+<g transform="translate(57 66) rotate(-5 340 78) skewX(-10)" stroke-linejoin="round">
+ <use xlink:href="#type" stroke="#002766" stroke-width="33" fill="#002766" y="21"/>
+ <use xlink:href="#type" stroke="url(#rim)" stroke-width="30" fill="#0850aa" y="16"/>
+ <use xlink:href="#type" stroke="#e0feff" stroke-width="31" fill="#023886"/>
+ <use xlink:href="#type" stroke="#07409e" stroke-width="21" fill="#073b99"/>
+ <use xlink:href="#type" stroke="#082065" stroke-width="13" fill="#082065" y="5"/>
+ <use xlink:href="#type" stroke="#b53a00" stroke-width="5" fill="#cd4000" y="6"/>
+ <use xlink:href="#type" fill="url(#gold)" stroke="url(#shine)" stroke-width="5"/>
+ <path fill="#fff" d="M22 37Q39 4 87 8C50 14 43 23 22 37M175 25V14L221 11 187 17ZM325 34V14H352L333 18ZM431 38Q450 5 488 9Q453 16 431 38M560 30V13H652L568 19Z"/>
+ <g fill="#fff"><use xlink:href="#spark" x="104" y="5"/><use xlink:href="#spark" x="491" y="135"/><use xlink:href="#spark" x="664" y="7"/></g>
+</g>
+<g fill="#fff"><path d="M77 82 0 83Q5 99 57 98ZM50 108 7 110Q11 124 41 123Z"/><use xlink:href="#spark" x="253" y="38"/><use xlink:href="#spark" x="688" y="198"/></g>
+<path d="M533 241Q608 237 729 190 702 228 533 241" fill="#fff"/>
+<path d="M524 250Q626 247 688 223 666 248 524 250" fill="#ffd119"/>
+</svg>

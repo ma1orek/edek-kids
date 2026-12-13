@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#085ec8">
+<title>ODLOT | Edek Kids</title>
+<meta name="description" content="Wybierz pilota i wystartuj z Edkiem nad oceanem. Zbieraj gwiazdy, przelatuj przez obręcze i pobij swój rekord w grze ODLOT.">
+<link rel="canonical" href="https://edek.kids/gry/odlot/">
+<meta property="og:url" content="https://edek.kids/gry/odlot/">
+<meta property="og:title" content="ODLOT | Edek Kids">
+<meta property="og:image" content="https://edek.kids/gry/odlot/cover.webp">
+<meta property="og:image:width" content="1440"><meta property="og:image:height" content="810">
+<meta property="og:description" content="Wybierz Edka, Rudą lub Falę i leć po rekord nad oceanem!">
+<link rel="icon" href="kids.png">
+<link rel="preload" as="image" href="lagoon.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<main id="od">
+ <div id="panorama"></div>
+ <canvas id="flight" aria-hidden="true"></canvas>
+ <canvas id="bits" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
+ <div id="glint"></div>
+ <div id="ui"></div>
+ <div id="popup" hidden></div>
+ <div id="toast" role="status"></div>
+</main>
+</body></html>

@@ -67,7 +67,7 @@ function render(){
   item('strong',farm?(expanded?fmt(x.maps):fmt(x.wins)+(pl?' wygr.':' wins')):fmt(x.score)+(expanded?'':pl?' pkt':' pts'))
   return li
  }
- const preview=last.slice(0,5)
+ const preview=last.slice(0,Number(list.dataset.limit)||5)
  list.replaceChildren(...preview.map((x,i)=>row(x,i,false)))
  full.replaceChildren(...expandedRows.map((x,i)=>row(x,i,true)))
 }

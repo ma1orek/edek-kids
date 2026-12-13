@@ -28,7 +28,7 @@
    const r=await fetch(url,{signal:ctl.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'})
    if(!r.ok)throw Error('league')
    const data=await r.json()
-   leaders=data.rows.slice(0,5).filter(r=>Number.isSafeInteger(r.alias)&&Number.isSafeInteger(r.score))
+   leaders=data.rows.slice(0,Number(board.dataset.limit)||5).filter(r=>Number.isSafeInteger(r.alias)&&Number.isSafeInteger(r.score))
    failed=false
   }catch{leaders=[];failed=true}
   finally{clearTimeout(timer);render()}

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://edek.kids/</loc>
     <lastmod>2026-12-12</lastmod>
@@ -325,6 +325,8 @@
   <url>
     <loc>https://edek.kids/gry/misja-kosmos/prezentacja/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/misja-kosmos/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/misja-kosmos/prezentacja/en/"/>
   </url>
   <url>
     <loc>https://edek.kids/gry/kaucjomat/</loc>
@@ -341,6 +343,8 @@
   <url>
     <loc>https://edek.kids/gry/glebia/prezentacja/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/glebia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/glebia/prezentacja/en/"/>
   </url>
   <url>
     <loc>https://edek.kids/gry/glebia/pomoc/</loc>
@@ -361,6 +365,8 @@
   <url>
     <loc>https://edek.kids/gry/dino-wyprawa/prezentacja/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dino-wyprawa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dino-wyprawa/prezentacja/en/"/>
   </url>
   <url>
     <loc>https://edek.kids/gry/dino-wyprawa/prywatnosc/</loc>
@@ -377,7 +383,12 @@
 <url><loc>https://edek.kids/gry/podloga-to-lawa/prezentacja/</loc></url>
 <url><loc>https://edek.kids/gry/odlotowy-garaz/prezentacja/</loc></url>
   <url><loc>https://edek.kids/gry/kanapa/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/kanapa/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/kanapa/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kanapa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kanapa/prezentacja/en/"/>
+  </url>
   <url>
     <loc>https://edek.kids/gry/robot-rush/</loc>
     <lastmod>2026-12-13</lastmod>
@@ -393,44 +404,489 @@
   <url>
     <loc>https://edek.kids/gry/robot-rush/prezentacja/</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/robot-rush/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/robot-rush/prezentacja/en/"/>
   </url>
   <url><loc>https://edek.kids/gry/odlot/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://edek.kids/gry/fryzjer-edek/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/fryzjer-edek/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/fryzjer-edek/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/fryzjer-edek/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/fryzjer-edek/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/bar-mleczny/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/bar-mleczny/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/bar-mleczny/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/bar-mleczny/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/bar-mleczny/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/mega-myjnia/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/mega-myjnia/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/mega-myjnia/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/mega-myjnia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/mega-myjnia/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/turbo-gol/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/turbo-gol/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-gol/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-gol/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-gol/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/kolorowy-szal/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/kolorowy-szal/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/kolorowy-szal/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kolorowy-szal/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kolorowy-szal/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/na-rybach/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/na-rybach/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/na-rybach/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/na-rybach/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/na-rybach/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/balonowe-sumo/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/balonowe-sumo/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/balonowe-sumo/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/balonowe-sumo/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/balonowe-sumo/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/rozmontuj-edka/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/rozmontuj-edka/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/rozmontuj-edka/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/rozmontuj-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/rozmontuj-edka/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/laboratorium/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/laboratorium/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/laboratorium/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/laboratorium/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/laboratorium/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/wyspy-przyjazni/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/wyspy-przyjazni/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/wyspy-przyjazni/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/wyspy-przyjazni/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/wyspy-przyjazni/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/edek-rush/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/edek-rush/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/edek-rush/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-rush/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-rush/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/edek-stars/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/edek-stars/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/edek-stars/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-stars/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-stars/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/wodna-arena/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/wodna-arena/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/wodna-arena/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/wodna-arena/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/wodna-arena/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/pod-ziemia/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/pod-ziemia/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/pod-ziemia/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/pod-ziemia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/pod-ziemia/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/edek-geo/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/edek-geo/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/edek-geo/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-geo/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-geo/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/noc-w-muzeum/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/noc-w-muzeum/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/noc-w-muzeum/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/noc-w-muzeum/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/noc-w-muzeum/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/quiz-edka/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/quiz-edka/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/quiz-edka/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/quiz-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/quiz-edka/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/lody-gigant/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/lody-gigant/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/lody-gigant/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/lody-gigant/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/lody-gigant/prezentacja/en/"/>
+  </url>
   <url><loc>https://edek.kids/gry/uratuj-edka/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://edek.kids/gry/uratuj-edka/prezentacja/</loc><lastmod>2026-12-13</lastmod></url>
+  <url>
+    <loc>https://edek.kids/gry/uratuj-edka/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/uratuj-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/uratuj-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-gol/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-gol/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-gol/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kolorowy-szal/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kolorowy-szal/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kolorowy-szal/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/wyspy-przyjazni/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/wyspy-przyjazni/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/wyspy-przyjazni/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kanapa/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kanapa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kanapa/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/balonowe-sumo/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/balonowe-sumo/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/balonowe-sumo/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/edek-stars/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-stars/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-stars/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/wodna-arena/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/wodna-arena/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/wodna-arena/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/robot-rush/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/robot-rush/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/robot-rush/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-deska/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-deska/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-deska/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-deska/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-deska/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-deska/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-wozek/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-wozek/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-wozek/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/turbo-wozek/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/turbo-wozek/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/turbo-wozek/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/mega-magnes/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/mega-magnes/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/mega-magnes/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/mega-magnes/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/mega-magnes/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/mega-magnes/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/podloga-to-lawa/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/podloga-to-lawa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/podloga-to-lawa/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/podloga-to-lawa/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/podloga-to-lawa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/podloga-to-lawa/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kontra-ges/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kontra-ges/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kontra-ges/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kontra-ges/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kontra-ges/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kontra-ges/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dziki-do-lasu/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dziki-do-lasu/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dziki-do-lasu/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dziki-do-lasu/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dziki-do-lasu/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dziki-do-lasu/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/farma-edka/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/farma-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/farma-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/farma-edka/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/farma-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/farma-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dino-wyprawa/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dino-wyprawa/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dino-wyprawa/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/glebia/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/glebia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/glebia/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/misja-kosmos/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/misja-kosmos/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/misja-kosmos/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/odlotowy-garaz/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/odlotowy-garaz/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/odlotowy-garaz/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/odlotowy-garaz/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/odlotowy-garaz/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/odlotowy-garaz/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/odlot/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/odlot/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/odlot/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/odlot/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/odlot/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/odlot/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/gitara-edka/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/gitara-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/gitara-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/gitara-edka/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/gitara-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/gitara-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kaucjomat/prezentacja/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kaucjomat/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kaucjomat/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kaucjomat/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/kaucjomat/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/kaucjomat/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/laboratorium/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/laboratorium/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/laboratorium/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/fryzjer-edek/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/fryzjer-edek/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/fryzjer-edek/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/mega-myjnia/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/mega-myjnia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/mega-myjnia/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/bar-mleczny/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/bar-mleczny/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/bar-mleczny/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/edek-rush/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-rush/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-rush/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/na-rybach/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/na-rybach/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/na-rybach/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/pod-ziemia/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/pod-ziemia/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/pod-ziemia/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/rozmontuj-edka/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/rozmontuj-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/rozmontuj-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/lody-gigant/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/lody-gigant/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/lody-gigant/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/noc-w-muzeum/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/noc-w-muzeum/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/noc-w-muzeum/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/uratuj-edka/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/uratuj-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/uratuj-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/quiz-edka/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/quiz-edka/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/quiz-edka/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/edek-geo/prezentacja/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/edek-geo/prezentacja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/edek-geo/prezentacja/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/darmowe-bez-reklam/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/darmowe-bez-reklam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/darmowe-bez-reklam/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/darmowe-bez-reklam/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/darmowe-bez-reklam/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/darmowe-bez-reklam/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-dwoch-osob/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-dwoch-osob/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-dwoch-osob/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-dwoch-osob/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-dwoch-osob/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-dwoch-osob/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/przez-wifi/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/przez-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/przez-wifi/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/przez-wifi/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/przez-wifi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/przez-wifi/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-dzieci/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-dzieci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-dzieci/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-dzieci/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-dzieci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-dzieci/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-nastolatkow-i-rodziny/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-nastolatkow-i-rodziny/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-nastolatkow-i-rodziny/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/dla-nastolatkow-i-rodziny/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/gry/dla-nastolatkow-i-rodziny/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/gry/dla-nastolatkow-i-rodziny/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/edek-world/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/edek-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/edek-world/en/"/>
+  </url>
+  <url>
+    <loc>https://edek.kids/edek-world/en/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://edek.kids/edek-world/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edek.kids/edek-world/en/"/>
+  </url>
 </urlset>

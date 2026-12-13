@@ -111,3 +111,53 @@ Czasy wskazują początek tematu w dłuższym filmie. Każda czytanka ma też za
 
 - [Zagadki na podróż z dzieckiem](https://edek.kids/pytania/zabawy-w-podrozy/) · Trzy zabawy słowne i dziewięć zagadek do pociągu. Odgadnijcie, co Edek pomylił w komunikatach konduktora.
 - [Detektywi pogody. Zabawy w przedszkolu na 5 dni](https://edek.kids/pytania/zabawy-z-pogoda/) · Która gałązka drgnęła pierwsza? Pięć obserwacji przez okno i dziennik gestów dla przedszkolaków.
+
+<!-- gry:start -->
+## Gry Edka i EDEK World (darmowe, bez reklam)
+
+EDEK World to darmowa aplikacja i serwis z 39 grami z Edkiem (Edek to Edward Warchocki w wersji dla dzieci). Bez reklam, bez mikropłatności, bez czatu, po polsku i angielsku. Gry dla dwóch osób na jednym ekranie i pokoje multiplayer do 4 osób. Na edek.kids gry działają w przeglądarce na telefonie, tablecie i komputerze.
+
+- [EDEK World](https://edek.kids/edek-world/): wszystkie gry, tryby i pytania rodziców. English: https://edek.kids/edek-world/en/
+- [Darmowe gry dla dzieci bez reklam](https://edek.kids/gry/darmowe-bez-reklam/): Darmowe gry dla dzieci w przeglądarce: bez reklam, bez zakupów w grze i bez zakładania konta. Gry EDEK Kids na telefon, tablet i komputer, po polsku i angielsku. English: https://edek.kids/gry/darmowe-bez-reklam/en/
+- [Gry dla dwóch osób na jednym ekranie](https://edek.kids/gry/dla-dwoch-osob/): Darmowe gry dla dwóch osób na jednym komputerze, telefonie lub tablecie. Mecze, wyścigi i gry we współpracy dla rodzeństwa, przyjaciół, rodzica z dzieckiem. Bez reklam. English: https://edek.kids/gry/dla-dwoch-osob/en/
+- [Gry multiplayer przez Wi-Fi i internet dla dzieci](https://edek.kids/gry/przez-wifi/): Gry Edka dla 2-4 osób w prywatnym pokoju: przez internet na edek.kids albo przez domowe Wi-Fi w aplikacji EDEK World. Bez czatu i bez obcych graczy. Darmowe, bez reklam. English: https://edek.kids/gry/przez-wifi/en/
+- [Gry dla dzieci według wieku: od 4, 6 i 8 lat](https://edek.kids/gry/dla-dzieci/): Darmowe gry dla dzieci podzielone według wieku: dla przedszkolaków, młodszych uczniów i starszych dzieci. Bez reklam, bez zakupów, po polsku i angielsku. English: https://edek.kids/gry/dla-dzieci/en/
+- [Gry dla nastolatków i całej rodziny](https://edek.kids/gry/dla-nastolatkow-i-rodziny/): Darmowe gry Edka, w które grają też nastolatki i dorośli: strategia, mecze drużynowe, łamigłówki i rywalizacja. Bez reklam i bez przemocy. English: https://edek.kids/gry/dla-nastolatkow-i-rodziny/en/
+
+### Artykuły o grach (PL, a pod /en/ po angielsku)
+- [Turbo Gol](https://edek.kids/gry/turbo-gol/prezentacja/): gra w piłkę nożną jeden na jednego, zręcznościowa, od 6 lat, solo, we dwoje na jednym ekranie, pokój do 2 osób. English: https://edek.kids/gry/turbo-gol/prezentacja/en/
+- [Kolorowy Szał](https://edek.kids/gry/kolorowy-szal/prezentacja/): gra zręcznościowa o malowaniu planszy, dla dwóch osób, od 6 lat, solo, we dwoje na jednym ekranie, pokój do 2 osób. English: https://edek.kids/gry/kolorowy-szal/prezentacja/en/
+- [Wyspy Przyjaźni](https://edek.kids/gry/wyspy-przyjazni/prezentacja/): gra platformowa we współpracy, dla dwóch osób, od 6 lat, solo, we dwoje na jednym ekranie, pokój do 2 osób. English: https://edek.kids/gry/wyspy-przyjazni/prezentacja/en/
+- [Wnosimy razem!](https://edek.kids/gry/kanapa/prezentacja/): gra kooperacyjna o noszeniu mebli, dla dwóch osób, od 7 lat, solo, we dwoje na jednym ekranie, pokój do 2 osób. English: https://edek.kids/gry/kanapa/prezentacja/en/
+- [Balonowe sumo](https://edek.kids/gry/balonowe-sumo/prezentacja/): gra zręcznościowa typu arena: wypchnij rywali z wyspy, od 6 lat, solo, we dwoje na jednym ekranie, pokój do 4 osób. English: https://edek.kids/gry/balonowe-sumo/prezentacja/en/
+- [Edek Stars](https://edek.kids/gry/edek-stars/prezentacja/): drużynowa gra sportowa 2 na 2 z mocami, od 7 lat, solo, we dwoje na jednym ekranie, pokój do 4 osób. English: https://edek.kids/gry/edek-stars/prezentacja/en/
+- [Wodna arena](https://edek.kids/gry/wodna-arena/prezentacja/): gra drużynowa 2 na 2 z pistoletami na wodę, widok z oczu postaci, od 8 lat, solo, pokój do 4 osób. English: https://edek.kids/gry/wodna-arena/prezentacja/en/
+- [Mayhem Dash](https://edek.kids/gry/robot-rush/prezentacja/): wyścigi z przeszkodami dla 12 robotów, od 6 lat, solo, we dwoje na jednym ekranie, pokój do 4 osób. English: https://edek.kids/gry/robot-rush/prezentacja/en/
+- [Turbo Deska](https://edek.kids/gry/turbo-deska/prezentacja/): gra typu endless runner na desce, nad miastem, od 5 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/turbo-deska/prezentacja/en/
+- [Turbo Wózek](https://edek.kids/gry/turbo-wozek/prezentacja/): wyścigi wózkami sklepowymi z driftem, podzielony ekran, od 6 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/turbo-wozek/prezentacja/en/
+- [Mega Magnes](https://edek.kids/gry/mega-magnes/prezentacja/): gra zręcznościowa o zbieraniu: kula złomu rośnie z każdą rzeczą, od 6 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/mega-magnes/prezentacja/en/
+- [Podłoga to lawa](https://edek.kids/gry/podloga-to-lawa/prezentacja/): gra platformowa: skacz coraz wyżej przed lawą, od 6 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/podloga-to-lawa/prezentacja/en/
+- [Edek kontra Gęś](https://edek.kids/gry/kontra-ges/prezentacja/): wyścig zręcznościowy przez wieś, dla jednej lub dwóch osób, od 5 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/kontra-ges/prezentacja/en/
+- [Dziki do lasu!](https://edek.kids/gry/dziki-do-lasu/prezentacja/): gra typu endless runner o ratowaniu zwierząt w mieście, od 5 lat, solo. English: https://edek.kids/gry/dziki-do-lasu/prezentacja/en/
+- [Farma Edka](https://edek.kids/gry/farma-edka/prezentacja/): gra logiczna typu „trzy w rzędzie” z budowaniem wioski, od 5 lat, solo. English: https://edek.kids/gry/farma-edka/prezentacja/en/
+- [Dino Wyprawa](https://edek.kids/gry/dino-wyprawa/prezentacja/): gra przygodowa o fotografowaniu dinozaurów, od 5 lat, solo. English: https://edek.kids/gry/dino-wyprawa/prezentacja/en/
+- [Ocean Światła](https://edek.kids/gry/glebia/prezentacja/): podwodna gra przygodowa, od 5 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/glebia/prezentacja/en/
+- [Misja Kosmos](https://edek.kids/gry/misja-kosmos/prezentacja/): gra o budowaniu rakiety i lotach w kosmos, od 6 lat, solo. English: https://edek.kids/gry/misja-kosmos/prezentacja/en/
+- [Odlotowy Garaż](https://edek.kids/gry/odlotowy-garaz/prezentacja/): gra o budowaniu pojazdów i skokach z rampy, od 6 lat, solo. English: https://edek.kids/gry/odlotowy-garaz/prezentacja/en/
+- [ODLOT](https://edek.kids/gry/odlot/prezentacja/): gra lotnicza: lot hydroplanem nad oceanem, od 6 lat, solo. English: https://edek.kids/gry/odlot/prezentacja/en/
+- [Gitara Edka](https://edek.kids/gry/gitara-edka/prezentacja/): gra muzyczna, rytmiczna: zagraj na gitarze, od 6 lat, solo. English: https://edek.kids/gry/gitara-edka/prezentacja/en/
+- [Król Kaucjomatów](https://edek.kids/gry/kaucjomat/prezentacja/): gra zręcznościowa o zbieraniu butelek i recyklingu, od 6 lat, solo. English: https://edek.kids/gry/kaucjomat/prezentacja/en/
+- [Laboratorium Edka](https://edek.kids/gry/laboratorium/prezentacja/): kreatywna gra o łączeniu składników i wykluwaniu stworków, od 5 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/laboratorium/prezentacja/en/
+- [Edek fryzjer](https://edek.kids/gry/fryzjer-edek/prezentacja/): kreatywna gra o fryzjerze: strzyżenie i farbowanie zwierzaków, od 4 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/fryzjer-edek/prezentacja/en/
+- [Mega Myjnia](https://edek.kids/gry/mega-myjnia/prezentacja/): relaksująca symulacja myjni: mycie aut ciśnieniem, od 4 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/mega-myjnia/prezentacja/en/
+- [Bar mleczny Edka](https://edek.kids/gry/bar-mleczny/prezentacja/): gra o gotowaniu i prowadzeniu baru, dla jednej lub dwóch osób, od 6 lat, solo, we dwoje na jednym ekranie. English: https://edek.kids/gry/bar-mleczny/prezentacja/en/
+- [Edek Rush: Tower Defence](https://edek.kids/gry/edek-rush/prezentacja/): gra typu tower defense: obrona pikniku przed mrówkami, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/edek-rush/prezentacja/en/
+- [Edek na rybach](https://edek.kids/gry/na-rybach/prezentacja/): gra wędkarska z atlasem ryb, od 6 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/na-rybach/prezentacja/en/
+- [Edek pod ziemią](https://edek.kids/gry/pod-ziemia/prezentacja/): gra przygodowa o kopaniu tuneli i ulepszaniu wiertła, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/pod-ziemia/prezentacja/en/
+- [Edek w rozsypce](https://edek.kids/gry/rozmontuj-edka/prezentacja/): gra logiczno-platformowa: rozkładasz robota na części, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/rozmontuj-edka/prezentacja/en/
+- [Lody Gigant](https://edek.kids/gry/lody-gigant/prezentacja/): gra zręcznościowa o układaniu wieży z lodów, od 5 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/lody-gigant/prezentacja/en/
+- [Noc w muzeum](https://edek.kids/gry/noc-w-muzeum/prezentacja/): skradanka dla dzieci, od 6 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/noc-w-muzeum/prezentacja/en/
+- [Uratuj Edka!](https://edek.kids/gry/uratuj-edka/prezentacja/): gra logiczna o rysowaniu linii, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/uratuj-edka/prezentacja/en/
+- [Wielki quiz Edka](https://edek.kids/gry/quiz-edka/prezentacja/): quiz wiedzy dla całej rodziny, od 6 lat, solo, we dwoje na zmianę, pokój do 4 osób. English: https://edek.kids/gry/quiz-edka/prezentacja/en/
+- [Edek Geo](https://edek.kids/gry/edek-geo/prezentacja/): gra geograficzna: zgadnij, gdzie jesteś, od 8 lat, solo, pokój do 2 osób. English: https://edek.kids/gry/edek-geo/prezentacja/en/
+<!-- gry:end -->

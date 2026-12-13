@@ -1,0 +1,221 @@
+#bb #sparkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+#bb #home,
+#bb #game {
+  z-index: 1;
+}
+#bb #poster {
+  inset: 9% 1% 7% 40%;
+}
+#bb #home {
+  background: linear-gradient(90deg, rgba(0, 20, 78, 0.58), rgba(4, 28, 69, 0.28) 29%, transparent 52%);
+}
+#bb .tools > .round,
+#bb #hold {
+  background: #041736d9;
+  border: 1.5px solid #fff9;
+  color: white;
+  box-shadow: 0 0.125em 0.1em #0818314f, inset 0 2px 6px #bdefff27;
+}
+#bb #maps {
+  background: #051938e8;
+  border: 1.5px solid #deffffaa;
+  border-radius: 1.35em;
+}
+#bb #maps .round {
+  background: #6082a744;
+  color: white;
+  border: 0;
+  box-shadow: none;
+}
+#bb #solo {
+  background: linear-gradient(#fff5b0, #ffdc41 37%, #ffa617);
+  box-shadow: 0 0.14em #c45d05, inset 0 0.11em 0.04em #fff7ad, inset 0 -0.16em 0.1em #fca004,
+    0 0.25em 0.34em #00143988;
+  border: 2px solid #fff6ad;
+  color: #301a05;
+}
+#bb button.big {
+  border-radius: 1.3em;
+}
+#bb #record {
+  font-size: max(0.86em, 12px);
+}
+#bb #solo small {
+  display: block;
+  font: 800 max(0.455em, 11px) / 1.32 Nunito, sans-serif;
+}
+#bb #solo {
+  padding: 0.25em 0.6em 0.29em;
+  gap: 0.56em;
+}
+#bb #solo > svg {
+  width: 1.26em;
+  height: 1.26em;
+  transform: rotate(-9deg);
+}
+#bb #mapThumb {
+  height: 2.27em;
+  width: 2.66em;
+  border-radius: 0.72em;
+  box-shadow: 0 0 0 2px #ffffff90;
+  background-size: cover;
+  background-position: 93% 25%;
+}
+#bb.online #home .pair button {
+  font-size: max(0.97em, 12px);
+  min-height: 2.79em;
+}
+#bb.online #home .pair button svg {
+  display: none;
+}
+#bb .steps {
+  display: flex;
+  justify-content: center;
+  gap: 0.67em;
+  padding: 0.35em 0;
+}
+#bb .steps div {
+  flex: 1;
+  background: #041849;
+  border-radius: 1em;
+  padding: 0.62em 0.2em 0.46em;
+  font: 400 1em Lilita;
+}
+#bb .steps .complete {
+  background: linear-gradient(140deg, #0749a4, #127fcd);
+  box-shadow: 0 0 0 2px #ffdb13;
+}
+#bb .steps b {
+  display: block;
+  color: #ffda25;
+  font: 400 1.17em Lilita;
+}
+#bb .steps i,
+#bb.cup .runner b {
+  background-image: url(assets/edki.webp);
+  background-size: 2100% 400%;
+  background-repeat: no-repeat;
+  text-indent: -999em;
+  overflow: hidden;
+}
+#bb .steps i {
+  display: block;
+  width: 4.1em;
+  height: 4.1em;
+  margin: 0 auto 0.32em;
+}
+#bb.cup .runner b {
+  width: 1.7em;
+  height: 1.7em;
+  background-size: 4200% 800%;
+  background-position: 1.178% 0;
+}
+#bb .stat.bonus {
+  color: #ffdc2f;
+  font-size: 0.94em;
+  margin: 0.22em 0 0.58em;
+}
+#bb .steps .complete i {
+  filter: drop-shadow(0 0.15em 0.17em #001d54a8);
+}
+#bb .steps .complete:nth-child(2) i {
+  transform: rotate(12deg);
+}
+#bb .steps .complete:nth-child(3) i {
+  transform: rotate(-8deg);
+}
+#bb.cup .runner #p0 {
+  color: #ff466e;
+  font: 900 1.52em Arial;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 0 #870542;
+}
+#bb.cup .runner #p1 {
+  font-size: 1.16em;
+}
+#bb.cup #hint {
+  max-width: 96vw;
+  white-space: normal;
+}
+#bb #timerBig {
+  font-size: clamp(26px, 7vmin, 76px);
+}
+#bb #hint {
+  background: #071735e8;
+  border: 1px solid #d5faff80;
+}
+#bb #card {
+  background: linear-gradient(145deg, #16427aef, #071533f7 70%);
+  border: 1.5px solid #93d3ffab;
+  box-shadow: 0 1em 4em #02082c7a, inset 0 1px 5px #fff3;
+}
+#bb #layer {
+  background: #010a2e8e;
+}
+@media (max-height: 440px), (max-width: 380px) {
+  #bb #mapThumb {
+    display: none;
+  }
+}
+@media (max-width: 365px) {
+  #bb.cup #heads {
+    gap: 4px;
+  }
+  #bb.cup .runner #p0 {
+    font-size: 1.22em;
+  }
+  #bb.cup .runner #p1 {
+    font-size: 1.06em;
+  }
+  #bb.cup #timer {
+    font-size: 0.92em;
+  }
+}
+#bb #maps #mapName {
+  font-size: 1.26em;
+}
+#bb #game #heads #timer,
+#bb #game .runner {
+  background: linear-gradient(145deg, #061538ec, #0b2159ed);
+  box-shadow: 0 0.2em 0.52em #00053647;
+  border: 1px solid #fafdffc9;
+}
+#bb #game .runner.me {
+  border: 2px solid #ffe73a;
+}
+#bb #game #heads .runner {
+  padding: 0.17em 0.72em 0.17em 0.17em;
+}
+#bb #keys > div {
+  background: #061739d9;
+  border: 1px solid #c9efff82;
+}
+#bb #game #hands .pad {
+  background: #041f528a;
+  box-shadow: inset 0 2px 12px #04154366, 0 6px 12px #00264544;
+  border: 2px solid #fff9;
+}
+#bb #game #hands .dash {
+  background: linear-gradient(#ffffff44, transparent 58%, #120c434d), var(--tone);
+  box-shadow: inset 0 4px 3px #fff5, 0 5px 0 #04184aa1;
+}
+@media (max-aspect-ratio: 112/100) and (min-height: 480px) {
+  #bb #poster {
+    inset: calc(var(--T) + 4em + min(26vw, 14.4vh)) 0 calc(var(--B) + 12.77em);
+  }
+  #bb #home {
+    background: linear-gradient(#10244e65, transparent 34%, transparent 62%, #091e4ac2);
+  }
+}
+@media (max-width: 620px) {
+  #bb #game #heads .runner {
+    padding: 0.12em 0.34em 0.12em 0.1em;
+  }
+}

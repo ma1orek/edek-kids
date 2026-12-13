@@ -1,0 +1,14 @@
+{
+  "id": "na-rybach",
+  "title": {"pl":"Edek na rybach","en":"Fishing with Edek"},
+  "description": {
+    "pl":"Dobierz przynętę, zarzuć wędkę i zanurkuj po perły. Poczuj szarpnięcia i wyholuj rybę. W atlasie czeka 12 gatunków!",
+    "en":"Choose a lure, cast your line and dive for pearls. Follow the tugs and reel in your catch. Discover all 12 species in your guide!"
+  },
+  "category": {"pl":"Przyroda i zręczność","en":"Nature & skill"},
+  "unit": {"pl":"pkt","en":"pts"},
+  "target": 2000,
+  "accent": "#12CABB",
+  "icon": "🎣",
+  "players": 1
+}

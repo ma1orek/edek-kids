@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#076383">
+<title>Edek’s Critter Lab | Edek World</title>
+<link rel="icon" href="assets/edek-kids.png">
+<link rel="stylesheet" href="lab.css">
+<link rel="canonical" href="https://edek.kids/gry/laboratorium/">
+<meta name="description" content="Połącz składniki i poleć z Edkiem po gwiazdki. Zbierz trzy, żeby wykluć stworka, albo wszystkie sześć, żeby dostał koronę!">
+<meta property="og:url" content="https://edek.kids/gry/laboratorium/">
+<meta property="og:title" content="Laboratorium Edka | Edek’s Critter Lab">
+<meta property="og:image" content="https://edek.kids/gry/laboratorium/cover.webp">
+<script src="/js/ek-rounds.js?v=3"></script>
+<script defer src="/js/ek-tables.js?v=islands2"></script>
+<script src="/js/edek-party.js?v=sumo1"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<div id="lab" data-mode="pick">
+ <canvas id="scene"></canvas>
+ <header>
+  <div class="brand" aria-label="Edek World"><img src="assets/edek-kids.png" alt="Edek Kids"><span>WORLD</span></div>
+  <div id="points"><span>0</span><small></small></div>
+  <div class="spacer"></div>
+  <button id="atlas"></button>
+  <button class="round" id="sound"></button>
+  <button class="round" id="help">?</button>
+ </header>
+ <main>
+  <div id="title"><h1></h1><h2></h2></div>
+  <div id="goal"></div>
+  <button id="pet"></button>
+  <div id="award" role="status"></div>
+  <section id="bench">
+    <div id="pair"><button class="slot"></button><b class="plus">+</b><button class="slot"></button></div>
+    <div id="actions"><button id="mix" class="sun"></button><button id="dice" class="round"></button></div>
+  </section>
+  <section id="launch" hidden>
+    <button id="formula" class="light"></button>
+    <button id="fly" class="sun"></button>
+    <button id="name" class="light"></button>
+  </section>
+  <div id="route" hidden><span></span><div><i></i></div></div>
+  <div id="mission" hidden role="status"><img alt="" src="assets/egg.svg"><span></span><div><i></i><i></i><i></i></div></div>
+  <div id="tip" hidden></div>
+  <div id="stick" hidden><i></i></div>
+ </main>
+</div>
+<div id="veil" hidden>
+ <section id="modal" role="dialog" aria-modal="true" aria-labelledby="heading" tabindex="-1">
+  <button id="close" class="round"></button>
+  <div id="content"></div>
+ </section>
+</div>
+<div id="message" role="status"></div>
+</body>
+</html>

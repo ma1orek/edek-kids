@@ -1,0 +1,14 @@
+{
+ "id": "laboratorium",
+ "title": {"pl":"Laboratorium Edka","en":"Edek’s Critter Lab"},
+ "description": {
+  "pl":"Połącz składniki i poleć z Edkiem po gwiazdki. Zbierz trzy, żeby wykluć stworka, albo wszystkie sześć, żeby dostał koronę!",
+  "en":"Mix two ingredients and fly with Edek. Catch three stars to hatch a critter or all six to give it a golden crown!"
+ },
+ "category":{"pl":"Kreatywne","en":"Creative"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":1000,
+ "accent":"#14A7BD",
+ "icon":"🧪",
+ "players":1
+}

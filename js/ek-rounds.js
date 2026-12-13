@@ -151,7 +151,7 @@ if(!page||!/^\/gry\/[^/]+\/(?:index\.html)?$/.test(location.pathname)||['turbo-d
 let active=false,result=null
 const sdk=Object.create(old||null)
 Object.defineProperties(sdk,{
- isOpen:{get:()=>!!window.EKBoard?.visible||!!old?.isOpen},
+ isOpen:{get:()=>!!window.EKBoard?.visible||!!window.EdekParty?.isOpen||!!old?.isOpen},
  profile:{get:()=>({...old?.profile,alias:name(member),joined:true})},
  start:{value:(...args)=>{active=true;result=null;return old?.start?.(...args)}},
  finish:{value:(input)=>{

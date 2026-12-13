@@ -1,0 +1,11 @@
+{
+ "id":"rozmontuj-edka",
+ "title":{"pl":"Edek w rozsypce","en":"Edek Goes to Pieces"},
+ "description":{"pl":"Wyślij rękę do przycisku, zostaw nogę na płycie i przetocz głowę przez rurę. Uratuj trzy robociki w każdym z siedmiu światów!","en":"Send an arm to hit a switch, leave a leg on a pad and roll your head through a pipe. Rescue three little bots on every run across seven worlds!"},
+ "category":{"pl":"Logiczne i zręcznościowe","en":"Puzzle platformer"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":1500,
+ "accent":"#14C7DA",
+ "icon":"🔩",
+ "players":1
+}

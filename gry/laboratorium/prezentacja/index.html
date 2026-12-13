@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratorium Edka • Jak grać? | Edek Kids</title>
+<meta name="description" content="Połącz składniki i poleć z Edkiem po gwiazdki. Zbierz trzy, żeby wykluć stworka, albo wszystkie sześć, żeby dostał koronę!">
+<meta name="theme-color" content="#122347">
+<link rel="canonical" href="https://edek.kids/gry/laboratorium/prezentacja/">
+<meta property="og:url" content="https://edek.kids/gry/laboratorium/prezentacja/">
+<meta property="og:title" content="Laboratorium Edka • Edek’s Critter Lab">
+<meta property="og:image" content="https://edek.kids/gry/laboratorium/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/przygoda.css?v=4"><link rel="stylesheet" href="/sceny.css?v=4"><link rel="stylesheet" href="brew.css">
+<script defer src="brew.js"></script>
+<script defer src="/js/przygoda.js?v=4"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=islands2"></script>
+</head>
+<body id="brew" style="--art:url(/gry/laboratorium/cover.webp)">
+<main>
+<section class="hero"><div class="effects" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></div>
+<div class="wrap"><header>
+<a href="/"><img src="/img/edek-kids.svg" alt="Edek Kids"></a>
+<nav><a href="/gry/"><span lang="pl">Gry</span><span lang="en">Games</span></a><a href="#warsztat"><span lang="pl">Wykluj</span><span lang="en">Hatch</span></a><a href="#kroki"><span lang="pl">Jak grać?</span><span lang="en">How to play</span></a><a href="#podium"><span lang="pl">Ranking</span><span lang="en">Scores</span></a><button id="locale">EN</button></nav>
+</header>
+<div class="intro">
+<h1><em><span lang="pl">Laboratorium</span><span lang="en">Edek’s</span></em> <b><span lang="pl">Edka</span><span lang="en">Critter Lab</span></b></h1>
+<p><span lang="pl">Co powstanie z Puszka i Gwiazdy? Połącz je i zabierz nowego stworka w lot między chmurami!</span><span lang="en">What happens when fluff meets a star? Mix them and take your new critter flying through the clouds!</span></p>
+<div class="actions"><a class="gold" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><a class="ghost" href="#film"><span lang="pl">Zobacz lot</span><span lang="en">Watch a flight</span> ↓</a></div>
+</div></div></section>
+<div class="wrap">
+<div class="facts"><div><b>5</b><span lang="pl">lotów</span><span lang="en">flights</span></div><div><b>3</b><span lang="pl">gwiazdki do wyklucia</span><span lang="en">stars to hatch</span></div><div><b>6</b><span lang="pl">do korony</span><span lang="en">for a crown</span></div></div>
+<section id="warsztat" aria-labelledby="temat">
+<div class="lesson"><small><span lang="pl">Inkubator</span><span lang="en">Incubator</span></small><h2 id="temat"><span lang="pl">Kto jest w jajku?</span><span lang="en">Who’s in the egg?</span></h2><p><span lang="pl">Zapal trzy gwiazdki, żeby wykluć stworka. Potem spróbuj zdobyć dla niego koronę. W grze gwiazdki czekają w powietrzu.</span><span lang="en">Light up three stars to hatch a critter. Then try to earn its crown. In the game the stars are up in the sky.</span></p></div>
+<div class="toy"><div class="hatch"><img loading="lazy" src="../assets/egg.svg" alt="" class="hatchling"><img loading="lazy" src="../assets/crown.svg" alt="" class="award" hidden></div>
+<div class="starry"><button data-star="0" aria-pressed="false" aria-label="★ 1">★</button><button data-star="1" aria-pressed="false" aria-label="★ 2">★</button><button data-star="2" aria-pressed="false" aria-label="★ 3">★</button><button data-star="3" aria-pressed="false" aria-label="★ 4">★</button><button data-star="4" aria-pressed="false" aria-label="★ 5">★</button><button data-star="5" aria-pressed="false" aria-label="★ 6">★</button></div>
+<output id="incubator" aria-live="polite"></output><button type="button" class="more" hidden><span lang="pl">Nowe jajko</span><span lang="en">New egg</span> ↻</button></div></section>
+<section id="film"><div><small><span lang="pl">Film z gry</span><span lang="en">Gameplay</span></small><h2><span lang="pl">Pierwszy lot Gwiazduszka</span><span lang="en">A first flight</span></h2>
+<p><span lang="pl">Zobacz, jak stworek z magnesem zbiera sześć gwiazdek, a po lądowaniu z jajka wykluwa się Błyskuś.</span><span lang="en">Watch a critter with a magnet collect six stars. After landing, a tiny new friend hatches.</span></p><div class="chapters">
+<button data-seek="0"><time>0:00</time><span lang="pl">Połącz!</span><span lang="en">Mix!</span></button>
+<button data-seek="5"><time>0:05</time><span lang="pl">Lot przez bramy</span><span lang="en">Flying through gates</span></button>
+<button data-seek="19"><time>0:19</time><span lang="pl">Złota korona</span><span lang="en">Golden crown</span></button>
+</div></div>
+<video preload="none" playsinline controls poster="step2.jpg" aria-label="Laboratorium Edka • Edek’s Critter Lab" src="film.mp4"><track kind="captions" label="Polski" srclang="pl" src="brew.pl.vtt"><track kind="captions" label="English" srclang="en" src="brew.en.vtt"></video></section>
+<section id="kroki"><small><span lang="pl">Poradnik Edka</span><span lang="en">Edek’s guide</span></small><h2><span lang="pl">Od pierwszej pary do korony</span><span lang="en">From a pair to a crown</span></h2>
+<div class="grid"><button class="step"><img loading="lazy" src="step0.jpg" alt=""><i>1</i><strong><span lang="pl">Połącz składniki</span><span lang="en">Mix ingredients</span></strong><span class="tip"><span lang="pl">Naciśnij „Połącz!”. Spróbuj Puszka i Gwiazdy. Wybierz dwa razy ten sam składnik, żeby odkryć sekret.</span><span lang="en">Press Mix. Try fluff and a star. Use the same ingredient twice to uncover a secret.</span></span></button>
+<button class="step"><img loading="lazy" src="step1.jpg" alt=""><i>2</i><strong><span lang="pl">Leć po gwiazdki</span><span lang="en">Fly for stars</span></strong><span class="tip"><span lang="pl">Przeciągnij palcem lub myszką albo użyj strzałek. Gdy brama zrobi się turkusowa, trzymaj kurs.</span><span lang="en">Drag your finger or mouse, or use the arrow keys. When the gate turns turquoise, stay on course.</span></span></button>
+<button class="step"><img loading="lazy" src="step2.jpg" alt=""><i>3</i><strong><span lang="pl">Wykluj stworka</span><span lang="en">Hatch a critter</span></strong><span class="tip"><span lang="pl">Zbierz trzy gwiazdki. Jeśli wpadną tylko dwie, zachowasz je do następnego lotu w tej rundzie.</span><span lang="en">Collect three stars. If you only get two, keep them for your next flight in this round.</span></span></button>
+<button class="step"><img loading="lazy" src="step3.jpg" alt=""><i>4</i><strong><span lang="pl">Zdobądź koronę</span><span lang="en">Earn a crown</span></strong><span class="tip"><span lang="pl">Złap wszystkie sześć gwiazdek w jednym locie. W atlasie zobaczysz moc i rekord nowego przyjaciela.</span><span lang="en">Collect all six stars on one flight. Find your friend’s power and best score in the guide.</span></span></button>
+</div>
+<details><summary><span lang="pl">Czym różni się puchar od korony?</span><span lang="en">How do the cup and crown differ?</span></summary><p><span lang="pl">Za sześć bram w jednym locie stworek dostaje złoty puchar w atlasie. Sześć gwiazdek w locie daje koronę maluchowi z jajka.</span><span lang="en">Six gates in one flight earn a gold cup in the guide. Six stars in one flight give the hatchling a crown.</span></p></details>
+<details><summary><span lang="pl">Co można zrobić po lądowaniu?</span><span lang="en">What can I do after landing?</span></summary><p><span lang="pl">Zobacz kartę stworka w atlasie. Wybierz „Łącz dalej”, żeby wypróbować nową parę, albo wyrusz w kolejny lot.</span><span lang="en">Open the critter’s card in the guide. Mix again to try another pair or take off for another flight.</span></p></details>
+</section>
+<section id="test"><div><small><span lang="pl">Pytanie Edka</span><span lang="en">Edek asks</span></small><h2><span lang="pl">Ile gwiazdek wystarczy do wyklucia?</span><span lang="en">How many stars do you need to hatch?</span></h2></div>
+<div class="answers"><button value="no"><span lang="pl">2</span><span lang="en">2</span></button><button value="yes"><span lang="pl">3</span><span lang="en">3</span></button></div>
+<output id="feedback" aria-live="polite" hidden><span id="yes"><span lang="pl">Brawo!</span><span lang="en">Well done!</span></span><span id="no"><span lang="pl">Spróbuj jeszcze raz!</span><span lang="en">Try again!</span></span> <span lang="pl">Zbierz trzy gwiazdki i poczekaj na lądowanie.</span><span lang="en">Collect three stars and wait for landing.</span></output></section>
+<section id="podium"><div><small>Edek World</small><h2><span lang="pl">Ranking laboratorium</span><span lang="en">Lab leaderboard</span></h2>
+<p><span lang="pl">Runda to pięć lotów. Za każdy można zdobyć do 290 punktów. Po piątym locie wynik trafi do rankingu także bez konta.</span><span lang="en">A round lasts five flights. Each flight is worth up to 290 points. Your score is saved after the fifth flight, even without an account.</span></p>
+<div class="actions"><a href="../" class="gold"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3q0-2 2-1l16 9q1.6 1 0 2L6 22q-2 1-2-1Z"/></svg> <span lang="pl">Zagraj</span><span lang="en">Play</span></a><button class="ghost" data-ek-open="laboratorium"><span lang="pl">Cały ranking</span><span lang="en">All scores</span></button></div>
+</div><div data-ek-table="laboratorium"><p role="status">…</p><ol data-limit="5"></ol></div></section>
+<footer><a href="/gry/">← <span lang="pl">Strefa Gier</span><span lang="en">Games</span></a><a href="/wyniki/"><span lang="pl">Dane i wyniki</span><span lang="en">Scores and data</span></a><a href="/">Edek Kids</a></footer>
+</div></main>
+<dialog id="photo"><img id="big" alt=""><div class="row"><button id="back" aria-label="Wstecz / Back">←</button><span id="label"></span><button id="next" aria-label="Dalej / Next">→</button><button id="close" aria-label="Zamknij / Close">×</button></div><p id="caption"></p></dialog>
+</body></html>

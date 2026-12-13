@@ -1,0 +1,14 @@
+{
+  "id": "balonowe-sumo",
+  "title": { "pl": "Balonowe sumo", "en": "Bubble Bump" },
+  "description": {
+    "pl": "Wskocz do kuli i wybij rywali za burtę! Zdobądź Puchar Edka na trzech wyspach albo zagraj ze znajomymi.",
+    "en": "Roll into your bubble and bump rivals overboard! Win the Edek Cup across three islands or play with friends."
+  },
+  "category": { "pl": "Zręcznościowe", "en": "Arcade" },
+  "unit": { "pl": "pkt", "en": "pts" },
+  "target": 2000,
+  "accent": "#078BFF",
+  "icon": "🫧",
+  "players": 4
+}

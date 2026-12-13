@@ -1,0 +1,368 @@
+Dino Wyprawa | Edek Kids | MERA Robotics
+
+Edek
+Własny model robota i jego animacja, udostępnione przez MERA Robotics na potrzeby gier Edek Kids (edek.bin, hero.js, core.js z projektu Dziki). W tej grze zastosowano uproszczoną siatkę. Wzrost umownej postaci Edka w dolinie wynosi 1,5 m. Prawa do postaci, oznaczeń i modelu pozostają przy właścicielach.
+
+Dolina i dźwięk
+Autorska kompozycja na potrzeby Dino Wyprawy, pętla 80 s. Instrumenty powstały przez syntezę dźwięku w score.py. Kroki, odgłosy zwierząt, ptaków, wody, aparatu i sygnały gry powstają w Web Audio. Głosy zwierząt, ich barwy, ruch i spotkania dinozaurów z odległych od siebie epok są interpretacją artystyczną. Mapę, roślinność, ślady, jaskinie, gejzery, gniazda, wodę, ikony i animacje przygotowano do tej gry.
+
+Głos Edka
+Polskie kwestie Edka powstały z użyciem tego samego głosu co w produkcjach Edek Kids i MERA OS, w syntezie ElevenLabs (eleven_v3). W grze odtwarzane są 197 nagrań MP3. Cały dźwięk działa lokalnie.
+https://elevenlabs.io/
+
+Dane do atlasu
+Polskie teksty opracowano na podstawie informacji muzealnych. Wymiary to szacunki dla przedstawicieli rodzaju, nie wymiary konkretnego okazu. Zakresy czasu są przybliżone. Przedstawione sylwetki mają pomóc porównać skalę zwierząt. Modele nie są rekonstrukcjami naukowymi.
+
+Natural History Museum, London, Dino Directory
+https://www.nhm.ac.uk/discover/dino-directory/triceratops.html
+https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/ankylosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html
+https://www.nhm.ac.uk/discover/dino-directory/corythosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/amargasaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/protoceratops.html
+https://www.nhm.ac.uk/discover/dino-directory/maiasaura.html
+https://www.nhm.ac.uk/discover/dino-directory/ceratosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/kentrosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/oviraptor.html
+https://www.nhm.ac.uk/discover/dino-directory/suchomimus.html
+https://www.nhm.ac.uk/discover/dino-directory/utahraptor.html
+https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html
+https://www.nhm.ac.uk/discover/dino-directory/pachyrhinosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/styracosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/torosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/edmontonia.html
+https://www.nhm.ac.uk/discover/dino-directory/gorgosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/carnotaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/allosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/dilophosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html
+https://www.nhm.ac.uk/discover/dino-directory/iguanodon.html
+https://www.nhm.ac.uk/discover/dino-directory/deinonychus.html
+https://www.nhm.ac.uk/discover/dino-directory/Argentinosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/tarbosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/sauropelta.html
+https://www.nhm.ac.uk/discover/dino-directory/lambeosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/psittacosaurus.html
+https://www.nhm.ac.uk/discover/were-dinosaurs-good-parents.html
+https://www.nhm.ac.uk/discover/velociraptor-facts.html
+
+American Museum of Natural History
+https://www.amnh.org/exhibitions/permanent/ornithischian-dinosaurs/corythosaurus
+https://www.amnh.org/explore/news-blogs/velociraptor-mongoliensis
+https://www.amnh.org/exhibitions/permanent/saurischian-dinosaurs/tyrannosaurus-rex
+
+https://www.amnh.org/dinosaurs/types-of-dinosaurs
+https://www.amnh.org/explore/ology/ology-cards/019-oviraptor-philoceratops
+
+Dodatkowe opracowania i badania do ciekawostek
+https://your.yale.edu/youryale/2025-02-24-from-fossils-to-fame
+https://pmc.ncbi.nlm.nih.gov/articles/PMC2674496/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6853308/
+https://australian.museum/learn/dinosaurs/fact-sheets/tarbosaurus-bataar/
+https://geology.utah.gov/popular/dinosaurs-fossils/age-of-dinosaurs/
+https://pubmed.ncbi.nlm.nih.gov/12435037/
+https://www.nhm.ac.uk/discover/news/2023/december/young-tyrannosaurs-eaten-completely-different-food-parents.html
+https://www.nationalgeographic.com/science/article/getting-to-know-joe-an-adorable-little-dinosaur
+https://www.nhm.ac.uk/discover/your-dinosaur-questions-answered.html
+https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html
+https://www.nhm.ac.uk/discover/ankylosaurs-the-dinosaurs-with-built-in-armour.html
+https://www.amnh.org/explore/ology/paleontology/ask-a-scientist-about-t-rex
+https://www.amnh.org/explore/ology/ology-cards/033-oviraptorid-embryo
+https://www.amnh.org/content/download/164374/2639108/file/AMNH_2017SpringRotunda_20170320_FINALWebReady.pdf
+https://www.amnh.org/explore/news-blogs/velociraptor-feather-evidence
+https://pubmed.ncbi.nlm.nih.gov/17885130/
+https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0004252
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9119615/
+
+Niebo, roślinność i tekstury powierzchni
+Poly Haven, CC0 1.0, przeskalowane i skompresowane do WebP
+https://polyhaven.com/a/delta_2
+https://polyhaven.com/a/alps_field
+https://polyhaven.com/a/lago_disola
+https://polyhaven.com/a/rock_face_03
+https://polyhaven.com/a/aerial_grass_rock
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/grass_medium_01
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/pine_tree_01
+https://polyhaven.com/a/fir_tree_01
+https://polyhaven.com/a/island_tree_02
+https://polyhaven.com/a/fern_02
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/forest_floor
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Motyle
+Skrzydła, ich wzory, ruch oraz ciała to autorska grafika proceduralna. Materiał poglądowy do kolorystyki, bez kopiowania ilustracji
+https://www.avonwildlifetrust.org.uk/identify-british-butterflies
+
+Oprogramowanie i kroje
+Three.js r187 i fflate na licencji MIT. Nunito (Google Fonts przez Fontsource) i Titan One (Google Fonts przez Fontsource) na licencji SIL OFL 1.1. Pełne teksty licencji zamieszczono niżej.
+https://threejs.org/
+https://github.com/101arrowz/fflate
+https://fontsource.org/fonts/nunito
+https://fontsource.org/fonts/titan-one
+
+Modele dinozaurów z teksturami
+Mint, zbiór Free 3D Models, CC0 1.0 Universal. 17 bazowych modeli GLB. Dla 19 kolejnych zwierząt powstały adaptacje siatek z tej kolekcji. Zmodyfikowano m.in. proporcje, profile czaszek, grzebienie, ozdoby i ubarwienie. Część gatunków dzieli podstawową sylwetkę i tekstury. Wersja w grze ma własną animację proceduralną, skorygowane proporcje, cieniowanie oczu, proceduralne łuski, dodatkową geometrię na wybranych gatunkach oraz skompresowane mapy koloru i normalnych.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://mint.gg/free-3d-models/collection/dinosaurs-reptiles-and-dragons
+
+https://mint.gg/free-3d-models/triceratops
+https://mint.gg/free-3d-models/brachiosaurus
+https://mint.gg/free-3d-models/stegosaurus
+https://mint.gg/free-3d-models/tyrannosaurus-rex
+https://mint.gg/free-3d-models/ankylosaurus
+https://mint.gg/free-3d-models/feathered-velociraptor
+https://mint.gg/free-3d-models/corythosaurus-dinosaur
+https://mint.gg/free-3d-models/amargasaurus-dinosaur
+https://mint.gg/free-3d-models/spinosaurus
+https://mint.gg/free-3d-models/protoceratops-dinosaur
+https://mint.gg/free-3d-models/maiasaura-dinosaur
+https://mint.gg/free-3d-models/ceratosaurus-dinosaur
+https://mint.gg/free-3d-models/brontosaurus-dinosaur
+https://mint.gg/free-3d-models/kentrosaurus-dinosaur
+https://mint.gg/free-3d-models/oviraptor-dinosaur
+https://mint.gg/free-3d-models/suchomimus-dinosaur
+https://mint.gg/free-3d-models/utahraptor-dinosaur
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+fflate
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+@fontsource/nunito
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito) Nunito-Italic[wght].ttf: Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Titan One
+Copyright (c) 2011, Rodrigo Fuenzalida (www.rfuenzalida.com|hello@rfuenzalida.com),
+with Reserved Font Name Titan.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

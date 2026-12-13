@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#10382f"><title>Dino Wyprawa | Edek Kids</title>
+<link rel="preload" href="./cover.webp" as="image" fetchpriority="high"><link rel="icon" href="./cover.webp"><link rel="stylesheet" href="./ui.css">
+<link rel="canonical" href="https://edek.kids/gry/dino-wyprawa/">
+<meta name="description" content="Rusz z Edkiem na fotograficzną wyprawę 3D. Poznaj 36 gatunków dinozaurów, odkryj pięć krain i zbierz 108 odznak do atlasu.">
+<meta property="og:url" content="https://edek.kids/gry/dino-wyprawa/">
+<meta property="og:title" content="Dino Wyprawa | Edek Kids">
+<meta property="og:description" content="Rusz z Edkiem na fotograficzną wyprawę 3D. Poznaj 36 gatunków dinozaurów, odkryj pięć krain i zbierz 108 odznak do atlasu.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edek.kids/gry/dino-wyprawa/cover.webp">
+</head>
+<body>
+<canvas id="view" aria-label="Dolina dinozaurów"></canvas>
+<div id="load">
+ <div class="unpack">
+  <h1 aria-label="Dino Wyprawa"><span>DINO</span><strong>WYPRAWA</strong></h1>
+  <div class="loadingStatus" role="status">
+   <div id="progress"><div></div></div>
+   <div class="progressHint"><span id="phase">Pakuję aparat…</span><b id="percent"></b></div>
+  </div>
+ </div>
+</div>
+<main id="home" hidden>
+ <nav class="bar"><a href="/gry/" class="glass" aria-label="Powrót do gier"><i data-i="back"></i>Gry</a><div class="row"><button class="glass profile" data-action="profile"><i data-i="cup"></i><span>Profil i ranking</span></button><button class="glass round sound" data-action="audio" aria-label="Dźwięk"></button></div></nav>
+ <div id="brand">
+  <div class="stamp"><i data-i="foot"></i> EDEK KIDS</div>
+  <h1><span>DINO</span><strong>WYPRAWA</strong></h1>
+ </div>
+ <div id="enter">
+  <button class="gold" id="start" data-action="start"><i data-i="camera"></i><span>Ruszaj na wyprawę<small>Sfotografuj <span id="goalTotal">36</span> gatunków</small></span></button>
+  <button class="glass" data-action="atlas"><i data-i="book"></i>Atlas i encyklopedia <em class="collection"></em></button>
+ </div>
+</main>
+<main id="game" hidden>
+ <nav class="bar"><div class="row"><button class="glass" data-action="atlas" aria-label="Atlas"><i data-i="book"></i><span id="score"></span></button><button class="glass" data-action="map" aria-label="Mapa"><i data-i="map"></i><span class="wide">Mapa</span></button></div>
+ <div class="row"><button class="glass round sound wide" data-action="audio" aria-label="Dźwięk"></button><button class="glass round" data-action="pause" aria-label="Pauza"><i data-i="pause"></i></button></div></nav>
+ <button id="taskBtn" class="glass" data-action="missions" aria-label="Odznaki badacza"><i data-i="star"></i><span id="stars"></span></button>
+ <div id="destination"></div><div id="sights"></div>
+ <button id="marker" data-action="look" aria-label="Spójrz na trop"><i data-i="arrow"></i><span></span></button>
+ <div id="tips"></div>
+ <div id="stick" aria-label="Poruszanie"><div></div></div>
+ <div id="keys"><kbd>W</kbd><kbd>S</kbd> Marsz <span>·</span><kbd>A</kbd><kbd>D</kbd> Skręt <span>·</span><kbd>E</kbd> Skok</div>
+ <button id="jump" data-action="jump" class="glass" aria-label="Skocz"><i data-i="jump"></i>Skok</button>
+ <button class="gold action" id="observe" data-action="observe"><i data-i="camera"></i><b>Aparat</b><kbd>Spacja</kbd></button>
+</main>
+<main id="lens" hidden>
+ <nav class="bar"><button class="glass" data-action="leave"><i data-i="back"></i>Wróć</button><button class="glass round" data-action="pause" aria-label="Pauza"><i data-i="pause"></i></button></nav>
+ <div id="frame"><i></i><i></i><i></i><i></i></div>
+ <div id="behavior"></div><div id="nature"></div><button id="call" data-action="call" class="glass"><i data-i="on"></i>Zawołaj<kbd>R</kbd></button><div id="lensKeys"><kbd>A</kbd> <kbd>D</kbd> Obróć kadr</div>
+ <div id="zoom"><button data-action="plus" aria-label="Przybliż"><i data-i="plus"></i></button><span>1×</span><button data-action="minus" aria-label="Oddal"><i data-i="minus"></i></button></div>
+ <button class="gold action" data-action="shoot" id="shoot"><i data-i="camera"></i><b>Zrób zdjęcie</b><kbd>Spacja</kbd></button>
+</main>
+<aside id="screen" hidden></aside><div id="toast" role="status" hidden></div><div id="flash"></div>
+<script src="./rekordy.js"></script>
+<script src="/js/edek-world.js"></script>
+<script src="./game.js" defer onerror="document.getElementById('load').textContent='Brakuje plików gry. Otwórz cały rozpakowany folder.'"></script>
+</body></html>

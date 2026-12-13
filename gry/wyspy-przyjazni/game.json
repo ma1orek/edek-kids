@@ -1,0 +1,23 @@
+{
+  "id": "wyspy-przyjazni",
+  "title": {
+    "pl": "Wyspy Przyjaźni",
+    "en": "Friendship Islands"
+  },
+  "description": {
+    "pl": "Skacz między wyspami, zbieraj gwiazdki i otwieraj mosty. Pokonaj 12 etapów z przyjacielem lub pomocnikiem sterowanym przez komputer.",
+    "en": "Jump between islands, collect stars and open bridges. Explore all 12 stages with a friend or a computer buddy."
+  },
+  "category": {
+    "pl": "Platformowe",
+    "en": "Platformer"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2200,
+  "accent": "#03655c",
+  "icon": "🌴",
+  "players": 2
+}

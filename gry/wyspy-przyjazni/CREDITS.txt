@@ -1,0 +1,69 @@
+Wyspy Przyjaźni • Edek Kids
+Oryginalna gra, muzyka proceduralna i geometria scen przygotowane dla Edek Kids. Model postaci Edka z materiałów projektu MERA, w wersji siatki zoptymalizowanej dla gry Podłoga to lawa. Fonty w /fonts/.
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+fflate
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+Panorama tropikalna z gry Edek Kids „Odlotowy Garaż”.
+Sceneria 3D • modele CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Quaternius • Medieval Village Pack • https://quaternius.com/packs/medievalvillage.html
+House_1, House_2 i Mill.
+Quaternius • Ultimate Nature Pack • https://quaternius.com/packs/ultimatenature.html
+CommonTree_4, PalmTree_1 i 4, Bush_2, BushBerries_1, Plant_3, Rock_4, Rock_Moss_3.
+Źródło plików GLB
+https://github.com/trebeljahr/quaternius-showcase/tree/e47a86cdc6a7c57ea8c8e515602953da2e24c50e/public/glb
+Foldery medieval_village_pack i nature_pack. Wykorzystano wyłącznie modele.
+
+Kenney • Pirate Kit 2.1 • https://kenney.nl/assets/pirate-kit
+Źródło archiwum https://opengameart.org/content/pirate-kit
+Modele ship-medium, boat-row-large, barrel, crate i paleta kolorów materiałów z zestawu.
+
+Panoramy kanionu, groty i lodowca wygenerowano za pomocą OpenAI ImageGen. Układy platform i dekoracje 3D przygotowano dla gry.
+Muzyka „Laguna” powstała dla Edek Kids z użyciem syntezatora instrumentów z projektu Odlotowy Garaż. Efekty dźwiękowe wykorzystują Web Audio. Okładka jest kadrem z gry.

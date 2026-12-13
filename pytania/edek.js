@@ -54,6 +54,14 @@ if (data) {
 if (one('#tools')) {
 const share = one('#share'), copy = one('#copy'), statusMessage = one('#status');
 const url = one('link[rel=canonical]').href;
+const filmMessage = one('#reading-note') || one('#blurb a[href="#quiz"]');
+// Read the destination at click time. Only the quiz anchor may travel with a link.
+function messageUrl() {
+  return filmMessage && location.hash === '#quiz' && one('#quiz') ? url + '#quiz' : url;
+}
+function familyMessage() {
+  return one('#blurb').textContent + '\n' + messageUrl();
+}
 function fallback(text = url) {
   const field = one('#address');
   field.value = text;
@@ -65,8 +73,14 @@ function fallback(text = url) {
 if (navigator.share) {
   share.hidden = false;
   share.addEventListener('click', async () => {
-    try { await navigator.share({title: document.title, url}); }
-    catch (error) { if (error.name !== 'AbortError') fallback(); }
+    const data = {title: document.title, url: messageUrl()};
+    if (filmMessage) data.text = one('#blurb').textContent;
+    statusMessage.textContent = '';
+    one('#address').hidden = true;
+    try { await navigator.share(data); }
+    catch (error) {
+      if (error?.name !== 'AbortError') fallback(data.text ? data.text + '\n' + data.url : data.url);
+    }
   });
 }
 async function copyText(text, message) {
@@ -77,6 +91,6 @@ async function copyText(text, message) {
   } catch { fallback(text); }
 }
 copy.addEventListener('click', () => copyText(url, 'Link skopiowany.'));
-one('#copy-blurb').addEventListener('click', () => copyText(one('#blurb').textContent + '\n' + url, 'Tekst z linkiem skopiowany.'));
+one('#copy-blurb').addEventListener('click', () => copyText(familyMessage(), filmMessage ? 'Wiadomość z linkami skopiowana.' : 'Tekst z linkiem skopiowany.'));
 one('#tools').hidden = false;
 }

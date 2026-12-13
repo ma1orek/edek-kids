@@ -1,0 +1,23 @@
+{
+  "id": "neon-drift",
+  "title": {
+    "pl": "NEON Drift",
+    "en": "Neon Drift"
+  },
+  "description": {
+    "pl": "Ścigaj się z Edkiem na trzech nocnych trasach. Łap gwiazdki, omijaj opony i puść drift, żeby odpalić turbo!",
+    "en": "Race with Edek on three night circuits. Collect stars, dodge tyres and release drift for a turbo boost!"
+  },
+  "category": {
+    "pl": "Wyścigi",
+    "en": "Racing"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 5000,
+  "accent": "#ff4026",
+  "icon": "🏁",
+  "players": 4
+}

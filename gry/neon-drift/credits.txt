@@ -1,0 +1,11 @@
+NEON Drift • EDEK World • 15
+Wersja internetowa | Web edition | 14.12.2026
+
+Projekt i wykonanie | Design and production
+MERA Robotics, EDEK World, Bartosz. Implementacja na zlecenie Bartosza w sesji Codex. Własny projekt auta Panther 15, układy tras, bramy, lampy, wieże, miasto, przeszkody, gwiazdy, efekty, interfejs, muzyka i synteza dźwięków. Prawa do materiałów projektu pozostają przy ich właścicielach. Brak licencji na publiczną dystrybucję całej gry.
+Edek, znak EDEK World, edek_model.py, ruchy.py oraz klient pokojów pochodzą z projektu właściciela. Użyte zgodnie z poleceniem w tym projekcie.
+Głos Edka | Edek voice: ElevenLabs eleven_v3, głos projektu kanal-edek. Polskie zakończenie pochodzi z pierwszych 1,17 s utworu 06_zgadywanka/glos/koniec.wav. Pozostałe pięć krótkich nagrań przygotowano dla tej gry. Dźwięki są osadzone lokalnie. Prawa do głosu i nagrań nie są udzielane odrębnie.
+
+Three.js 0.180.0, GLTFLoader, SkeletonUtils, BufferGeometryUtils • three.js authors, MIT. Zobacz three-LICENSE.txt.
+Lilita One • Juan Montoreano. Nunito • The Nunito Project Authors. Montserrat Black • The Montserrat Project Authors. Poppins ExtraBold • Indian Type Foundry, w geometrii napisu Edka. SIL Open Font License 1.1. Gra korzysta z zasobów platformy /fonts/ i /ew/. Teksty licencji Lilita i Nunito w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Blender 5.3, esbuild, Python, Playwright i FFmpeg są narzędziami produkcji. Nie są wymagane do gry.

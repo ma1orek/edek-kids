@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pl" data-ew-game="neon-drift">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#09091e">
+<title>NEON Drift | EDEK World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="preload" href="/ew/word.webp" as="image">
+<link rel="stylesheet" href="style.css?v=7ade0841e3">
+<link rel="canonical" href="https://edek.kids/gry/neon-drift/">
+<meta name="description" content="Ścigaj się z Edkiem na trzech nocnych trasach. Łap gwiazdy, omijaj opony i włącz turbo! Graj solo, we dwoje na jednym ekranie lub online w 2–4 osoby.">
+<meta property="og:url" content="https://edek.kids/gry/neon-drift/">
+<meta property="og:title" content="NEON Drift | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Ścigaj się z Edkiem na trzech nocnych trasach. Łap gwiazdy, omijaj opony i włącz turbo! Graj solo, we dwoje na jednym ekranie lub online w 2–4 osoby.">
+<meta property="og:image" content="https://edek.kids/gry/neon-drift/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=961378f64c"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="scene"></canvas><div id="fx"></div>
+<main id="ui"></main>
+<section id="layer" hidden></section><div id="caption" role="status" hidden></div>
+<div id="load"><img src="/ew/word.webp" alt="EDEK World"><b>NEON <em>DRIFT</em></b><i></i></div>
+<script src="app.js?v=8f2570f444" defer></script>
+<script>
+if(new URLSearchParams(location.search).get('gracze')==='2'&&!location.hash){
+ const local=()=>{
+  if(window.EWMatch?.ready){if(!window.EdekParty?.isOpen)document.getElementById('duo')?.click()}
+  else if(!document.getElementById('reload'))setTimeout(local,100)
+ }
+ local()
+}
+</script></body></html>

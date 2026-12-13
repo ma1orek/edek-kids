@@ -24,8 +24,8 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://edek.kids/#website","url":"https://edek.kids/","name":"EDEK Kids","inLanguage":["pl","en"],"description":"Polskie filmy edukacyjne z animowanym robotem Edkiem, czytanki i rodzinne quizy dla dzieci w wieku 3–7 lat.","publisher":{"@id":"https://edek.kids/#organization"}},{"@type":"Organization","name":"EDEK Kids","url":"https://edek.kids/","logo":"https://edek.kids/img/edek.jpg","sameAs":["https://www.youtube.com/@edekkids","https://www.tiktok.com/@edekkids","https://www.instagram.com/edekkids/","https://www.facebook.com/edekkids"],"@id":"https://edek.kids/#organization"}]}
 </script>
-<link rel="stylesheet" href="/kino.css?v=5">
-<link rel="stylesheet" href="/dzialy.css?v=8">
+<link rel="stylesheet" href="/kino.css?v=6">
+<link rel="stylesheet" href="/dzialy.css?v=9">
 <script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
 <link rel="stylesheet" href="/gry/gitara-edka/preview.css">
 <script defer src="/gry/gitara-edka/preview.js"></script>
@@ -91,6 +91,20 @@
   </div>
   <div class="featured">
    <div class="rides">
+    <div class="cover"><video class="preview race" data-src="/gry/turbo-wozek/podglad.mp4" poster="/gry/turbo-wozek/cover.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
+     <a class="to-game" href="/gry/turbo-wozek/" aria-label="Turbo Wózek"><span class="game-name">Turbo<br><em>Wózek</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
+     <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
+    </div>
+   </div>
+   <aside id="wozek-ranking">
+    <h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Ranking</span><span data-l="en">Leaderboard</span> <small>TOP 5</small></h3>
+    <p id="wozek-ek-status" role="status"><span data-l="pl">Szukam rekordów…</span><span data-l="en">Looking for records…</span></p>
+    <ol id="wozek-ek-leaders"></ol>
+    <a class="more" href="/gry/turbo-wozek/?ranking"><span data-l="pl">Pełny ranking</span><span data-l="en">All scores</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+   </aside>
+  </div>
+  <div class="featured">
+   <div class="rides">
     <div class="cover"><video class="preview race" data-src="/klipy/jazda.mp4" poster="/gry/turbo-deska/podglad.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" autoplay></video>
      <a class="to-game" href="/gry/turbo-deska/" aria-label="Turbo Deska"><span class="game-name">Turbo<br><em>Deska</em></span><span class="cta gold"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></span></a>
      <button class="stop" aria-label="Pauza / Pause" type="button" aria-pressed="false"></button>
@@ -144,6 +158,7 @@
  <div class="again"><a class="cta gold" href="/gry/farma-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>
  <script src="/js/ranking-names.js?v=4" defer></script>
  <script src="/js/turbo-ranking.js?v=k8" defer></script>
+ <script src="/js/wozek-ranking.js?v=1" defer></script>
 <section id="rolki"><div class="wrap"><div class="row"><h2><svg class="flower sun" viewBox="0 0 120 120" aria-hidden="true"><g fill="currentColor"><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(0.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(36.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(72.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(108.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(144.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(180.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(216.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(252.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(288.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(324.0 60 60)"/></g><g class="blink" fill="#17183c"><ellipse cx="50" cy="51" rx="4" ry="9"/><ellipse cx="71" cy="51" rx="4" ry="9"/></g><path d="M37 67C43 89 78 90 84 67" stroke="#17183c" fill="none" stroke-width="4.7" stroke-linecap="round"/></svg><span data-l="pl">Minuta z Edkiem</span><span data-l="en">Edek’s shorts</span></h2>
 <div class="all-reels"><a href="/rolki/" class="more"><span data-l="pl">Wszystkie rolki</span><span data-l="en" lang="en">All shorts</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><div class="arrows"><button aria-label="Wstecz / Back"><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button aria-label="Dalej / Next"><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div></div></div>
 <div class="shorts" id="shorty"></div></div></section>

@@ -5,34 +5,34 @@
 .sitemap a:hover{text-decoration:underline}
 footer details{margin-top:1.25em}
 .all-reels{display:flex;align-items:center;gap:clamp(20px,3vw,60px)}
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders){margin:1em -.4em;display:grid;gap:.34em}
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li,
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious,
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders){margin:1em -.4em;display:grid;gap:.34em}
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li,
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious,
 :is(#all-scores,#farm-all-scores,#dziki-all-scores) li{
  padding:.5em .7em;column-gap:.7em;border-radius:.76em;grid-template-columns:2em minmax(0,1fr) max-content
 }
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious{padding:.86em .78em;grid-template-columns:2.22em minmax(0,1fr) max-content}
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious+li{border:0}
-:is(#ek-leaders,#farm-ek-leaders,#all-scores,#farm-all-scores,#dziki-ek-leaders,#dziki-all-scores) li.mine{background:#d6f6cf;border-radius:.76em}
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) .spacious small{font-size:.8em;line-height:1.24}
-:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious strong{font-size:1.16em}
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious{padding:.86em .78em;grid-template-columns:2.22em minmax(0,1fr) max-content}
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious+li{border:0}
+:is(#ek-leaders,#farm-ek-leaders,#all-scores,#farm-all-scores,#wozek-ek-leaders,#dziki-ek-leaders,#dziki-all-scores) li.mine{background:#d6f6cf;border-radius:.76em}
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) .spacious small{font-size:.8em;line-height:1.24}
+:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious strong{font-size:1.16em}
 :is(#all-scores,#farm-all-scores,#dziki-all-scores) li{grid-template-columns:2em minmax(0,1fr) 5.2em 5.5em}
 :is(#scores,#farm-scores,#dziki-scores) .labels{padding-inline:.7em calc(.7em + 15px);column-gap:.7em;grid-template-columns:2em minmax(0,1fr) 5.2em 5.5em}
-:is(#ranking,#farm-ranking,#dziki-ranking) h3{font-size:clamp(26px,min(2.4vw,39px),39px)}
+:is(#ranking,#farm-ranking,#dziki-ranking,#wozek-ranking) h3{font-size:clamp(26px,min(2.4vw,39px),39px)}
 #farm-ranking h3{font-size:clamp(23px,min(2.08vw,34px),34px)}
-:is(#farm-ranking,#ranking,#dziki-ranking) h3 small{font:800 clamp(12px,1vw,17px)/1 Nunito,Arial,sans-serif}
+:is(#farm-ranking,#ranking,#dziki-ranking,#wozek-ranking) h3 small{font:800 clamp(12px,1vw,17px)/1 Nunito,Arial,sans-serif}
 .featured{grid-template-columns:minmax(0,1.88fr) minmax(0,1fr)}
 .rides{min-width:0}
 @media(min-width:761px) and (max-width:1000px){
  .featured{grid-template-columns:minmax(0,1.5fr) minmax(300px,1fr)}
- :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious{column-gap:.47em;padding:.75em .61em}
+ :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious{column-gap:.47em;padding:.75em .61em}
 }
 @media(max-width:760px){
  .featured{grid-template-columns:100%}
  .all-reels{gap:6px}.all-reels .more{max-width:none;white-space:nowrap}
  .all-reels .arrows{display:none}
  .all-reels a .arrow{display:none}
- :is(#ranking,#farm-ranking,#dziki-ranking) h3{font-size:27px}
+ :is(#ranking,#farm-ranking,#dziki-ranking,#wozek-ranking) h3{font-size:27px}
 }
 @media(max-width:600px){
  .mast.open nav .on-phone{grid-column:span 2;display:flex;justify-content:center;align-items:center;border-top:2px solid #17145117;font:800 16px/1.3 Nunito,sans-serif;padding:14px 0 6px}
@@ -44,9 +44,9 @@ footer details{margin-top:1.25em}
  :is(#all-scores,#farm-all-scores,#dziki-all-scores) li{padding-block:.65em}
 }
 @media(max-width:399px){
- :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious,:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li{padding:.73em .6em;column-gap:.5em;grid-template-columns:1.95em minmax(0,1fr) max-content}
- :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious b{width:1.85em}
- :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders) li.spacious strong{font-size:1.05em}
+ :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious,:is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li{padding:.73em .6em;column-gap:.5em;grid-template-columns:1.95em minmax(0,1fr) max-content}
+ :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious b{width:1.85em}
+ :is(#ek-leaders,#farm-ek-leaders,#dziki-ek-leaders,#wozek-ek-leaders) li.spacious strong{font-size:1.05em}
  #farm-ranking h3{font-size:23px}
  .all-reels .more{white-space:normal;max-width:7em}
 }

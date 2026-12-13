@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="pl">
+<html data-ew-game="misja-kosmos" lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#091c46">
-<title>Misja Kosmos | Gra 3D z Edkiem • EDEK Kids</title>
+<title>Misja Kosmos | Gra 3D z Edkiem • Edek World</title>
 <meta name="description" content="Zbuduj rakietę z Edkiem, zbieraj gwiazdki i poleć w stronę dziewięciu światów. Gra 3D na telefon i komputer, bez reklam.">
 <link rel="canonical" href="https://edek.kids/gry/misja-kosmos/">
 <meta property="og:url" content="https://edek.kids/gry/misja-kosmos/">
-<meta property="og:title" content="Misja Kosmos • EDEK Kids">
+<meta property="og:title" content="Misja Kosmos • Edek World">
 <meta property="og:description" content="Zbuduj rakietę z Edkiem, zbieraj gwiazdki i poleć w stronę dziewięciu światów.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
@@ -17,17 +17,17 @@
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script>
-<link rel="icon" href="/img/favicon.png">
+
+
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="./style.css">
-</head>
+<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script></head>
 <body>
 <canvas id="scene" aria-label="Rakieta Edka w 3D"></canvas>
 <main id="game">
 <div id="hangar" hidden>
  <div class="top">
-  <a class="circle" href="/gry/" aria-label="Wróć do gier"><i data-i="back"></i></a>
+  <a class="circle" href="/gry/" aria-label="Wróć do gier" data-ew-back="1"><i data-i="back"></i><img src="/ew/word.webp" alt="Edek World" class="ew-mark"></a>
   <div class="spacer"></div>
   <button id="ranking" class="pill" aria-label="Profil i ranking" title="Profil i ranking"><i data-i="trophy"></i><span id="best"></span></button>
   <div class="pill stars"><i data-i="star"></i><span id="bank"></span></div>

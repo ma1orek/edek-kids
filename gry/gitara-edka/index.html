@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="pl">
+<html data-ew-game="gitara-edka" lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#15052f">
-<title>Gitara Edka | Edek Kids</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffcb16' d='M10 1h10l-6 8h7L4 23l5-11H4Z'/%3E%3C/svg%3E">
+<title>Gitara Edka | Edek World</title>
+
 <link rel="stylesheet" href="./style.css">
 <link rel="apple-touch-icon" href="./pick192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -21,13 +21,13 @@ if(location.protocol.startsWith('http')){
 <meta name="description" content="Zagraj z Edkiem na gitarze. Trafiaj nuty, układaj melodie i wyzwij znajomych na pojedynek. Na telefonie dotykaj znaków, na komputerze użyj D, F, J, K.">
 <meta property="og:url" content="https://edek.kids/gry/gitara-edka/">
 <meta property="og:locale" content="pl_PL">
-<meta property="og:title" content="Gitara Edka | Edek Kids">
+<meta property="og:title" content="Gitara Edka | Edek World">
 <meta property="og:description" content="Zagraj koncert, złap rytm i pobij mój wynik!">
 <meta property="og:image" content="https://edek.kids/gry/gitara-edka/cover.webp">
 <meta property="og:image:width" content="1920">
 <meta property="og:image:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<script defer src="https://merarobotics.com/mera-site.js"></script></head>
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
 <body data-view="home" data-boot>
 <div id="boot" role="status">Stroję gitarę…</div>
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -36,7 +36,7 @@ if(location.protocol.startsWith('http')){
  <a href="/gry/" id="exit" class="pill" aria-label="Gry"><i data-i="back"></i><span>Gry</span></a>
  <button id="back" class="pill" aria-label="Wróć" hidden><i data-i="back"></i><span>Wróć</span></button>
  <button id="pause" class="pill" hidden aria-label="Pauza"><i data-i="pause"></i><span>Pauza</span></button>
- <img id="brand" class="brand" alt="Edek Kids" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NDYiIGhlaWdodD0iMjUwIiB2aWV3Qm94PSItNCAtNyA0NDYgMjUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkVERUsgS2lkcyI+CiA8dGl0bGU+RURFSyBLaWRzPC90aXRsZT4KIDxkZWZzPgogIDxwYXRoIGlkPSJuYW1lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xOSA1aDgzdjI4SDU1djhoNDF2MjdINTV2OGg0OXYyOUgxOVpNMTEyIDVoNDZjMzggMCA2MSAxOSA2MSA1MHMtMjMgNTAtNjEgNTBoLTQ2Wm0zNiAyOXY0MmgxMWMxNCAwIDIzLTggMjMtMjFzLTktMjEtMjMtMjFaTTIyNiA1aDgzdjI4aC00N3Y4aDQxdjI3aC00MXY4aDQ5djI5aC04NVpNMzE5IDVoMzZ2MzRsMzEtMzRoMzdsLTM5IDQ0IDQyIDU2aC00M2wtMjMtMzEtNSA2djI1aC0zNloiLz4KIDwvZGVmcz4KIDxnIGZpbGw9IiNmZmYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHVzZSBocmVmPSIjbmFtZSIvPjx1c2UgaHJlZj0iI25hbWUiIHk9IjYiLz48L2c+CiA8dXNlIGhyZWY9IiNuYW1lIiBmaWxsPSIjMWQxYjNhIi8+CiA8ZyBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBwYWludC1vcmRlcj0ic3Ryb2tlIGZpbGwiPgogIDxwYXRoIGZpbGw9IiNmZjNiNmIiIGQ9Im01MiAxMzIgMzItNSA1IDM0IDI5LTM5IDM0LTUtMzQgNDggNDggNTAtMzggNS0yOC0zMC01IDcgNCAyNS0zMiA1WiIvPgogIDxwYXRoIGZpbGw9IiNmZmIwMDAiIGQ9Im0xNzMgMTQxIDI4IDMtOCA3NC0zMS0zWiIvPjxlbGxpcHNlIGZpbGw9IiNmZmIwMDAiIGN4PSIxODcuNSIgY3k9IjEyMSIgcng9IjE4LjgiIHJ5PSIxNiIvPgogIDxwYXRoIGZpbGw9IiMyYmI4ZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0ibTI2MSAxMTkgMzAtMyAxMCAxMDEtMzAgMy0uOC03Yy01IDYtMTIgOS0yMSAxMC0yMCAyLTM2LTEzLTM4LTM1LTItMjMgMTEtNDEgMzEtNDMgOS0xIDE2IDEgMjIgNlptLTcgNTBjLTggMC0xMyA3LTEyIDE2czcgMTUgMTUgMTRjOC0xIDEyLTggMTEtMTZzLTYtMTUtMTQtMTRaIi8+CiAgPHBhdGggZmlsbD0iIzNlY2Y2ZSIgZD0iTTM4MyAxNTVxLTEzLTExLTMzLTEzYy0yMi0zLTM3IDUtMzkgMjEtNCAzMCA0MiAyNSA0MCAzNC0uNiA1LTIxIDItMzctMTFsLTEyIDE5cTEzIDEzIDM4IDE2YzIyIDMgMzktNCA0MS0yMSA0LTI5LTQzLTI1LTQxLTM0IDEtNSAyMiAwIDMyIDhaIi8+CiA8L2c+Cjwvc3ZnPg0K" width="438" height="238">
+ <img id="brand" class="brand" alt="Edek World" src="/ew/word.webp" width="438" height="238">
  <div class="spacer"></div>
  <button id="world" class="pill" aria-label="Profil i ranking"><i data-i="cup"></i><span>Profil i ranking</span></button>
  <button id="sound" class="pill" aria-label="Wycisz"><i data-i="volume"></i></button>

@@ -95,7 +95,7 @@ function mount(){
  shadow=host.attachShadow({mode:'open'})
  shadow.innerHTML=`<link rel="stylesheet" href="./world.css"><style>[hidden]{display:none!important}</style>
  <button class="mini" id="mini" aria-label="Profil i liga" hidden>🏆 Liga</button><div class="toast" hidden></div>
- <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="/img/edek-kids.svg" alt="Edek Kids"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
+ <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="/ew/word.webp" alt="Edek World"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
  <nav>${[['league','Liga','trophy'],['profile','Profil','person'],['room','Pokój','home'],['share','Wynik','share']].map(([id,label,i])=>`<button data-tab="${id}">${icon(i)}${label}</button>`).join('')}</nav>
  <main></main><footer><a href="/gry/">${icon('game')} Wróć do gier</a><small></small></footer></section></dialog>`
  document.body.append(host)
@@ -170,7 +170,7 @@ function profile(){
  <button data-act="clips">Powtórki z gry • ${captureEnabled?'włączone':'wyłączone'}</button><p>W nowych grach ostatnie sekundy z planszy są przechowywane w pamięci na tym urządzeniu. Udostępniasz je samodzielnie.</p>`
 }
 function room(){
- view.innerHTML=`<h2>Pokój Edka</h2><div class="room" style="--c:${skins[p.skin][1]}"><div class="stars"></div><div class="shelf">${[0,1,2,3].map(i=>p.shelf[i]?`<button data-act="shelf" data-id="${p.shelf[i]}" title="Zdejmij • ${games[p.shelf[i]].title}">${games[p.shelf[i]].item}</button>`:'<span>+</span>').join('')}</div><img src="/img/edek-kids.svg" alt="Edek z kontrolerem"><b>${alias(p.nick)}</b></div>
+ view.innerHTML=`<h2>Pokój Edka</h2><div class="room" style="--c:${skins[p.skin][1]}"><div class="stars"></div><div class="shelf">${[0,1,2,3].map(i=>p.shelf[i]?`<button data-act="shelf" data-id="${p.shelf[i]}" title="Zdejmij • ${games[p.shelf[i]].title}">${games[p.shelf[i]].item}</button>`:'<span>+</span>').join('')}</div><img src="/ew/word.webp" alt="Edek z kontrolerem"><b>${alias(p.nick)}</b></div>
  <p id="hint">Zdobądź pierwszy dodatni wynik w grze, by odblokować pamiątkę. Kliknij ją, aby postawić na półce lub zdjąć.</p>
  <div class="items">${data.map(([id,n])=>`<${p.stars.includes(id)?'button':'a'} ${p.stars.includes(id)?'data-act="shelf" data-id="'+id+'"':'href="/gry/'+id+'/"'} class="${p.shelf.includes(id)?'active':''}"><span>${games[id].item}</span>${n}<small>${p.shelf.includes(id)?'Na półce':p.stars.includes(id)?'Ustaw':'+ Zagraj'}</small></${p.stars.includes(id)?'button':'a'}>`).join('')}</div>`
 }

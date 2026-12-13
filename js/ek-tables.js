@@ -93,7 +93,7 @@ function list(k,tab,data,limit,detail=false){
 }
 const host=dom('div');host.id='ek-board-root';document.body.append(host)
 const root=host.attachShadow({mode:'open'})
-root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small>EDEK WORLD</small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a href="/wyniki/"></a></footer></dialog>'
+root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a href="/wyniki/"></a></footer></dialog>'
 const $=s=>root.querySelector(s), dialog=$('dialog')
 let current,tab,seq=0
 $('#close').onclick=()=>dialog.close()
@@ -169,7 +169,7 @@ async function update(card){
   status.hidden=data.rows.length>0
   status.textContent=status.hidden?'':t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!')
  }catch{
-  status.hidden=false;status.textContent=t('Nie udało się odświeżyć.','Could not update.')
+  status.hidden=false;status.textContent=t('Ranking jest teraz niedostępny. Możesz grać dalej.','Scores are unavailable. You can still play.')
  }finally{view.busy=false}
 }
 const observer=new IntersectionObserver(items=>{for(const {target,isIntersecting} of items){cards.get(target).active=isIntersecting;if(isIntersecting)update(target)}},{rootMargin:'280px'})

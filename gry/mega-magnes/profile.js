@@ -95,7 +95,7 @@ function mount(){
  shadow=host.attachShadow({mode:'open'})
  shadow.innerHTML=`<link rel="stylesheet" href="./profile.css"><style>[hidden]{display:none!important}</style>
  <button class="mini" id="mini" aria-label="Profil i liga" hidden>🏆 Liga</button><div class="toast" hidden></div>
- <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="/img/edek-kids.svg" alt="Edek Kids"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
+ <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="/ew/word.webp" alt="Edek World"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
  <nav>${[['league','Liga','trophy'],['profile','Profil','person'],['room','Pokój','home'],['share','Wynik','share']].map(([id,label,i])=>`<button data-tab="${id}">${icon(i)}${label}</button>`).join('')}</nav>
  <main></main><footer><a href="/gry/">${icon('game')} Wróć do gier</a><small></small></footer></section></dialog>`
  document.body.append(host)

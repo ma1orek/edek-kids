@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="pl">
+<html data-ew-game="glebia" lang="pl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#041d42">
 <title>Edek i Ocean Światła</title>
-<link rel="icon" href="./cover.webp"><link rel="canonical" href="https://edek.kids/gry/glebia/">
-<meta name="description" content="Uratuj Lumi w podwodnej grze 3D. Zbieraj gwiazdki, przepływaj przez bramy i odkryj 12 map. W Oceanarium obejrzysz zwierzęta z bliska."><meta property="og:title" content="Edek i Ocean Światła | Edek Kids">
+<link rel="canonical" href="https://edek.kids/gry/glebia/">
+<meta name="description" content="Uratuj Lumi w podwodnej grze 3D. Zbieraj gwiazdki, przepływaj przez bramy i odkryj 12 map. W Oceanarium obejrzysz zwierzęta z bliska."><meta property="og:title" content="Edek i Ocean Światła | Edek World">
 <meta property="og:image" content="https://edek.kids/gry/glebia/cover.webp"><meta property="og:url" content="https://edek.kids/gry/glebia/">
 <meta property="og:description" content="Uratuj Lumi w podwodnej grze 3D. Zbieraj gwiazdki, przepływaj przez bramy i odkryj 12 map. W Oceanarium obejrzysz zwierzęta z bliska.">
 <style>@font-face{font-family:Bay;src:url(./latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF;font-weight:900;font-display:swap}
@@ -416,7 +416,7 @@ button svg,button i,a svg,a i{pointer-events:none}
 }
 @media(max-width:350px){.ppRow>div{gap:7px}#diagram .ppGoal{gap:3px}#diagram kbd{width:19px;height:19px}}
 </style>
-<script defer src="https://merarobotics.com/mera-site.js"></script></head>
+<script defer src="https://merarobotics.com/mera-site.js"></script><link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"></head>
 <body>
 <canvas id="sea" aria-label="Podwodna wyprawa Edka"></canvas>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
@@ -450,7 +450,7 @@ button svg,button i,a svg,a i{pointer-events:none}
 <div id="load">Zanurzamy się…</div>
 <main id="ui" hidden>
 <section id="home">
-<div id="homeLeft" class="left"><a class="chip return" href="/gry/"><i data-icon="back"></i>Gry</a>
+<div id="homeLeft" class="left"><a class="chip return" href="/gry/" data-ew-back="1"><i data-icon="back"></i>Gry<img src="/ew/word.webp" alt="Edek World" class="ew-mark"></a>
 <button id="aquarium" aria-label="Oceanarium" class="chip"><i data-icon="fish-icon"></i>Oceanarium</button></div>
 <div id="title">
 <h1 aria-label="Edek i Ocean Światła">

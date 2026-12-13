@@ -299,7 +299,7 @@ function mount(){
  .ghost,.pills span{background:#ffffff1a;color:white;font-size:14px}
  .pills span{padding:9px 13px;border-radius:14px}
  [role=status]{font-size:14px;color:#ffe997;margin-top:8px}
- </style><dialog><header><div><small>EDEK WORLD</small>${t('Prywatny pokój','Private room')}</div></header><main></main><div role="status"></div></dialog>`
+ </style><dialog><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small>${t('Prywatny pokój','Private room')}</div></header><main></main><div role="status"></div></dialog>`
  modal=shadow.querySelector('dialog');pane=shadow.querySelector('main')
  const close=button('×',()=>modal.close(),'ghost');close.setAttribute('aria-label',t('Zamknij','Close'));shadow.querySelector('header').append(close)
  draw()

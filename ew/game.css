@@ -1,0 +1,32 @@
+/* Edek World · retain the game's original menu and its visibility rules */
+html[data-ew-game] img[src="/ew/word.webp"]{object-fit:contain;aspect-ratio:2}
+html[data-ew-game] :is(#brand,.brand,#mark,.stamp):has(>img[src="/ew/word.webp"]){background:none!important;border:none!important;box-shadow:none!important;padding:0!important;gap:0;filter:drop-shadow(0 3px 4px #04184250);width:fit-content;max-width:32vw}
+html[data-ew-game] :is(#brand,.brand,#mark,.stamp):has(>img[src="/ew/word.webp"])>img[src="/ew/word.webp"]{width:var(--ew-size,clamp(74px,min(14vw,17vh),134px))!important;height:auto!important;max-width:100%;margin:0!important;object-fit:contain;display:block;position:static;transform:none}
+html[data-ew-game] .ew-mark{width:clamp(72px,min(16vw,17vh),128px);height:auto;vertical-align:middle}
+html[data-ew-game] img#brand[src="/ew/word.webp"]{object-fit:contain;max-width:29vw;height:auto;width:clamp(70px,min(16vw,16vh),130px)}
+html[data-ew-game] [data-ew-back]{background:none!important;border:0!important;box-shadow:none!important;border-radius:12px!important;font-size:0!important;width:auto!important;gap:3px!important;padding:0 2px!important;filter:drop-shadow(0 2px 3px #02093380)}
+html[data-ew-game] [data-ew-back]>:not(img){display:none}
+html[data-ew-game] [data-ew-back] img{width:clamp(68px,min(19vw,14vh),114px)!important;height:auto!important;display:block!important}
+html[data-ew-game=turbo-wozek] .eyebrow img,html[data-ew-game=kaucjomat] span.brand .ew-mark,html[data-ew-game=dino-wyprawa] .stamp .ew-mark{width:clamp(62px,min(15vw,12vh),98px)!important;vertical-align:middle}
+html[data-ew-game=kaucjomat] .logo .brand{margin-inline:auto}
+html[data-ew-game=bar-mleczny] .brand,html[data-ew-game=edek-craft] .badge small{--ew-size:66px}
+html[data-ew-game=edek-craft] .badge small img{width:62px}
+html[data-ew-game=quiz-edka] .brand{--ew-size:clamp(64px,min(13vw,14vh),108px)}
+html[data-ew-game=edek-geo] .brand{--ew-size:clamp(70px,min(15vw,14vh),106px)}
+html[data-ew-game=robot-rush] .brand,html[data-ew-game=laboratorium] .brand{--ew-size:clamp(54px,min(15vw,14vh),108px)}
+html[data-ew-game=lody-gigant] #brand{width:auto!important}
+html[data-ew-game=odlotowy-garaz] #head>a:first-child:after{filter:drop-shadow(0 1px 3px #0e184c50)}
+html[data-ew-game=kontra-ges] img#brand[src="/ew/word.webp"]{height:auto;align-self:center}
+@media (max-width:540px){
+ html[data-ew-game=kontra-ges] img#brand[src="/ew/word.webp"]{display:block;width:60px}
+ html[data-ew-game=turbo-wozek] .eyebrow img{width:70px!important}
+}
+
+/* Tight phone headers */
+@media(max-width:540px){
+ html[data-ew-game=kontra-ges] #bar{gap:5px}
+ html[data-ew-game=kontra-ges] #bar .pill:not(.audio){font-size:clamp(11px,3.05vw,14px);padding:0 .55em;gap:3px}
+ html[data-ew-game=kontra-ges] #bar img#brand{margin:0;width:clamp(48px,14vw,62px)}
+ html[data-ew-game=mega-magnes] #profile{font-size:clamp(11px,3.15vw,14px);padding-inline:.65em}
+ html[data-ew-game=mega-magnes] [data-ew-back] img{width:clamp(55px,17vw,80px)!important}
+}

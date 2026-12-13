@@ -57,7 +57,7 @@ const clips=[t('Kokarda','Bow'),t('Gwiazdka','Star'),t('Kwiat','Flower'),t('Serc
 const scene=$('scene'),ctx=scene.getContext('2d',{alpha:false})
 let c=ctx
 const canvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h})
-const img=src=>Object.assign(new Image(),{src}),robot=img('edek.webp'),logo=img('edek-kids.png')
+const img=src=>Object.assign(new Image(),{src}),robot=img('edek.webp'),logo=img('/ew/word.webp')
 const save=(x=0,y=0,r=0,w=1,h=w)=>{c.save();c.translate(x,y);if(r)c.rotate(r);if(w!==1||h!==1)c.scale(w,h)}
 const end=()=>c.restore()
 function fill(f,s,w){if(f){c.fillStyle=f;c.fill()}if(s){c.lineJoin=c.lineCap='round';c.lineWidth=w;c.strokeStyle=s;c.stroke()}}

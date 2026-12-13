@@ -14,6 +14,7 @@ const games={
  'mega-magnes':['Mega Magnes','pkt',3570],
  'gitara-edka':['Gitara Edka','pkt',1720],
  'misja-kosmos':['Misja Kosmos','m',24660],
+ 'odlot':['ODLOT','pkt',4200],
  'odlotowy-garaz':['Odlotowy Garaż','m',210],
  'kontra-ges':['Edek kontra Gęś','pkt',980],
  'podloga-to-lawa':['Podłoga to lawa','m',39],
@@ -40,12 +41,6 @@ const t=(pl,eng)=>en()?eng:pl
 const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]
 const num=n=>n.toLocaleString(en()?'en-GB':'pl-PL')
 const dom=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt!=null)a.textContent=txt;if(cls)a.className=cls;return a}
-const fallback=(k,i)=>{
- const seed=Object.keys(games).indexOf(k)+Math.floor(Date.now()/86400000)
- const scale=[.86,.62,.35][i]+((seed*19+37*i)%11)/100
- const nick=['Olek','Maja','Leo','Zosia','Nela','Filip','Tomek','Sara','Lena','Antek','Max','Ada','Ola']
- return {name:nick[(seed*5+4*i)%nick.length]+(3+((seed+9)*(i+4))%85),bot:true,score:Math.max(1,Math.floor((k==='farma-edka'?7:games[k][2])*scale))}
-}
 const official=k=>!!games[k][3]
 const main=k=>official(k)?'official':'best'
 function legacyName(kind,n){
@@ -65,7 +60,7 @@ async function load(k,tab){
    return {...r,scoreTotal:r.score,bot:!!bot,name,mine:mine===r.badge,score:kind==='dziki'?(tab==='metres'?r.metres:r.boars):kind==='farma'?r.totalWins??r.wins:r.score}
   })
   const actual=rows.filter(v=>!v.bot)
-  return {rows:actual.length?actual:rows}
+  return {rows:actual}
  }
  const result=await api.leaders(k,tab==='week'?'week':'all')
  return tab==='last'?{rows:result.latest||[]}:result
@@ -73,19 +68,17 @@ async function load(k,tab){
 function list(k,tab,data,limit,detail=false){
  const farm=k==='farma-edka',verified=tab==='official',distance=tab==='metres',last=tab==='last'
  const board=dom('ol')
- const sample=!last&&!data.rows.length
- const rows=sample?[0,1,2].map(i=>fallback(k,i)):data.rows.slice(0,limit)
+ const rows=data.rows.slice(0,limit)
  if(detail&&data.own&&data.rank>limit)rows.push({...data.own,index:data.rank})
  for(const [i,row] of rows.entries()){
   const li=dom('li',null,row.mine?'mine':'')
   const label=dom('span',row.name)
   const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k))
-  if(row.bot)label.append(dom('small',t('GRACZ','PLAYER'),'ek-bot'))
   if(row.mine&&detail)label.append(dom('small',t('Ty','You'),'ek-you'))
   if(detail){
    let extra=''
    if(last)extra=new Date(row.at).toLocaleString(en()?'en-GB':'pl-PL',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+(farm?' · '+(row.level?t('Poziom ','Level ')+row.level:t('Puchar','Cup'))+(row.won?t(' · Wygrana',' · Win'):t(' · Koniec rundy',' · Round over')):'')
-   else if(farm&&verified&&!row.bot)extra=t('Poziomy ','Levels ')+row.wins+t(' · Mapy ',' · Maps ')+row.maps+' · '+num(row.scoreTotal||row.points||0)+' '+unit(k)
+   else if(farm&&verified)extra=t('Poziomy ','Levels ')+row.wins+t(' · Mapy ',' · Maps ')+row.maps+' · '+num(row.scoreTotal||row.points||0)+' '+unit(k)
    else if(distance&&row.boars!=null)extra=num(row.boars)+' '+unit(k)
    else if(verified&&row.metres!=null)extra=num(row.metres)+' m'
    if(extra)label.append(dom('small',extra,'ek-sub'))
@@ -139,8 +132,8 @@ async function show(k,type=main(k)){
  try{
   const data=await load(k,tab)
   if(id!==seq||!dialog.open)return
-  const demo=!data.rows.length&&tab!=='last'||data.rows.some(x=>x.bot)
-  msg.textContent=demo?t('Wyniki pokazowe. Zagraj, żeby otworzyć ranking!','Sample scores. Play to start the leaderboard!'):
+  msg.textContent=!data.rows.length&&tab==='week'?t('W tym tygodniu nikt jeszcze nie zagrał.','No scores this week yet.'):
+   !data.rows.length&&tab!=='last'?t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!'):
    tab==='last'?data.rows.length?t('Ostatnie rozgrywki, także poniżej rekordu.','Recent rounds, including scores below a personal best.'):t('Tu zobaczysz nowe rozgrywki.','New rounds will appear here.'):
    tab==='official'&&k==='farma-edka'?t('Wygrane na planszach, także powtórki. 20 różnych poziomów tworzy mapę.','Story wins including repeats. 20 different levels make a map.'):
    data.rank?t('Twoje miejsce','Your place')+' · '+data.rank+' / '+data.total:
@@ -169,9 +162,8 @@ async function update(card){
   const data=await load(k,main(k))
   view.data=data
   ol.replaceChildren(...list(k,main(k),data,Number(ol.dataset.limit)||3).children)
-  const demo=!data.rows.length||data.rows.every(row=>row.bot)
-  status.hidden=!demo
-  status.textContent=demo?t('Wyniki pokazowe','Sample scores'):''
+  status.hidden=data.rows.length>0
+  status.textContent=status.hidden?'':t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!')
  }catch{
   status.hidden=false;status.textContent=t('Nie udało się odświeżyć.','Could not update.')
  }finally{view.busy=false}

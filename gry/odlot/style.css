@@ -319,3 +319,11 @@ nav>*{pointer-events:auto}
  .result h1{font-size:23px}
 }
 @media(prefers-reduced-motion:reduce){.titleArt{animation:none}}
+#sync{display:flex;align-items:center;justify-content:center;gap:.45em;margin:4px auto;font:800 clamp(12px,1.9vmin,16px)/1.2 Nun;color:#114890}
+#sync:before{content:"";width:.58em;height:.58em;background:#2986ea;border-radius:50%}
+#sync[data-sync=saved]{color:#05664f}
+#sync[data-sync=saved]:before{background:#08b27a;box-shadow:0 0 0 3px #14bb8933}
+#sync[data-sync=pending]{color:#874400}
+#sync[data-sync=pending]:before{background:#f29204}
+@media(max-height:610px){.result:has(#sync) .total{margin:0 auto}.result:has(#sync) .totals{margin:5px auto}#sync{margin:2px auto}}
+@media(max-width:360px){#od .best em{font-size:clamp(13px,4.55vw,16px)}#od .best b{letter-spacing:.7px}}

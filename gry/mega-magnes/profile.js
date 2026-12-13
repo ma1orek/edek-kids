@@ -95,7 +95,7 @@ function mount(){
  shadow=host.attachShadow({mode:'open'})
  shadow.innerHTML=`<link rel="stylesheet" href="./profile.css"><style>[hidden]{display:none!important}</style>
  <button class="mini" id="mini" aria-label="Profil i liga" hidden>🏆 Liga</button><div class="toast" hidden></div>
- <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="./mark.png" alt="Edek Kids"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
+ <dialog aria-label="Edek World"><section><header><a href="/gry/" aria-label="Wszystkie gry"><img src="/img/edek-kids.svg" alt="Edek Kids"></a><strong id="bank"></strong><button class="cross" aria-label="Zamknij" data-act="close">${icon('x')}</button></header>
  <nav>${[['league','Liga','trophy'],['profile','Profil','person'],['room','Pokój','home'],['share','Wynik','share']].map(([id,label,i])=>`<button data-tab="${id}">${icon(i)}${label}</button>`).join('')}</nav>
  <main></main><footer><a href="/gry/">${icon('game')} Wróć do gier</a><small></small></footer></section></dialog>`
  document.body.append(host)
@@ -235,7 +235,7 @@ async function sharePane(){
  view.innerHTML=`<h2>${entry.best?'Nowy rekord!':'Twój wynik'}</h2><div class="clip"><canvas width="720" height="1280"></canvas><div><h3>${esc(title)}</h3><p>${esc(entry.detail)}</p><p>${entry.reward?'+'+entry.reward+' 🪙 '+(entry.bonus?' • Misja ukończona':''):''}</p>
  <button class="yellow" id="image" disabled>Zapisz kartę</button><button id="movie" hidden>Stwórz rolkę</button><button id="link" ${local?'hidden':''}>Kopiuj wyzwanie</button><button id="native" hidden>${icon('share')} Udostępnij</button><p id="msg"></p></div></div><p>${local?'Poproś dorosłego o pomoc w udostępnieniu karty.':'Wynik jest udostępniany bez nicku.'}</p>`
  const c=view.querySelector('canvas'),button=id=>view.querySelector('#'+id),msg=button('msg')
- const [img,logo]=await Promise.all([art(meta.art),art('./mark.png')])
+ const [img,logo]=await Promise.all([art(meta.art),art('/img/edek-kids.svg')])
  if(rev!==stage)return
  draw(c,entry,img,logo)
  const png=await new Promise(r=>c.toBlob(r))

@@ -12,7 +12,7 @@ html[lang=pl] [lang=en],html[lang=en] [lang=pl],[hidden]{display:none!important}
 .wrap{width:min(89%,1320px);margin:auto}
 header,header nav,.row,.actions,.facts,footer{display:flex;align-items:center;gap:22px}
 header,footer,.facts{justify-content:space-between}
-header{height:104px;position:relative;z-index:2}header img{width:112px;filter:drop-shadow(0 3px 4px #07123a80)}
+header{height:104px;position:relative;z-index:2}header img{width:112px}
 header nav{border-radius:100px;padding:8px 11px 8px 26px;background:#050e2aca;border:1px solid #ffffff3d;font-size:16px;box-shadow:0 6px 12px #06133838}
 header nav button{border-radius:40px;padding:9px 13px;background:#fff2;font-size:14px}
 .hero{isolation:isolate;position:relative;padding-bottom:102px;overflow:hidden;background:var(--color)}

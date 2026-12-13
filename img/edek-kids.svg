@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="250" viewBox="-4 -7 446 250" role="img" aria-label="EDEK Kids">
+ <title>EDEK Kids</title>
+ <defs>
+  <path id="name" fill-rule="evenodd" d="M19 5h83v28H55v8h41v27H55v8h49v29H19ZM112 5h46c38 0 61 19 61 50s-23 50-61 50h-46Zm36 29v42h11c14 0 23-8 23-21s-9-21-23-21ZM226 5h83v28h-47v8h41v27h-41v8h49v29h-85ZM319 5h36v34l31-34h37l-39 44 42 56h-43l-23-31-5 6v25h-36Z"/>
+ </defs>
+ <g fill="#fff" stroke="#fff" stroke-width="18" stroke-linejoin="round"><use href="#name"/><use href="#name" y="6"/></g>
+ <use href="#name" fill="#1d1b3a"/>
+ <g stroke="white" stroke-width="10" stroke-linejoin="round" paint-order="stroke fill">
+  <path fill="#ff3b6b" d="m52 132 32-5 5 34 29-39 34-5-34 48 48 50-38 5-28-30-5 7 4 25-32 5Z"/>
+  <path fill="#ffb000" d="m173 141 28 3-8 74-31-3Z"/><ellipse fill="#ffb000" cx="187.5" cy="121" rx="18.8" ry="16"/>
+  <path fill="#2bb8ff" fill-rule="evenodd" d="m261 119 30-3 10 101-30 3-.8-7c-5 6-12 9-21 10-20 2-36-13-38-35-2-23 11-41 31-43 9-1 16 1 22 6Zm-7 50c-8 0-13 7-12 16s7 15 15 14c8-1 12-8 11-16s-6-15-14-14Z"/>
+  <path fill="#3ecf6e" d="M383 155q-13-11-33-13c-22-3-37 5-39 21-4 30 42 25 40 34-.6 5-21 2-37-11l-12 19q13 13 38 16c22 3 39-4 41-21 4-29-43-25-41-34 1-5 22 0 32 8Z"/>
+ </g>
+</svg>

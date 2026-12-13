@@ -81,7 +81,7 @@ const asset=src=>new Promise(resolve=>{
 })
 let art
 function loadArt(){
- return art??=Promise.all([asset('/img/edek-kids.png'),asset('/gry/'+slug+'/'+game.photo),document.fonts.load('800 32px nunito','Pobij mój wynik!').catch(()=>{})])
+ return art??=Promise.all([asset('/img/edek-kids.svg'),asset('/gry/'+slug+'/'+game.photo),document.fonts.load('800 32px nunito','Pobij mój wynik!').catch(()=>{})])
 }
 function paint(canvas,data,logo,pic,t=0,movie=false,challenge=false){
  const c=canvas.getContext('2d',{alpha:false}),w=720,h=1280

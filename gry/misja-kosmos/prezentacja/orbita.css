@@ -96,7 +96,7 @@ dialog div{margin-top:10px}dialog button{font-size:30px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 
-header>img,footer>img{filter:drop-shadow(1.7px 0 white) drop-shadow(-1.7px 0 white) drop-shadow(0 1.7px white) drop-shadow(0 -1.7px white)}
+header>img,footer>img{filter:none}
 h1 span{padding:0 .12em .025em 0;margin-right:-.12em}
 .banner h1{font-size:66px}
 .banner .intro{padding-top:151px}
@@ -119,5 +119,5 @@ h1 span{padding:0 .12em .025em 0;margin-right:-.12em}
 @media(max-width:700px){.hero{background:linear-gradient(to bottom,transparent 58%,#060f2d 99%) center top/min(100vw,530px) min(100vw,530px) no-repeat,url(pion.webp) center top/min(100vw,530px) auto no-repeat,#060f2d}}
 
 /* edek.kids: logo jako link do strony głównej, stopka z kontaktem */
-header>a>img{display:block;filter:drop-shadow(1.7px 0 white) drop-shadow(-1.7px 0 white) drop-shadow(0 1.7px white) drop-shadow(0 -1.7px white)}
+header>a>img{display:block;filter:none}
 footer{flex-wrap:wrap}footer a:not(.yellow){color:inherit}footer .firma{opacity:.8}

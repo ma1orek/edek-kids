@@ -337,7 +337,7 @@ body.webgl[data-view=play] #shade{background:none}
 @media (max-width:355px){.caption span{display:none}}
 /* Edek Kids mark on the navigation bar and each local dialog. */
 header{align-items:center}
-.brand{height:var(--bar);width:auto;min-width:0;object-fit:contain;pointer-events:none;filter:drop-shadow(1.4px 0 white) drop-shadow(-1.4px 0 white) drop-shadow(0 1.5px white) drop-shadow(0 -1.5px white) drop-shadow(0 3px 4px #160427ad)}
+.brand{height:var(--bar);width:auto;min-width:0;object-fit:contain;pointer-events:none;filter:none}
 #brand{margin-inline:.38em}
 #dialog h2{display:flex;align-items:center;justify-content:center;gap:.45em;font-size:clamp(20px,min(7.5vw,4.2vh),35px)}
 #dialog .brand{height:1.04em;flex:none}

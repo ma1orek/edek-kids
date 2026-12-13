@@ -388,7 +388,7 @@ body:has(.overlay:not([hidden])) #speech{display:none}
 #guide.ready{color:#ffeb86;border-color:#ffe26a}
 
 /* Title art and the loading sequence share assets. */
-.kids{display:block;width:clamp(112px,17vmin,207px);height:auto;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 4px 0 #091e43)}
+.kids{display:block;width:clamp(112px,17vmin,207px);height:auto;filter:none}
 .titleArt{display:block;width:100%;height:auto;filter:drop-shadow(0 .55vmin 0 #07193269) drop-shadow(0 .5vmin .52vmin #052d5366)}
 #load{isolation:isolate;z-index:5;overflow:hidden;padding:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#18dec7 0%,#047da9 44%,#082d59 90%)}
 #load::before{content:'';position:absolute;inset:-25vmax;background:repeating-conic-gradient(#ffffff0e 0deg 10deg,transparent 11deg 21deg);animation:rays 82s linear infinite;z-index:-1}

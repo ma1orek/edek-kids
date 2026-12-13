@@ -33,6 +33,10 @@ function render(){
  const expandedRows=order==='metres'?distance:last
  status.hidden=last.length>0&&!fail
  feed.hidden=expandedRows.length>0&&!fail
+ if(!fail&&!boars&&last.length&&last.every(x=>window.edekComputerName?.(farm?'farm':'turbo',x))){
+  status.hidden=feed.hidden=false
+  status.textContent=feed.textContent=pl?'Wyniki pokazowe':'Sample scores'
+ }
  let myId=-1
  try{myId=boars?parseInt(JSON.parse(localStorage.getItem('edek.dziki.profile')),10):parseInt(localStorage.getItem(farm?'EdekKids.Farma.Profile1':'EdekKids.Turbo.Badge2'),10)}catch{}
  const own=expandedRows.findIndex(x=>x.badge===myId)
@@ -56,7 +60,7 @@ function render(){
    return li
   }
   const computer=window.edekComputerName?.(farm?'farm':'turbo',x)
-  item('b',i+1);item('span',computer?computer+' · BOT':x.nick||alias(x.badge))
+  item('b',i+1);item('span',computer?computer+(pl?' · GRACZ':' · PLAYER'):x.nick||alias(x.badge))
   if(expanded)item('small',farm?fmt(x.wins):fmt(x.metres)+' m')
   else if(last.length<=3){
    const sub=document.createElement('small')

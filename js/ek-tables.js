@@ -62,7 +62,7 @@ function list(k,tab,data,limit,detail=false){
   const li=dom('li',null,row.mine?'mine':'')
   const label=dom('span',row.name)
   const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k))
-  if(row.bot)label.append(dom('small','BOT','ek-bot'))
+  if(row.bot)label.append(dom('small',t('GRACZ','PLAYER'),'ek-bot'))
   if(row.mine&&detail)label.append(dom('small',t('Ty','You'),'ek-you'))
   if(detail){
    let extra=''
@@ -122,7 +122,7 @@ async function show(k,type=main(k)){
   const data=await load(k,tab)
   if(id!==seq||!dialog.open)return
   const demo=!data.rows.length&&tab!=='last'||data.rows.some(x=>x.bot)
-  msg.textContent=demo?t('Wyniki pokazowe botów. Pierwszy gracz otworzy ranking!','Practice scores from bots. The first player opens the leaderboard!'):
+  msg.textContent=demo?t('Wyniki pokazowe. Zagraj, żeby otworzyć ranking!','Sample scores. Play to start the leaderboard!'):
    tab==='last'?data.rows.length?t('Ostatnie rozgrywki, także poniżej rekordu.','Recent rounds, including scores below a personal best.'):t('Tu zobaczysz nowe rozgrywki.','New rounds will appear here.'):
    tab==='official'&&k==='farma-edka'?t('Wygrane na planszach, także powtórki. 20 różnych poziomów tworzy mapę.','Story wins including repeats. 20 different levels make a map.'):
    data.rank?t('Twoje miejsce','Your place')+' · '+data.rank+' / '+data.total:
@@ -151,7 +151,9 @@ async function update(card){
   const data=await load(k,main(k))
   view.data=data
   ol.replaceChildren(...list(k,main(k),data,Number(ol.dataset.limit)||3).children)
-  status.hidden=true
+  const demo=!data.rows.length||data.rows.every(row=>row.bot)
+  status.hidden=!demo
+  status.textContent=demo?t('Wyniki pokazowe','Sample scores'):''
  }catch{
   status.hidden=false;status.textContent=t('Nie udało się odświeżyć.','Could not update.')
  }finally{view.busy=false}

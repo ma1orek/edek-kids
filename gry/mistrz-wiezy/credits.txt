@@ -1,0 +1,8 @@
+Mistrz Wieży | Tower Master • EDEK World • 2026
+Projekt gry, modele warsztatu, budynków, dźwigu, przyrządów i wind, animacje oraz dźwięk stworzono dla EDEK World w sesji nr 22 (Codex, MERA Robotics).
+Model Edka i jego przeguby pochodzą z edek3d/edek_model.py i ruchy.py, materiałów właściciela projektu. Znak EDEK World pochodzi z /ew/word.webp. Prawa do tych materiałów zachowuje właściciel.
+Trójwymiarowa scena w Three.js r180. Symulacja przekroju wieży w Planck.js 1.4.2 (MIT). Autorzy i pełne licencje w licenses.txt.
+Fonty Lilita One i Nunito w pakiecie EDEK World (SIL OFL 1.1). Licencje /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+
+Głos Edka | Edek's voice
+ElevenLabs, głos projektu kanal-edek, model eleven_v3. Lokalnie zapisane kwestie PL i EN. Wykorzystano nagrania z odcinków 06_zgadywanka (koniec) i eo_domino (bach). Pozostałe wypowiedzi nagrano na potrzeby tej gry. Pliki nie są przeznaczone do niezależnego rozpowszechniania.

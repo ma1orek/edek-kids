@@ -1,0 +1,23 @@
+{
+  "id": "mistrz-wiezy",
+  "title": {
+    "pl": "Mistrz Wieży",
+    "en": "Tower Master"
+  },
+  "description": {
+    "pl": "Zbuduj najwyższą wieżę w pracowni Edka! Sprawdź wagę piętra, uwzględnij wiatr i wyceluj.",
+    "en": "Build the tallest tower in Edek’s workshop! Check each floor’s weight, watch the wind and aim."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "dm",
+    "en": "dm"
+  },
+  "target": 130,
+  "accent": "#B34426",
+  "icon": "🏗️",
+  "players": 4
+}

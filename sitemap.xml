@@ -279,6 +279,7 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+<<<<<<< Updated upstream
     <loc>https://edek.kids/gry/odlotowy-garaz/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
@@ -288,6 +289,21 @@
   </url>
   <url>
     <loc>https://edek.kids/gry/odlotowy-garaz/prywatnosc/</loc>
+=======
+    <loc>https://edek.kids/gry/kontra-ges/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/kontra-ges/zwiastun/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/podloga-to-lawa/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://edek.kids/gry/podloga-to-lawa/zwiastun/</loc>
+>>>>>>> Stashed changes
     <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

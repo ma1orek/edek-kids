@@ -6,7 +6,7 @@
 
 - [Filmy](https://edek.kids/filmy/) pokazują bajki edukacyjne, piosenki i rozdziały filmów.
 - [Gitara Edka](https://edek.kids/gry/gitara-edka/) to gra rytmiczna z własnym studiem muzycznym.
-- [Gry](https://edek.kids/gry/) to [Turbo Wózek](https://edek.kids/gry/turbo-wozek/), [Turbo Deska](https://edek.kids/gry/turbo-deska/), [Dziki do lasu!](https://edek.kids/gry/dziki-do-lasu/), [Farma Edka](https://edek.kids/gry/farma-edka/) i osobne rankingi.
+- [Gry](https://edek.kids/gry/) to [Turbo Wózek](https://edek.kids/gry/turbo-wozek/), [Turbo Deska](https://edek.kids/gry/turbo-deska/), [Dziki do lasu!](https://edek.kids/gry/dziki-do-lasu/), [Farma Edka](https://edek.kids/gry/farma-edka/) i osobne rankingi, a także [Edek kontra Gęś](https://edek.kids/gry/kontra-ges/) (solo lub we dwoje, wyniki tylko na urządzeniu, [zwiastun](https://edek.kids/gry/kontra-ges/zwiastun/)) i [Podłoga to lawa](https://edek.kids/gry/podloga-to-lawa/) (solo lub we dwoje, rekord tylko na urządzeniu, [zwiastun](https://edek.kids/gry/podloga-to-lawa/zwiastun/)).
 - [Zabawy](https://edek.kids/zabawy/) to quizy, czytanki i pomysły na wspólną zabawę.
 - [Rolki](https://edek.kids/rolki/) zawierają krótkie odpowiedzi Edka na pytania dzieci.
 - [Dla rodziców](https://edek.kids/dla-rodzicow/) podpowiada, co obejrzeć i jak pobawić się razem w 1, 5 lub 15 minut.

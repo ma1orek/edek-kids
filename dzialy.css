@@ -238,3 +238,23 @@ footer details{margin-top:1.25em}
  .boar-run .game-name{font-size:clamp(33px,10.5vw,51px)}
  #dziki-scores .scores-top h3{font-size:clamp(20px,6.1vw,30px)}
 }
+
+/* Karty nowych gier bez rankingu online (Edek kontra Gęś) */
+.game-note{position:relative;background:var(--cream);border-radius:var(--radius);color:var(--ink);padding:clamp(21px,2.1vw,38px);display:flex;flex-flow:column;justify-content:space-between;align-items:stretch;gap:.9em}
+.game-note h3{display:flex;align-items:center;font-size:clamp(26px,min(2.4vw,39px),39px)}
+.game-note h3 .symbol{width:1em;height:1em;transform:rotate(-8deg)}
+.game-note h3 small{font:800 clamp(12px,1vw,17px)/1 Nunito,Arial,sans-serif}
+.game-note p{margin:auto 0;color:#51486a;line-height:1.4;text-wrap:pretty}
+.game-note .cta{align-self:center;align-items:center;font-size:clamp(19px,1.5vw,28px)}
+.game-note .cta small{font:800 .66em/1 Nunito,Arial,sans-serif;background:#a60e3854;border-radius:20px;padding:.3em .55em}
+.game-note .more{display:flex;align-items:center;justify-content:center;padding-top:.85em;border-top:2px solid #1f204414;color:#5033b5}
+.goose-chase .game-name{font-size:clamp(50px,5.25vw,96px);text-shadow:0 .075em #13365a}
+.goose-chase .game-name em{font-size:.8em;letter-spacing:-.04em}
+.goose-chase .to-game{background:linear-gradient(90deg,rgba(14,32,70,.74),transparent 60%)}
+@media(min-width:761px){.game-note{min-height:clamp(320px,26vw,457px);font-size:clamp(15px,1.3vw,24px)}}
+@media(max-width:760px){.game-note{padding:1.4em}.game-note h3{font-size:27px}}
+@media(max-width:500px){.goose-chase .game-name{font-size:clamp(33px,10.5vw,51px)}}
+.lava-run .game-name{font-size:clamp(50px,5.25vw,96px);text-shadow:0 .075em #4a1530}
+.lava-run .game-name em{color:#ffb12e;font-size:1.15em}
+.lava-run .to-game{background:linear-gradient(90deg,rgba(60,14,40,.74),transparent 60%)}
+@media(max-width:500px){.lava-run .game-name{font-size:clamp(33px,10.5vw,51px)}}

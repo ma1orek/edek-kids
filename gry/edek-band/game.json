@@ -1,0 +1,23 @@
+{
+  "id": "edek-band",
+  "title": {
+    "pl": "EDEK Band",
+    "en": "EDEK Band"
+  },
+  "description": {
+    "pl": "Zagraj z Edkiem w studiu nagrań. Wybierz instrument i złap rytm w trzech utworach!",
+    "en": "Jam with Edek in the recording studio. Pick an instrument and find the beat in three songs!"
+  },
+  "category": {
+    "pl": "Muzyka",
+    "en": "Music"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2100,
+  "accent": "#ed603e",
+  "icon": "🎵",
+  "players": 4
+}

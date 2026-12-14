@@ -1,0 +1,14 @@
+EDEK Parkour • 04 • EDEK World • 2026
+Postać, logo i biblioteka ruchów Edka / Character, logo and base motion library: EDEK World, materiały właściciela projektu. edek3d/edek_model.py, edek3d/ruchy.py, plecak i napis EDEK z Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1).
+Oryginalne modele dachów i mechanizmów, oprogramowanie, animacje i dźwięk / Original rooftop and clockwork meshes, game, animation and sound: opracowano w tej sesji dla EDEK World. Blender 5.3, Three.js, Web Audio.
+Osiem nagrań Edka / Eight Edek voice clips: ElevenLabs eleven_v3, głos EDEK, wygenerowane lokalnie na potrzeby projektu, PL i EN. Oryginalna melodia pozytywki / Original music box melody.
+Three.js r180, MIT. See three-LICENSE.txt.
+Lilita One, Juan Montoreano / Nunito, Nunito Project Authors, SIL OFL 1.1. /fonts/lilita-one-LICENSE.txt /fonts/nunito-LICENSE.txt
+EdekParty and /ew/word.webp: EDEK World. No third-party game content.
+Barlow Condensed ExtraBold, The Barlow Project Authors. SIL OFL 1.1 • Barlow-LICENSE.txt
+Poly Haven (CC0, https://polyhaven.com/license)
+Kloppenheim 06 (Pure Sky) • Greg Zaal, Jarod Guest • https://polyhaven.com/a/kloppenheim_06_puresky
+Concrete Floor 02 • Rob Tuytel • https://polyhaven.com/a/concrete_floor_02
+Concrete Wall 004 • Charlotte Baglioni, Dario Barresi • https://polyhaven.com/a/concrete_wall_004
+Blue Metal Plate • Rob Tuytel • https://polyhaven.com/a/blue_metal_plate
+EDEK Kids • oficjalny znak z edek.kids / brand assets by EDEK Kids. EDEK Parkour • autorski logotyp wektorowy do gry / original vector lettering made for this game.

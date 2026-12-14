@@ -1,0 +1,23 @@
+{
+  "id": "edek-parkour",
+  "title": {
+    "pl": "EDEK Parkour",
+    "en": "Edek Parkour"
+  },
+  "description": {
+    "pl": "Ścigaj się po dachach miasta olbrzymów. Zdobądź klucz i nakręć pozytywkę!",
+    "en": "Race across the rooftops of the city of giants. Find the key and wind up the music box!"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "players": 4,
+  "target": 2900,
+  "accent": "#ff513d",
+  "icon": "⭐"
+}

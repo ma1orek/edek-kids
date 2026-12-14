@@ -5,8 +5,8 @@
     "en": "Mower"
   },
   "description": {
-    "pl": "Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.",
-    "en": "A mowing simulator with Edek. Steer around flower beds, carve EDEK into stadium turf and draw your own pattern on the lawn."
+    "pl": "Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie. Graj solo lub wspólnie w grupie od 2 do 5 osób.",
+    "en": "A mowing simulator with Edek. Steer around flower beds, carve EDEK into stadium turf and draw your own pattern on the lawn. Play solo or mow together in a team of 2 to 5."
   },
   "category": {
     "pl": "Symulacja",
@@ -18,6 +18,6 @@
   },
   "target": 800,
   "accent": "#caef68",
-  "players": 1,
-  "online": false
+  "players": 5,
+  "online": true
 }

@@ -6,16 +6,18 @@
 <meta name="theme-color" content="#153d32">
 <title>Kosiarka | EDEK World</title>
 <link rel="canonical" href="https://edek.kids/gry/kosiarka/">
-<meta name="description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.">
+<meta name="description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie. Graj solo lub wspólnie w grupie od 2 do 5 osób.">
 <meta property="og:url" content="https://edek.kids/gry/kosiarka/">
 <meta property="og:title" content="Kosiarka | EDEK World">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.">
+<meta property="og:description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie. Graj solo lub wspólnie w grupie od 2 do 5 osób.">
 <meta property="og:image" content="https://edek.kids/gry/kosiarka/cover.webp">
 <link rel="icon" href="/ew/icon.webp">
 <link rel="stylesheet" href="club.css?v=73edd4e920">
 <script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
-<style>#solo{grid-column:1/-1}</style>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=28561af4e7"></script>
 </head>
 <body>
 <canvas id="view"></canvas>
@@ -27,7 +29,7 @@
  <svg viewBox="0 0 310 26" fill="currentColor"><path d="M1 7L139 12L144 17L5 12ZM309 7L171 12L166 17L305 12ZM156 23Q152 5 169 1Q158 14 156 23M154 24Q150 15 139 5Q154 6 154 24M159 23Q169 10 178 17Z"/></svg></div>
  <div id="rail">
  <div id="course"><button id="prev" class="turn"><i></i></button><div id="destination"><div id="patch"></div><div id="ticket"><small id="serial"></small><b id="name"></b><button id="best"></button></div></div><button id="next" class="turn"><i></i></button></div>
- <div class="actions"><button id="solo" class="go"></button><button id="online" hidden class="team"></button></div>
+ <div class="actions"><button id="solo" class="go"></button><button id="online" class="team"></button></div>
  </div>
  <div id="kit"><i></i><div><small></small><b></b></div></div>
 </main>

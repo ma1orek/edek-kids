@@ -1,0 +1,29 @@
+LOTNISKO / AIRPORT | EDEK World 07
+Projekt autorski, kod symulacji, animacje gestów i pojazdów, terminal, walizki, miasto i góry, płyta, oświetlenie, deszcz, znaki PL/EN oraz efekty dźwiękowe przygotowane na potrzeby tej gry.
+Postać i marka EDEK World, głos Edka oraz logo EDEK World należą do projektu Bartosza i zespołu MERA Robotics. Oryginał Blender edek_model.py, wariant Edek('pusta') z gestami opartymi na ruchy.py. Identyfikacja LOTNISKO / AIRPORT to autorskie litery oraz grafika samolotu i smugi wykonane wektorowo na potrzeby gry.
+Wersja 2. Autorskie malowanie EDEK AIR i oznaczenia, zaprojektowane w grze na geometrii modeli CC0. Dodatkowe modele przygotowane w Blenderze 5.3 w Obsluga.blend i ground.glb obejmują przenośnik rolkowy, przewody paliwowe, pachołek, tablicę pasa i wiatrowskaz. Dźwięki przyziemienia, zgody na kołowanie, tankowania i startu realizuje Web Audio.
+
+Modele / 3D assets
+tevy, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Import z GLB, rozpakowanie tekstur, zmiana rozdzielczości i ponowny eksport w Blenderze 5.3. W grze m.in. dynamiczna zmiana barw i położenia części.
+Aircraft Hangar • https://tevy.dev/models/aircraft-hangar • https://tevy.dev/models/aircraft-hangar/v2/lod1.glb
+Passenger Stairs Truck • https://tevy.dev/models/airstair-truck • https://tevy.dev/models/airstair-truck/v1/lod1.glb
+Baggage Tractor and Carts • https://tevy.dev/models/baggage-tractor • https://tevy.dev/models/baggage-tractor/v1/lod1.glb
+Airport Control Tower • https://tevy.dev/models/control-tower • https://tevy.dev/models/control-tower/v2/lod1.glb
+Circuit Floodlight Mast • https://tevy.dev/models/floodlight-mast • https://tevy.dev/models/floodlight-mast/v1/lod1.glb
+Aircraft Fuel Truck • https://tevy.dev/models/fuel-truck • https://tevy.dev/models/fuel-truck/v1/lod1.glb
+Passenger Boarding Bridge • https://tevy.dev/models/jet-bridge • https://tevy.dev/models/jet-bridge/v2/lod1.glb
+Twin-Jet Airliner • https://tevy.dev/models/narrowbody-airliner • https://tevy.dev/models/narrowbody-airliner/v1/lod0.glb
+Aircraft Pushback Tug • https://tevy.dev/models/pushback-tug • https://tevy.dev/models/pushback-tug/v1/lod1.glb
+Regional Turboprop • https://tevy.dev/models/regional-turboprop • https://tevy.dev/models/regional-turboprop/v1/lod1.glb
+
+Dźwięk / Audio
+Głos Edka z lokalnych nagrań ElevenLabs PL i EN. Bez syntezy w czasie gry.
+EDEK Geo, nagrania close, look i record (eleven_v3), zgodnie z wykazem właściciela.
+Traktor Edka, nagrania 5 (Brawo! / Well done!). PL z wcześniejszego nagrania Edka, EN z puli gry.
+Pozostałe efekty powstają lokalnie przez Web Audio.
+
+Silnik / Engine
+Three.js r187 z GLTFLoader, MIT. Tekst licencji w licenses.txt.
+Nunito i Lilita One z katalogu EDEK World /fonts/, SIL Open Font License 1.1. Teksty w nunito-LICENSE.txt i lilita-one-LICENSE.txt.
+Klient EdekParty jest częścią lokalnego EDEK World. Brak kodu i zasobów z filmów referencyjnych lub innych symulatorów.

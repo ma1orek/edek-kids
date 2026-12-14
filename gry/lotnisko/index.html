@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl" data-ew-game="lotnisko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#101829">
+<title>Symulator lotniska 3D z Edkiem | EDEK World</title>
+<meta name="description" content="Symulator lotniska 3D z Edkiem. Kieruj samolotami z wieży, zlecaj odprawę i załadunek bagażu, rozbuduj terminal. Graj solo lub online w 2–5 osób." data-pl="Symulator lotniska 3D z Edkiem. Kieruj samolotami z wieży, zlecaj odprawę i załadunek bagażu, rozbuduj terminal. Graj solo lub online w 2–5 osób." data-en="A 3D airport simulator with Edek. Direct planes from the tower, manage check-in and baggage loading, and expand your terminal. Play solo or online with 2–5 players.">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="apron.css?v=6f7663b678">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#boot"></script>
+<link rel="canonical" href="https://edek.kids/gry/lotnisko/">
+<meta property="og:url" content="https://edek.kids/gry/lotnisko/">
+<meta property="og:title" content="Symulator lotniska 3D z Edkiem | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Symulator lotniska 3D z Edkiem. Kieruj samolotami z wieży, zlecaj odprawę i załadunek bagażu, rozbuduj terminal. Graj solo lub online w 2–5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/lotnisko/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=586cf426e3"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="scene"></canvas><div id="pins"></div>
+<div id="menu"><div id="brand"><img id="word" src="/ew/word.webp" alt="EDEK World"><img id="title" src="logo-pl.svg" alt="Lotnisko"></div>
+<div id="sign">
+<div id="routeTitle"></div><div id="stage"></div>
+<nav><button id="solo"></button><button id="online"></button><button id="help">?</button></nav>
+</div></div>
+<header><div id="status"></div>
+<div id="tools"><button id="language"></button><button id="sound"></button><button id="speed" hidden></button><button id="cam"></button><button id="pause">Ⅱ</button></div></header>
+<div id="handoff" hidden></div><main id="deck" hidden><div id="board"></div><section id="control"></section></main>
+<div id="note" role="status"></div><button id="voice" hidden></button>
+<div id="screen" hidden><article></article></div>
+<div id="boot"><b>EDK ▸ 07</b><progress id="progress" max="13" value="0"></progress></div>
+<script src="game.js?v=8510aa917a"></script>
+</body></html>

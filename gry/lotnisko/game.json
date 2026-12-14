@@ -1,0 +1,27 @@
+{
+  "id": "lotnisko",
+  "title": {
+    "pl": "Lotnisko",
+    "en": "Airport"
+  },
+  "description": {
+    "pl": "Symulator lotniska 3D z Edkiem. Kieruj samolotami z wieży, zlecaj odprawę i załadunek bagażu, rozbuduj terminal. Graj solo lub online w 2–5 osób.",
+    "en": "A 3D airport simulator with Edek. Direct planes from the tower, manage check-in and baggage loading, and expand your terminal. Play solo or online with 2–5 players."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "accent": "#ff782e",
+  "icon": "✈",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

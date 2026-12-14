@@ -1,0 +1,12 @@
+SATYSFAKCJA ASMR / SATISFACTION ASMR • EDEK World 37, 14.12.2026
+Projekt gry, autorskie modele przyrządów i mebli, ruch materiałów, ilustracje, liternictwo na folii i synteza dźwięków warsztatu • EDEK World.
+Edek • MERA Robotics, edek3d/edek_model.py, model pusta. Znak EDEK World i nagrania projektu pozostają własnością uprawnionych. Warianty głosowe pl-good.mp3 i en-good.mp3 z zatwierdzonego zestawu Galaretkowe Edki, głos Edka ElevenLabs eleven_v3. Pliki lokalne.
+Poly Haven • CC0 1.0, https://polyhaven.com/license
+Binder Notebook • DaDrood • https://polyhaven.com/a/binder_notebook • model importowany do Blendera i spakowany z mapami PBR
+Potted Plant 01 • Rico Cilliers • https://polyhaven.com/a/potted_plant_01 • model importowany do Blendera, zmniejszona siatka i mapy
+Studio Small 09 • Sergej Majboroda • https://polyhaven.com/a/studio_small_09 • oświetlenie HDR
+Wood Table 001 • Dimitrios Savva (zdjęcia), Rico Cilliers (obróbka) • https://polyhaven.com/a/wood_table_001 • mapy diffuse, normal, roughness
+Three.js 0.183.2, GLTFLoader, HDRLoader, BufferGeometryUtils • MIT • https://github.com/mrdoob/three.js • LICENSE-three.txt
+Lilita One i Nunito • SIL Open Font License • licencje w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+Filmy referencyjne użyte wyłącznie do analizy. Nie są zawarte w grze.
+Autorskie logo ASMR, 12 motywów ilustracji, warianty materiałów, kompozycje i reguły dwóch dodatkowych serii • EDEK World. Nowe obiekty korzystają z oryginalnej biblioteki Atelier.blend.

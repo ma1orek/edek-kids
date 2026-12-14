@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl" data-ew-game="satysfakcja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#201942">
+<meta name="description" content="Relaksujący symulator 3D z Edkiem. Odklej folię, nawlecz perły i zagraj na harfie. Odkryj 30 czynności i 12 wzorów solo lub razem w pokoju dla 2 do 4 osób.">
+<meta name="description" lang="en" content="A relaxing 3D simulator with Edek. Peel foil, thread pearls and play a harp. Explore 30 activities and 12 designs solo or in a room for 2 to 4 players.">
+<title>Satysfakcja ASMR • EDEK World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="studio.css?v=a4cef48101">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#boot"></script>
+<link rel="canonical" href="https://edek.kids/gry/satysfakcja/">
+<meta property="og:url" content="https://edek.kids/gry/satysfakcja/">
+<meta property="og:title" content="Satysfakcja ASMR | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Relaksujący symulator 3D z Edkiem. Odklej folię, nawlecz perły i zagraj na harfie. Odkryj 30 czynności i 12 wzorów solo lub razem w pokoju dla 2 do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/satysfakcja/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=ee18c74570"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="workshop.js?v=f27cf17e2f"></script>
+</head>
+<body>
+<canvas id="world" aria-label="Satysfakcja"></canvas>
+<header hidden>
+<img src="/ew/word.webp" alt="EDEK World">
+<div id="stats" hidden><span id="counter"></span><b id="task"></b><span id="pct"></span><i></i></div>
+<nav><button id="lang"></button><button id="sound"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z M16 8q4 4 0 8 M19 5q6 7 0 14"/></svg></button><button id="help">?</button><button hidden id="pause"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14 M16 5v14"/></svg></button></nav>
+</header>
+<div id="glow"></div>
+<section id="home" hidden>
+<button id="pattern"><i></i><span></span></button>
+<div id="actions"><button id="album"><svg viewBox="0 0 24 24"><path d="M5 3h16v18H5z M3 7h4 M3 12h4 M3 17h4 M11 8h6 M11 12h4"/></svg><span></span></button><button id="solo"></button><button id="online"></button></div>
+<div id="label"></div>
+</section>
+<div id="hands"></div>
+<div id="hint" hidden><i></i></div><div id="key" hidden></div>
+<section id="instruction" hidden><div id="team"></div><strong id="tip"></strong><small id="keys"></small></section>
+<button id="voice" aria-live="polite" hidden></button>
+<div id="boot"><b></b><i></i></div>
+<dialog id="paper"><div id="contents"></div></dialog>
+</body></html>

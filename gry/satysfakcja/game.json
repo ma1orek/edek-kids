@@ -1,0 +1,28 @@
+{
+  "id": "satysfakcja",
+  "title": {
+    "pl": "Satysfakcja ASMR",
+    "en": "Satisfaction ASMR"
+  },
+  "description": {
+    "pl": "Relaksujący symulator 3D z Edkiem. Odklej folię, nawlecz perły i zagraj na harfie. Odkryj 30 czynności i 12 wzorów solo lub razem w pokoju dla 2 do 4 osób.",
+    "en": "A relaxing 3D simulator with Edek. Peel foil, thread pearls and play a harp. Explore 30 activities and 12 designs solo or in a room for 2 to 4 players."
+  },
+  "category": {
+    "pl": "Relaks",
+    "en": "Relaxing"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 500,
+  "accent": "#633fb4",
+  "players": 1,
+  "onlinePlayers": 4,
+  "online": {
+    "min": 2,
+    "max": 4
+  },
+  "icon": "🫧"
+}

@@ -1,0 +1,7 @@
+{
+ "id":"supermarket",
+ "title":{"pl":"SUPERMARKET","en":"Supermarket"},
+ "description":{"pl":"Rodzinny symulator supermarketu. Rozłóż 12 produktów w dziale owoców, lodówkach i spiżarni. Obsłuż dwie kasy i przygotuj napoje w barze.","en":"A family supermarket simulator. Stock 12 products across fruit stands, fridges and pantry shelves. Work both tills and prepare drinks at the juice bar."},
+ "category":{"pl":"Symulacja","en":"Simulation"},
+ "unit":{"pl":"pkt","en":"pts"},"target":2100,"accent":"#143464","players":1,"online":{"min":2,"max":5}
+}

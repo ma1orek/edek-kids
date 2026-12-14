@@ -2,6 +2,7 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "supermarket": [5,"Supermarket","Supermarket"],
     "fabryka-zabawek": [4,"Fabryka zabawek","Toy Factory"],
     "chowany": [5,"Chowany","Prop Hideout"],
     "policjanci-i-zlodzieje": [20,"Policjanci i złodzieje","Cops and Robbers"],
@@ -150,7 +151,7 @@
     tile.href = room(slug)
     tile.dataset.names = normal(pl+' '+en)
     tile.dataset.players = max
-    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : (slug === 'fabryka-zabawek' || slug === 'policjanci-i-zlodzieje') && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
+    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : (slug === 'supermarket' || slug === 'fabryka-zabawek' || slug === 'policjanci-i-zlodzieje') && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
     const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
     tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
       '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)

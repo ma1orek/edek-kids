@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>SUPERMARKET | Edek World</title><link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="sklep.css?v=590a5c01d9">
+<script src="/ew/ew-start.js?v=cad2265ef0" data-loader="#load,#loading,#loader,body.loading"></script>
+<link rel="canonical" href="https://edek.kids/gry/supermarket/">
+<meta name="description" content="Rodzinny symulator supermarketu. Rozłóż 12 produktów na półkach i w lodówkach, przygotuj napoje w barze i obsłuż dwie kasy. Zagraj solo lub w ekipie do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/supermarket/">
+<meta property="og:title" content="Supermarket | EDEK World">
+<meta property="og:description" content="Rodzinny symulator supermarketu. Rozłóż 12 produktów na półkach i w lodówkach, przygotuj napoje w barze i obsłuż dwie kasy. Zagraj solo lub w ekipie do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/supermarket/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=4839176aba"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<section id="menu">
+ <img id="ew" alt="Edek World" src="/ew/word.webp">
+ <div id="brand">
+  <h1 id="sign" aria-label="Supermarket">
+   <svg viewBox="0 0 640 339" role="img" aria-label="Supermarket">
+    <defs>
+     <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff69b"/><stop offset=".48" stop-color="#ffe73b"/><stop offset="1" stop-color="#ffab18"/></linearGradient>
+     <linearGradient id="ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#ffffff"/><stop offset="1" stop-color="#c5f8ff"/></linearGradient>
+     <linearGradient id="cart" x1="0" x2=".28" y1="0" y2="1"><stop stop-color="#8ffefa"/><stop offset=".5" stop-color="#1addea"/><stop offset="1" stop-color="#0793f5"/></linearGradient>
+     <path id="gleam" d="M0 -27Q4 -6 21 0Q5 5 0 25Q-4 5 -22 0Q-5 -6 0 -27" fill="#ffef44" stroke="#122149" stroke-width="6" stroke-linejoin="round"/>
+     <g id="type"><text x="237" y="130" font-size="144" textLength="405" lengthAdjust="spacingAndGlyphs" transform="rotate(-2 237 130)">SUPER</text><text x="317" y="256" font-size="149" textLength="556" lengthAdjust="spacingAndGlyphs">MARKET</text></g>
+    </defs>
+    <g transform="rotate(-3 320 169)" stroke-linejoin="round" stroke-linecap="round">
+     <g transform="translate(446 10) rotate(9 77 69)" stroke="#112452" stroke-width="9">
+      <path fill="#fa4d50" d="M51 40C17 16 6 55 27 89H84C102 60 91 23 51 40Z"/>
+      <path d="M52 39Q17 36 22 11Q43 8 52 39M54 38Q55 8 97 9Q93 41 54 38Z" fill="#62de56"/>
+      <path d="M76 66L84 21H113L118 34V72" fill="#fffdf3"/><path d="M84 21L92 9H106L113 21Z" fill="#43b4ff"/>
+      <path d="M143 50L124 117Q122 125 110 125H24" fill="none" stroke-width="16"/>
+      <path d="M14 65H129L121 102H33Z" fill="url(#cart)"/>
+      <path d="M129 65L140 38H161" stroke-width="14" fill="none"/>
+      <path d="M47 77L51 91M72 77V91M98 77L95 91" stroke-width="6"/>
+      <circle cx="42" cy="133" r="13" fill="#fff"/><circle cx="105" cy="133" r="13" fill="#fff"/>
+     </g>
+     <g text-anchor="middle" font-family="Lilita" font-weight="400">
+      <use href="#type" stroke="#0c1539" stroke-width="26" fill="#0c1539" transform="translate(0 13)"/>
+      <use href="#type" stroke="#153161" stroke-width="25" fill="#11234f"/>
+      <text x="237" y="136" textLength="405" lengthAdjust="spacingAndGlyphs" font-size="144" fill="#4ab7f3" transform="rotate(-2 237 130)">SUPER</text>
+      <text x="317" y="263" textLength="556" lengthAdjust="spacingAndGlyphs" font-size="149" fill="#f35a1d">MARKET</text>
+      <text x="237" y="130" textLength="405" lengthAdjust="spacingAndGlyphs" font-size="144" fill="url(#ice)" transform="rotate(-2 237 130)">SUPER</text>
+      <text x="317" y="256" textLength="556" lengthAdjust="spacingAndGlyphs" font-size="149" fill="url(#sun)">MARKET</text>
+      <path d="M103 273Q309 258 533 273L519 297L536 318Q308 308 110 320L121 296Z" fill="#f13558" stroke="#112452" stroke-width="9"/>
+      <text id="strap" x="318" y="305" font-size="32" fill="#fffce8" textLength="340" lengthAdjust="spacingAndGlyphs"></text>
+     </g>
+     <use href="#gleam" transform="translate(32 62) scale(.8)"/>
+     <use href="#gleam" transform="translate(611 182) scale(.97)"/>
+     <use href="#gleam" transform="translate(72 307) scale(.63)"/>
+    </g>
+   </svg>
+  </h1>
+ </div>
+ <div id="entry">
+ <div id="record"></div><div id="brief"></div>
+ <div id="choices">
+ <button id="solo" disabled>...</button><button id="online" disabled>...</button>
+ </div>
+ <button id="help"></button><button id="expert" hidden></button>
+ </div>
+</section>
+<section id="hud" hidden>
+ <div id="sum"><small id="day"></small><b id="money"></b><span id="stars"></span><span id="counts"></span></div>
+ <div id="target"></div>
+ <canvas id="plan" width="268" height="205"></canvas>
+ <div id="news" role="status" aria-live="polite"></div><div id="award"></div><div id="confetti"></div>
+ <div id="keys"></div>
+ <div id="stick"><i></i></div>
+ <button id="task"></button>
+ <div id="feedback" role="status"></div>
+ <div id="pay" hidden><div id="sweet"></div><i></i></div>
+ <div id="dock" hidden><header></header><div id="fruitList"></div><div id="quantity"><button id="less">−</button><b></b><button id="more">+</button></div><button id="accept"></button><button id="cancel">×</button></div>
+ <button id="use"></button>
+</section>
+<nav><button id="language"></button><button id="sound" aria-label="Audio"></button><button id="pause" hidden>Ⅱ</button></nav>
+<section id="paper" hidden><article></article></section>
+<div id="caption" hidden></div>
+<script src="game.js?v=be78b91a51" defer></script></body></html>

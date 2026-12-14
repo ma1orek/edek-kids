@@ -1,0 +1,28 @@
+SUPERMARKET | Od pola do półki / From Farm to Shelf
+MERA Robotics, EDEK World. Produkcja lokalna 14.12.2026.
+Postać i marka Edek, logo Edek World, nagrania Edka / Edek character, brand, Edek World logo and voice © MERA Robotics.
+Edek('pusta') from edek_model.py, MODEL_GOTOWY.txt, 2026-12-07.
+Hala, meble, chłodnie, spiżarnia, dostawczak, sześć produktów spożywczych oprócz owoców, pięć modeli klientów, sad, rig i animacje, logo Supermarket, efekty i kod gry opracowane dla tego tytułu.
+Original hall, fixtures, fridges, pantry, truck, six non-fruit grocery models, five shoppers, orchard, character movement, Supermarket logo, effects and gameplay for this title.
+
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Original scans and textures. Imported into Blender, scaled, reduced mesh and texture size.
+Oliver Harries
+https://polyhaven.com/a/food_apple_01
+https://polyhaven.com/a/food_lime_01
+https://polyhaven.com/a/food_kiwi_01
+https://polyhaven.com/a/food_pomegranate_01
+Alexander Shulha
+https://polyhaven.com/a/bananas
+Amal Kumar
+https://polyhaven.com/a/food_pears_asian_01
+
+Three.js r180, GLTFLoader, RoomEnvironment, MIT, see THREE-LICENSE.txt.
+Local fonts Lilita One and Nunito. SIL OFL, /fonts/lilita-one-LICENSE.txt and /fonts/nunito-LICENSE.txt.
+EdekParty, MERA Robotics. Local ElevenLabs speech only, no online speech generation.
+Voice sources PL/EN
+0 EDEK Geo /voice/geo/{lang}-0-0.mp3
+1 and 2 EDEK Geo /voice/{lang}-look.mp3 and {lang}-record.mp3
+5 Traktor Edka /voice/{lang}5.mp3
+Gameplay videos and reference images are not used in the game.

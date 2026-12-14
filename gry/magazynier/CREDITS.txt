@@ -1,0 +1,19 @@
+MAGAZYNIER | WAREHOUSE
+EDEK World • 18 • MERA Robotics
+
+Edek, głos Edka, logo EDEK World / character, voice, EDEK World mark
+Bartosz i zespół EDEK World. Oryginalny model edek3d/edek_model.py, wariant Edek('pusta').
+PL/EN audio: ElevenLabs, głos Edka z lokalnego katalogu EDEK World (edek-geo, look, hit, record).
+Bez wywołań usług TTS / no runtime speech generation.
+
+Modele / 3D assets
+Pallet Jack, Mint • https://mint.gg/free-3d-models/pallet-jack
+CC0 1.0 Universal • https://creativecommons.org/publicdomain/zero/1.0/
+Ręczny paleciak z boku hali. Przeniesiony do Blendera, zmiana skali i położenia.
+The hand pallet truck in the side aisle was imported into Blender, scaled and placed.
+Pozostałe modele hali, elektryczny wózek, skaner, automat, etykiety, znak i efekty dźwiękowe wykonane dla tej gry.
+
+Three.js 0.187.0, Three.js authors, MIT • three-MIT.txt
+https://github.com/mrdoob/three.js
+Lilita One, Nunito • SIL Open Font License 1.1 • /fonts/lilita-one-LICENSE.txt, /fonts/nunito-LICENSE.txt
+EdekParty, zasoby /ew/ i /fonts/ z instalacji EDEK World.

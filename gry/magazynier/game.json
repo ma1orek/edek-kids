@@ -1,0 +1,27 @@
+{
+  "id": "magazynier",
+  "title": {
+    "pl": "Magazynier",
+    "en": "Warehouse"
+  },
+  "description": {
+    "pl": "Symulator magazynu. Zeskanuj paczkę, ustaw widły i zawieź ją do właściwej bramy. Naucz automat swojej trasy. Graj solo lub online w 2 do 5 osób.",
+    "en": "A warehouse simulator. Scan a parcel, line up the forks and take it to the right gate. Teach a bot your route. Play solo or online with 2 to 5 players."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1300,
+  "accent": "#d8fa44",
+  "icon": "📦",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

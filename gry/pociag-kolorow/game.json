@@ -1,0 +1,7 @@
+{
+ "id":"pociag-kolorow",
+ "title":{"pl":"Pociąg kolorów","en":"Colour Train"},
+ "description":{"pl":"Załadujcie zabawki do wagonów w tych samych kolorach i wybierzcie trasę przez pięć krain.","en":"Match the toys to their wagons and choose a route through five lands."},
+ "category":{"pl":"Dla najmłodszych","en":"Little ones"},
+ "unit":{"pl":"zabawki","en":"toys"},"target":20,"accent":"#02b3bb","icon":"🚂","players":2
+}

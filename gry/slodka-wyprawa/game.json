@@ -1,0 +1,15 @@
+{
+  "id": "slodka-wyprawa",
+  "title": { "pl": "Słodka Wyprawa", "en": "Sweet Expedition" },
+  "description": {
+    "pl": "Leć z Edkiem nad sześcioma krainami. Łącz słodycze, obracaj wiatr i odkrywaj nowe moce na 48 planszach. Zagraj w pojedynkę lub razem z przyjaciółmi.",
+    "en": "Fly with Edek across six lands. Match sweets, turn the wind and combine powers across 48 puzzles. Play solo or team up with friends."
+  },
+  "category": { "pl": "Logiczne", "en": "Puzzle" },
+  "unit": { "pl": "pkt", "en": "pts" },
+  "target": 12500,
+  "accent": "#EE255F",
+  "icon": "🍩",
+  "players": 1,
+  "online": { "min": 2, "max": 4 }
+}

@@ -1,0 +1,23 @@
+SŁODKA WYPRAWA / SWEET EXPEDITION   V2   EDEK World
+Bartosz i zespół MERA Robotics, 14 grudnia 2026 r.
+
+Edek, wizjer, LED, dłonie i znak na pancerzu
+Oryginalny model projektu z edek_model.py, Edek('pusta'). Eksport owocki/edek.glb z work/owocki/garden.py. Własne pozy, ruchy i oświetlenie gry. Napis z oryginalnego modelu jest siatką z Poppins ExtraBold, Indian Type Foundry, SIL OFL 1.1.
+
+Sceneria i słodycze
+Autorski zestaw Atelier, Blender 5.3. Siatki przestrzenne, ruchy, mechanika, mapy, grafika interfejsu, nagrania podglądowe, efekty i muzyka przygotowane do tej gry. Daleki krajobraz pochodzi z materiałów Słodkiej Wyprawy MERA, przygotowanych w poprzedniej wersji przy użyciu generatora obrazów. Okładka z modeli i panoramy gry. Logo, czcionki, awatary pokoju, klient pokoju i intro z lokalnego projektu EDEK World.
+
+Dźwięk
+Głos Edka z lokalnych plików projektu, ElevenLabs. Polski i angielski z Owocków, źródłem są pl5.mp3 i en5.mp3 z Traktora Edka. Synteza efektów i muzyki w Web Audio.
+
+Odbicia
+Poly Haven, Brown Photostudio 02, Sergej Majboroda, CC0 1.0.
+https://polyhaven.com/a/brown_photostudio_02
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Oprogramowanie i fonty
+Three.js 0.187.0, licencja MIT w assets/THREE-LICENSE.txt
+https://github.com/mrdoob/three.js
+Lilita One i Nunito, SIL Open Font License 1.1 w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+
+Nagrania referencyjne spoza projektu posłużyły wyłącznie do analizy rozgrywki i ruchu. Gra nie zawiera ich obrazu, dźwięku ani kodu.

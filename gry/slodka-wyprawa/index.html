@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-ew-game="slodka-wyprawa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#621754">
+<title>Sweet Expedition | EDEK World</title>
+<link rel="icon" href="../../ew/icon.webp">
+<link rel="stylesheet" href="pastry.css?v=c0ff2b2bb2">
+<script>
+let choice=new URLSearchParams(location.search).get('lang')
+try{choice=['pl','en'].includes(choice)?choice:localStorage.getItem('edek.lang')}catch{}
+document.documentElement.lang=['pl','en'].includes(choice)?choice:(/^pl\b/i.test(navigator.language)?'pl':'en')
+
+</script>
+<script src="/ew/ew-start.js?v=cad2265ef0" data-loader="#load"></script>
+<link rel="canonical" href="https://edek.kids/gry/slodka-wyprawa/">
+<meta name="description" content="Leć z Edkiem nad sześcioma krainami. Łącz słodycze, obracaj wiatr i odkrywaj nowe moce na 48 planszach. Zagraj w pojedynkę lub razem z przyjaciółmi.">
+<meta property="og:url" content="https://edek.kids/gry/slodka-wyprawa/">
+<meta property="og:title" content="Słodka Wyprawa | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Leć z Edkiem nad sześcioma krainami. Łącz słodycze, obracaj wiatr i odkrywaj nowe moce na 48 planszach. Zagraj w pojedynkę lub razem z przyjaciółmi.">
+<meta property="og:image" content="https://edek.kids/gry/slodka-wyprawa/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=d0eba3a1f4"></script>
+<script defer src="sugar.js?v=41f10d241b"></script>
+<script>
+if(new URLSearchParams(location.search).get('gracze')==='2'&&!location.hash){
+ window.addEventListener('load',function showDuo(){
+  if(!window.EWMatch?.ready||window.EWStart?.active)return setTimeout(showDuo,100)
+  document.querySelector('[data-cmd=duo]')?.click()
+ },{once:true})
+}
+</script>
+</head>
+<body>
+<main id="world">
+<div id="sky"></div><div id="mist"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header><img id="word" src="../../ew/word.webp" alt="EDEK World"><div id="top"></div></header>
+<section id="home">
+<div id="route" tabindex="0"><div id="road"></div></div>
+<div id="headline"><h1 id="brand"></h1></div>
+<div id="chapter"></div>
+<div id="dock"></div>
+</section>
+<section id="play" hidden>
+<div id="hud"><div id="flight"></div><div id="card"><div id="moves"></div><div id="orders"></div></div><div id="meter"></div></div>
+<div id="table" tabindex="0" role="application"></div>
+<div id="kit"><div id="tools"></div><div id="coach"></div></div>
+</section>
+<div id="fx"></div><div id="notice" role="status"></div>
+<div id="shade" hidden><div id="paper" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></div></div>
+<div id="load"><img src="../../ew/word.webp" alt="EDEK World"><progress max="1"></progress></div>
+</main>
+</body></html>

@@ -118,3 +118,5 @@ a[href*="/gry/misja-kosmos/"]{--game-art:url(/img/game-marks/misja-kosmos.svg)}
 a[href*="/gry/kontra-ges/"]{--game-art:url(/img/game-marks/kontra-ges.svg)}
 a[href*="/gry/podloga-to-lawa/"]{--game-art:url(/img/game-marks/podloga-to-lawa.svg)}
 a[href*="/gry/odlotowy-garaz/"]{--game-art:url(/img/game-marks/odlotowy-garaz.svg)}
+a[href*="/gry/slodka-wyprawa/"]{--game-art:url(/gry/slodka-wyprawa/titles.webp)}
+#slodka-wyprawa .game-preview::after{transform:translateY(-25%)}

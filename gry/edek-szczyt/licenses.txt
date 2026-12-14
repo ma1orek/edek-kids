@@ -1,0 +1,42 @@
+# EDEK Szczyt
+MERA Robotics, EDEK World. Model Edka z edek_model.py i ruchy.py dostarczonych w projekcie Bartosza. Adaptacja do gry, ubranie, animacje wspinaczki, środowisko, dźwięki, ikony i kod gry wykonane na potrzeby tej produkcji. Znak EDEK World i klient pokoi pochodzą z platformy. Prawa do materiałów projektu pozostają przy właścicielach. Bez dodatkowych zasobów z gier komercyjnych.
+Lilita One i Nunito z /fonts/, SIL Open Font License 1.1. Teksty licencji w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+## Dźwięk
+
+Wyłącznie głos Edka z projektu MERA Robotics, ElevenLabs eleven_v3. Wersja PL zaczyna się fragmentem nagrania z gry/dino-wyprawa/glos/start.mp3 (pierwsze 1,055 s). Pochodzenie potwierdza CREDITS.txt Dino Wyprawy. Pozostałe cztery kwestie polskie i pięć angielskich powstały w produkcji przez funkcję dub.tts z modułu dubbingu Edka z barwą z projektu i ustawieniami TON z edek3d/glos3d.py. Napisy i tekst w art/voice/lines.json. Pliki MP3 przygotowane w FFmpeg. Warunki ElevenLabs https://elevenlabs.io/terms-of-use. Nagrania są przeznaczone do tej gry. Dźwięki skoku, chwytu, gwiazd, ratunku, poślizgu i finału są generowane lokalnie przez Web Audio.
+
+## Grafika i oprogramowanie
+
+Źródłowy Edek i wzory ruchu należą do projektu kanal-edek. Ubranie, sprzęt, postacie w barwach drużyny, przygotowanie siatki ze szkieletem, góry, skały, rośliny, gondola, gwiazdy i flagi powstały w ramach tej produkcji. Tabliczki Edka w oryginalnym modelu używają Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1), zapisane w grze jako geometria. W narzędziach produkcyjnych zastosowano Blender 5.3, esbuild 0.25.11 (MIT) i meshoptimizer 0.24.0 (MIT, Arseny Kapoulkine). Licencje zależności narzędziowych zawierają ich pakiety.
+
+### Materiały PBR
+
+Mapy barwy, normalnych OpenGL i szorstkości 1K pobrane z Poly Haven, [CC0 1.0](https://polyhaven.com/license). Wszystkie pliki gry są lokalne.
+* [Rock Face 03](https://polyhaven.com/a/rock_face_03), zdjęcia Dario Barresi, obróbka Rico Cilliers. Skały, zbocza i masyw.
+* [Snow 02](https://polyhaven.com/a/snow_02), Rob Tuytel. Śnieg i powierzchnia lodu.
+* [Caban](https://polyhaven.com/a/caban), zdjęcia colormass, obróbka Rico Cilliers. Tkanina namiotu, splot wyposażenia.
+* [Dark Wood](https://polyhaven.com/a/dark_wood), zdjęcia Dimitrios Savva, wypiekanie Dario Barresi, przygotowanie do powtarzania Rico Cilliers. Deski stołu.
+
+Three.js r180 wraz z GLTFLoader i SkeletonUtils, MIT. Licencja poniżej.
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

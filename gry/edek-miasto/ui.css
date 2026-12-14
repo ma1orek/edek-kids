@@ -281,6 +281,141 @@ body[data-panel=games] #sheet:has(.lobbyCard) .row button{flex:1 1 180px;min-hei
 @media(max-aspect-ratio:1/1){.lobbyCard{flex-direction:column;align-items:stretch;gap:10px}.lobbyCard img{width:100%}}
 @media(max-height:520px) and (orientation:landscape){.lobbyCard{margin:6px 0 2px}.lobbyCard img{width:44%}.lobbyCard h3{font-size:26px;margin:2px 0 6px}.lobbyCard p{font-size:13px;margin-top:6px!important}body[data-panel=games] #sheet:has(.lobbyCard) .row button{min-height:42px;font-size:15px}}
 
-/* EW14 */
 #title #splash.cityLogo{width:74%;margin:-14cqw 0 -1cqw -2cqw}
 #splash.cityLogo #word{height:auto;max-height:34vh;object-fit:contain}
+body[data-panel=games] #sheet{width:min(97vw,1210px);height:min(92dvh,830px);padding:0;border:4px solid #fff9eb;border-radius:26px;box-shadow:0 6px #849fbe,0 13px #12294e,0 22px 70px #05153599;background:#fffae9;color:#102852}
+body[data-panel=games] #sheet>h2{display:none}
+#sheet :is(.atlas,.cityTicket) button{font:400 18px/1.12 Lilita,sans-serif;flex:none;min-height:43px;gap:7px;padding:8px 13px;border-radius:15px;box-shadow:0 3px #102e6744;color:#163065;background:white;border:0}
+#sheet :is(.atlas,.cityTicket) button:focus-visible,#hud #entrance:focus-visible{outline:3px solid #11bce3;outline-offset:1px}
+#sheet :is(.atlas,.cityTicket) svg:not(.plan){width:1.2em;height:1.2em;flex:none}
+#sheet :is(.atlas,.cityTicket) header{display:flex;align-items:center;padding:13px 17px;gap:12px;flex:none;background:radial-gradient(circle,#ffffff14 1px,transparent 1.6px) 0 0/14px 14px,linear-gradient(110deg,#133f9d,#0664ad);color:white}
+#sheet :is(.atlas,.cityTicket) .shut{width:44px;background:#ff4d62;color:white;box-shadow:0 3px #a5264d}
+#sheet .atlas{display:flex;flex-direction:column;min-height:0;height:100%}
+.atlas header b{font:400 clamp(23px,3vw,36px)/1 Lilita;display:flex;gap:12px;align-items:center;text-shadow:0 2px #092757}
+.atlas header b svg{color:#ffdc49}
+.atlas header label{display:flex;align-items:center;background:white;border-radius:16px;box-shadow:inset 0 3px #d5e0f6;gap:8px;height:44px;color:#24549b;padding:0 13px;margin-left:auto;width:min(370px,45%);min-width:0}
+.atlas input{min-width:0;width:100%;border:0;font:800 17px Nunito,sans-serif;outline:0;user-select:text;-webkit-user-select:text;background:none;color:#102852}
+.atlas header label:focus-within{outline:3px solid #ffdc49}
+.mapBody{display:grid;grid-template-columns:30% minmax(0,1fr);flex:1;min-height:0}
+.mapBody aside{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:16px;gap:14px;background:linear-gradient(167deg,#c8f2f1,#97dfec);border-right:3px solid #90cee1;overflow:auto}
+.chart{width:min(100%,47vh);aspect-ratio:1;position:relative;flex:none;border-radius:23px;border:4px solid #fff9de;box-shadow:0 5px #63b2ba,0 8px 20px #22668f36;overflow:hidden}
+.chart .plan{width:100%;height:100%;display:block}
+#sheet .chart .marker{position:absolute;background:var(--line);font-size:clamp(13px,1.3vw,17px);min-height:38px;box-shadow:0 3px #172a5280;color:white;border:2px solid white;padding:6px 9px;border-radius:16px;gap:4px}
+#sheet .chart .marker[aria-pressed=true]{outline:4px solid #ffdf51}
+.marker:is([data-d="0"],[data-d="1"],[data-d="3"]){left:50%;translate:-50% 0}
+.marker:is([data-d="2"],[data-d="4"],[data-d="0"]){top:50%;translate:0 -50%}
+.marker[data-d="0"]{translate:-50% -50%}
+.marker[data-d="1"]{top:16%}.marker[data-d="2"]{right:1%}.marker[data-d="3"]{bottom:16%}.marker[data-d="4"]{left:1%}
+#sheet .chart :is([data-d="0"],[data-d="2"],[data-d="4"]) svg{display:none}
+.you{position:absolute;pointer-events:none;translate:-50% -50%;width:14px;height:14px;border:3px solid #fff;background:#1447d9;box-shadow:0 0 0 4px #162c8855;border-radius:100%}
+.passport,.tools,.districts,.ticketMeta,.ticketMeta span,.shopTile :is(small,span,i){display:flex;align-items:center;gap:6px}
+.passport{margin-top:5px;width:100%;font-size:clamp(13px,1.28vw,17px)}
+.passport b{margin-left:auto;font:400 21px Lilita}
+.atlas progress{height:13px;width:100%;appearance:none;border:0;border-radius:10px;overflow:hidden;background:#5ca7bf}
+.atlas progress::-webkit-progress-bar{background:#5ca7bf}
+.atlas progress::-webkit-progress-value{background:#ffd540;border-radius:10px}
+body[data-panel=games] #sheet .atlas p{font-size:16px;color:#23507a;max-width:275px}
+.catalog{min-width:0;min-height:0;display:grid;grid-template-rows:auto auto 1fr;padding:12px 0 0 13px}
+#sheet .catalog .districts{overflow-x:auto;gap:6px;padding:2px 12px 5px 2px;scrollbar-width:thin;touch-action:pan-x}
+#sheet .districts *{touch-action:pan-x}
+#sheet .districts .tab{font-size:16px;min-height:42px;padding:7px 10px;gap:4px;color:var(--line);box-shadow:inset 0 0 0 2px var(--line),0 2px #192f551e;border-radius:20px}
+#sheet .districts .tab[aria-pressed=true]{background:var(--line);color:white}
+.tools{padding:4px 14px 7px 4px;justify-content:flex-end}
+.tools strong{margin-right:auto;font:400 21px Lilita}
+#sheet .tools button,#sheet .empty button{font-size:17px;background:#def0ff;min-height:38px;padding:6px 12px}
+#sheet .tools button[aria-pressed=true],#sheet .empty button{background:#194597;color:white}
+#sheet .tools [data-filter=random]{background:#ffdf60;color:#183068;box-shadow:0 3px #f4b121}
+#townGames{overflow-y:auto;min-height:0;overscroll-behavior:contain;display:grid;align-content:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;padding:5px 13px 22px 3px;scrollbar-color:#77a3c4 transparent;scrollbar-width:thin}
+#sheet .catalog .shopTile{padding:0 0 9px;min-width:0;text-align:left;overflow:hidden;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;box-shadow:0 3px 0 #c9cbd2,0 4px 12px #20345b19;border:2px solid #fff}
+.shopTile div{aspect-ratio:16/9;background:#d6e5ec;position:relative;overflow:hidden;border-radius:13px 13px 0 0}
+.shopTile img{width:100%;height:100%;position:absolute;object-fit:cover;transition:scale .3s ease}
+.shopTile div span,.shopTile i{position:absolute;font:800 13px Nunito;background:#061b45e6;color:#fff;border-radius:10px;padding:3px 7px;bottom:6px;left:6px}
+.shopTile i{left:auto;top:7px;bottom:auto;right:7px;background:white;padding:5px;color:#f53560}
+.shopTile i svg,.cityTicket [aria-pressed=true] svg{fill:currentColor}
+.shopTile strong{font:400 clamp(17px,1.62vw,21px)/1.06 Lilita;margin:9px 10px 6px}
+.shopTile small{font:800 14px Nunito;color:var(--line);margin:auto 10px 0;gap:4px}
+.empty{grid-column:1/-1;display:grid;justify-items:center;gap:14px;padding:10% 12px;color:#183e81}
+@media(hover:hover){#sheet .catalog .shopTile:hover{filter:none;outline:3px solid var(--line);transform:translateY(-2px)}.shopTile:hover img{scale:1.045}}
+@media(max-width:1120px){#sheet .districts .tab{font-size:15px;padding-inline:9px}.mapBody{grid-template-columns:29% minmax(0,1fr)}.mapBody aside{padding:9px}}
+@media(max-width:970px),(max-height:570px){.mapBody{grid-template-columns:100%}.mapBody aside{display:none}.catalog{padding:7px 0 0 7px}}
+@media(max-width:650px){#townGames{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-right:10px}.shopTile strong{margin:7px 7px 5px}.shopTile small{font-size:12px;margin-inline:7px}.tools strong{font-size:17px}#sheet .tools button{font-size:15px;padding:6px 9px}#sheet .atlas header{gap:7px;padding:9px}.atlas header b svg{display:none}.atlas header b{white-space:nowrap;font-size:21px}.atlas header label{padding:0 8px;gap:4px;width:auto;flex:1}.atlas input{font-size:16px}.tools{padding-right:10px}}
+@media(max-width:380px){.atlas header b{font-size:18px}#sheet .tools button svg,.atlas header label svg{display:none}}
+@media(max-height:500px){#sheet .atlas header{padding:6px 11px}.catalog{padding-top:2px}#sheet .districts .tab{min-height:34px}.tools{padding-block:1px 5px}#sheet .tools button{min-height:34px}}
+body[data-panel=games] #sheet:has(.cityTicket){width:min(96vw,995px);height:auto;max-height:93dvh;overflow-y:auto}
+#sheet .cityTicket header{background:var(--line)}
+#sheet .cityTicket [data-id=fav]{margin-left:auto;color:#dc2253;width:46px}
+.ticketBody{display:grid;grid-template-columns:55% minmax(0,1fr);align-items:center;gap:22px;padding:24px}
+.movie{position:relative;overflow:hidden;border-radius:20px;box-shadow:0 6px var(--line);background:#193465;aspect-ratio:16/9}
+.movie video{display:block;width:100%;height:100%;object-fit:cover}
+#sheet .movie button{position:absolute;bottom:10px;right:10px;width:46px;gap:4px;color:white;background:#0d2347e6;border:2px solid #fff9;border-radius:50%}
+.movie button i{height:16px;width:4px;background:white;border-radius:2px}
+.ticketText{text-align:left}
+.ticketMeta{flex-wrap:wrap;font-size:15px}
+.ticketMeta span{padding:5px 10px;background:#dfeafa;border-radius:13px}
+.ticketMeta .address{color:white;background:var(--line)}
+.ticketText h3{margin:11px 0;font:400 clamp(25px,3vw,39px)/1 Lilita}
+body[data-panel=games] #sheet .ticketText p{color:#355073;width:100%;font-size:clamp(15px,1.3vw,18px);margin:7px 0 13px}
+.ticketText small{display:block;margin-top:12px;color:#516384;font-size:14px}
+.ticketButtons{display:flex;flex-wrap:wrap;gap:11px}
+#sheet .ticketButtons button{flex:1;min-height:47px;font-size:18px}
+#sheet .ticketButtons .gold{flex-basis:100%;min-height:54px;font-size:24px;background:#ffda35;box-shadow:0 4px #f29900}
+#sheet .ticketButtons .turq{background:#96f0e2;box-shadow:0 3px #30bcb6}
+.cityTicket footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px 20px;background:#e4edfa}
+#sheet .cityTicket footer button{font-size:17px}
+#sheet .cityTicket footer button:last-child svg{transform:rotate(180deg)}
+#hud #entrance{position:absolute;left:50%;translate:-50% 0;bottom:var(--bottom);max-width:49vw;border-radius:21px;padding:6px 13px 6px 6px;background:#ffde41;color:#102852;border:3px solid white;box-shadow:0 4px #de8706,0 8px 20px #16366966;text-align:left;gap:11px}
+#entrance img{width:93px;aspect-ratio:16/9;object-fit:cover;border-radius:13px}
+#entrance small,#entrance strong{display:block}
+#entrance strong{font:400 23px/1 Lilita}
+#entrance small{font-size:14px;margin-bottom:4px}
+#entrance svg{width:21px}
+#hud:has(#entrance:not([hidden])) #hint{display:none}
+#hud #world{background:#14439c;color:#fff!important;border-radius:15px;border:2px solid white;box-shadow:0 3px #0e2459}
+#hud #world svg{color:#ffdc43}
+@media(max-width:730px) and (orientation:portrait){
+ .ticketBody{display:flex;flex-direction:column;align-items:stretch;gap:15px;padding:14px}
+ .movie{max-height:28dvh;margin:0 auto;width:100%}.movie video{object-fit:contain}
+ #sheet .cityTicket header{padding:9px}
+ .cityTicket footer{padding:10px}#sheet .cityTicket footer button{font-size:15px;padding:6px}
+ .ticketText small{font-size:13px}
+}
+@media(max-width:850px),(max-height:550px){
+ #hud #entrance{bottom:calc(var(--bottom) + 145px);max-width:90vw;width:max-content;gap:7px}
+ #entrance img{width:70px}#entrance strong{font-size:19px}#entrance small{font-size:12px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ .ticketBody{padding:10px;gap:14px;grid-template-columns:45% minmax(0,1fr)}
+ #sheet .cityTicket header,.cityTicket footer{padding:5px 10px}
+ #sheet .cityTicket button,#sheet .ticketButtons button{min-height:36px;font-size:16px}
+ #sheet .ticketButtons .gold{font-size:19px;min-height:40px;flex-basis:auto}
+ .ticketButtons{gap:7px}.ticketText h3{margin:6px 0;font-size:24px}.ticketText small{font-size:12px;margin:6px 0 0}
+ .ticketMeta{font-size:12px}body[data-panel=games] #sheet .ticketText p{font-size:13px;line-height:1.15;margin:6px 0}
+ #hud #entrance{bottom:var(--bottom);max-width:46vw}
+}#townGames{grid-auto-rows:max-content}
+#sheet .catalog .shopTile{width:100%;height:auto;min-height:max-content}
+#sheet .catalog .shopTile div{width:100%;flex:none}
+@media(min-width:851px) and (min-height:551px){#hud:has(#entrance:not([hidden]))~#subtitle{bottom:calc(var(--bottom) + 82px)}}
+@media(min-width:971px) and (max-width:1100px){#sheet .chart .marker{font-size:13px;padding:4px 6px}}
+#sheet .atlas .togglePlan{display:none}
+#sheet .chart .miniHouse:hover{filter:brightness(1.35)}
+@media(max-width:970px),(max-height:570px){
+ #sheet .atlas .togglePlan{display:flex;padding:7px;min-width:40px}
+ #sheet .atlas .togglePlan svg{display:block}
+ .mapBody.showPlan{position:relative}
+ .mapBody.showPlan aside{display:flex;position:absolute;z-index:2;inset:106px 0 0;justify-content:flex-start;gap:7px;padding:10px;border:0}
+ .mapBody.showPlan .chart,.mapBody.showPlan progress,.mapBody.showPlan .passport{width:min(93%,370px)}
+ .mapBody.showPlan .chart{min-width:245px}
+ .mapBody.showPlan #townGames{visibility:hidden}
+ #sheet .tools{flex-wrap:wrap}
+}
+@media(max-width:445px){#sheet .tools [data-filter=group] svg,#sheet .tools [data-filter=random] svg{display:none}.tools strong{font-size:15px}#sheet .tools button{padding-inline:7px}}
+@media(max-height:500px){
+ .mapBody.showPlan aside{inset:86px 0 0;display:grid;grid-template-columns:47% 50%;align-content:start}
+ .mapBody.showPlan .chart{grid-row:1/4;max-width:245px;justify-self:center}
+}
+
+
+#sheet .ticketButtons .friends{background:#2050ab;color:white;box-shadow:0 3px #102e65}
+#sheet .ticketButtons button{padding-inline:9px}
+@media(min-width:732px) and (max-width:925px){#sheet .ticketButtons .friends,#sheet .ticketButtons .turq{font-size:16px}}
+@media(max-height:500px) and (orientation:landscape){#sheet .ticketButtons button{font-size:15px;line-height:1.04;gap:4px;padding:6px}#sheet .ticketButtons .gold{flex-basis:22%;font-size:17px}}

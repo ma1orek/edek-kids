@@ -8,6 +8,7 @@
 
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    'galaretkowe-edki': [4, 'Galaretkowe Edki', 'Jelly Eds'],
     'magiczne-ksztalty': [2, 'Magiczne kształty', 'Magic Shapes'],
     'skarby-edka': [4, 'Skarby Edka', 'Treasure Hunt'],
     'edek-szczyt': [4, 'EDEK Szczyt', 'Edek Summit'],

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl" data-ew-game="galaretkowe-edki">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#ff4c94">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="jelly.css?v=visor">
+<title>Galaretkowe Edki | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/galaretkowe-edki/">
+<meta name="description" content="Chwyć tacę i przenieś rozkołysaną galaretkę przez ruchomy most. Gwiazdka przyciągnie deser! Graj solo, we dwoje na jednym ekranie lub online w 2–4 osoby.">
+<meta property="og:url" content="https://edek.kids/gry/galaretkowe-edki/">
+<meta property="og:title" content="Galaretkowe Edki | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Chwyć tacę i przenieś rozkołysaną galaretkę przez ruchomy most. Gwiazdka przyciągnie deser! Graj solo, we dwoje na jednym ekranie lub online w 2–4 osoby.">
+<meta property="og:image" content="https://edek.kids/gry/galaretkowe-edki/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=4d44c15d7d"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="play" viewBox="0 0 32 32"><path fill="currentColor" d="M7 6Q7 1 12 4L28 13Q32 16 28 19L12 28Q7 31 7 26Z"/></symbol>
+<symbol id="people" viewBox="0 0 32 32"><g fill="currentColor"><circle cx="11" cy="10" r="6"/><circle cx="23" cy="11" r="5"/><path d="M2 25c0-11 18-11 18 0v2H2zM19 18c5-3 12 0 12 7v2h-9q1-5-3-9"/></g></symbol>
+<symbol id="world" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.8"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M4 12h24M4 20h24"/></g></symbol>
+<symbol id="on" viewBox="0 0 32 32"><path fill="currentColor" d="M2 11h6L18 3v26L8 21H2Z"/><path stroke="currentColor" stroke-linecap="round" stroke-width="3" fill="none" d="M22 10q5 6 0 12m4-16q9 10 0 20"/></symbol>
+<symbol id="off" viewBox="0 0 32 32"><path fill="currentColor" d="M2 11h6L18 3v26L8 21H2Z"/><path stroke="currentColor" stroke-linecap="round" stroke-width="3" d="M22 12l8 8m-8 0 8-8"/></symbol>
+<symbol id="pause" viewBox="0 0 32 32"><g fill="currentColor"><rect x="6" y="5" width="7" height="22" rx="3"/><rect x="19" y="5" width="7" height="22" rx="3"/></g></symbol>
+<symbol id="hand" viewBox="0 0 32 32"><path d="M7 12V6q2-4 4 0v7h1V4q2-4 4 0v9h1V5q2-4 4 0v8h1V8q2-4 4 0v11l2-3q4-3 3 2l-6 10q-2 2-6 2h-6q-8-2-8-15v-3z" fill="currentColor"/></symbol>
+<symbol id="clock" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"><circle cx="16" cy="16" r="13"/><path d="M16 8v9l6 3"/></g></symbol>
+<symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M14 4q2-4 4 0l3 6 7 1q4 1 1 4l-5 5 1 7q1 4-3 2l-6-3-6 3q-4 2-3-2l1-7-5-5q-3-3 1-4l7-1z"/></symbol>
+<symbol id="back" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M15 6L5 16l10 10M5 16h22"/></symbol>
+</defs></svg>
+<canvas id="scene"></canvas>
+<main id="menu">
+<div class="soda" aria-hidden="true"></div>
+<svg class="syrup" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+ <defs>
+ <linearGradient id="glaze" x2="0" y2="1"><stop stop-color="#ffe4ea"/><stop offset=".14" stop-color="#ff89bc"/><stop offset=".44" stop-color="#ff4699"/><stop offset="1" stop-color="#dd196e"/></linearGradient>
+ <path id="wave" d="M-5 10C115 12 103 104 251 87S457 55 583 90S784 99 888 80S1083 111 1205 17V170H-5Z"/>
+ </defs>
+ <use href="#wave" y="-7" stroke="#fff" stroke-width="8" fill="#fff"/><use href="#wave" stroke="#ffbed6" stroke-width="5" fill="url(#glaze)"/>
+ <g fill="#fff" opacity=".8"><ellipse cx="46" cy="47" rx="20" ry="5" transform="rotate(19 46 47)"/><circle cx="73" cy="61" r="5"/><ellipse cx="1156" cy="69" rx="23" ry="5" transform="rotate(-25 1156 69)"/><circle cx="1124" cy="86" r="6"/></g>
+</svg>
+<header><img src="/ew/word.webp" alt="Edek World"><aside><button id="language">EN</button><button id="sound"></button><button id="help">?</button></aside></header>
+<section class="hero">
+<h1><picture><source media="(max-aspect-ratio: 9/10)" id="tall"><img id="wordmark" alt="Galaretkowe Edki"></picture></h1>
+<nav>
+
+<button class="gold" id="solo" disabled></button>
+<button class="blue" id="online" disabled></button>
+<button class="vanilla" id="duo" disabled></button>
+</nav>
+</section>
+</main>
+<section id="game" hidden>
+<div id="marks"></div>
+<header><div class="level"><b id="num"></b><span id="level"></span></div><aside><span class="time"><svg><use href="#clock"/></svg><b id="time"></b></span><button id="hold"><svg><use href="#pause"/></svg></button></aside></header>
+<div id="hint"></div>
+<div id="meter"><div id="fill"></div><i></i></div>
+<div id="guide"></div><button id="caption" role="status" hidden></button>
+<div id="touch"></div>
+<section id="shout" hidden></section>
+</section>
+<div id="overlay" hidden><article id="panel"></article></div>
+<div id="loader"><img id="intro" alt="Galaretkowe Edki"><div class="bar"></div><strong id="loading"></strong></div>
+<script src="jelly.js?v=visor"></script>
+</body></html>

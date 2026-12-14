@@ -1,0 +1,23 @@
+{
+  "id": "galaretkowe-edki",
+  "title": {
+    "pl": "Galaretkowe Edki",
+    "en": "Jelly Eds"
+  },
+  "description": {
+    "pl": "Chwyć tacę, zbudujcie most i zanieście chwiejną galaretkę na gwiazdę!",
+    "en": "Pick up the tray, raise the bridge and get the wobbly jelly to the star!"
+  },
+  "players": 4,
+  "category": {
+    "pl": "Współpraca",
+    "en": "Co-op"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1200,
+  "accent": "#ff3871",
+  "icon": "🍒"
+}

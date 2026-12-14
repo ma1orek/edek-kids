@@ -460,3 +460,4 @@ body:has(#sheet:not([hidden])) #speech{display:none}
  #sheet.wardrobe .primary{min-height:39px;padding:4px 10px;font-size:18px}
  #sheet.wardrobe .swatch{height:31px}
 }
+.k3 #pilot:after{transform:translateX(var(--shift,0px))}

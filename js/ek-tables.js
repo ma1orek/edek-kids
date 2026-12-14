@@ -40,10 +40,17 @@ const games={
  'lody-gigant':["Lody Gigant",'pkt',2400],
  'uratuj-edka':["Uratuj Edka!",'pkt',990]
 }
+Object.assign(games,{"cymbergaj-edka":["Cymbergaj","gole",5],"dobranoc-edku":["Dobranoc Edku","gwiazdki",5],"domki-edka":["Domki Edka","gwiazdki",9],"edek-band":["EDEK Band","pkt",2100],"edek-kart":["EDEK Kart","pkt",6000],"edek-kurier":["Edek Kurier","pkt",1400],"edek-lampiony":["Szlak lampionów","pkt",2100],"edek-miasto":["EDEK Miasto","pkt",900],"edek-mowi":["Edek mówi","gwiazdki",12],"edek-na-linie":["Edek na linie","m",1400],"edek-parkour":["EDEK Parkour","pkt",2900],"edek-party":["EDEK Party","pkt",280],"edek-szczyt":["EDEK Szczyt","pkt",2400],"galaretkowe-edki":["Galaretkowe Edki","pkt",1200],"klocki-3d-edka":["Klocki 3D Edka","pkt",1050],"kto-tak-robi":["Kto tak robi?","pkt",18],"magiczna-kolorowanka":["Magiczna kolorowanka","pól",18],"magiczne-ksztalty":["Magiczne kształty","klocki",12],"minigolf":["Minigolf","pkt",2100],"mistrz-wiezy":["Mistrz Wieży","dm",130],"moje-zoo":["Moje Zoo","pkt",2100],"neon-drift":["NEON Drift","pkt",5000],"ogrodek-edka":["Ogródek Edka","pkt",1400],"piaskownica":["Piaskownica","pkt",300],"ping-pong-edka":["Ping-pong Edka","pkt",5],"pociag-donikad":["Pociąg donikąd","pkt",1300],"pociag-kolorow":["Pociąg kolorów","zabawki",20],"sciana-nadchodzi":["Ściana nadchodzi!","pkt",2750],"skarby-edka":["Skarby Edka","pkt",1500],"szachy-edka":["Szachy Edka","wygrana",1],"tajny-rysunek":["Tajny Rysunek","pkt",400],"traktor-edka":["Traktor Edka","pkt",3500],"turbo-basket":["Turbo Basket","pkt",7],"turbo-snieg":["Turbo Śnieg","pkt",2400],"ubieramy-edka":["Ubieramy Edka","gwiazdki",9],"warcaby-edka":["Warcaby Edka","pkt",12],"wesole-cyferki":["Wesołe cyferki","gwiazdki",12],"wielka-zjezdzalnia":["Wielka Zjeżdżalnia","pkt",1500],"wyspa-edka":["Wyspa Edka","pkt",150],"zwierzakowo":["Zwierzakowo","pkt",1450]})
 const englishTitles={"all":"Edek League","wyspy-przyjazni":"Friendship Islands","kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!","na-rybach":"Fishing with Edek","balonowe-sumo":"Bubble Bump","rozmontuj-edka":"Edek Goes to Pieces","laboratorium":"Edek’s Critter Lab","edek-rush":"Edek Rush: Tower Defence","edek-stars":"Edek Stars","wodna-arena":"Splash Squad","pod-ziemia":"Edek Digs Deep","edek-geo":"EDEK Geo 2.0","noc-w-muzeum":"Museum After Dark","quiz-edka":"Edek’s Big Quiz","lody-gigant":"Mega Scoops","uratuj-edka":"Save Edek!"}
+Object.assign(englishTitles,{"cymbergaj-edka":"Air Hockey","dobranoc-edku":"Goodnight Edek","domki-edka":"Edek’s Playhouses","edek-band":"EDEK Band","edek-kart":"Edek Kart","edek-kurier":"Edek Express","edek-lampiony":"Lantern Trail","edek-miasto":"Edek City","edek-mowi":"Edek Says","edek-na-linie":"Edek on a Line","edek-parkour":"Edek Parkour","edek-party":"EDEK Party","edek-szczyt":"Edek Summit","galaretkowe-edki":"Jelly Eds","klocki-3d-edka":"Edek Bricks","kto-tak-robi":"What Makes That Sound?","magiczna-kolorowanka":"Magic Colours","magiczne-ksztalty":"Magic Shapes","minigolf":"Minigolf","mistrz-wiezy":"Tower Master","moje-zoo":"My Zoo","neon-drift":"Neon Drift","ogrodek-edka":"Edek’s Garden","piaskownica":"Sandcastle Bay","ping-pong-edka":"Edek's Table Tennis","pociag-donikad":"Runaway Railway","pociag-kolorow":"Colour Train","sciana-nadchodzi":"Strike a Pose!","skarby-edka":"Treasure Hunt","szachy-edka":"Edek Chess","tajny-rysunek":"Secret Sketch","traktor-edka":"Edek’s Tractor","turbo-basket":"Turbo Basket","turbo-snieg":"Turbo Snow","ubieramy-edka":"Dress Up Edek","warcaby-edka":"Edek’s Checkers","wesole-cyferki":"Happy Numbers","wielka-zjezdzalnia":"Mega Slide","wyspa-edka":"Edek Island","zwierzakowo":"Pet Town"})
 const en=()=>document.documentElement.lang==='en'
 const t=(pl,eng)=>en()?eng:pl
-const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]
+const forms={gole:['gol','gole','goli','goal','goals'],gwiazdki:['gwiazdka','gwiazdki','gwiazdek','star','stars'],klocki:['klocek','klocki','klocków','block','blocks'],pól:['pole','pola','pól','part','parts'],zabawki:['zabawka','zabawki','zabawek','toy','toys'],wygrana:['wygrana','wygrane','wygranych','win','wins'],dzików:['dzik','dziki','dzików','boar','boars']}
+const unit=(k,n)=>{
+ const u=games[k]?.[1]||'pkt',f=forms[u]
+ if(f)return f[en()?(n===1?3:4):n===1?0:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?1:2]
+ return en()?({pkt:n===1?'pt':'pts','gat.':'species'}[u]||u):u
+}
 const num=n=>n.toLocaleString(en()?'en-GB':'pl-PL')
 const dom=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt!=null)a.textContent=txt;if(cls)a.className=cls;return a}
 const official=k=>!!games[k][3]
@@ -78,7 +85,7 @@ function list(k,tab,data,limit,detail=false){
  for(const [i,row] of rows.entries()){
   const li=dom('li',null,row.mine?'mine':'')
   const label=dom('span',row.name)
-  const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k))
+  const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k,row.score))
   if(row.mine&&detail)label.append(dom('small',t('Ty','You'),'ek-you'))
   if(detail){
    let extra=''
@@ -94,7 +101,7 @@ function list(k,tab,data,limit,detail=false){
 }
 const host=dom('div');host.id='ek-board-root';document.body.append(host)
 const root=host.attachShadow({mode:'open'})
-root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a href="/wyniki/"></a></footer></dialog>'
+root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a id="myRecords" href="/profil/#ranking"></a><a id="policy" href="/wyniki/"></a></footer></dialog>'
 const $=s=>root.querySelector(s), dialog=$('dialog')
 let current,tab,seq=0
 $('#close').onclick=()=>dialog.close()
@@ -119,7 +126,9 @@ async function show(k,type=main(k)){
  $('#local').hidden=!api.old?.open||api.old.embeddedBoard
  $('#local').textContent=t('Profil gry','Game profile')
  $('#local').onclick=local
- $('footer a').textContent=t('Dane','Data')
+ $('#policy').textContent=t('Dane','Data')
+ $('#myRecords').textContent=t('Moje rekordy','My records')
+ $('#myRecords').href='/profil/?lang='+(en()?'en':'pl')+'#ranking'
  $('#rows').replaceChildren()
  $('form').hidden=tab!=='nick'
  const msg=$('p')
@@ -142,7 +151,7 @@ async function show(k,type=main(k)){
    !data.rows.length&&tab!=='last'?t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!'):
    tab==='last'?data.rows.length?t('Ostatnie rozgrywki, także poniżej rekordu.','Recent rounds, including scores below a personal best.'):t('Tu zobaczysz nowe rozgrywki.','New rounds will appear here.'):
    tab==='official'&&k==='farma-edka'?t('Wygrane na planszach, także powtórki. 20 różnych poziomów tworzy mapę.','Story wins including repeats. 20 different levels make a map.'):
-   data.rank?t('Twoje miejsce','Your place')+' · '+data.rank+' / '+data.total:
+   data.rank&&data.own?t('Twoje miejsce','Your place')+' #'+num(data.rank)+' / '+num(data.total)+'  ·  '+(k==='all'?t('Liga','League'):t('Twój rekord','Your best'))+' '+num(data.own.score)+' '+unit(k,data.own.score):
    k==='all'?t('Łączny wynik z gier ligowych','Combined league game scores'):
    tab==='official'||tab==='metres'?t('Najlepsze zweryfikowane wyniki','Best verified results'):t('Najlepszy wynik każdego gracza','Each player’s personal best')
   $('#rows').replaceChildren(list(k,tab,data,50,true))
@@ -209,10 +218,13 @@ async function update(card){
   const data=await load(k,main(k))
   view.data=data
   ol.replaceChildren(...list(k,main(k),data,Number(ol.dataset.limit)||3).children)
-  status.hidden=data.rows.length>0
-  status.textContent=status.hidden?'':t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!')
+  const mine=!!(data.own&&data.rank)
+  status.hidden=data.rows.length>0&&!mine
+  status.classList.toggle('ek-personal',mine)
+  status.textContent=mine?t('Twój rekord','Your best')+'  ·  '+num(data.own.score)+' '+unit(k,data.own.score)+'  ·  #'+num(data.rank)+' / '+num(data.total):status.hidden?'':t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!')
  }catch{
   if(view.data?.rows.length)return
+  status.classList.remove('ek-personal')
   status.hidden=false;status.textContent=t('Ranking jest teraz niedostępny. Możesz grać dalej.','Scores are unavailable. You can still play.')
  }finally{view.busy=false}
 }
@@ -229,6 +241,6 @@ for(const ev of ['online','pageshow','ek:refresh','ek:saved'])addEventListener(e
 document.addEventListener('visibilitychange',refresh)
 new MutationObserver(refresh).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
 setInterval(()=>{if(!document.hidden&&!dialog.open)refresh()},35000)
-window.EKBoard={show,get visible(){return dialog.open}}
+window.EKBoard={show,unit,get visible(){return dialog.open}}
 dispatchEvent(new Event('ek:ready'))
 })()

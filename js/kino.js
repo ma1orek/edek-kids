@@ -205,7 +205,7 @@
     const thumb=grid.querySelector('.short').cloneNode(true)
     thumb.querySelector('img,video').remove()
     const image=new Image()
-    image.alt='';image.src='/img/pion/'+img+'.jpg'
+    image.alt='';image.src='/img/pion/14/'+img+'.jpg'
     thumb.prepend(image)
     const b=document.createElement('b')
     b.textContent=title
@@ -228,7 +228,7 @@
    card.className='short'
    card.dataset.film=key
    card.setAttribute('aria-label',title)
-   const portrait='/img/pion/'+img+'.jpg'
+   const portrait='/img/pion/14/'+img+'.jpg'
    const art=fileSet.has(img)?'<video class="preview" poster="'+portrait+'" muted playsinline loop preload="none" data-src="/klipy/'+img+'.mp4" tabindex="-1" aria-hidden="true"></video>':'<img loading="lazy" src="'+portrait+'" alt="">'
    card.innerHTML=art+'<i><svg viewBox="0 0 20 20" fill="currentColor"><path d="M5 2q0-2 2-1l12 8q1 1 0 2L7 19q-2 1-2-1Z"/></svg></i>'
    card.onclick=()=>play(card,i)
@@ -244,5 +244,27 @@
   new ResizeObserver(scroll).observe(rail)
   }
  }
+ // Match each poster and the scheduled Shorts labels to the current page language.
+const reelEnglish={kompas:'How does a compass work?',dzien_noc:'Why do we have day and night?',rybki:'How do fish breathe?',magnes_pion1:'How do magnets work? (1/2)',magnes_pion2:'How do magnets work? (2/2)',snieg_pion1:'Where does snow come from? (1/2)',snieg_pion2:'Where does snow come from? (2/2)',wulkan:'Why do volcanoes erupt?',deszcz:'Where does rain come from?',tecza:'How does a rainbow form?',ksiezyc:'Why does the Moon change shape?',prad:'How does electricity work?',zeby:'Why brush your teeth?'}
+function updatePosters(){
+ const english=document.documentElement.lang==='en'
+ for(const el of all('img[src*="/14/"],video[poster*="/14/"]')){
+  const prop=el.tagName==='IMG'?'src':'poster'
+  const path=el.getAttribute(prop)
+  if(!/\/img\/(?:pion|miniatury)\/14\//.test(path))continue
+  const nextPath=path.replace(/\/14\/(?:en\/)?/,english?'/14/en/':'/14/')
+  if(nextPath!==path)el.setAttribute(prop,nextPath)
+ }
+ for(const [id,,slug,title] of window.S||[]){
+  const text=english&&reelEnglish[slug]||title
+  const button=q('#shorty [data-film="'+id+'"]')
+  const label=q('.reel[data-planned][data-film="'+id+'"] b')
+  if(button)button.setAttribute('aria-label',text)
+  if(label)label.textContent=text
+ }
+}
+updatePosters()
+new MutationObserver(updatePosters).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+
  animate()
 })()

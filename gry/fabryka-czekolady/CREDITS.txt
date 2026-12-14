@@ -1,0 +1,30 @@
+FABRYKA CZEKOLADY | CHOCOLATE FACTORY
+EDEK World 50 • 38
+
+Projekt gry, kod, logo, oprawa i animacje • EDEK World z pomocą Codex
+Oryginalny model Edka i logo EDEK World • Bartosz i zespół kanału Edek, MERA Robotics
+Blender 5.3, edek3d/edek_model.py, ruchy.py, Edek('pusta').
+Articulated original Edek with open frame, dome, sensor and LED bar.
+Własne modele w Blenderze obejmują wnętrze, maszynę, wyroby, formy, owoce i opakowanie.
+Original models for the interior, machine, confectionery, moulds, berries and foil.
+
+Poly Haven • CC0 1.0 • https://polyhaven.com/license
+Wooden Cutting Board, Kuutti Siitonen • https://polyhaven.com/a/wooden_cutting_board
+Wooden Bowl 02, Kuutti Siitonen • https://polyhaven.com/a/wooden_bowl_02
+Wooden Spoon, Ronnie Barter • https://polyhaven.com/a/wooden_spoon
+Brown Photostudio 02 HDRI, Sergej Majboroda • https://polyhaven.com/a/brown_photostudio_02
+Reframed, scaled and optimised for the workshop.
+
+Three.js 0.187.0, GLTFLoader, HDRLoader, fflate • MIT • licenses.txt
+Fraunces • The Fraunces Project Authors • https://github.com/undercasetype/Fraunces • SIL OFL 1.1 • fraunces-LICENSE.txt
+Nunito, Lilita One • SIL OFL 1.1 • /fonts/nunito-LICENSE.txt, /fonts/lilita-one-LICENSE.txt
+
+Edek PL/EN • ElevenLabs, gotowe nagrania MERA Robotics / approved local voice clips
+Geo 2.0, credits.json • look, close, record
+Traktor Edka, voices.json • pl5, en5 (win)
+Dźwięki maszyny i melodie powstają lokalnie w Web Audio.
+Machine sounds and musical cues generated locally with Web Audio.
+Brak usług głosowych w grze. No speech services during play.
+
+Edible title lettering and recipe illustrations • EDEK World, generated with OpenAI ImageGen.
+Polish and English lettering are also used as artwork on the foil label.

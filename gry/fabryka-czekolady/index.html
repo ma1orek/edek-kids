@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl" data-play="solo" data-ew-game="fabryka-czekolady">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Fabryka czekolady | EDEK World</title>
+<meta name="theme-color" content="#602412">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="preload" href="fraunces.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="kakao.css?v=422df56e24">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loader"></script>
+<link rel="canonical" href="https://edek.kids/gry/fabryka-czekolady/">
+<meta name="description" content="Symulator czekoladziarni z Edkiem. Roztop czekoladę, wybierz nadzienie, odkryj nowe foremki i zapakuj własne słodkości w złotko.">
+<meta property="og:url" content="https://edek.kids/gry/fabryka-czekolady/">
+<meta property="og:title" content="Fabryka czekolady | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Symulator czekoladziarni z Edkiem. Roztop czekoladę, wybierz nadzienie, odkryj nowe foremki i zapakuj własne słodkości w złotko.">
+<meta property="og:image" content="https://edek.kids/gry/fabryka-czekolady/cover.webp">
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="game.js?v=7571a42d94"></script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="vignette"></div>
+<div id="loader"><i></i><strong>38</strong></div>
+<main id="ui" hidden>
+<nav><img id="brand" src="/ew/word.webp" alt="EDEK World"><span></span><button id="info">?</button><button id="lang"></button><button id="sound"></button><button id="pause" hidden></button></nav>
+<section id="menu">
+<div id="best" hidden></div><header id="crest"><div id="mark"></div></header>
+<div id="bottom">
+<div id="strip"><button id="solo"></button><button id="online"></button></div>
+<button id="book"></button>
+</div>
+</section>
+<section id="work" hidden>
+<div id="ticket"><div id="thumb"></div><div id="no"></div><strong id="product"></strong><small id="details"></small><div id="pips"></div></div>
+<div id="team"></div>
+<div id="readout" role="group"><div id="step"></div><div id="help" aria-live="polite"></div><div id="meter"><div id="fill"></div><div id="zone"></div><i id="needle"></i></div><div id="actions"></div></div>
+</section>
+<button id="caption" hidden></button>
+<aside id="panel" role="dialog" aria-modal="true" hidden><article id="paper"></article></aside>
+</main>
+</body></html>

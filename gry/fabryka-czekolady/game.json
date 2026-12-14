@@ -1,0 +1,22 @@
+{
+  "id": "fabryka-czekolady",
+  "title": {
+    "pl": "Fabryka czekolady",
+    "en": "Chocolate Factory"
+  },
+  "description": {
+    "pl": "Symulator czekoladziarni z Edkiem. Roztop czekoladę, wybierz nadzienie, odkryj nowe foremki i zapakuj własne słodkości w złotko.",
+    "en": "A chocolatier simulator with Edek. Melt chocolate, choose the filling, unlock new moulds and wrap your treats in gold foil."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 100,
+  "accent": "#8b2437",
+  "players": 1
+}

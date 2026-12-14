@@ -1,0 +1,15 @@
+POLICJANCI I ZŁODZIEJE / COPS AND ROBBERS
+EDEK World • 21 • Port Neon
+
+Projekt i realizacja gry dla MERA Robotics. Oryginalny model Edka i nazwa EDEK World należą do materiałów projektu. Model źródłowy edek_model.py, wariant Edek('pusta'). Animacja, modele przechodniów, syrena na hełmie, miasto, meble uliczne, kabriolet, warstwa interfejsu i efekty dźwiękowe przygotowane dla tej gry.
+Mowa Edka PL i EN z lokalnych nagrań ElevenLabs projektu. Plik voice/credits.json zawiera źródła, napisy i sumy kontrolne.
+W ruchu ulicznym wykorzystano Car Kit 3.1 autorstwa Kenney. Zestaw CC0 1.0, modele taxi, sedan, van i delivery, ponowny eksport z Blendera.
+https://kenney.nl/assets/car-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+Licencja w pliku kenney-CC0.txt.
+Three.js r180, GLTFLoader, BufferGeometryUtils, SkeletonUtils. MIT. Szczegóły w three-LICENSE.txt.
+https://github.com/mrdoob/three.js
+Lilita One i Nunito z pakietu EDEK World. SIL Open Font License 1.1. Teksty licencji w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+EdekParty, logo i zasoby wspólne pochodzą z EDEK World.
+
+Edek and EDEK World are project assets. Original city, pedestrians, helmet beacon, animation, open car, interface and sound effects for this game. Ambient vehicles by Kenney, Car Kit 3.1, CC0 1.0. Local ElevenLabs speech clips in Polish and English. Third-party notices and licences as listed above. No reference footage is included in the game.

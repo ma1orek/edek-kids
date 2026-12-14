@@ -2,6 +2,7 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "policjanci-i-zlodzieje": [20,"Policjanci i złodzieje","Cops and Robbers"],
     "kamper-na-spolke": [5,"Kamper na spółkę","Camper Crew"],
     "gdzie-jest-edek": [5,"Gdzie jest Edek?","Where is Edek?"],
     "owocki": [4,"Owocki","Fruit Splash"],
@@ -147,7 +148,7 @@
     tile.href = room(slug)
     tile.dataset.names = normal(pl+' '+en)
     tile.dataset.players = max
-    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : 'cover.webp'
+    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : slug === 'policjanci-i-zlodzieje' && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
     const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
     tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
       '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)
@@ -189,6 +190,7 @@
       url.searchParams.set('lang',lang())
       tile.href = url.href
       if (url.pathname === '/gry/gromada/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
+      if (url.pathname === '/gry/policjanci-i-zlodzieje/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/korki/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/gdzie-jest-edek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/wielka-ucieczka/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')

@@ -1,0 +1,42 @@
+{
+  "owner": "MERA Robotics",
+  "voice": "Edek, ElevenLabs eleven_v3",
+  "clips": {
+    "pl-hit": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "Brawo! Jak blisko!",
+      "seconds": 2.0,
+      "sha256": "0ca69d96a99509ccd554e7f9b19380cfce49759492009e8b04200cfbc2fee3a8"
+    },
+    "en-hit": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "Wow! So close!",
+      "seconds": 1.52,
+      "sha256": "1b65bce112fa44d521c75ddb06b57229f553f35fe857c198e39df726b7cee25b"
+    },
+    "pl-record": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "Mamy nowy rekord!",
+      "seconds": 1.6,
+      "sha256": "fc6650c4928f021aa1c569df8f609ba939796d60c0c9f162851b9ce8d576100e"
+    },
+    "en-record": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "A new record!",
+      "seconds": 1.76,
+      "sha256": "ab9fe628cae9dd5d17b1db490ad6bc9f1c864e594d20bffa407c52fa2bc0a91d"
+    },
+    "pl-look": {
+      "source": "kanal-edek/edek3d/odcinki/eo335_patyczak/glos/hak.wav (excerpt)",
+      "caption": "Patrz uważnie!",
+      "seconds": 1.13,
+      "sha256": "f4cc0558ff75dc2a928bc6e8ea89bf91aa2a1942021ec0431209a5d4409803ec"
+    },
+    "en-look": {
+      "source": "kanal-edek/jezyki/glos/eo335_patyczak/en/hak.wav (excerpt)",
+      "caption": "Look closely!",
+      "seconds": 0.92,
+      "sha256": "4844edb3336518b893877abf291a79d546af69094ff83297a72a977627fa5ca9"
+    }
+  }
+}

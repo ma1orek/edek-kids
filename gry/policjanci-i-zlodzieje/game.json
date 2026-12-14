@@ -1,0 +1,26 @@
+{
+  "id": "policjanci-i-zlodzieje",
+  "title": {
+    "pl": "Policjanci i złodzieje",
+    "en": "Cops and Robbers"
+  },
+  "description": {
+    "pl": "Symulator miejskiego berka. Ścigaj się pieszo i autem, chowaj w zaułkach i dołącz do patrolu po złapaniu. Solo lub online od 2 do 20 osób.",
+    "en": "A city tag simulator. Run, drive and hide in alleys. Join the police when tagged. Play solo or online with 2 to 20 players."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 540,
+  "accent": "#38cfff",
+  "players": 20,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

@@ -3,7 +3,8 @@
 <title>Mój profil | EDEK World</title><meta name="robots" content="noindex">
 <link rel="icon" href="/img/edek-kids.png">
 <meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
-<script src="/js/ek-rounds.js?v=3"></script>
+<script src="/js/ek-rounds.js?v=5ab5882e44"></script>
+<script defer src="/js/ek-tables.js?v=7ecc0fe6d0"></script>
 <style>
 @font-face{font-family:Lilita;src:url(/fonts/lilita-one-latin-400-normal.woff2)}
 @font-face{font-family:Lilita;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F}
@@ -211,8 +212,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #gallery .poseName{text-align:center}
 @media(max-width:670px){#subjects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:2px 2px 6px;overflow:visible}#subjects button{font-size:13px;white-space:normal;line-height:1.04;padding:5px 2px;border-radius:13px;min-height:40px}#closet .dialogHead{position:sticky;top:0;background:#304dab;box-shadow:0 0 0 8px #304dab;z-index:4}}
 @media(max-width:360px){#subjects button{font-size:12px}}
-#account{margin-block:16px}#acctInfo{margin:8px 0 16px}
-.acctRow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.acctLinks{margin-top:14px;justify-content:space-between}.acctLinks a{color:#8af5ff;text-decoration:underline;font-size:16px}.acctLinks button{font-size:15px}
+.acctRow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 #adult{width:min(440px,94vw);max-height:90dvh;padding:22px;overflow:auto}
 #adult form:not([hidden]),#adult label,#codeBox:not([hidden]){display:grid;gap:10px}#adult form{margin-top:12px}
 #adult label{font-weight:800;font-size:17px}
@@ -224,14 +224,14 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #accountPlayer .av{--s:56px}
 #adult form:not([hidden]){gap:15px}
 #adult #accountHelp,#adult #codeBox p{font-size:16px;line-height:1.35;margin:0}
-#adult #accountForm label{gap:5px}
+#adult #accountForm label{gap:9px}
 #adult #accountForm input{min-height:49px;box-shadow:inset 0 2px 3px #16255833}
 #adult #accountForm input:focus{outline:3px solid #5ae9ff;outline-offset:2px}
-#adult #submitAccount{min-height:52px;font:22px Lilita,system-ui;margin:2px 0 4px}
+#adult #submitAccount{min-height:49px;font:19px Lilita,system-ui;margin:2px 0 4px}
 #accountStatus:empty{display:none}
 @media(max-height:560px){#adult{padding:14px 18px}#adult form:not([hidden]){gap:9px}#adult .dialogHead{margin-bottom:6px}#accountPlayer .av{--s:36px}#accountPlayer{padding:5px 10px}}
 #adult button{min-height:44px}#account [hidden]{display:none!important}
-@media(max-width:480px){.acctRow>*{flex:1 1 43%;text-align:center}.acctRow button{font-size:17px;padding:11px 8px}.acctLinks a,.acctLinks button{font-size:14px}#adult{padding:16px}}
+@media(max-width:480px){#adult{padding:16px}}
 #handleForm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;margin:9px 0}
 #roomName{font-weight:800;font-size:17px;padding:10px 12px;width:100%;border-radius:14px;text-align:left;letter-spacing:normal;min-height:44px}
 #saveName,#useInLeague{font-size:15px;min-height:44px;padding:8px 14px}
@@ -256,7 +256,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #adult .pinEntry:has(input[aria-invalid=true]) .pinCells i{box-shadow:0 3px #ff8e88;outline:2px solid #ffac9f;outline-offset:1px}
 #adult #loginCode{font-size:clamp(17px,5vw,21px);letter-spacing:.075em;text-transform:uppercase}
 #adult #pinHint{font-size:13px;font-weight:600;line-height:1.25;color:#dcecff;margin:1px 0 0}
-#adult #accountHelp,#adult #codeBox p{font-size:15px}
+#adult #accountHelp,#adult #codeBox p{font-size:14px;line-height:1.43}#adult .dialogHead h2{font-size:22px;line-height:1.12;min-width:0}#adult .dialogHead{gap:9px;margin:0 0 14px}#adult .dialogHead .close{flex:none}#adult .fieldHelp{margin-top:1px}
 #adult #accountHelp{color:#e0eaff}
 #adult #submitAccount{margin-top:5px}
 #adult #accountStatus:empty{margin:0}
@@ -265,28 +265,40 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #pinHelp summary:after{content:'+';font-size:22px}
 #pinHelp[open] summary:after{content:'−'}
 #pinHelp p{margin:5px 0 0;font-size:15px;line-height:1.35;color:#eef6ff}
-#adult #codeBox{gap:15px;margin-top:12px}
+#adult #codeBox{gap:15px;margin:14px 0 5px;grid-template-columns:minmax(0,1fr)}
 #accountResult{white-space:nowrap;letter-spacing:.04em}
 #copyCode{min-width:0;font-size:16px}
 #copyCode svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
-#adult .codeActions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#adult .codeActions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 #adult .codeActions button{padding:9px 5px}
 #adult #pinLabel,#adult #againLabel{gap:9px}
 @media(max-height:580px){.pinCells i{height:45px}#adult #pinLabel,#adult #againLabel{gap:6px}#adult #submitAccount{min-height:46px}}
 @media(max-width:365px){#adult .codeActions{grid-template-columns:1fr}#adult #accountPlayer{padding:7px 10px}#accountPlayer .av{--s:45px}#accountPlayer b{font-size:19px}}
-#account{order:initial;position:relative;margin:0;padding:19px 22px;background:radial-gradient(ellipse at 92% 10%,#3167b485,transparent 65%),linear-gradient(100deg,#202975,#192069);border:1px solid #728fe2}
+#account{position:relative;margin:0;padding:21px 26px 13px;background:radial-gradient(ellipse at 92% 10%,#3167b485,transparent 65%),linear-gradient(100deg,#202975,#192069);border:1px solid #728fe2}
 #account .identityRow{display:flex;align-items:center;justify-content:space-between;gap:14px}
 #account .identityRow>div{min-width:0}
-#account .identityRow .acctRow{flex-shrink:0;gap:10px}
-#account h2{color:#fff;font-size:25px;overflow-wrap:anywhere}
-#account #acctInfo{margin:4px 0 0;color:#e0eaff;line-height:1.32;font-size:15px}
-#account .acctLinks{margin:10px 0 -7px;gap:6px;justify-content:flex-start;column-gap:18px;border-top:1px solid #7990d354;padding-top:5px}
-#account .acctLinks :is(button,a){color:#c9e8ff;font-size:14px;padding:4px 1px;text-decoration:none;background:none;min-height:36px;border:0;box-shadow:none;border-radius:4px;flex:none}
-#account .acctLinks :is(button,a):hover{text-decoration:underline}
-#account .acctLinks #closeAccount{margin-left:auto;color:#e4e6ff}
-#account .acctLinks svg{width:18px;height:18px}
+#account .identityRow .acctRow{flex-shrink:0;gap:12px}
+#account h2{color:#fff;font-size:23px;overflow-wrap:anywhere;line-height:1.16}
+#account #acctInfo{margin:6px 0 0;color:#d9e7ff;line-height:1.38;font-size:14px}
+#account .acctLinks{margin:16px 0 0;gap:5px 16px;justify-content:flex-start;border-top:1px solid #7990d354;padding-top:8px}
+#account .acctLinks :is(button,a){display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;padding:6px 1px;min-height:44px;min-width:0;font:800 14px/1.26 Nunito,system-ui;color:#dcecff;letter-spacing:0;text-decoration:none;text-align:left;background:none;border:0;box-shadow:none;border-radius:8px}
+#account .acctLinks :is(button,a):hover span{text-decoration:underline;text-underline-offset:4px}
+#account .acctLinks svg{width:18px;height:18px;color:#8ce9ff;stroke-width:2.1}
+#account .acctLinks #closeAccount{margin-left:auto;color:#ffd2df}
+#account .acctLinks #closeAccount svg{color:#ffb5ce}
+#account .acctLinks :is(button,a) span{overflow-wrap:anywhere}
+#profileNotice{border-radius:12px;background:#102960;padding:10px 14px;margin:0 0 16px;color:#abffed;font-size:14px;line-height:1.4}
+#profileNotice:empty{display:none}
+#account .acctLinks:has(#reissue:not([hidden])){column-gap:13px}
+#account .acctLinks:has(#reissue:not([hidden])) :is(button,a){font-size:13px;gap:6px}
+#account .acctLinks:has(#reissue:not([hidden])) svg{width:16px;height:16px}
+#account .accountTitle{line-height:1.12}
+#account .identityRow .acctRow button{min-height:46px;font-size:16px}
+#account .identityRow .acctRow .gold,#account .identityRow .acctRow .aqua{font-size:17px}
+#account .acctLinks a[href="#crew"]{color:#a5faff}
+#account .acctLinks a[href="#crew"] svg{width:20px;height:20px}
 #adult{width:min(448px,95vw);max-height:94dvh;overscroll-behavior:contain}
-#adult #accountForm label{min-width:0;font:800 16px/1.26 Nunito,system-ui}
+#adult #accountForm label{min-width:0;font:800 15px/1.3 Nunito,system-ui}
 #adult #accountForm .secure{position:relative;display:block;min-width:0}
 #adult #accountForm .textInput{font:800 17px/1.1 Nunito,system-ui;text-align:left;letter-spacing:normal;padding:10px 15px}
 #adult #accountForm .secure .textInput{padding-right:53px}
@@ -295,26 +307,38 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #adult #accountForm .eye{position:absolute;right:3px;top:2px;color:#203673;background:transparent;min-height:44px;width:44px;padding:7px;box-shadow:none}
 #adult .eye svg{stroke:currentColor;fill:none;stroke-width:2px;width:24px;height:24px}
 #adult .eye[aria-pressed=false] path:last-child{display:none}
-#adult .fieldHelp{font:600 14px/1.25 Nunito,system-ui;color:#d9e8ff}
-#adult #accountForm{margin-top:13px;gap:13px}
+#adult .fieldHelp{font:600 13px/1.37 Nunito,system-ui;color:#d9e8ff}
+#adult #accountForm{margin-top:14px;gap:16px;grid-template-columns:minmax(0,1fr)}
 #adult #accountHelp:empty,#adult #authModes:empty{display:none}
-#adult #authModes{display:flex;gap:4px;justify-content:space-around;flex-wrap:wrap}
-#adult #authModes button{background:none;color:#a6f6ff;min-height:37px;font-size:15px;text-align:center;padding:4px 7px;text-decoration:underline;text-underline-offset:3px;box-shadow:none}
-#adult #accountResult{font-size:clamp(18px,5.1vw,25px);line-height:1.4;white-space:normal;overflow-wrap:normal;word-spacing:.06em;font-family:Consolas,ui-monospace,monospace;font-weight:900;letter-spacing:0;padding:12px 6px}
+#adult #authModes{display:flex;gap:4px 10px;justify-content:center;flex-wrap:wrap;border-top:1px solid #789eff61;padding-top:7px}
+#adult #authModes button{background:none;color:#a6f6ff;min-height:42px;font-size:14px;text-align:center;padding:6px;text-decoration:underline;text-underline-offset:3px;box-shadow:none}
+#adult #accountResult{font-size:clamp(17px,5.1vw,23px);line-height:1.5;white-space:normal;text-wrap:balance;overflow-wrap:normal;word-spacing:.06em;font-family:Consolas,ui-monospace,monospace;font-weight:900;letter-spacing:0;padding:12px 6px}
 #adult #resultName{color:#fff;font:20px/1.2 Lilita,system-ui;overflow-wrap:anywhere}
 #adult #accountPlayer b>small{display:block;color:#e7f2ff;font:700 14px Nunito,system-ui;margin-bottom:3px}
 #adult #accountStatus:not(:empty){border-radius:11px;background:#1a2057;padding:9px 11px;font-size:15px;line-height:1.32}
 #account .accountTitle{display:flex;align-items:center;gap:9px}
 #account .accountTitle svg{width:23px;height:23px;color:#75efff}
 #account .accountTitle h2{min-width:0}
-#crew .clubLink{display:flex;align-items:center;margin-top:12px;gap:12px;border-radius:17px;border:1px solid #53dfe0;background:linear-gradient(110deg,#0b6179,#134687);overflow:hidden;padding-right:14px;color:#fff;text-decoration:none}
-#crew .clubLink img{width:30%;max-width:117px;object-fit:cover;min-height:77px;align-self:stretch}
-#crew .clubLink b{font:21px/1.1 Lilita,system-ui;color:#ffec80}
-#crew .clubLink small{display:block;color:white;font:700 14px/1.22 Nunito,system-ui;margin-top:3px}
-#crew .clubLink:after{content:'›';font:30px Lilita,system-ui;margin-left:auto}
+#crew,#ranking{padding:22px 24px}
+#crew h2,#ranking h2,.workshop h2{font-size:23px;line-height:1.15;gap:9px}
+#crew h2 svg,.workshop h2 svg{width:24px;height:24px}
+#ranking h2 svg{width:27px;height:27px}
+#crew .clubLink{display:flex;align-items:center;margin-top:15px;gap:14px;border-radius:17px;border:1px solid #57d5ef99;background:radial-gradient(ellipse at 30% 10%,#0888a7a3,transparent 68%),linear-gradient(110deg,#0b6179,#134687);overflow:hidden;padding-right:15px;color:#fff;text-decoration:none}
+#crew .clubLink img{width:29%;max-width:108px;object-fit:cover;height:auto;min-height:70px;align-self:stretch}
+#crew .clubLink span{padding:10px 0;min-width:0}
+#crew .clubLink b{font:19px/1.1 Lilita,system-ui;color:#ffec80}
+#crew .clubLink small{display:block;color:#dbf6ff;font:700 13px/1.32 Nunito,system-ui;margin-top:3px}
+#crew .clubLink:after{content:'';flex:none;width:9px;height:9px;transform:rotate(-45deg);border-right:3px solid #b5faff;border-bottom:3px solid #b5faff;margin-left:auto}
 #crew .clubLink:hover{filter:brightness(1.13)}
-#crew .crewActions{display:flex;align-items:stretch;gap:10px;margin-top:12px;flex-wrap:wrap}
-#crew .crewActions .btn{flex:1;font-size:15px;min-width:125px;padding:9px;text-align:center}
+#crew .crewActions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 0;padding-bottom:4px}
+#crew .crewActions .btn{font-size:16px;padding:10px 8px;gap:7px;text-align:center;min-height:45px}
+#crew .crewActions .ico{width:17px;height:17px;stroke-width:3}
+#crew .crewFoot{display:grid;gap:6px;margin-top:16px}
+#crew .crewFoot p,#crew .crewHint{font:600 13px/1.38 Nunito,system-ui;margin:0;color:#ccdfff}
+#crew .crewFoot p:empty{display:none}
+#crew .crewFoot .roomSafety{display:flex;align-items:center;gap:7px;font-weight:700;color:#b1edff}
+#crew .roomSafety svg{height:16px;width:16px;stroke-width:2}
+#crew #friendsInfo{padding-left:23px}
 #crew .favorite{background:#364388;border:1px solid #91b9f1;min-width:41px;min-height:42px;padding:6px 9px;border-radius:14px;color:#fff;font-size:22px}
 #crew .favorite[aria-pressed=true]{color:#ffdc54;background:#4b3893;border-color:#ffc941}
 #crew .favorite[aria-pressed=true]:before{content:'★'}
@@ -322,11 +346,79 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #crew li{gap:9px}
 #crew li .grow{min-width:0;overflow-wrap:anywhere}
 #crew li .btn{flex:none;padding:9px 10px;font-size:14px}
-#crew .crewHint{font-size:14px;line-height:1.3;color:#d9e7ff;margin:11px 0 0}
+#crew .crewHint{margin-top:11px;color:#9ffff1}
 #crew .crewHint:empty{display:none}
-@media(max-width:820px){#account .identityRow{display:grid;grid-template-columns:100%;gap:12px}#account .identityRow .acctRow>*{flex:1 1 36%;padding:10px 8px}#account .acctLinks #closeAccount{margin-left:0}}
-@media(max-width:500px){#account{padding:16px}#account .acctLinks{column-gap:14px}#account .acctLinks :is(button,a){font-size:13px;min-height:36px}#account .identityRow .acctRow button{font-size:16px}#adult #accountForm{gap:11px}#crew li{display:grid;grid-template-columns:42px 1fr 42px}#crew li .av{--s:42px}#crew li .btn{grid-column:2/4}}
+#handleForm{margin:13px 0 14px;gap:11px}
+.nickEdit .or{margin:14px 0 11px}.words{margin-bottom:17px}
+#hint{font-size:13px;line-height:1.4}#linkCard p,#moveInfo,.note{font-size:14px;line-height:1.4}
+@media(min-width:821px) and (max-width:1100px){
+ #account .acctLinks:has(#reissue:not([hidden])){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 12px}
+}
+@media(max-width:820px){
+ #account{padding:18px 20px 13px}
+ #account .identityRow{display:grid;grid-template-columns:100%;gap:15px}
+ #account .identityRow .acctRow{display:grid;align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #account .identityRow .acctRow button{padding:10px 8px}
+ #account .acctLinks,#account .acctLinks:has(#reissue:not([hidden])){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;margin-top:17px}
+ #account .acctLinks #closeAccount{margin-left:0}
+ #account .acctLinks :is(a,button),#account .acctLinks:has(#reissue:not([hidden])) :is(a,button){justify-content:flex-start;font-size:13px;gap:7px}
+ #crew,#ranking{padding:19px}
+}
+@media(max-width:570px){
+ #crew,#ranking{padding:16px}#crew h2,#ranking h2,.workshop h2,#account h2{font-size:21px}
+ #account{padding:16px 16px 12px}#account #acctInfo{font-size:13px}
+ #account .acctLinks,#account .acctLinks:has(#reissue:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
+ #account .acctLinks :is(button,a){padding:6px 2px}
+ #account .identityRow .acctRow :is(.gold,.aqua,button){font-size:16px}
+ #crew .clubLink{gap:11px;padding-right:12px}#crew .crewActions .btn{font-size:15px;gap:5px}
+ #crew .crewActions .ico{width:15px;height:15px}
+ #crew li{display:grid;grid-template-columns:42px 1fr 42px}#crew li .av{--s:42px}#crew li .btn{grid-column:2/4}
+ #adult #accountForm{gap:14px}#adult #accountPlayer b{font-size:19px}
+ #linkCard h2{font-size:20px}#linkCard p,#moveInfo,.note{font-size:13px}
+}
+@media(max-width:365px){
+ #account .identityRow .acctRow :is(.gold,.aqua,button){font-size:15px}
+ #account .acctLinks :is(button,a){gap:6px}#crew .crewActions .btn{font-size:14px;padding:8px 4px;letter-spacing:0}
+ #crew .crewActions .ico{display:none}
+}
 @media(max-height:570px){#adult #accountForm{gap:10px}#adult #accountForm label{font-size:15px}}
+#ranking{container-type:inline-size}
+#ranking .leagueName{border-radius:16px;background:#0d19504d;padding:11px 13px;margin:15px 0}
+#ranking .leagueName small{font-size:13px;color:#caddff}
+#ranking .leagueName strong{font-size:16px}
+#ranking .recordToolbar,#recordRange{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#ranking .recordToolbar{justify-content:space-between;margin:16px 0 11px}
+#recordRange{padding:4px;background:#0f1951;border-radius:16px;gap:3px;box-shadow:0 1px #7785d15c}
+#recordRange button,#leagueBoard,#ranking #more{min-height:42px;font:800 14px/1.16 Nunito,system-ui;padding:9px 13px;border-radius:13px}
+#recordRange button{background:transparent;color:#dcecff}
+#recordRange button[aria-pressed=true]{color:#102054;background:linear-gradient(180deg,#baffff,#4be5ff);box-shadow:0 2px #219dc9}
+#ranking .note{font-size:13px;margin:9px 0;color:#d7e5ff}
+#ranking .note:empty,#ranks:empty{display:none}
+#ranks{margin-top:11px;gap:9px}
+#ranks li{padding:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border:1px solid #7283cd50;border-radius:17px}
+#ranks .record{display:grid;grid-template-columns:minmax(42px,17%) minmax(0,1fr);align-items:center;gap:11px;background:none;border:0;padding:0 3px;text-align:left;justify-content:stretch;min-width:0}
+#ranks .record img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#1f387c}
+#ranks .record b{font:400 18px/1.13 var(--l);letter-spacing:.25px;overflow-wrap:anywhere}
+#ranks .record .stats{display:flex;gap:3px 11px;flex-wrap:wrap;align-items:baseline;margin-top:5px}
+#ranks .record .stats span{color:#97efff;font-size:13px;font-weight:800;line-height:1.26}
+#ranks .record .stats .place{min-width:0;font:400 16px/1.1 var(--l);letter-spacing:.2px;color:#ffe077}
+#ranks .record small{color:#bdcef7;line-height:1.25;font:700 12px Nunito,system-ui;margin-top:5px}
+#ranks .btn{font-size:14px;min-height:44px;padding:8px 13px;gap:6px;min-width:0}
+#ranks .record:hover b{text-decoration:underline;text-underline-offset:3px}
+#ranking #more{width:100%}
+#ranking,#crew{scroll-margin-top:14px}
+@container(max-width:375px){
+ #recordRange button,#leagueBoard{font-size:13px;padding:8px}
+ #ranks .record{grid-template-columns:42px minmax(0,1fr);gap:8px}
+ #ranks .record b{font-size:16px}
+ #ranks li{padding:9px 8px;gap:5px}
+ #ranks .btn{width:43px;overflow:hidden;font-size:0;gap:0;padding:6px}
+}
+@container(max-width:304px){
+ #recordRange button,#leagueBoard{padding:8px 6px}
+ #ranks .record img{display:none}
+ #ranks .record{grid-template-columns:minmax(0,1fr)}
+}
 </style></head>
 <body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
 <linearGradient id="gold" x1=".2" y1="0" x2=".6" y2="1"><stop stop-color="#fffad0"/><stop offset=".2" stop-color="#fff475"/><stop offset=".56" stop-color="#ffc511"/><stop offset="1" stop-color="#f17303"/></linearGradient>
@@ -379,6 +471,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
  <h1 id="nick" aria-live="polite">…</h1>
 </section>
 <section class="card" id="account">
+ <p id="profileNotice" role="status"></p>
  <div class="identityRow">
   <div><div class="accountTitle"><svg class="ico" aria-hidden="true"><use href="#i-robot"/></svg><h2 id="accountHeading">EDEK World</h2></div><p id="acctInfo"></p></div>
   <div class="acctRow">
@@ -391,12 +484,12 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
  </div>
  <div class="acctRow acctLinks">
   <a href="#crew"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg><span data-en="My crew">Moja ekipa</span></a>
-  <button type="button" id="showCode" hidden data-en="Show my code">Pokaż mój kod</button>
-  <button type="button" id="reissue" hidden data-en="New backup code">Nowy kod zapasowy</button>
-  <button type="button" id="revoke" hidden data-en="Disable quick PINs">Wyłącz szybkie PIN-y</button>
-  <button type="button" id="switchLogin" hidden data-en="Switch account">Zmień konto</button>
-  <a href="/world/prywatnosc/#online" data-en="Privacy for parents">Prywatność dla rodziców</a>
-  <button type="button" id="closeAccount" data-en="Delete account">Usuń konto</button>
+  <button type="button" id="showCode" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg><span data-en="Show my code">Pokaż mój kod</span></button>
+  <button type="button" id="reissue" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 14a5 5 0 1 1-1-2L19 3h3v4h-3v3h-3l-5 5"/></svg><span data-en="New backup code">Nowy kod zapasowy</span></button>
+  <button type="button" id="revoke" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10M5 12v7a2 2 0 0 0 2 2h10M11 17h2M2 2l20 20"/></svg><span data-en="Disable quick PINs">Wyłącz szybkie PIN-y</span></button>
+  <button type="button" id="switchLogin" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17l-4-4M21 17H4l4 4"/></svg><span data-en="Switch account">Zmień konto</span></button>
+  <a id="privacyLink" href="/world/prywatnosc/#online"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6q0 7-8 11Q4 18 4 11V5Z M8.5 11.5l2.5 2.5 5-5"/></svg><span data-en="Privacy">Prywatność</span></a>
+  <button type="button" id="closeAccount"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M9 6V3h6v3M5 6l1 14q0 1 2 1h8q2 0 2-1l1-14M10 10v7m4-7v7"/></svg><span data-en="Delete account">Usuń konto</span></button>
  </div>
  <dialog id="adult" aria-labelledby="gateTitle">
   <div class="dialogHead"><h2 id="gateTitle" data-en="For a grown-up">Dla dorosłego</h2><button class="close" aria-label="Zamknij" data-label="Close">×</button></div>
@@ -409,7 +502,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
    <p id="accountHelp"></p>
    <label id="userLabel"><span data-en="Username">Nazwa gracza</span>
     <input id="userName" class="textInput" name="username" type="text" autocomplete="username" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="16" placeholder="Lisek42" aria-describedby="userTip accountStatus">
-    <small class="fieldHelp" id="userTip" data-en="Choose 3 to 13 letters and up to 3 digits at the end. No real names.">Od 3 do 13 liter i do 3 cyfr na końcu. Bez imienia i nazwiska.</small>
+    <small class="fieldHelp" id="userTip" data-en="Use 3 to 13 letters, then up to 3 digits. No real names.">Od 3 do 13 liter, potem do 3 cyfr. Bez danych osobowych.</small>
    </label>
    <label id="recoveryLabel"><span data-en="Backup code">Kod zapasowy</span>
     <input id="recoveryInput" class="textInput" type="password" maxlength="48" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="accountHelp accountStatus">
@@ -462,7 +555,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
   <input id="roomName" aria-label="Własny nick" data-label="Custom nickname" aria-describedby="hint nameNote" type="text" placeholder="Żubr42" maxlength="16" spellcheck="false" autocorrect="off" autocapitalize="off" required>
   <button id="saveName" type="submit" class="gold" data-en="Save">Zapisz</button>
  </form>
- <p id="hint" data-en="Use 2 to 13 letters. Add up to 3 digits at the end. Keep personal details private.">Wpisz od 2 do 13 liter. Na końcu możesz dodać do 3 cyfr. Bez danych osobowych.</p>
+ <p id="hint" data-en="Use 2 to 13 letters, then up to 3 digits. No personal details.">Od 2 do 13 liter, potem do 3 cyfr. Bez danych osobowych.</p>
  <p id="nameNote" role="status"></p>
  <div class="or" data-en="or pick two words">lub wybierz dwa słowa</div>
  <div class="words"><button id="w1" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button><button id="w2" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></div>
@@ -471,20 +564,29 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 </section>
 <div class="cols">
  <section class="card" id="ranking">
- <h2 id="hRank"><svg class="ico trophy" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="My rankings">Moje rankingi</span></h2>
+ <h2 id="hRank"><svg class="ico trophy" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="My records">Moje rekordy</span></h2>
  <div class="leagueName"><div><small data-en="League nickname">Nick w lidze</small><strong id="rankInfo">…</strong></div><button id="rename" class="ghost"><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg><span data-en="Shuffle">Losuj</span></button></div>
  <button type="button" class="aqua" id="useInLeague" data-en="Use my room name in the public league" hidden>Użyj nicku z pokoju w publicznej lidze</button>
- <div id="rankingError" class="note" role="status"></div><ul id="ranks"></ul>
- <button id="more" class="ghost wide" hidden><span data-en="Check all games">Sprawdź wszystkie gry</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button>
+ <div id="rankingError" class="note" role="status"></div>
+ <div class="recordToolbar">
+  <div id="recordRange" role="group" aria-label="Okres" data-label="Period">
+   <button id="allTime" aria-pressed="true" data-en="All time">Cały czas</button>
+   <button id="thisWeek" aria-pressed="false" data-en="This week">Ten tydzień</button>
+  </div>
+  <button id="leagueBoard" class="ghost" data-en="League">Liga Edka</button>
+ </div>
+ <p id="recordsInfo" class="note" role="status"></p>
+ <ul id="ranks"></ul>
+ <button id="more" class="ghost wide" hidden></button>
  </section>
  <section class="card" id="crew"><h2 id="hFriends"><svg class="ico users" aria-hidden="true"><use href="#i-users"/></svg><span data-en="My crew">Moja ekipa</span><em id="friendsN" hidden></em></h2>
- <a class="clubLink" id="clubLink" href="/gry/klub-edka/"><img src="/gry/klub-edka/cover.webp" alt="" width="117" height="77"><span><b data-en="Edek Club">Klub Edka</b><small data-en="Open harbour. Play together without a code.">Otwarty port. Graj z innymi bez kodu.</small></span></a>
- <div class="crewActions"><a class="btn gold" id="inviteCrew" data-en="Create a room">Utwórz pokój</a><a class="btn aqua" id="joinCrew" data-en="Enter room code">Wpisz kod pokoju</a></div>
- <p id="friendsInfo" class="note"></p><p id="crewHint" class="crewHint" role="status"></p><ul id="friends"></ul><button id="moreFriends" class="ghost wide" hidden><span data-en="All friends">Wszyscy znajomi</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></section>
+ <a class="clubLink" id="clubLink" href="/gry/klub-edka/"><img src="/gry/klub-edka/cover.webp" alt="" width="117" height="77"><span><b data-en="Edek Club">Klub Edka</b><small data-en="Play together without a code">Grajcie razem bez kodu</small></span></a>
+ <div class="crewActions"><a class="btn gold" id="inviteCrew"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg><span data-en="Create a room">Utwórz pokój</span></a><a class="btn aqua" id="joinCrew"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3 6 21M18 3l-3 18M3 9h18M2 15h18"/></svg><span data-en="Enter code">Wpisz kod</span></a></div>
+ <div class="crewFoot"><p class="roomSafety"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6q0 7-8 11Q4 18 4 11V5Z M8.5 11.5l2.5 2.5 5-5"/></svg><span data-en="Share the room code only with friends.">Kod pokoju podaj tylko znajomym.</span></p><p id="friendsInfo" class="note"></p></div><p id="crewHint" class="crewHint" role="status"></p><ul id="friends"></ul><button id="moreFriends" class="ghost wide" hidden><span data-en="All friends">Wszyscy znajomi</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></section>
 </div>
 <section class="card" id="linkCard">
  <div><h2 data-en="Your Edek on another device">Twój Edek na drugim urządzeniu</h2>
- <p data-en="Keep your nickname, avatar, league and friends when you switch devices. A grown-up can help you use a private one-time code.">Zabierz ze sobą nick, awatar, wyniki ligi i znajomych. Poproś dorosłego o pomoc z jednorazowym kodem.</p></div>
+ <p data-en="Keep your nickname, avatar, scores and crew. Ask a grown-up to help.">Przenieś nick, awatar, wyniki i ekipę. Poproś dorosłego o pomoc.</p></div>
  <button type="button" class="aqua" id="linkProfile" data-en="Transfer profile">Przenieś profil</button>
 </section>
 <details class="card"><summary><h2 id="hHist"><svg class="ico history" aria-hidden="true"><use href="#i-history"/></svg><span data-en="Online matches">Mecze online</span></h2><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary><ul id="hist"></ul><p id="histInfo" class="note"></p></details>
@@ -522,6 +624,7 @@ const WORDS=[
 const COLORS=['#ffd848','#66e8f3','#ff8fb1','#9be86a','#b69cff','#ff9d4d','#4da3ff','#f4f4f4']
 const GAMES={'robot-rush':['Mayhem Dash','Mayhem Dash'],'farma-edka':['Farma Edka','Edek’s Farm'],'dziki-do-lasu':['Dziki do lasu!','Boars to the Woods!'],'turbo-deska':['Turbo Deska','Turbo Board'],'turbo-wozek':['Turbo Wózek','Turbo Cart'],'glebia':['Ocean Światła','Ocean of Light'],'dino-wyprawa':['Dino Wyprawa','Dino Expedition'],'kaucjomat':['Król Kaucjomatów','Bottle King'],'mega-magnes':['Mega Magnes','Mega Magnet'],'gitara-edka':['Gitara Edka','Edek’s Guitar'],'misja-kosmos':['Misja Kosmos','Space Mission'],'odlot':['ODLOT','ODLOT'],'odlotowy-garaz':['Odlotowy Garaż','Flying Garage'],'kontra-ges':['Edek kontra Gęś','Edek vs Goose'],'podloga-to-lawa':['Podłoga to lawa','The Floor Is Lava'],'kanapa':['Wnosimy razem!','Carry Crew!'],'fryzjer-edek':['Edek fryzjer','Edek’s Salon'],'bar-mleczny':['Bar mleczny Edka','Edek’s Polish Diner'],'wyspy-przyjazni':['Wyspy Przyjaźni','Friendship Islands'],'turbo-gol':['Turbo Gol','Turbo Goal'],'kolorowy-szal':['Kolorowy Szał','Colour Rush'],'mega-myjnia':['Mega Myjnia','Super Wash'],'na-rybach':['Edek na rybach','Fishing with Edek'],'balonowe-sumo':['Balonowe sumo','Bubble Bump'],'rozmontuj-edka':['Edek w rozsypce','Edek Goes to Pieces'],'laboratorium':['Laboratorium Edka','Edek’s Critter Lab'],'edek-rush':['Edek Rush','Edek Rush'],'edek-stars':['Edek Stars','Edek Stars'],'wodna-arena':['Wodna arena','Splash Squad'],'pod-ziemia':['Edek pod ziemią','Edek Digs Deep'],'edek-geo':['EDEK Geo 2.0','EDEK Geo 2.0'],'noc-w-muzeum':['Noc w muzeum','Museum After Dark'],'quiz-edka':['Wielki quiz Edka','Edek’s Big Quiz'],'lody-gigant':['Lody Gigant','Mega Scoops'],'uratuj-edka':['Uratuj Edka!','Save Edek!'],'sciana-nadchodzi':['Ściana nadchodzi!','The Wall Is Coming!']}
 const ONLINE=["quiz-edka","kolorowy-szal","turbo-deska","turbo-wozek","balonowe-sumo","robot-rush","wodna-arena","edek-stars","turbo-gol","kanapa","wyspy-przyjazni","sciana-nadchodzi","edek-geo","kontra-ges","podloga-to-lawa","mega-magnes","bar-mleczny","noc-w-muzeum","lody-gigant","glebia","fryzjer-edek","mega-myjnia","na-rybach","rozmontuj-edka","edek-rush","pod-ziemia"]
+Object.assign(GAMES,{"cymbergaj-edka":["Cymbergaj","Air Hockey"],"dobranoc-edku":["Dobranoc Edku","Goodnight Edek"],"domki-edka":["Domki Edka","Edek’s Playhouses"],"edek-band":["EDEK Band","EDEK Band"],"edek-kart":["EDEK Kart","Edek Kart"],"edek-kurier":["Edek Kurier","Edek Express"],"edek-lampiony":["Szlak lampionów","Lantern Trail"],"edek-miasto":["EDEK Miasto","Edek City"],"edek-mowi":["Edek mówi","Edek Says"],"edek-na-linie":["Edek na linie","Edek on a Line"],"edek-parkour":["EDEK Parkour","Edek Parkour"],"edek-party":["EDEK Party","EDEK Party"],"edek-szczyt":["EDEK Szczyt","Edek Summit"],"galaretkowe-edki":["Galaretkowe Edki","Jelly Eds"],"klocki-3d-edka":["Klocki 3D Edka","Edek Bricks"],"kto-tak-robi":["Kto tak robi?","What Makes That Sound?"],"magiczna-kolorowanka":["Magiczna kolorowanka","Magic Colours"],"magiczne-ksztalty":["Magiczne kształty","Magic Shapes"],"minigolf":["Minigolf","Minigolf"],"mistrz-wiezy":["Mistrz Wieży","Tower Master"],"moje-zoo":["Moje Zoo","My Zoo"],"neon-drift":["NEON Drift","Neon Drift"],"ogrodek-edka":["Ogródek Edka","Edek’s Garden"],"piaskownica":["Piaskownica","Sandcastle Bay"],"ping-pong-edka":["Ping-pong Edka","Edek's Table Tennis"],"pociag-donikad":["Pociąg donikąd","Runaway Railway"],"pociag-kolorow":["Pociąg kolorów","Colour Train"],"skarby-edka":["Skarby Edka","Treasure Hunt"],"szachy-edka":["Szachy Edka","Edek Chess"],"tajny-rysunek":["Tajny Rysunek","Secret Sketch"],"traktor-edka":["Traktor Edka","Edek’s Tractor"],"turbo-basket":["Turbo Basket","Turbo Basket"],"turbo-snieg":["Turbo Śnieg","Turbo Snow"],"ubieramy-edka":["Ubieramy Edka","Dress Up Edek"],"warcaby-edka":["Warcaby Edka","Edek’s Checkers"],"wesole-cyferki":["Wesołe cyferki","Happy Numbers"],"wielka-zjezdzalnia":["Wielka Zjeżdżalnia","Mega Slide"],"wyspa-edka":["Wyspa Edka","Edek Island"],"zwierzakowo":["Zwierzakowo","Pet Town"]})
 const title=g=>GAMES[g]?.[pl?0:1]||g
 const name=n=>Array.isArray(n)&&n.length===2?(pl?WORDS[0][n[0]]+' '+WORDS[1][n[1]]:WORDS[2][n[0]]+' '+WORDS[3][n[1]]):t('Gracz','Player')
 const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
@@ -658,6 +761,7 @@ async function sendUpdates(){
  saving=false
 }
 function save(sync=true){
+ if(changedTab())return
  seq++
  head(sync)
  try{
@@ -670,7 +774,12 @@ function save(sync=true){
  sendUpdates()
 }
 window.addEventListener('online',()=>{if(retry)save()})
+const hasStoredProfile=!!read('edek.profile.v1')
+window.addEventListener('pageshow',e=>{if(e.persisted&&!changedTab())location.reload()})
 window.addEventListener('storage',e=>{
+ if(changedTab())return
+ if(e.key==='ew.account.active'&&!!e.newValue!==!!accountCode){location.reload();return}
+ if(e.key===quickKey){accountView();return}
  if(e.key!=='ew.party.handle'&&e.key!=='ew.party.nick'&&e.key!=='edek.profile.v1')return
  const other=read('edek.profile.v1')
  if(other?.pid!==me.pid)return
@@ -772,8 +881,8 @@ function drawCrew(friends,stars){
  const favorite=members[0]?.games?.find(k=>ONLINE.includes(k))
  $('inviteCrew').href=roomPath(favorite||'quiz-edka','nowy-pokoj')
  $('friendsInfo').textContent=friends.length?
- t('Gwiazdka przypina gracza u góry. Na rewanż utwórz pokój i przekaż znajomemu tylko zaproszenie do gry.','Star a player to pin them. For a rematch, create a room and share only the game invitation with your friend.'):
- t('Zaproś znajomych do prywatnego pokoju. Po wspólnej grze trwającej ponad 30 sekund pojawią się tutaj. Udostępniaj tylko kod pokoju.','Invite friends to a private room. Play together for over 30 seconds to see them here. Only share the room code.')
+ t('Gwiazdka przypina gracza na górze listy.','Tap a star to pin a player to the top.'):
+ t('Po 30 sekundach wspólnej gry zobaczysz tu znajomych.','Play together for 30 seconds to see your friends here.')
  const rows=members.slice(0,expandedCrew?200:4).map(f=>{
   const li=el('li'),g=el('div','', 'grow'),label=storedName(f.nick),on=stars.has(f.tag)
   const pin=el('button','','favorite')
@@ -804,14 +913,19 @@ function drawCrew(friends,stars){
 }
 
 
-let best={}
+const wasLinked=read('ew.account.active')===1
+let ready=false
 async function load(){
  let p
  const stamp=seq, nameStamp=handleSeq
  try{p=await call({op:'get',pid:me.pid})}catch{
+   $('acctInfo').textContent=t('Nie udało się wczytać profilu. Odśwież stronę.','Profile unavailable. Refresh this page.')
    $('friendsInfo').textContent=$('histInfo').textContent=t('Nie udało się połączyć. Sprawdź internet i odśwież profil.','Connection failed. Check your internet and refresh your profile.')
    return
  }
+ if(changedTab())return
+ if(wasLinked&&!p.account){resetLocal('expired');return}
+ ready=true
  if(handleSeq===nameStamp)rememberHandle(p.handle)
  accountCode=p.account||"";loginUser=p.username||'';hasOldCode=p.legacy??!!accountCode;accountView()
  if(seq===stamp){
@@ -819,7 +933,7 @@ async function load(){
   else if(!p.nick){delete me.fromServer;save()}
  }
  const history=p.history||[],friends=p.friends||[]
- best=p.best||{}
+
  $('hist').replaceChildren(...history.slice(0,30).map(h=>{
    const li=el('li'), g=el('div','', 'grow')
    g.append(el('b',title(h.game)),el('small',day(h.t)),mates(h.with||[]));li.append(g)
@@ -843,7 +957,8 @@ async function league(){
  $('rename').hidden=!R?.roll
  showLeague()
  try{
-  const a=await R.leaders('all')
+  const a=await R.leaders('all', 'all', true)
+  if(a.records)recordCache.all=a.records
   score('points',a.own?.score??0);score('rank',a.own?a.rank:null)
   if(a.own&&version===leagueVersion){
    const serverNick=typeof a.own.nick==='string'?a.own.nick:''
@@ -854,7 +969,7 @@ async function league(){
    }
    showLeague()
   }
-  if(!a.own)$('rankingError').textContent=t('Twój nick pojawi się w lidze, gdy zdobędziesz pierwsze punkty.','Your name will appear in the league when you score your first points.')
+  if(!a.own)$('rankingError').textContent=''
  }catch{
   score('points',null);score('rank',null)
   $('rankingError').textContent=t('Nie udało się wczytać ligi. Sprawdź połączenie.','The league could not load. Check your connection.')
@@ -882,32 +997,75 @@ $('useInLeague').onclick=async()=>{
   $('rankingError').textContent=e.message==='nick'?t('Liga nie przyjęła tego nicku. Wybierz inny.','The league did not accept this name. Choose another.'):t('Nie udało się zapisać nicku w lidze. Spróbuj ponownie.','Could not save your league name. Try again.')
  }finally{$('rename').disabled=$('useInLeague').disabled=false}
 }
-async function ranks(all=false){
- if(!R)return
- const list=Object.keys(GAMES).filter(g=>all||best[g])
- $('more').hidden=true
- const rows=[]
- let failed=false
- $('ranks').setAttribute('aria-busy','true')
- if(all)$('rankingError').textContent=t('Sprawdzam wyniki…','Looking up scores…')
- for(let i=0;i<list.length;i+=4){
-  const part=await Promise.all(list.slice(i,i+4).map(g=>R.leaders(g).then(d=>[g,d]).catch(()=>[g,null])))
-  for(const [g,d]of part){
-   if(!d){failed=true;continue}
-   if(!d.own)continue
-   const li=el('li');li.append(el('span',d.rank?'#'+number(d.rank):'-','place'))
-   const x=el('div','', 'grow'),label=el('small','')
-   label.append(el('span',number(d.own.score)+t(' pkt',' pts'),'pointsN'),d.total?' · '+t('graczy ','players ')+number(d.total):'')
-   x.append(el('b',title(g)),label);li.append(x,playLink(g));rows.push(li)
-  }
-  $('ranks').replaceChildren(...rows)
- }
- if(!rows.length&&!failed)$('ranks').replaceChildren(el('li',all?t('W lidze nie ma jeszcze Twoich wyników.','No league scores yet.'):t('Tutaj pojawią się Twoje rekordy.','Your records will appear here.')))
- if(all||failed)$('rankingError').textContent=failed?t('Część wyników jest niedostępna. Spróbuj ponownie.','Some results are unavailable. Try again.'):''
- $('more').hidden=all&&!failed
- $('ranks').removeAttribute('aria-busy')
+const covers={"klub-edka":"/gry/klub-edka/cover.webp","edek-miasto":"/gry/edek-miasto/cover.webp","traktor-edka":"/gry/traktor-edka/cover.webp","minigolf":"/gry/minigolf/cover.webp","pociag-donikad":"/img/game-cards/pociag-donikad-4d15b7f849.webp","edek-party":"/gry/edek-party/cover.webp","piaskownica":"/gry/piaskownica/cover.webp","dobranoc-edku":"/gry/dobranoc-edku/cover.webp","wyspa-edka":"/img/game-cards/wyspa-edka-d4f681ab65.webp","edek-kurier":"/gry/edek-kurier/cover.webp","edek-lampiony":"/gry/edek-lampiony/cover.webp","ubieramy-edka":"/img/game-cards/ubieramy-edka-7413354970.webp","edek-parkour":"/img/game-cards/edek-parkour-1c71e02b9c.webp","kto-tak-robi":"/img/game-cards/kto-tak-robi-6e2b5ff09f.webp","turbo-snieg":"/img/game-cards/turbo-snieg-3afb15083e.webp","edek-kart":"/img/game-cards/edek-kart-6ab7601f43.webp","edek-band":"/img/game-cards/edek-band-28e470898a.webp","galaretkowe-edki":"/img/game-cards/galaretkowe-edki-20106f214e.webp","magiczne-ksztalty":"/img/game-cards/magiczne-ksztalty-89c33685a2.webp","skarby-edka":"/img/game-cards/skarby-edka-3feaf8fb28.webp","edek-szczyt":"/img/game-cards/edek-szczyt-b5d92ca532.webp","domki-edka":"/img/game-cards/domki-edka-016ab3053e.webp","pociag-kolorow":"/img/game-cards/pociag-kolorow-64eb7b1fc6.webp","tajny-rysunek":"/img/game-cards/tajny-rysunek-739c44c2f8.webp","edek-mowi":"/img/game-cards/edek-mowi-9114db2dd6.webp","zwierzakowo":"/img/game-cards/zwierzakowo-1bc059bda4.webp","moje-zoo":"/img/game-cards/moje-zoo-6d5b8a3b7e.webp","ogrodek-edka":"/img/game-cards/ogrodek-edka-ecd0eb4cb9.webp","wesole-cyferki":"/img/game-cards/wesole-cyferki-74688e1ce2.webp","klocki-3d-edka":"/img/game-cards/klocki-3d-edka-198fa0b604.webp","wielka-zjezdzalnia":"/img/game-cards/wielka-zjezdzalnia-67edabfb2f.webp","magiczna-kolorowanka":"/img/game-cards/magiczna-kolorowanka-927619528c.webp","neon-drift":"/img/game-cards/neon-drift-929afce7ab.webp","edek-na-linie":"/img/game-cards/edek-na-linie-a18c9cc5eb.webp","warcaby-edka":"/img/game-cards/warcaby-edka-15216b0372.webp","cymbergaj-edka":"/img/game-cards/cymbergaj-edka-5ad1281a1d.webp","mistrz-wiezy":"/img/game-cards/mistrz-wiezy-0bfb79f396.webp","turbo-basket":"/img/game-cards/turbo-basket-75d7a312b2.webp","ping-pong-edka":"/img/game-cards/ping-pong-edka-79ffa4f2fb.webp","szachy-edka":"/img/game-cards/szachy-edka-8badac4cd2.webp","noc-w-muzeum":"/img/game-cards/noc-w-muzeum-aee3daab6a.webp","quiz-edka":"/img/game-cards/quiz-edka-f47e9e554d.webp","lody-gigant":"/img/game-cards/lody-gigant-1b9e76d168.webp","uratuj-edka":"/img/game-cards/uratuj-edka-ae23cc8422.webp","robot-rush":"/img/game-cards/robot-rush-54f58aadb2.webp","kanapa":"/img/game-cards/kanapa-44b392a0d5.webp","ocean-swiatla":"/img/game-cards/glebia-77dc1d5596.webp","odlot":"/img/game-cards/odlot-783d87120d.webp","fryzjer-edek":"/img/game-cards/fryzjer-edek-22f5716f93.webp","bar-mleczny":"/img/game-cards/bar-mleczny-faae42b11d.webp","wyspy-przyjazni":"/img/game-cards/wyspy-przyjazni-7ce197ea93.webp","turbo-gol":"/img/game-cards/turbo-gol-339a7ee9e7.webp","kolorowy-szal":"/img/game-cards/kolorowy-szal-bcec1ea400.webp","mega-myjnia":"/img/game-cards/mega-myjnia-8096b78ac9.webp","na-rybach":"/img/game-cards/na-rybach-04d7748d8c.webp","balonowe-sumo":"/img/game-cards/balonowe-sumo-44d7a55574.webp","sciana-nadchodzi":"/img/game-cards/sciana-nadchodzi-b0ea67d5a0.webp","rozmontuj-edka":"/img/game-cards/rozmontuj-edka-7026d20409.webp","laboratorium":"/img/game-cards/laboratorium-d215a0b8be.webp","edek-rush":"/img/game-cards/edek-rush-3b67b34d2f.webp","edek-stars":"/img/game-cards/edek-stars-c1d606194e.webp","wodna-arena":"/img/game-cards/wodna-arena-677a541a71.webp","pod-ziemia":"/img/game-cards/pod-ziemia-ebc2ea5f29.webp","edek-geo":"/img/game-cards/edek-geo-814e70b1aa.webp","dino-wyprawa":"/img/game-cards/dino-wyprawa-a08754eb0f.webp","turbo-wozek":"/img/game-cards/turbo-wozek-05ed98f0e6.webp","turbo-deska":"/img/game-cards/turbo-deska-8e9e49d1c7.webp","dziki-do-lasu":"/img/game-cards/dziki-do-lasu-44c9ec7535.webp","farma-edka":"/img/game-cards/img-d90cf6cdfe.webp","gitara-edka":"/img/game-cards/gitara-edka-3504b7cbb0.webp","mega-magnes":"/img/game-cards/mega-magnes-bb6a3b968f.webp","gra-misja-kosmos":"/img/game-cards/misja-kosmos-e33049d152.webp","gra-kaucjomat":"/img/game-cards/kaucjomat-9dcb804d57.webp","gra-kontra-ges":"/img/game-cards/kontra-ges-b74358b30f.webp","gra-podloga-to-lawa":"/img/game-cards/podloga-to-lawa-331d21251d.webp","odlotowy-garaz":"/img/game-cards/odlotowy-garaz-e4ed8135fe.webp"}
+const recordCache=Object.create(null)
+let period='all',expanded=false,lookup=0
+function drawRecords(records){
+ const ids=Object.keys(GAMES)
+ const scored=ids.filter(k=>records[k]).sort((a,b)=>records[a].rank-records[b].rank||title(a).localeCompare(title(b),langId))
+ const unplayed=ids.filter(k=>!records[k]).sort((a,b)=>title(a).localeCompare(title(b),langId))
+ const games=expanded?scored.concat(unplayed):scored.length?scored.slice(0,5):['turbo-deska','quiz-edka','edek-kart']
+ $('recordsInfo').textContent=scored.length?t('Wyniki w ','Scores in ')+scored.length+t(' z ',' of ')+ids.length+t(' gier. Wybierz ranking.',' games. Pick a leaderboard.'):period==='week'?t('Zagraj o pierwszy wynik w tym tygodniu.','Set your first score this week.'):t('Zagraj o pierwszy rekord.','Play for your first record.')
+ $('ranks').replaceChildren(...games.map(g=>{
+  const r=records[g],li=el('li'),button=el('button','','record'),img=el('img'),label=el('span'),stats=el('span','','stats')
+  img.src=covers[g]||'/gry/'+encodeURIComponent(g)+'/cover.webp'
+  img.alt='';img.loading='lazy';img.decoding='async'
+  img.onerror=()=>{img.onerror=null;img.src='/img/edek-kids.png'}
+  button.type='button';button.setAttribute('aria-haspopup','dialog')
+  button.title=t('Ranking gry','Leaderboard')+' · '+title(g)
+  button.onclick=()=>R.open(g,period==='week'?'week':'best')
+  label.append(el('b',title(g)))
+  if(r){
+   const place=el('span','#'+number(r.rank)+' / '+number(r.total),'place')
+   place.setAttribute('aria-label',t('Miejsce ','Rank ')+number(r.rank)+t(' na ',' of ')+number(r.total))
+   const unit=window.EKBoard?.unit(g,r.score)||t('pkt','pts')
+   stats.append(place,el('span',number(r.score)+' '+unit))
+   label.append(stats)
+  }else label.append(el('small',t('Zobacz ranking','View leaderboard')))
+  button.append(img,label)
+  const play=playLink(g)
+  play.setAttribute('aria-label',t('Graj','Play')+' · '+title(g))
+  li.append(button,play)
+  return li
+ }))
+ $('more').hidden=false
+ $('more').textContent=expanded?t('Pokaż mniej','Show fewer'):t('Wszystkie gry','All games')+' ('+ids.length+')'
+ $('more').setAttribute('aria-expanded',String(expanded))
+ $('more').onclick=()=>{expanded=!expanded;drawRecords(records);if(!expanded)$('ranking').scrollIntoView({block:'start'})}
 }
-$('more').onclick=()=>ranks(true)
+async function ranks(force=false){
+ if(!R)return
+ const token=++lookup,scope=period
+ $('allTime').setAttribute('aria-pressed',String(scope==='all'))
+ $('thisWeek').setAttribute('aria-pressed',String(scope==='week'))
+ $('ranks').setAttribute('aria-busy','true')
+ $('more').hidden=true
+ $('recordsInfo').textContent=t('Sprawdzam wyniki…','Loading scores…')
+ $('ranks').replaceChildren()
+ try{
+  if(force||!recordCache[scope]){
+   const data=await R.leaders('all',scope,true)
+   if(!data.records)throw Error('league')
+   recordCache[scope]=data.records
+  }
+  if(token===lookup)drawRecords(recordCache[scope])
+ }catch{
+  if(token!==lookup)return
+  $('recordsInfo').textContent=t('Nie udało się wczytać rekordów.','Could not load records.')
+  $('more').hidden=false;$('more').textContent=t('Spróbuj ponownie','Retry')
+  $('more').onclick=()=>ranks(true)
+ }finally{if(token===lookup)$('ranks').removeAttribute('aria-busy')}
+}
+for(const [id,scope]of [['allTime','all'],['thisWeek','week']])$(id).onclick=()=>{period=scope;expanded=false;ranks()}
+$('leagueBoard').onclick=()=>R.open('all',period==='week'?'week':'best')
+let lastRefresh=Date.now()
+window.addEventListener('focus',async()=>{
+ if(!ready||document.hidden||Date.now()-lastRefresh<15000||changedTab())return
+ lastRefresh=Date.now()
+ delete recordCache.week;delete recordCache.all
+ await league()
+ ranks()
+})
 let accountCode='',loginUser='',hasOldCode=false,mode='',answer=null,busy=false
 const dialog=$('adult'),statusBox=$('accountStatus')
 const quickKey='ew.quick.device.1'
@@ -916,11 +1074,19 @@ function quick(){
  return d&&typeof d.username==='string'&&/^[a-f0-9]{64}$/.test(d.device)&&d.until>Date.now()?d:null
 }
 const accountView=()=>{
- try{if(accountCode)localStorage.setItem('ew.account.active','1');else localStorage.removeItem('ew.account.active')}catch{}
+ if(ready)try{
+  if(accountCode)localStorage.setItem('ew.account.active','1');else localStorage.removeItem('ew.account.active')
+ }catch{}
+ $('del').disabled=$('give').disabled=!ready
+ $('makeAccount').disabled=!ready
+ $('closeAccount').disabled=!ready
  const named=!!loginUser, linked=!!accountCode
  $('accountHeading').textContent=named?'@'+loginUser:linked?t('Moje konto','My account'):t('Dołącz do EDEK World','Join EDEK World')
- $('acctInfo').textContent=named?t('Twoje konto łączy gry, ekipę i wyniki.','One account for your games, crew and scores.'):linked?t('Dodaj nazwę gracza i hasło. Zachowasz swój profil oraz wyniki.','Set a username and password. Keep your profile and scores.'):t('Zachowaj swojego Edka, wyniki i ekipę. Możesz też grać jako gość.','Keep your Edek, scores and crew. You can also play as a guest.')
+ $('acctInfo').textContent=named?t('Twoje gry, ekipa i wyniki w jednym miejscu.','One account for your games, crew and scores.'):linked?t('Dodaj login i hasło. Zachowasz swój profil i wyniki.','Set a username and password. Keep your profile and scores.'):t('Zapisz wyniki i ekipę lub graj jako gość.','Save your scores and crew or play as a guest.')
  $('makeAccount').hidden=$('signIn').hidden=linked
+ $('hDel').textContent=linked?t('Usuń konto','Delete account'):t('Usuń profil','Delete profile')
+ $('del').textContent=linked?t('Usuń moje konto','Delete my account'):t('Usuń mój profil','Delete my profile')
+ if(linked)$('delInfo').textContent=t('Stracisz profil, historię gry, ekipę i wyniki w lidze. Tej operacji nie można cofnąć.','Your profile, match history, crew and league scores will be lost. This cannot be undone.')
  $('showCode').hidden=!linked||!hasOldCode
  $('upgrade').hidden=!linked||named
  $('switchLogin').hidden=$('signOut').hidden=!linked
@@ -928,8 +1094,23 @@ const accountView=()=>{
  $('rememberDevice').textContent=quick()?.username===loginUser?t('Zmień szybki PIN','Change quick PIN'):t('Ustaw szybki PIN','Set a quick PIN')
 }
 function clearQuick(){try{localStorage.removeItem(quickKey)}catch{}}
+let switching=false,refreshTimer=0
+function changedTab(){
+ if(switching)return true
+ const current=read('edek.profile.v1')
+ if(current?.pid===me.pid||!current&&!hasStoredProfile)return false
+ paused=true;pending=null
+ clearTimeout(refreshTimer)
+ refreshTimer=setTimeout(()=>location.reload(),110)
+ return true
+}
+function resetLocal(message){
+ try{sessionStorage.setItem('ew.account.notice',message)}catch{}
+ clearIdentity();location.reload()
+}
 function clearIdentity(){
- for(const key of ['ew.account.active','edek.profile.v1','ew.party.nick','ew.party.custom','ew.party.handle','edek.scores.v3','edek.scores.duo.v1','turbo-wozek:league-key-0','turbo-wozek:league-alias-0'])localStorage.removeItem(key)
+ switching=true;paused=true;pending=null
+ for(const key of ['ew.account.active','edek.profile.v1','edek.world.v1','ew.party.nick','ew.party.custom','ew.party.handle','edek.scores.v3','edek.scores.duo.v1','turbo-wozek:league-key-0','turbo-wozek:league-alias-0'])localStorage.removeItem(key)
 }
 function switchTo(r){
  if(!/^[a-f0-9]{64}$/.test(r?.pid))throw Error('profile')
@@ -1052,18 +1233,18 @@ function showCode(recovery='',username=''){
  $('savedCode').focus()
  dialog.scrollTop=0
 }
-const switchHelp=t('Logowanie zastąpi ten profil na urządzeniu. Zachowaj najpierw dostęp do obecnego profilu.','Signing in will replace this profile on this device. Save your current sign-in details first.')
+const switchHelp=t('Zmienisz profil na tym urządzeniu. Najpierw zapisz dane obecnego konta.','This switches profiles on this device. Save your current sign-in details first.')
 const labels={
  register:[t('Załóż konto','Create account'),t('Wybierz własny login. W grze nadal widać Twój nick.','Choose a unique login. Your nickname stays visible in games.')],
  upgrade:[t('Dodaj login','Set a username'),t('Zachowasz tego Edka, wyniki i ekipę. Na koniec wpisz PIN starszego konta.','Keep your Edek, scores and crew. Enter your original PIN below.')],
  login:[t('Zaloguj się','Sign in'),switchHelp],
  old:[t('Kod konta i PIN','Account code and PIN'),switchHelp,t('Zaloguj się','Sign in')],
  quick:[t('Szybkie logowanie','Quick sign-in'),switchHelp,t('Zaloguj się','Sign in')],
- reset:[t('Odzyskaj konto','Recover account'),t('Wpisz kod zapasowy z 32 znaków i nowe hasło. Stary kod oraz szybkie PIN-y przestaną działać.','Enter your 32-character backup code and a new password. The old code and quick PINs will stop working.'),t('Zmień hasło','Reset password')],
+ reset:[t('Odzyskaj konto','Recover account'),t('Wpisz kod zapasowy i nowe hasło. Kod ma 32 znaki. Wyłączymy stare kody i szybkie PIN-y.','Enter your 32-character backup code and a new password. The old code and quick PINs will stop working.'),t('Zmień hasło','Reset password')],
  remember:[t('Szybki PIN','Quick PIN'),t('Tylko na własnym urządzeniu. Potwierdź hasło i wybierz 4 cyfry. Po wylogowaniu ten PIN pozwoli Ci wrócić przez 90 dni.','Only on your own device. Confirm your password and pick 4 digits. After signing out, this PIN can sign you back in for 90 days.'),t('Zapamiętaj urządzenie','Remember device')],
  revoke:[t('Wyłącz szybkie PIN-y','Disable quick PINs'),t('Wyłączysz logowanie PIN-em na wszystkich urządzeniach. Nadal możesz używać hasła.','Quick PINs will stop working on all devices. You can still use your password.')],
  reissue:[t('Nowy kod zapasowy','New backup code'),t('Wpisz hasło. Poprzedni kod zapasowy przestanie działać.','Enter your password. The previous backup code will stop working.'),t('Utwórz nowy kod','Create new code')],
- close:[t('Usuń konto','Delete account'),t('Wpisz nazwę i hasło. Usuniesz konto, jego profil, historię i znajomych. Nie można tego cofnąć.','Enter the username and password. Deleting the account, profile, history and friends is permanent.')],
+ close:[t('Usuń konto','Delete account'),t('Usuniesz konto, profil, ekipę i wyniki. Tej operacji nie można cofnąć.','Your account, profile, crew and scores will be deleted permanently.')],
  oldClose:[t('Usuń starsze konto','Delete original account'),t('Wpisz kod konta i PIN. Usunięcia profilu nie można cofnąć.','Enter the account code and PIN. You cannot undo the deletion.'),t('Usuń konto','Delete account')],
  logout:[t('Wyloguj się','Sign out'),t('Zachowaj swój login i hasło albo kod starszego konta i PIN.','Keep your username and password or your original account code and PIN.')],
  show:[t('Pokaż kod','Show code'),'']
@@ -1085,7 +1266,7 @@ for(const [id,key] of Object.entries({makeAccount:'register',upgrade:'upgrade',s
 dialog.addEventListener('close',resetDialog)
 dialog.addEventListener('cancel',e=>{if(busy)e.preventDefault()})
 dialog.addEventListener('click',e=>{if(busy)e.stopImmediatePropagation()},true)
-$('savedCode').onclick=()=>dialog.close()
+$('savedCode').onclick=()=>{resetDialog();dialog.close()}
 $('seePass').onclick=()=>{
  const password=$('userPassword'),show=password.type==='password'
  password.type=show?'text':'password'
@@ -1123,14 +1304,14 @@ function openAccountForm(){
   input.required=visible
  }
  $('userName').placeholder=pl?'Lisek42':'FoxCub42'
- if(on('close')&&loginUser)$('userName').value=loginUser
+ if(on('close')&&loginUser){$('userName').value=loginUser;$('userName').readOnly=true}else $('userName').readOnly=false
  $('userTip').hidden=!create
  $('passwordTip').hidden=!fresh
  $('passTitle').textContent=on('reset')?t('Nowe hasło','New password'):t('Hasło','Password')
  $('userPassword').autocomplete=fresh?'new-password':'current-password'
  $('userPassword').placeholder=fresh?t('Co najmniej 12 znaków','At least 12 characters'):t('Wpisz hasło','Enter password')
  $('pinHint').hidden=!old&&!on('upgrade')
- $('pinHelp').hidden=!old&&!on('reset')
+ $('pinHelp').hidden=!old
  $('pinLabel').firstElementChild.textContent=on('upgrade')?t('PIN starszego konta','Original PIN'):on('remember')?t('Wybierz 4 cyfry','Choose 4 digits'):'PIN'
  $('accountPin').maxLength=old||on('upgrade')?6:4
  $('accountPin').pattern=old||on('upgrade')?'[0-9]{4,6}':'[0-9]{4}'
@@ -1156,7 +1337,7 @@ function openAccountForm(){
  })
  if(!dialog.open)dialog.showModal()
  dialog.scrollTop=0
- const first=$('accountForm').querySelector('input:enabled')||$('submitAccount')
+ const first=$('accountForm').querySelector('input:enabled:not([readonly])')||$('submitAccount')
  first.focus({preventScroll:true})
 }
 
@@ -1191,7 +1372,8 @@ $('accountForm').onsubmit=async e=>{
  const username=$('userName').value.trim().normalize('NFC'),password=$('userPassword').value
  const recovery=$('recoveryInput').value.toUpperCase().replace(/[\s-]/g,'')
  const on=(...modes)=>modes.includes(mode)
- if(mode==='logout'){clearIdentity();location.reload();return}
+ if(changedTab())return
+ if(mode==='logout'){resetLocal('logout');return}
  if(!$('userName').disabled&&!/^[a-zA-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż]{3,13}[0-9]{0,3}$/.test(username)){
   return authProblem($('userName'),t('Wpisz od 3 do 13 liter i do 3 cyfr na końcu.','Enter 3 to 13 letters and up to 3 digits at the end.'))
  }
@@ -1205,7 +1387,10 @@ $('accountForm').onsubmit=async e=>{
   for(const field of pinFields)if(!field.disabled&&!/^[0-9]{4}$/.test(field.value))return pinError(field,t('Wpisz wszystkie 4 cyfry PIN-u.','Enter all 4 PIN digits.'))
   if(on('remember')&&pin!==$('pinAgain').value)return pinError($('pinAgain'),t('PIN-y się różnią. Powtórz pierwszy PIN.','PINs do not match. Repeat your first PIN.'))
  }else if(!$('accountPin').disabled&&!/^[0-9]{4,6}$/.test(pin))return pinError($('accountPin'),t('Wpisz cały PIN.','Enter your full PIN.'))
- if(on('close','oldClose')&&!confirm(t('Usunąć to konto na stałe?','Permanently delete this account?')))return
+ if(on('close','oldClose')){
+  const who=on('close')?' @'+username:''
+  if(!confirm(t('Usunąć konto'+who+' na stałe?','Permanently delete account'+who+'?')))return
+ }
  busy=$('submitAccount').disabled=true;statusBox.textContent=t('Chwileczkę…','One moment…')
  try{
   if(on('register','upgrade')){
@@ -1213,7 +1398,7 @@ $('accountForm').onsubmit=async e=>{
    await call({op:'set',pid:me.pid,nick:[...nick],avatar:me.avatar})
    const result=await call({op:on('register')?'signup':'upgrade',pid:me.pid,username,password,pin:on('upgrade')?pin:undefined,ek})
    accountCode=result.code;loginUser=result.username;hasOldCode=on('upgrade')
-   accountView();showCode(result.recovery,result.username)
+   $('profileNotice').textContent='';accountView();showCode(result.recovery,result.username)
   }else if(on('login','old','quick')){
    const device=quick()
    if(on('quick')&&!device)throw Error('expired')
@@ -1249,17 +1434,19 @@ $('accountForm').onsubmit=async e=>{
    }catch{partial=true}
    if(partial)alert(t('Konto usunięto, ale liga nie potwierdziła usunięcia wyników. Skontaktuj się z nami przez stronę prywatności.','Account deleted. League score removal could not be confirmed. Please contact us via the privacy page.'))
    const canon=v=>v.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/\p{M}/gu,'')
-   if(on('close')&&quick()&&canon(quick().username)===canon(username))clearQuick()
-   if(on('oldClose')?code===accountCode:loginUser&&canon(loginUser)===canon(username)){clearIdentity();location.reload();return}
+   const mine=on('oldClose')?code===accountCode:loginUser&&canon(loginUser)===canon(username)
+   if(quick()&&canon(quick().username)===canon(on('oldClose')&&mine?loginUser:username))clearQuick()
+   if(mine){resetLocal('deleted');return}
    resetDialog();statusBox.textContent=t('Usunięto konto i profil.','Account and profile deleted.')
   }
  }catch(err){
   if(err.status===422)return passwordProblem()
   if(err.status===409&&err.message==='Username')return authProblem($('userName'),t('Ta nazwa jest zajęta. Dodaj cyfry albo wymyśl inną.','This username is taken. Add digits or choose another name.'))
   if(err.status===400&&err.message==='Username')return authProblem($('userName'),t('Wybierz inną nazwę bez danych osobowych.','Choose another name without personal details.'))
-  const invalid=on('quick')?t('Sprawdź PIN lub zaloguj się hasłem.','Check your PIN or sign in with your password.'):on('old','oldClose','upgrade')?t('Sprawdź kod i PIN starszego konta.','Check your original code and PIN.'):on('reset')?t('Sprawdź kod zapasowy. Każdy kod działa tylko raz.','Check your backup code. It can only be used once.'):t('Sprawdź nazwę i hasło.','Check your username and password.')
-  if(on('quick')&&err.status===423)clearQuick()
-  authProblem(null,({401:invalid,409:t('Ten profil ma już konto. Odśwież stronę.','This profile already has an account. Refresh the page.'),423:on('quick')?t('Szybki PIN wyłączony. Zaloguj się hasłem.','Quick PIN disabled. Sign in with your password.'):t('Odczekaj 15 minut przed kolejną próbą.','Wait 15 minutes before trying again.'),429:t('Za dużo prób. Odczekaj minutę.','Too many attempts. Wait a minute.')})[err.status]||t('Nie udało się. Sprawdź połączenie.','Unable to connect. Please try again.'))
+  const wasQuick=on('quick')
+  const invalid=wasQuick?t('Sprawdź PIN lub zaloguj się hasłem.','Check your PIN or sign in with your password.'):on('old','oldClose','upgrade')?t('Sprawdź kod i PIN starszego konta.','Check your original code and PIN.'):on('reset')?t('Sprawdź kod zapasowy. Każdy kod działa tylko raz.','Check your backup code. It can only be used once.'):t('Sprawdź nazwę i hasło.','Check your username and password.')
+  if(on('quick')&&err.status===423){clearQuick();accountView();busy=false;openMode('login')}
+  authProblem(null,({401:invalid,409:t('Ten profil ma już konto. Odśwież stronę.','This profile already has an account. Refresh the page.'),423:wasQuick?t('Szybki PIN wyłączony. Zaloguj się hasłem.','Quick PIN disabled. Sign in with your password.'):t('Odczekaj 15 minut przed kolejną próbą.','Wait 15 minutes before trying again.'),429:t('Za dużo prób. Odczekaj minutę.','Too many attempts. Wait a minute.')})[err.status]||t('Nie udało się. Sprawdź połączenie.','Unable to connect. Please try again.'))
  }finally{
   clearPins()
   $('userPassword').value=''
@@ -1272,17 +1459,27 @@ $('accountForm').onsubmit=async e=>{
 
 window.addEventListener('pagehide',()=>{dialog.close();resetDialog()})
 accountView()
+try{
+ const notice=sessionStorage.getItem('ew.account.notice')
+ sessionStorage.removeItem('ew.account.notice')
+ $('profileNotice').textContent=({
+  deleted:t('Konto i profil zostały usunięte. Teraz grasz jako gość.','Your account and profile were deleted. You are now a guest.'),
+  logout:t('Wylogowano. Teraz grasz jako gość.','Signed out. You are now a guest.'),
+  guest:t('Profil gościa został usunięty.','Guest profile deleted.'),
+  expired:t('Poprzedni profil nie jest już dostępny. Teraz grasz jako gość.','The previous profile is no longer available. You are now a guest.')
+ })[notice]||''
+}catch{}
 
-league()
+const firstBoard=league()
 load().then(()=>{
  const requested=location.hash
  if(['#register','#login'].includes(requested)){
   history.replaceState(null,'',location.pathname+location.search+'#account')
   if(requested==='#login')openMode(quick()?'quick':'login')
-  else if(!accountCode)openMode('register')
+  else if(ready&&!accountCode)openMode('register')
  }
  if(requested==='#crew')$('crew').scrollIntoView({block:'start'})
- return ranks()
+ return firstBoard.then(()=>ranks()).then(()=>{if(requested==='#ranking')$('ranking').scrollIntoView({block:'start'})})
 })
 
 // Przeniesienie profilu: kod z serwera pokoi, jednorazowy, 24 h. Razem z profilem przechodzi klucz ligi.
@@ -1301,12 +1498,13 @@ $('take').onsubmit=async e=>{
  }catch(err){$('moveStatus').textContent=err.status===404?t('Ten kod nie działa albo już go użyto.','This code does not work or was already used.'):t('Nie udało się. Spróbuj za chwilę.','That did not work. Try again in a moment.')}
 }
 $('del').onclick=async()=>{
+ if(!ready||changedTab())return
  if(accountCode){$('closeAccount').click();return}
  if(!confirm(t('Usunąć profil, historię meczów, znajomych i wyniki w rankingach? Tego nie da się cofnąć.','Delete your profile, match history, friends and ranking scores? This cannot be undone.')))return
  paused=true;pending=null
  try{if(R)await R.remove();await call({op:'forget',pid:me.pid})}catch{paused=false;$('moveStatus').textContent=t('Nie udało się dokończyć usuwania. Sprawdź połączenie.','Unable to finish deleting. Check the connection.');return}
- localStorage.removeItem('edek.profile.v1');localStorage.removeItem('ew.party.nick');localStorage.removeItem('ew.party.custom');localStorage.removeItem('ew.party.handle');localStorage.removeItem('edek.scores.v3')
- location.reload()
+  resetLocal('guest')
+
 }
 })()
 </script></body></html>

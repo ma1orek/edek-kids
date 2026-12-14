@@ -35,8 +35,8 @@ async function post(route,body){
   return data
  }finally{clearTimeout(timeout)}
 }
-async function leaders(slug,scope='all'){
- const data=await post('world',{...base(slug,scope),action:'list'})
+async function leaders(slug,scope='all',records=false){
+ const data=await post('world',{...base(slug,scope),action:'list',...(records&&slug==='all'?{records:true}:{})})
  for(const row of [...data.rows,...(data.latest||[]),data.own].filter(Boolean))row.name=name(row)
  return data
 }
@@ -97,6 +97,8 @@ async function flush(){
  for(const k of keys)try{await push(k)}catch{}
 }
 function record(slug,score,extra={},player=member,run=hex(16)){
+ const current=read(slot)
+ if(current?.key&&current.key!==member.key)return Promise.reject(Error('profile changed'))
  if(!Number.isFinite(score)||score<0||!valid(player.key))return Promise.reject(Error('result'))
  const item={...base(slug),action:'record',run,score:Math.floor(score),key:player.key,alias:player.alias,...extra}
  save(run,item)

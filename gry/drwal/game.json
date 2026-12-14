@@ -1,0 +1,5 @@
+{
+ "id":"drwal","title":{"pl":"Drwal","en":"Lumberjack"},
+ "description":{"pl":"Tnij w rytmie lasu. Omijaj gałęzie i sadź z Edkiem nowy zagajnik.","en":"Chop to the forest beat. Dodge the branches and plant a grove with Edek."},
+ "players":1,"online":{"min":2,"max":4},"target":1000,"icon":"🌲","accent":"#ff8b38","unit":{"pl":"pkt","en":"pts"},"category":{"pl":"Zręcznościowe","en":"Arcade"}
+}

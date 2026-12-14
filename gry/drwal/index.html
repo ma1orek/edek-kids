@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl" data-ew-game="drwal">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#193a32">
+<link rel="canonical" href="https://edek.kids/gry/drwal/">
+<meta name="description" content="Tnij drewno w rytm muzyki, omijaj gałęzie i sadź z Edkiem nowy las. Graj solo lub zaproś do pokoju trójkę znajomych.">
+<meta property="og:image" content="https://edek.kids/gry/drwal/cover.webp">
+<title>Drwal | EDEK World</title>
+<link rel="icon" href="/ew/word.webp">
+<link rel="stylesheet" href="las.css?v=6715641b1b">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=aed73d1c22"></script>
+</head>
+<body>
+<canvas id="world"></canvas><div id="veil"></div>
+<div id="load">DRWAL ···</div>
+<main id="ui" hidden>
+<header id="tools">
+<img src="/ew/word.webp" alt="EDEK World" id="word">
+<div class="row"><button id="lang"></button><button id="sound">♫</button><button id="help">?</button><button id="pause" hidden>II</button></div>
+</header>
+<section id="menu">
+<img id="brand" alt="Drwal">
+<div id="best"></div>
+<nav>
+<div id="season"><button id="prev"></button><button id="stage"></button><button id="next"></button></div>
+<div class="row" id="play"><button id="solo" class="cut"></button><button id="online" class="cut"></button></div>
+</nav>
+</section>
+<section id="game" hidden>
+<div id="score"></div><div id="clock"><b></b><i></i></div>
+<div id="team"></div><div id="pulse"><span></span><i></i><em></em><i></i><span></span></div>
+<div id="tips"></div><div id="feedback"></div>
+<div id="pads"><button id="left"></button><button id="right"></button></div>
+<div id="combo"></div>
+</section>
+<aside id="sheet" hidden><article><h1></h1><div id="content"></div><footer></footer></article></aside>
+<div id="voice" hidden><span></span><button>↻</button></div>
+<div id="toast" role="status" hidden></div></main>
+<script src="game.js?v=8c7a3cbe1f"></script>
+</body></html>

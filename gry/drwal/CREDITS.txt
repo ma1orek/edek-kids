@@ -1,0 +1,26 @@
+DRWAL / LUMBERJACK • EDEK World 50 • 24
+Gra, reżyseria, siatki sceny, wizualizacja, liternictwo tytułowe i dźwięki syntetyczne opracowane dla EDEK World.
+Game, direction, bespoke environment geometry, rendering, title lettering and synthesized sounds produced for EDEK World.
+
+Postać i marka / Character and brand
+Oryginalny model Edka z edek_model.py, Edek('pusta'), MODEL_GOTOWY.txt, uchwyt i animacja w grze na szkielecie przegubowym. Logo EDEK World i model z zasobów wewnętrznych.
+Original Edek mesh and EDEK World wordmark from the internal project. No independent license granted for these assets.
+
+Nagrania / Voice
+Pliki pl5.mp3 oraz en5.mp3. Edek, ElevenLabs eleven_v3, zatwierdzone lokalne nagrania z Traktora Edka. Wersja PL „Brawo!”, EN “Well done!”. No live voice generation.
+
+Nature Kit • Kenney • CC0 1.0
+https://kenney.nl/assets/nature-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+Modele / meshes: plant-bushdetailed, rock-largec, rock-talla, mushroom-redgroup, log-stacklarge, flower-yellowa.
+Pobrane GLB / GLB source mirror https://github.com/Hidencod/tge-assets/tree/main/packs/nature-kit
+Adaptacja / changes: Blender import, color palette and vertex colors, scale and placement.
+
+Three.js and bundled Three.js utilities • MIT • three-license.txt
+https://github.com/mrdoob/three.js
+Jersey 10 • The Soft Type Project Authors • SIL OFL 1.1 • jersey-OFL.txt
+https://github.com/google/fonts/tree/main/ofl/jersey10
+Nunito • SIL OFL 1.1 • /fonts/nunito-LICENSE.txt
+Lilita One • SIL OFL 1.1 • /fonts/lilita-one-LICENSE.txt
+Klipy referencyjne nie wchodzą w skład gry. / No reference footage or third-party game content is distributed.
+

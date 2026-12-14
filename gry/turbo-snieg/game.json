@@ -1,0 +1,24 @@
+{
+  "id": "turbo-snieg",
+  "title": {
+    "pl": "Turbo Śnieg",
+    "en": "Turbo Snow"
+  },
+  "description": {
+    "pl": "Śmigaj na desce z Edkiem! Skacz nad lodem, kręć salta i zbieraj gwiazdy. Graj solo, we dwoje na podzielonym ekranie lub online w 2–4 osoby.",
+    "en": "Snowboard with Edek! Jump over ice, flip and collect stars. Play solo, in two-player split screen or online with 2–4 riders."
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sports"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2400,
+  "accent": "#e85a29",
+  "icon": "🏂",
+  "players": 4,
+  "duo": true
+}

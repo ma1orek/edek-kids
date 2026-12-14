@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pl" data-ew-game="turbo-snieg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#172e65">
+<title>Turbo Śnieg | Edek World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="snow.css?v=27bef2af4b">
+<link rel="stylesheet" href="sports.css?v=3e97775762">
+<link rel="stylesheet" href="couch.css?v=ab9f6981a1">
+<link rel="canonical" href="https://edek.kids/gry/turbo-snieg/">
+<meta name="description" content="Śmigaj na desce z Edkiem! Skacz nad lodem, kręć salta i zbieraj gwiazdy. Graj solo, we dwoje na podzielonym ekranie lub online w 2–4 osoby.">
+<meta property="og:url" content="https://edek.kids/gry/turbo-snieg/">
+<meta property="og:title" content="Turbo Śnieg | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Śmigaj na desce z Edkiem! Skacz nad lodem, kręć salta i zbieraj gwiazdy. Graj solo, we dwoje na podzielonym ekranie lub online w 2–4 osoby.">
+<meta property="og:image" content="https://edek.kids/gry/turbo-snieg/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=9715328007"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+<defs>
+<symbol id="play" viewBox="0 0 32 32"><path d="M7 6Q7 2 11 4L28 14Q31 16 28 18L11 28Q7 30 7 26Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="split" viewBox="0 0 32 32"><rect x="2" y="5" width="28" height="22" rx="4"/><path d="M16 5V27M7 16h4m-2-2v4m12-2h4"/></symbol>
+<symbol id="users" viewBox="0 0 32 32"><circle cx="12" cy="10" r="5"/><path d="M2 27v-3c0-8 20-8 20 0v3zM22 6a5 5 0 0 1 0 9m3 4q6 1 5 8h-3"/></symbol>
+<symbol id="vol" viewBox="0 0 32 32"><path d="M3 12h6l7-7v22l-7-7H3zM21 11q5 5 0 10m4-15q9 10 0 20"/></symbol>
+<symbol id="mute" viewBox="0 0 32 32"><path d="M3 12h6l7-7v22l-7-7H3zM21 12l8 8m0-8-8 8"/></symbol>
+<symbol id="pause" viewBox="0 0 32 32"><path d="M10 7v18m12-18v18" stroke-width="6.5"/></symbol>
+<symbol id="again" viewBox="0 0 32 32"><path d="M4 13A12 12 0 1 1 6 23M4 4v10h10"/></symbol>
+<symbol id="help" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M11 12a5 5 0 1 1 8 4q-3 1-3 3m0 4v.1"/></symbol>
+<symbol id="cup" viewBox="0 0 32 32"><path d="M8 5h16q0 15-8 15T8 5Zm0 3H3q0 8 7 8m14-8h5q0 8-7 8m-6 4v7m-6 0h12"/></symbol>
+<symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3l4 9 10 1-7.5 6 2 10L16 24l-8.5 5 2-10L2 13l10-1Z"/></symbol>
+<symbol id="heart" viewBox="0 0 32 32"><path fill="currentColor" d="M16 28Q-4 14 5 7Q10 2 16 9Q22 2 27 7Q36 14 16 28Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 32 32"><path d="M19 6 9 16l10 10M10 16h17" stroke-width="4.3"/></symbol>
+<symbol id="jump" viewBox="0 0 32 32"><path d="m6 14 10-10 10 10M16 6v14M6 26h20" stroke-width="4"/></symbol>
+<symbol id="spin" viewBox="0 0 32 32"><path d="M4 14a12 12 0 0 1 22-4l1 3m0-8v8h-8M28 18A12 12 0 0 1 6 22l-1-3m0 8v-8h8"/></symbol>
+<symbol id="home" viewBox="0 0 32 32"><path d="m3 15 13-11 13 11M6 13v15h7v-9h6v9h7V13"/></symbol>
+<symbol id="close" viewBox="0 0 32 32"><path d="m7 7 18 18m0-18L7 25" stroke-width="4"/></symbol>
+<symbol id="flake" viewBox="0 0 32 32"><path d="M16 2v28m-5-25 5 4 5-4M11 27l5-4 5 4M4 9l24 14M4 15l6-3-1-6m19 11-6 3 1 6M4 23 28 9M9 26l1-6-6-3M23 6l-1 6 6 3" stroke-width="2.4"/></symbol>
+</defs>
+</svg>
+<canvas id="mountain"></canvas>
+<main id="ui">
+ <section id="menu">
+   <div id="wash"></div>
+   <div class="top">
+     <img class="brand" alt="Edek World" src="/ew/word.webp">
+     <div class="tools"><button id="lang" class="round">EN</button><button class="round audio"></button></div>
+   </div>
+   <div class="front">
+    <h1><b id="trailno">05</b><img id="titleLogo" src="turbo-pl.svg" alt="Turbo Śnieg"></h1>
+    <div id="choices">
+     <button id="solo" class="route" disabled></button>
+     <button id="couch" class="route" disabled></button>
+     <button id="online" class="route" disabled></button>
+     <div class="foot"><button id="rules"></button><span id="record"></span></div>
+    </div>
+   </div>
+ </section>
+ <section id="hud" hidden>
+   <div id="panes"></div>
+   <div id="stats">
+     <div id="total" class="chip"><div id="score"></div><small id="distance"></small></div>
+     <div id="clock"><b></b><span></span></div>
+     <div id="lives" class="chip"></div>
+   </div>
+   <div id="tools" class="tools"><button class="round audio"></button><button class="round" id="stop"></button></div>
+   <div id="standings"></div><div id="labels"></div>
+   <div id="pop"></div>
+   <div id="message"></div>
+   <div id="speed" class="chip"></div>
+   <div id="keys"></div>
+   <div id="touch">
+     <div id="steer"><button id="left"></button><button id="right"></button></div>
+     <button id="up"></button>
+   </div>
+ </section>
+ <div id="shade" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+ <div id="speech" aria-live="polite"></div><div id="notice" role="status"></div>
+</main>
+<script src="snow.js?v=c1187d110f" defer></script>
+</body></html>

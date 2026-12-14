@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 542" width="780" height="542">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#86b9c9"/><stop offset="1" stop-color="#fbf3d9"/></linearGradient>
+ <linearGradient id="face" x2=".3" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#b9dbe0"/></linearGradient>
+ <pattern id="topo" width="240" height="42" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+ <path d="M-1 0Q40 15 73 4T159 4T241 0M-1 16Q40 31 73 20T159 20T241 16M-1 29Q40 44 73 33T159 33T241 29" fill="none" stroke="#246580" opacity=".27" stroke-width="1.5"/></pattern>
+ <pattern id="trees" width="52" height="46" patternUnits="userSpaceOnUse"><path d="M5 38l7-21 7 21zM24 24l9-24 8 24zM32 46l6-15 6 15z" fill="#225767"/><path d="M13 21l6 17h-6M33 1l8 23h-8" fill="#779fa2"/></pattern>
+ <g id="cabin"><path d="M2 13l16-11 16 11v17H2Z" fill="#92382f"/><path d="m-4 14 22-14 22 14" stroke="#142d3a" stroke-width="5" fill="none"/><path d="M12 17h7v7h-7zM24 17h4v7h-4z" fill="#fff5c3"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h780v542H0z"/>
+<circle cx="577" cy="170" r="52" fill="#ffda91"/>
+<path fill="#6294a8" d="M0 219L118 136 193 196 326 130 467 218 543 154 577 192 630 139 742 210 780 158V542H0z"/>
+<path fill="url(#face)" d="M0 338L117 193 157 215 214 159 293 215 390 120 433 151 450 140 529 234 577 192 609 224 682 167 737 226 780 206V542H0z"/>
+<path fill="#80acbf" d="M390 120L330 220 363 200 326 259 411 187 373 203ZM433 151L419 196 450 140ZM450 140L467 202 492 190ZM214 159L208 220 231 196 242 232 276 238ZM682 167L622 248 654 231 629 272 694 215ZM117 193L81 264 113 239 122 267 154 211Z"/>
+<path d="M0 323 108 231 197 243 240 302 432 211 553 255 780 217V542H0Z" fill="url(#topo)"/>
+<path d="M0 253L65 207 89 256 38 322 162 300 210 332 283 281 292 385 355 342 471 388 448 451H0ZM780 214L730 253 675 237 694 325 573 299 519 328 581 386 512 454H780Z" fill="url(#trees)"/>
+<path d="M0 387L196 341 297 392 404 359 522 393 780 323V542H0Z" fill="#eff3e7" opacity=".84"/>
+<path fill="none" stroke="#fffcf1" stroke-width="23" stroke-linejoin="round" d="M401 191C305 255 171 206 148 290L202 355M401 191C443 240 632 207 622 292L597 349"/>
+<path fill="none" stroke="#dd4d28" stroke-width="12" stroke-linejoin="round" d="M401 191C305 255 171 206 148 290L202 355"/>
+<path fill="none" stroke="#184765" stroke-width="12" d="M401 191C443 240 632 207 622 292L597 349"/>
+<path d="M402 187L367 399M416 187L381 399" stroke="#153448" stroke-width="2.5"/>
+<g fill="#203948" stroke="#fff9dc" stroke-width="3">
+<path d="M388 231h27v15h-27zM370 309h29v15h-29z"/>
+<circle cx="402" cy="184" r="15" fill="#d53e26"/></g><path d="M402 180v-46l39 13-38 12" fill="#d43b23" stroke="#142d3a" stroke-width="3"/>
+<use href="#cabin" x="85" y="278"/><use href="#cabin" x="496" y="253"/><use href="#cabin" x="463" y="270"/>
+<g fill="#244654" style="font:700 15px monospace;letter-spacing:1px"><text x="284" y="172">2420 m</text><text x="33" y="446">N 49°14′</text><text x="643" y="446">E 19°59′</text></g>
+<path fill="#e1e9db" d="M0 463h780v79H0Z"/><path stroke="#375569" stroke-width="2" d="M24 463h732"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-116 -38 838 154">
+ <defs>
+ <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fff3cd"/><stop offset=".08" stop-color="#ff9952"/><stop offset=".49" stop-color="#ff7535"/><stop offset=".52" stop-color="#fb5324"/><stop offset="1" stop-color="#ee3918"/></linearGradient>
+ <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".54" stop-color="#fff"/><stop offset=".56" stop-color="#e0f6ff"/><stop offset="1" stop-color="#82d0ff"/></linearGradient>
+ <g id="mark" fill-rule="evenodd" stroke-linejoin="round" transform="skewX(-13)">
+ <path fill="url(#ice)" d="M-89 2H-9L-13 18H-76ZM-68 30H10V44H-52ZM-47 56H9V70H-26Z"/>
+ <path fill="url(#fire)" transform="translate(0)" d="M0 0H63L59 18H42V76H21V18H0Z"/><path fill="url(#fire)" transform="translate(68)" d="M0 0H21V54L24 58H42L45 54V0H66V60L51 76H14L0 61Z"/><path fill="url(#fire)" transform="translate(139)" d="M0 0H54L65 11V40L52 50L68 76H43L31 52H21V76H0ZM21 18V35H41L44 32V21L41 18Z"/><path fill="url(#fire)" transform="translate(211)" d="M0 0H52L64 11V29L56 37L65 45V63L52 76H0ZM21 16V30H40L43 27V19L40 16ZM21 46V60H41L44 57V49L41 46Z"/><path fill="url(#fire)" transform="translate(281)" d="M14 0H54L67 13V62L53 76H13L0 63V14ZM24 18L21 22V54L25 58H42L46 54V22L42 18Z"/><path fill="url(#ice)" transform="translate(375)" d="M17 -6L31 -24H57L36 -6Z"/><path fill="url(#ice)" transform="translate(375)" d="M13 0H63L59 18H24L21 21V27L25 30H52L63 41V63L50 76H0L4 58H39L42 55V49L39 46H12L0 35V13Z"/><path fill="url(#ice)" transform="translate(443)" d="M0 0H20L48 39V0H69V76H49L21 37V76H0Z"/><path fill="url(#ice)" transform="translate(517)" d="M0 0H22V76H0Z"/><path fill="url(#ice)" transform="translate(544)" d="M0 0H60L56 18H21V29H53V46H21V58H60L56 76H0Z"/><path fill="url(#ice)" transform="translate(609)" d="M14 0H68L64 18H25L21 22V54L25 58H47V48H35L38 32H68V64L55 76H13L0 63V14Z"/>
+ <path d="M-19 87L678 82L652 100L51 98Z" fill="#ff6137"/>
+ <path d="M572 -11L586 -14L593 -30L597 -14L614 -11L598 -7L592 8L588 -7Z" fill="#fff"/>
+ </g></defs>
+ <use xlink:href="#mark" stroke="#041729" stroke-width="14" y="6"/>
+ <use xlink:href="#mark" stroke="#063754" stroke-width="10"/>
+ <use xlink:href="#mark" stroke="#f4fbff" stroke-width="1.25"/>
+ </svg>

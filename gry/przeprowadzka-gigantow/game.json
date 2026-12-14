@@ -1,0 +1,27 @@
+{
+  "id": "przeprowadzka-gigantow",
+  "title": {
+    "pl": "Przeprowadzka gigantów",
+    "en": "Giant Movers"
+  },
+  "description": {
+    "pl": "Rodzinny symulator przeprowadzki w wielkim domu. Chwyć wózek, zbuduj most z książki i dowieź trzy olbrzymie przedmioty bez stłuczek.",
+    "en": "A family moving simulator in an enormous house. Grab the cart, make a book bridge and deliver three oversized objects without damage."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1300,
+  "accent": "#bb3b26",
+  "icon": "📦",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

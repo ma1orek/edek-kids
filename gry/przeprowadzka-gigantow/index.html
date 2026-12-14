@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pl" data-ew-game="przeprowadzka-gigantow">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#183c42">
+<meta name="description" content="Rodzinny symulator przeprowadzki w EDEK World. Przewieź kaczkę, budzik i wazon. Graj solo lub zaproś do czterech znajomych.">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="style.css?v=747357e01d">
+<link rel="canonical" href="https://edek.kids/gry/przeprowadzka-gigantow/">
+<meta property="og:image" content="https://edek.kids/gry/przeprowadzka-gigantow/cover.webp">
+<title>Przeprowadzka gigantów | EDEK World</title>
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=9394b77e26"></script>
+</head>
+<body>
+<canvas id="scene"></canvas><div id="vignette"></div>
+<div id="names"></div>
+<div id="menu">
+<img src="/ew/word.webp" id="word" alt="EDEK World">
+<img id="title" alt="">
+<div id="dispatch">
+<div class="ticket"><button id="prev">‹</button><span id="level"></span><button id="next">›</button></div>
+<div class="tape"><button id="solo"></button><button id="online"></button><button id="rules">?</button></div>
+</div>
+</div>
+<header><button id="lang"></button><button id="sound"></button><button id="pause" hidden>Ⅱ</button></header>
+<div id="hud" hidden>
+<div id="bill"><b id="goods"></b><span id="rest"></span><div id="track"><i></i></div></div>
+<div id="fragile"><svg width="20" height="22" viewBox="0 0 20 24"><path d="M4 2h12v5q0 6-6 6T4 7Z M10 13v8M4 21h12" stroke="currentColor" fill="none" stroke-width="2"/></svg><b id="hp"></b><span id="loss"></span></div>
+<div id="advice" role="status"></div><div id="caption" aria-live="polite"></div><button id="voiceAgain" hidden></button>
+<div id="stick"><div id="thumb"></div></div>
+<div id="actions"><button id="turn" data-key="E"></button><button id="tie" data-key="⇧"></button><button id="tool" data-key="F"></button><button id="grip" data-key="Space"></button></div>
+<div id="keys"></div>
+</div>
+<div id="screen" hidden><article><h1></h1><div id="body"></div><div id="choices"></div></article></div>
+<div id="load"><div></div><b>0%</b></div>
+<script src="game.js?v=b8a70644fb"></script>
+</body></html>

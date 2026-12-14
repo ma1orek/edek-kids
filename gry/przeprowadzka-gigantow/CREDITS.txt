@@ -1,0 +1,22 @@
+Przeprowadzka gigantów / Giant Movers. EDEK World 50, 30.
+Oryginalny model Edka i znak EDEK World należą do projektu Bartosza. Źródło edek_model.py z 7.12.2026, Edek('pusta'). Bez przeniesienia praw do postaci.
+Polski i angielski głos Edka z lokalnych nagrań ElevenLabs projektu EDEK, pl5.mp3 i en5.mp3 z Traktora Edka oraz pl-start.mp3 i en-start.mp3 z gry Edek Kurier. Dźwięki interakcji generowane lokalnie.
+Wózek, ruchome elementy, budynek, dywan, książki, szpulki, ołówki, proporczyki, układ tras, kod, oba znaki gry i pozostałe elementy wykonano na potrzeby tej gry.
+
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+Modele zaimportowane do Blendera, zmiana skali i kompresja materiałów, uproszczona roślina.
+Plat251 https://polyhaven.com/a/rubber_duck_toy
+James Ray Cock, Yann Kervran https://polyhaven.com/a/alarm_clock_01
+James Ray Cock https://polyhaven.com/a/antique_ceramic_vase_01
+Jorge Camacho https://polyhaven.com/a/Rockingchair_01
+Kirill Sannikov https://polyhaven.com/a/painted_wooden_cabinet
+Kuutti Siitonen, Yann Kervran https://polyhaven.com/a/desk_lamp_arm_01
+Rico Cilliers https://polyhaven.com/a/potted_plant_01
+Tekstury PBR, kolor, normalne i szorstkość.
+Dimitrios Savva https://polyhaven.com/a/wood_floor_deck
+Rohit Seervi https://polyhaven.com/a/dirty_carpet
+
+Three.js i GLTFLoader, MIT. Treść licencji w licenses.txt.
+Lilita One i Nunito, SIL Open Font License 1.1. /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Liternictwo znaku z Montserrat Black, SIL OFL 1.1. https://github.com/JulietaUla/Montserrat
+Żaden obraz, fragment filmu ani kod komercyjnych gier nie został dołączony.

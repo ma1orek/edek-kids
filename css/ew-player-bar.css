@@ -1,0 +1,16 @@
+@font-face{font-family:EWPlayer;src:url(/fonts/lilita-one-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:EWPlayer;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2) format('woff2');font-display:swap;unicode-range:U+0100-024F}
+/* EDEK World account entry in the game library. */
+#gry .ew-player-bar{display:flex;align-items:center;gap:15px;position:relative;isolation:isolate;margin:0 0 24px;padding:13px 20px;min-width:0;border:1px solid #94b5ff;border-radius:26px;background:radial-gradient(ellipse at 70% 0,#475bbf 0,transparent 58%),linear-gradient(112deg,#30227b,#16265d);box-shadow:0 4px 0 #15255b80,inset 0 2px 0 #dce5ff21;color:#fff;text-align:left}
+#gry .ew-player-bar .ew-player-icon{display:grid;place-items:center;flex:none;width:62px;height:62px;border-radius:50%;border:3px solid #ffdd58;background:linear-gradient(145deg,#45edfb,#1684ff);box-shadow:0 3px 0 #11184d;overflow:hidden}
+#gry .ew-player-icon img{width:100%;height:100%;display:block;object-fit:contain}
+#gry .ew-player-intro{display:grid;gap:3px;flex:1;min-width:0;font:700 15px/1.26 Nunito,system-ui,sans-serif;color:#deeeff}
+#gry .ew-player-intro b{font:400 25px/1.1 EWPlayer,system-ui,sans-serif;color:white}
+#gry .ew-player-links{display:flex;gap:12px;flex-wrap:wrap}
+#gry .ew-player-links a{display:flex;justify-content:center;align-items:center;min-height:45px;padding:9px 22px 10px;text-decoration:none;box-sizing:border-box;font:400 18px/1.2 EWPlayer,system-ui,sans-serif;border:1px solid #fff9b0;border-radius:17px;color:#37174f;background:linear-gradient(#fff197,#ffd530);box-shadow:0 4px #d4810d,inset 0 2px #fffffb8f;transition:transform .15s,filter .15s;white-space:nowrap}
+#gry .ew-player-links a+a{color:white;box-shadow:0 4px #111f5a,inset 0 2px #fff3;background:linear-gradient(160deg,#4760bb,#263983);border-color:#95b7ff}
+#gry .ew-player-links a:hover{filter:brightness(1.09);transform:translateY(-2px)}
+#gry .ew-player-links a:active{transform:translateY(2px)}
+#gry .ew-player-links a:focus-visible{outline:3px solid #62f4ff;outline-offset:3px}
+@media(max-width:790px){#gry .ew-player-bar{display:grid;grid-template-columns:52px 1fr;padding:12px 14px 16px;gap:10px 12px;border-radius:21px;margin:0 0 19px}#gry .ew-player-bar .ew-player-icon{width:52px;height:52px}#gry .ew-player-intro{font-size:13px;gap:2px}#gry .ew-player-intro b{font-size:21px}#gry .ew-player-links{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px}#gry .ew-player-links a{font-size:17px;min-height:43px;padding:9px 6px;border-radius:15px}}
+@media(max-width:355px){#gry .ew-player-intro b{font-size:18px}#gry .ew-player-links a{font-size:15px}}

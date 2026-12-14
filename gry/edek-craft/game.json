@@ -1,0 +1,23 @@
+{
+  "id": "edek-craft",
+  "title": {
+    "pl": "Edek Craft",
+    "en": "Edek Craft"
+  },
+  "description": {
+    "pl": "Zbuduj dom nad chmurami, wykop pryzmat i wyhoduj kwiat, który wyrzuci Edka w niebo. Odkrywaj własne planety solo lub w czwórkę.",
+    "en": "Build a home above the clouds, mine a prism and grow a flower that launches Edek skyward. Explore your planets alone or with up to three friends."
+  },
+  "category": {
+    "pl": "Budowanie",
+    "en": "Building"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1500,
+  "accent": "#12C5A3",
+  "icon": "🌳",
+  "players": 4
+}

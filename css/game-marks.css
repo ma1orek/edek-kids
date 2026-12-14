@@ -120,3 +120,4 @@ a[href*="/gry/podloga-to-lawa/"]{--game-art:url(/img/game-marks/podloga-to-lawa.
 a[href*="/gry/odlotowy-garaz/"]{--game-art:url(/img/game-marks/odlotowy-garaz.svg)}
 a[href*="/gry/slodka-wyprawa/"]{--game-art:url(/gry/slodka-wyprawa/titles.webp)}
 #slodka-wyprawa .game-preview::after{transform:translateY(-25%)}
+a[href*="/gry/edek-craft/"]{--game-art:url(/gry/edek-craft/titles.webp)}

@@ -1,0 +1,16 @@
+Edek Craft • Ogrody nieba / Sky Gardens • EDEK World
+© MERA Robotics. Oryginalny Edek Kids, identyfikacja i materiały projektu.
+Edek Kids character, branding and project materials by MERA Robotics.
+
+Edek Kids • pełny model z Ligi, edek-kids.bin, otwarty wizjer LED. Szkielet i wykończenie serii Edek Kids.
+Edek Kids • full League model, edek-kids.bin, open LED visor. Original Edek Kids rig and finishes.
+Iskra, młyn, rośliny, teren, efekty, muzyka i odgłosy powstały na potrzeby gry.
+Spark, the mill, vegetation, terrain, effects, music and sound effects were made for the game.
+Panorama nieba • ImageGen, przygotowana wcześniej do Edek Craft.
+Sky panorama • ImageGen, previously prepared for Edek Craft.
+Okładka • scena gry / Cover • in-engine scene.
+
+Three.js — MIT (three-LICENSE.txt)
+fflate — MIT (fflate-LICENSE.txt)
+Nunito — SIL OFL (nunito-LICENSE.txt)
+Lilita One — SIL OFL (lilita-one-LICENSE.txt)

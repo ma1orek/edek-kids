@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl" data-ew-game="port">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#102a39">
+<title>PORT | EDEK World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="port.css?v=5e37962764">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<link rel="canonical" href="https://edek.kids/gry/port/">
+<meta name="description" content="Symulator portowy z Edkiem. Wpłyń rufą do fiordu, otwórz most i omiń rafę. Osiem map, dwa holowniki i dwie suwnice. Graj solo lub online w 2 do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/port/">
+<meta property="og:title" content="PORT | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Symulator portowy z Edkiem. Wpłyń rufą do fiordu, otwórz most i omiń rafę. Osiem map, dwa holowniki i dwie suwnice. Graj solo lub online w 2 do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/port/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=e866fd44d7"></script>
+<script defer src="/js/zasady-gier.js?v=f7713b8d51" data-ew-help="port"></script>
+<script defer src="game.js?v=f1df20d3b7"></script>
+</head>
+<body>
+<canvas id="sea"></canvas>
+<div id="load"><div class="radar"></div><strong>PORT 26</strong><progress></progress></div>
+<div id="ui" hidden>
+<header id="tools">
+<button id="lang"></button>
+<button id="night"></button><button id="audio"></button><button id="help">?</button>
+<button id="cam" hidden></button><button id="pause" hidden>Ⅱ</button>
+</header>
+<section id="menu">
+<div class="brand"><img id="word" src="/ew/word.webp" alt="EDEK"><img id="logo" src="port.svg" alt="PORT"><b id="sub"></b></div>
+<button id="charts"></button>
+<div class="dock">
+<div class="route"><button id="prev">‹</button><div><small id="boat"></small><strong id="level"></strong></div><button id="next">›</button></div>
+<button id="paint"></button>
+<button id="solo" class="primary"></button>
+<button id="online"></button>
+</div>
+</section>
+<section id="hud" hidden>
+<div id="goal"><b id="step"></b><span id="task"></span></div>
+<div id="team" hidden></div>
+<div id="nav"><canvas width="288" height="230" id="radar"></canvas><div id="reading"></div></div>
+<div id="drive"><button data-bit="1">◀<kbd>A</kbd></button><button data-bit="2">▶<kbd>D</kbd></button></div>
+<div id="yaw"><button data-bit="16">↶<kbd>Q</kbd></button><button data-bit="32">↷<kbd>E</kbd></button></div>
+<div id="power"><button data-bit="4">▲<kbd>W</kbd></button><button data-bit="8">▼<kbd>S</kbd></button></div>
+<button id="lift" class="primary" data-bit="64"></button><button id="lane" hidden></button>
+</section>
+<div id="msg" role="status" hidden></div><button id="repeat" hidden></button>
+<section id="sheet" hidden><div class="paper">
+<small id="sheetCode"></small><h1 id="title"></h1><div id="copy"></div>
+<div id="studio" hidden><canvas width="200" height="200" id="stamp"></canvas><div id="swatches"></div><button id="pattern"></button></div>
+<div id="atlas" hidden></div>
+<div id="actions"></div>
+</div></section>
+</div>
+</body></html>

@@ -1,0 +1,27 @@
+{
+  "id": "port",
+  "title": {
+    "pl": "PORT",
+    "en": "Harbour"
+  },
+  "description": {
+    "pl": "Symulator portowy z Edkiem. Wybierz jedną z ośmiu map, wprowadź statek do portu i przenieś kontenery suwnicą. Graj solo lub online w 2 do 5 osób.",
+    "en": "A harbour simulator with Edek. Explore eight maps, guide your ship to the quay and move containers by crane. Play solo or online with 2 to 5 players."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 3500,
+  "accent": "#f45b39",
+  "icon": "⚓",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

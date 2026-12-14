@@ -1,0 +1,24 @@
+PORT / Harbour • EDEK World • 26
+Oryginalny projekt portu, sterowanie, symulacja, kadłub Atlas, holowniki PilotBoat, suwnica i chwytak, kontenery, terminal, latarnia, znaki PL/EN, efekty wody, dźwięk proceduralny i kod gry opracowane na potrzeby tej gry.
+Autorskie modele islands.glb z islands.blend. Wyspy koralowe i palmy, domki na palach, fiord, góry lodowe, osada rybacka, most zwodzony, kamienice, bazalt i wulkany.
+MERA Robotics • Edek i oznaczenia EDEK World. Model edek3d/edek_model.py, Edek('pusta'), autorska poza operatora w Blenderze 5.3. Zachowano oryginalne materiały, przeguby, napisy i otwarte okno. Wersja przeglądarkowa z redukcją gęstości części siatek.
+Nagrania Edka z ElevenLabs, gotowe pliki MERA Robotics PL/EN. Geo (look i record), Traktor Edka (ok). Bez generowania głosu podczas gry.
+The Edek character, wordmark and recordings belong to MERA Robotics. Local playback only.
+
+Kenney • Watercraft Kit • Creative Commons Zero 1.0.
+https://kenney.nl/assets/watercraft-kit
+https://github.com/shorepine/kenney/tree/main/3d/watercraft
+ship-ocean-liner.glb, boat-speed-a.glb, ship-cargo-c.glb, Textures/colormap.png.
+Blender import, scale and placement in the background shipping lane.
+
+Serhii Khromov / Poly Haven • Barrel 03 • Creative Commons Zero 1.0.
+https://polyhaven.com/a/barrel_03
+https://api.polyhaven.com/files/barrel_03
+1K glTF, roughness, metallic, normals and painted steel texture. Drums beside the quay.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js (MIT), bundled dependencies and licenses in licenses.txt.
+Nunito and Lilita One, SIL OFL 1.1 • local EDEK World fonts.
+/fonts/nunito-LICENSE.txt • /fonts/lilita-one-LICENSE.txt
+EdekParty, fonts, icon and word mark are provided by the EDEK World host. No CDN.
+Original references are not part of the game.

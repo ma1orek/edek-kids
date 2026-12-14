@@ -2,6 +2,7 @@
    Each 16:9 panel has the Polish lettering above the English lettering.
    The same image layer follows the poster into the room picker and search. */
 .game-preview::after,
+.ew-stage .ew-pick::after,
 .hg-card > a:first-child::after,
 #ew-online-games a::after,
 .ek-result .ek-thumb::after{
@@ -11,13 +12,29 @@
   inset:0;
   background:var(--game-art,none) no-repeat center top / 100% 200%;
 }
-html[lang=en] :is(.game-preview,.hg-card > a:first-child,#ew-online-games a,.ek-result .ek-thumb)::after{background-position:center bottom}
+html[lang=en] :is(.game-preview,.ew-pick,.hg-card > a:first-child,#ew-online-games a,.ek-result .ek-thumb)::after{background-position:center bottom}
 #ew-online-games a::after{bottom:auto;aspect-ratio:16/9}
 #ew-online #ew-online-games .ew-player-count{position:static;align-self:center;box-shadow:none;margin:0 auto 8px}
 .game-preview:has(video.on)::after,
 .ew-show-shots .game-preview:has(.ew-shot)::after{display:none}
 
 #ek-find .ek-thumb[data-kind="game"]{height:auto;aspect-ratio:16/9}
+
+/* The rotating recommendations reuse the same art. Put the play button
+   on the frame so any corner can carry a title. */
+.ew-sky .ew-stage .ew-pick{aspect-ratio:16/9;overflow:visible}
+.ew-sky .ew-pick img,.ew-sky .ew-pick b{border-radius:inherit}
+.ew-sky .ew-stage .ew-pick i{
+  inset:auto auto -1px 50%;transform:translate(-50%,100%);width:12%;z-index:2
+}
+.ew-sky .ew-pick b{z-index:1;transform:none;opacity:0;transition:opacity .2s}
+.ew-sky .ew-pick:is(:focus-visible,:hover) b{opacity:1}
+@media(min-width:801px){
+  .ew-sky .ew-pick.ew-far{width:14%}
+  .ew-sky .ew-pick.ew-2,.ew-sky .ew-pick.ew-3{width:17%}
+  .ew-sky .ew-pick.ew-2{left:17.5%}
+  .ew-sky .ew-pick.ew-3{right:17.5%}
+}
 
 /* These poster titles sit at the bottom of the frame. */
 .home-games .game-tile .game-preview:is(
@@ -28,23 +45,23 @@ html[lang=en] :is(.game-preview,.hg-card > a:first-child,#ew-online-games a,.ek-
 ) ~ .stop{top:12px;bottom:auto}
 .home-games .game-tile .game-preview[href*="/gry/edek-miasto/"] ~ .stop{left:12px;right:auto}
 .home-games .game-tile .game-preview[href*="/gry/edek-party/"] ~ .stop{top:12px;bottom:auto;left:40%;right:auto}
-a[href*="/gry/domki-edka/"] :is(.game-poster,.ek-thumb img),#ew-online-games a[href*="/gry/domki-edka/"] img{object-position:center top}
+a[href*="/gry/domki-edka/"] :is(.game-poster,.ek-thumb img,.ew-pick > img),#ew-online-games a[href*="/gry/domki-edka/"] img{object-position:center top}
 
-html[lang=en] a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="/gry/wielka-ucieczka/"]) :is(.game-poster,.ek-thumb img),
+html[lang=en] a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="/gry/wielka-ucieczka/"]) :is(.game-poster,.ek-thumb img,.ew-pick > img),
 html[lang=en] #ew-online-games a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="/gry/wielka-ucieczka/"]) img{object-position:left center}
 
 /* Original game assets. The ice-cream logo is already a two-language sprite. */
 a[href*="/gry/lody-gigant/"]{--game-art:url(/gry/lody-gigant/media/titles.webp)}
-:is(.game-preview[href*="/gry/lody-gigant/"],.hg-card > a[href*="/gry/lody-gigant/"],#ew-online-games a[href*="/gry/lody-gigant/"],.ek-result[href*="/gry/lody-gigant/"] .ek-thumb)::after{
+:is(a:is(.game-preview,.ew-pick)[href*="/gry/lody-gigant/"],.hg-card > a[href*="/gry/lody-gigant/"],#ew-online-games a[href*="/gry/lody-gigant/"],.ek-result[href*="/gry/lody-gigant/"] .ek-thumb)::after{
   inset:49% auto auto 48%;width:48%;aspect-ratio:2
 }
 a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-pl.svg)}
 html[lang=en] a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-en.svg)}
-:is(.game-preview[href*="/gry/pod-ziemia/"],.hg-card > a[href*="/gry/pod-ziemia/"],#ew-online-games a[href*="/gry/pod-ziemia/"],.ek-result[href*="/gry/pod-ziemia/"] .ek-thumb)::after{
+:is(a:is(.game-preview,.ew-pick)[href*="/gry/pod-ziemia/"],.hg-card > a[href*="/gry/pod-ziemia/"],#ew-online-games a[href*="/gry/pod-ziemia/"],.ek-result[href*="/gry/pod-ziemia/"] .ek-thumb)::after{
   inset:56% auto auto 30%;width:40%;aspect-ratio:1000/540;background-size:contain
 }
 html[lang=pl] a[href*="/gry/kaucjomat/"]{--game-art:url(/gry/kaucjomat/tytul.svg)}
-html[lang=pl] :is(.game-preview[href*="/gry/kaucjomat/"],.hg-card > a[href*="/gry/kaucjomat/"],.ek-result[href*="/gry/kaucjomat/"] .ek-thumb)::after{
+html[lang=pl] :is(a:is(.game-preview,.ew-pick)[href*="/gry/kaucjomat/"],.hg-card > a[href*="/gry/kaucjomat/"],.ek-result[href*="/gry/kaucjomat/"] .ek-thumb)::after{
   inset:60% auto auto 4%;width:47%;aspect-ratio:1000/411;background-size:contain
 }
 

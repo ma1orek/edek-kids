@@ -1,0 +1,13 @@
+CZERWONE ZIELONE / RED LIGHT GREEN LIGHT
+EDEK World 46 | 14.12.2026
+
+Edek. Oryginał projektu MERA, edek3d/edek_model.py, Edek('pusta'), zgodnie z MODEL_GOTOWY.txt. Prawa właściciela projektu. Własne pozy, bez wymiany hełmu, dłoni lub logo.
+Zające, ubrania, modelowanie scenerii i rekwizytów, animacja, logotyp gry, efekty, tekstury proceduralne i kod gry opracowane na potrzeby tej gry.
+Painted Wooden Bench, Kirill Sannikov dla Poly Haven. Model i tekstury 1k CC0 1.0, import glTF do Blendera i instancje w parku.
+https://polyhaven.com/a/painted_wooden_bench
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Trójwymiarowa grafika w Blenderze 5.3. Three.js i fflate, licencje MIT w licenses.txt.
+Lilita One i Nunito, SIL Open Font License 1.1, lokalne licencje w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Znak Edek World, nagrania Edka PL i EN z lokalnej biblioteki ElevenLabs i klient EdekParty pochodzą z projektu EDEK World.
+Bez cudzych fragmentów rozgrywki, postaci i muzyki w grze.

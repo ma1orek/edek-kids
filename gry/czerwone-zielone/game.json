@@ -1,0 +1,27 @@
+{
+  "id": "czerwone-zielone",
+  "title": {
+    "pl": "Czerwone Zielone",
+    "en": "Red Light Green Light"
+  },
+  "description": {
+    "pl": "Biegnij parkową aleją. Puść przycisk, gdy Edek się odwraca. Kto pierwszy na mecie?",
+    "en": "Race through the park. Let go as Edek turns. Who will cross the line first?"
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "s",
+    "en": "s"
+  },
+  "target": 20,
+  "accent": "#127968",
+  "icon": "🚦",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

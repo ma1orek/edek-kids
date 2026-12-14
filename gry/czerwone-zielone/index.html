@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl" data-ew-game="czerwone-zielone"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="canonical" href="https://edek.kids/gry/czerwone-zielone/">
+<meta name="description" content="Biegnij parkową aleją i zastygnij, gdy Edek się odwraca. Graj solo lub zaproś do wyścigu nawet 19 osób.">
+<meta property="og:image" content="https://edek.kids/gry/czerwone-zielone/cover.webp">
+<title>Czerwone Zielone | EDEK World</title><link rel="icon" href="/ew/icon.webp">
+<meta name="theme-color" content="#183c39"><link rel="stylesheet" href="park.css?v=48c2842152">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#boot"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=5c2e559f44"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="run" viewBox="0 0 40 40"><circle cx="27" cy="6" r="4.7" fill="currentColor"/><path d="M7 16L15 10L23 14L29 21L36 18M22 14L16 24L26 27L23 37M17 23L11 31L3 29" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="hand" viewBox="0 0 40 40"><path fill="currentColor" d="M10 22V10a2.6 2.6 0 0 1 5.2 0v9h1.7V5a2.6 2.6 0 0 1 5.2 0v14h1.7V7a2.6 2.6 0 0 1 5.2 0v13h1.6v-8a2.6 2.6 0 0 1 5.2 0v13C36 41 18 42 12 35L3 23c-3-5 2-7 5-3z"/></symbol>
+<symbol id="slow" viewBox="0 0 40 40"><path d="M12 5V35M28 5V35" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="soundI" viewBox="0 0 40 40"><path fill="currentColor" d="M3 15H11L21 6V34L11 25H3Z"/><path d="M26 13Q33 20 26 27 M31 7Q44 20 31 33" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+<symbol id="onlineI" viewBox="0 0 48 40"><circle cx="15" cy="11" r="8" fill="currentColor"/><circle cx="35" cy="14" r="7" fill="currentColor"/><path fill="currentColor" d="M1 36Q1 21 15 21Q30 21 30 36ZM32 36L29 24Q47 20 47 36Z"/></symbol>
+</defs></svg>
+<canvas id="park"></canvas>
+<main id="ui">
+<header id="tools"><button id="lang" aria-label="PL / EN">EN</button><button id="sound"><svg><use href="#soundI"/></svg></button><button id="help">?</button><button id="pause" hidden><svg><use href="#slow"/></svg></button></header>
+<section id="menu">
+<div id="sign">
+<img src="/ew/word.webp" alt="Edek World" id="word">
+<div class="plate red"><span id="redTitle">CZERWONE</span></div>
+<div class="box"><div class="bulb stop"><svg><use href="#hand"/></svg></div><div class="bulb go"><svg><use href="#run"/></svg></div></div>
+<div class="plate green"><span id="greenTitle">ZIELONE</span></div>
+</div>
+<footer>
+<div id="route"><button id="prev">‹</button><div><b id="routeName"></b><small id="record"></small></div><button id="next">›</button></div>
+<div class="choices"><button id="solo"><svg><use href="#run"/></svg><span></span></button><button id="net"><svg><use href="#onlineI"/></svg><span></span></button></div>
+</footer>
+</section>
+<section id="hud" hidden>
+<div id="light"><i><svg><use id="cue" href="#run"/></svg></i><div><strong id="action"></strong><small id="tip"></small><b id="fuse"></b></div></div>
+<div id="meters"><b id="remaining"></b><small id="clock"></small></div>
+<div id="rail"><span></span></div>
+<div id="feedback" aria-live="polite"></div>
+<button id="pad"><svg><use id="padIcon" href="#run"/></svg><span></span></button>
+</section>
+<div id="veil" hidden><section id="ticket" role="dialog" aria-modal="true" aria-labelledby="heading">
+<h1 id="heading"></h1><div id="copy"></div><div id="buttons"></div></section></div>
+<div id="boot"><div class="box"><div class="bulb stop"><svg><use href="#hand"/></svg></div><div class="bulb go"><svg><use href="#run"/></svg></div></div><span>···</span></div>
+</main><script src="game.js?v=cddec06ecd"></script></body></html>

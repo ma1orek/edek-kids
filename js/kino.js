@@ -244,6 +244,20 @@
   new ResizeObserver(scroll).observe(rail)
   }
  }
+ // The search dialog links to entries in this shelf. Only an existing
+ // published card can open the same player used by a user tapping that card.
+ function openFilm(){
+  const match=location.hash.match(/^#film-([a-zA-Z0-9_-]{11})(?:\.(\d+))?$/)
+  if(!match||!player)return
+  const card=all('.movie[data-film],.reel[data-film],.seek[data-film]').find(el=>
+   el.dataset.film===match[1] && Number(el.dataset.at||0)===Number(match[2]||0))
+  if(!card)return
+  if(card.hidden)q('[data-choice="all"]')?.click()
+  history.replaceState(history.state,'',location.pathname+location.search)
+  card.click()
+ }
+ window.addEventListener('hashchange',openFilm)
+ openFilm()
  // Match each poster and the scheduled Shorts labels to the current page language.
 const reelEnglish={kompas:'How does a compass work?',dzien_noc:'Why do we have day and night?',rybki:'How do fish breathe?',magnes_pion1:'How do magnets work? (1/2)',magnes_pion2:'How do magnets work? (2/2)',snieg_pion1:'Where does snow come from? (1/2)',snieg_pion2:'Where does snow come from? (2/2)',wulkan:'Why do volcanoes erupt?',deszcz:'Where does rain come from?',tecza:'How does a rainbow form?',ksiezyc:'Why does the Moon change shape?',prad:'How does electricity work?',zeby:'Why brush your teeth?'}
 function updatePosters(){
@@ -268,3 +282,6 @@ new MutationObserver(updatePosters).observe(document.documentElement,{attributes
 
  animate()
 })()
+
+// Shared search is optional. Keep the menu working if the module is unavailable.
+import('/js/szukaj.js?v=1').catch(()=>{})

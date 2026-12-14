@@ -79,13 +79,20 @@
   '<a href="#gry" class="zone-all"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Pokaż wszystkie</span><span data-l="en" lang="en">Show all</span></a>'
  for(const el of status.querySelectorAll('.zone-total'))el.textContent=String(cards.length)
  row.append(status)
- let current='gry'
- function view(initial=false){
+ let current='gry', search
+ import('/js/szukaj.js?v=1').then(({gameSearch})=>{
+  search=gameSearch(zone,cards,()=>view(false,true))
+  status.querySelector('.zone-all').addEventListener('click',()=>search.clear())
+  new MutationObserver(()=>{search.translate();view(false,true)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+  view(false,true)
+ }).catch(()=>{})
+ function view(initial=false,typing=false){
   let key=location.hash.slice(1)||'gry'
   if(aliases[key]){
    key=aliases[key]
    history.replaceState(history.state,'','#'+key)
   }
+  if(!filters.some(el=>el.dataset.category===key&&!el.hidden))key=current
   const selected=filters.find(el=>el.dataset.category===key&&!el.hidden)
   if(!selected)return
   const ranks=key==='rankingi'
@@ -95,16 +102,17 @@
    else filter.removeAttribute('aria-current')
   }
   for(const card of cards){
-   card.hidden=!matches(card,key)
+   card.hidden=!matches(card,key)||(search?!search.matches(card):false)
    if(ranks||card.hidden)card.querySelector('video')?.pause()
   }
   const label=key==='gry'?original:selected
   const shown=cards.filter(card=>!card.hidden).length
   for(const el of status.querySelectorAll('.zone-shown'))el.textContent=String(shown)
-  status.hidden=key==='gry'
+  status.hidden=key==='gry'&&!search?.active()
+  search?.checkEmpty(shown)
   zone.classList.toggle('is-filtered',key!=='gry')
   heading.replaceChildren(...Array.from(label.querySelectorAll(':scope > [data-l]'),el=>el.cloneNode(true)))
-  if(location.hash&&(initial||current!==key)){
+  if(!typing&&location.hash&&(initial||current!==key)){
    const delta=row.getBoundingClientRect().top
    if(initial||delta<0||delta>100)row.scrollIntoView({block:'start',behavior:'instant'})
   }

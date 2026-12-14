@@ -1,0 +1,109 @@
+/* Shared EDEK Kids search. Scoped independently of the cinema and quiz styles. */
+.ek-search-open,.ek-game-shortcut,.ek-find-field,#ek-find,#ek-find *{box-sizing:border-box}
+.mast .meta .ek-search-open,.ek-game-shortcut,.ek-find-field,.ek-find-close,.ek-clear,.ek-result-go,.ek-thumb{display:flex;align-items:center;justify-content:center}
+.mast .meta .ek-search-open,.ek-game-shortcut{border:0;cursor:pointer;background:white;color:#1c2350;gap:8px;min-height:44px;padding:0 17px;border-radius:99px;font:800 17px/1.1 Nunito,Arial,sans-serif;box-shadow:0 3px 0 #1b2b6324;white-space:nowrap;transition:transform .16s,background .16s}
+.ek-search-open svg,.ek-game-shortcut svg,.ek-find-field>svg,.ek-clear svg,.ek-find-close svg,.ek-result-go svg,.ek-thumb svg{width:22px;height:22px;flex:none}
+.mast .meta .ek-search-open:hover,.ek-game-shortcut:hover{transform:translateY(-2px);background:#ffde40}
+.mast .meta:has(.ek-search-open){gap:clamp(8px,1.3vw,24px)}
+.ek-game-shortcut{margin:0 auto 18px;font-size:16px;background:#fff;color:#0f2863;padding:0 22px}
+.ek-find-field{gap:10px;border-radius:26px;padding:3px 5px 3px 16px;box-shadow:0 3px 0 #172f6840;background:#fff;color:#25438b;min-width:0;height:52px}
+.ek-find-field:focus-within{box-shadow:0 0 0 3px #ffd539,0 5px 12px #1a2c652c}
+.ek-find-field input,#ek-find .ek-find-field input{padding:0;margin:0;flex:1;min-width:0;width:100%;height:100%;outline:0;box-shadow:none;background:transparent;border:0;border-radius:0;color:#141d46;font:800 18px/1.25 Nunito,Arial,sans-serif;appearance:none}
+.ek-find-field input::-webkit-search-cancel-button{display:none}
+.ek-find-field input::placeholder{opacity:1;color:#586b8d}
+.ek-clear,.ek-find-close{font:inherit;cursor:pointer;width:42px;height:42px;flex:none;border-radius:50%;border:0;background:#eaf1ff;color:#203e80;padding:0}
+.ek-clear[hidden],#ek-find [hidden],.ek-game-empty[hidden]{display:none!important}
+#gry .zone-row .ek-game-search{flex:1 1 270px;max-width:480px}
+#gry .zone-row:has(.ek-game-search) .zone-nav{flex-basis:100%}
+.ek-game-empty{text-align:center;background:#112961;border-radius:22px;color:white;padding:22px 14px}
+.ek-game-empty p{margin:0 0 14px;font:800 17px/1.4 Nunito,Arial,sans-serif}
+.ek-find-reset,#ek-find .ek-find-reset,#ek-find .ek-retry{border:none;border-radius:24px;padding:10px 18px;min-height:44px;background:#ffdc38;color:#192455;font:800 16px/1.2 Nunito,Arial,sans-serif;cursor:pointer}
+#ek-find{position:fixed;inset:0;margin:auto;padding:22px;width:min(670px,calc(100vw - 32px));max-width:none;height:min(675px,88dvh);max-height:92dvh;border:none;border-radius:32px;background:#fffaf0;color:#182051;box-shadow:0 22px 100px #06133865;overflow:hidden;font:800 16px/1.3 Nunito,Arial,sans-serif}
+#ek-find[open]{display:flex;flex-direction:column;gap:12px}
+#ek-find::backdrop{background:#121c4eaf;backdrop-filter:blur(5px)}
+body:has(#ek-find[open]){overflow:hidden}
+#ek-find button{cursor:pointer;letter-spacing:normal}
+#ek-find .ek-find-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#ek-find h2{color:#172057;letter-spacing:-.02em;font:400 clamp(24px,5vw,33px)/1.15 var(--font,Show,Arial,sans-serif);margin:0;padding:0}
+#ek-find .ek-find-field{flex:none;outline:2px solid #ccd8f0;box-shadow:none;outline-offset:-2px}
+#ek-find .ek-find-field:focus-within{outline:3px solid #4254d5}
+#ek-find .ek-find-tabs{display:flex;gap:6px;flex:none;overflow-x:auto;padding:4px 2px;scrollbar-width:thin}
+#ek-find .ek-find-tab{flex:none;border:none;white-space:nowrap;border-radius:24px;background:#e7edff;color:#263477;padding:8px 13px;min-height:41px;font:800 15px/1.2 Nunito,Arial,sans-serif}
+#ek-find .ek-find-tab[aria-pressed=true]{background:#3529a3;color:white}
+#ek-find .ek-find-status{margin:0 3px;font-size:15px;line-height:1.2;color:#435778}
+#ek-find .ek-find-list{display:flex;flex-direction:column;gap:6px;overflow:auto;overscroll-behavior:contain;min-height:0;padding:2px 6px 6px 2px;scrollbar-width:thin;scrollbar-color:#b1bfdf transparent}
+#ek-find .ek-result{display:flex;align-items:center;gap:14px;min-width:0;flex:none;padding:9px 14px 9px 10px;border-radius:19px;border:1px solid #ebdfcd;background:white;color:#192353;text-decoration:none;text-align:left;transition:background .15s}
+#ek-find .ek-result:hover,#ek-find .ek-result:focus-visible,#ek-find button:not([aria-pressed=true]):hover,.ek-clear:hover{background:#ffe97e}
+#ek-find :is(a,button):focus-visible{outline:3px solid #da2467;outline-offset:-3px}
+#ek-find .ek-result-info{flex:1;min-width:0;display:grid;gap:4px;overflow-wrap:anywhere}
+#ek-find .ek-result-info b{font:800 18px/1.2 Nunito,Arial,sans-serif}
+#ek-find .ek-result-info small{color:#52648c;font-size:13px;font-weight:800}
+#ek-find .ek-thumb{width:86px;height:54px;border-radius:13px;overflow:hidden;position:relative;background:#ceeaff;color:#1e478e;flex:none}
+#ek-find .ek-thumb[data-kind=quiz]{background:#e2d7ff}
+#ek-find .ek-thumb[data-kind=page]{height:43px;width:43px;border-radius:50%;background:#ffdf4f}
+#ek-find .ek-result:nth-child(even) .ek-thumb[data-kind=page]{background:#8ff2d2}
+#ek-find .ek-thumb img{display:block;position:absolute;inset:0;object-fit:cover;height:100%;width:100%;max-width:none;margin:0}
+#ek-find .ek-nothing{text-align:center;margin:auto;padding:18px 8px}
+#ek-find .ek-nothing b{font-size:22px}
+#ek-find .ek-nothing p{font-size:16px;line-height:1.4;margin:8px 0 14px}
+#ek-find .ek-find-notice{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px}
+#ek-find .ek-retry{flex:none}
+@media(max-width:1300px){
+ .mast .meta .ek-search-open{padding:0;width:44px;min-width:44px}
+ .mast .meta .ek-search-open span{display:none}
+ .mast:has(.ek-search-open) nav#menu{gap:clamp(10px,1.6vw,22px)}
+}
+@media(max-width:1100px){.mast:has(.ek-search-open) .meta .grown{display:none}}
+@media(max-width:880px){
+ .mast:has(.ek-search-open) nav#menu .symbol{display:none}
+ .mast:has(.ek-search-open) .meta{gap:7px}
+ #gry .zone-row .ek-game-search{max-width:none;flex-basis:100%}
+}
+@media(max-width:620px){
+ .mast:has(.ek-search-open) .meta{gap:6px}
+ .mast .meta .ek-search-open{min-width:42px;width:42px;min-height:42px}
+ .ek-game-shortcut{width:100%;justify-content:flex-start;padding:0 14px;min-height:47px;font-size:16px}
+ #ek-find{padding:16px 13px max(12px,env(safe-area-inset-bottom));border-radius:24px;width:calc(100% - 14px);top:0;bottom:auto;margin:max(10px,env(safe-area-inset-top)) auto 0;height:min(760px,88dvh)}
+ #ek-find[open]{gap:9px}
+ #ek-find .ek-result{gap:10px;padding:8px}
+ #ek-find .ek-result-info b{font-size:16px}
+ #ek-find .ek-thumb{width:68px;height:48px}
+ #ek-find .ek-find-tab{font-size:14px;min-height:42px}
+ .ek-find-field{height:48px}
+ .ek-find-field input,#ek-find .ek-find-field input{font-size:16px}
+}
+@media(max-width:370px){.mast:has(.ek-search-open) .meta{gap:4px}.mast:has(.ek-search-open) .brand{width:76px}}
+@media(max-height:500px){
+ #ek-find{padding:10px 16px;height:96dvh;max-height:96dvh;border-radius:18px}
+ #ek-find[open]{gap:6px}
+ #ek-find .ek-find-head{position:absolute;right:13px;top:11px}
+ #ek-find h2{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #ek-find .ek-find-field{margin-right:51px;height:44px}
+ #ek-find .ek-find-tabs{padding-block:1px}
+}
+@media(prefers-reduced-motion:reduce){.mast .meta .ek-search-open,#ek-find .ek-result{transition:none}}
+
+#gry.ek-searching .room-invite{display:none}
+@media(max-width:385px){
+ .mast:not(.open):has(.ek-search-open) nav#menu a:nth-child(1){display:none}
+}
+@media(max-width:620px){
+ #ek-find .ek-find-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:2px}
+ #ek-find .ek-find-tab{min-width:0;white-space:normal;line-height:1.04;font-size:14px;padding:5px 3px;min-height:40px}
+}
+
+@media(max-width:620px){
+ #gry .zone-row .ek-game-search{scroll-margin-top:14px}
+ #gry.ek-searching .zone-row .zone-nav{display:flex;flex-flow:row nowrap;justify-content:flex-start;overflow-x:auto;min-width:0;padding:4px;scrollbar-width:none}
+ body.games.collection #gry.zone.ek-searching .zone-row .zone-nav a{flex:none;flex-direction:row;white-space:nowrap;font-size:15px;min-height:42px}
+ #gry.ek-searching .zone-row .zone-status{padding:5px 8px;gap:6px;border-radius:22px}
+ #gry.ek-searching .zone-row .zone-status p{font-size:14px}
+ #gry.ek-searching .zone-row .zone-status .zone-all{font-size:14px;padding:0 10px;min-height:40px}
+}
+#ek-find.ek-keyboard{top:var(--ek-top);bottom:auto;margin:6px auto;height:calc(var(--ek-visible) - 12px);max-height:675px;gap:6px;padding:10px 12px;overflow:auto}
+#ek-find.ek-keyboard .ek-find-head{position:absolute;top:11px;right:12px}
+#ek-find.ek-keyboard h2{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#ek-find.ek-keyboard .ek-find-field{margin-right:51px;height:44px}
+#ek-find.ek-keyboard .ek-find-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-block:2px}
+#ek-find.ek-keyboard .ek-find-tab{white-space:nowrap;padding-inline:12px}
+#ek-find.ek-keyboard .ek-find-list{min-height:80px}

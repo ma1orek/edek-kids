@@ -20,3 +20,6 @@
   toggle.hidden = false
   mast.classList.add('menu-ready')
 })();
+
+// Shared search is optional. Keep the menu working if the module is unavailable.
+import('/js/szukaj.js?v=1').catch(()=>{})

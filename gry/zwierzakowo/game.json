@@ -1,0 +1,5 @@
+{
+ "id":"zwierzakowo","title":{"pl":"Zwierzakowo","en":"Pet Town"},
+ "description":{"pl":"Zaopiekuj się małą pandą rudą. Podaj jej jabłko, pobaw się piłką, wyczesz futerko i utul ją do snu.","en":"Care for a little red panda. Feed her apples, play ball, brush her fur and help her fall asleep."},
+ "category":{"pl":"Opieka","en":"Pet care"},"unit":{"pl":"pkt","en":"pts"},"target":1450,"players":2,"accent":"#24b6a4","icon":"🐾"
+}

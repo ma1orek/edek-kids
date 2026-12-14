@@ -317,3 +317,17 @@ h2{font:clamp(28px,5vh,40px)/1.07 K;margin:8px 0 16px;color:#ffdd55;text-shadow:
  #drawers button,#drawers #online{font-size:min(3.2vw,5.1vh)}
  #mapChoice button{min-width:24px}
 }
+
+
+#tools.reward button:last-child{outline:2px solid #fff3a1;color:#ffe265;box-shadow:0 0 14px #ffbc37,inset 0 0 10px #ffa02875}
+#tools.reward button:last-child[aria-pressed=true]{color:#102345}
+#tools.reward button:last-child::after{content:'★';position:absolute;top:-10px;right:-6px;color:#ffdd4c;text-shadow:0 2px #ad4b13,0 0 5px #0e132b;font:19px K;animation:mark .4s ease-out}
+@media(min-aspect-ratio:112/100) and (max-aspect-ratio:151/100){
+ #menu{--plate:23.8vw;--offset:23.4vw}
+ #drawers button,#drawers #online{font-size:min(3.4vw,4.2vh)}
+}
+@media(max-aspect-ratio:11199/10000) and (max-height:745px), (min-aspect-ratio:68/100) and (max-aspect-ratio:11199/10000){
+ #drawers #online small{display:block;position:static}
+ #drawers #online small:before{font-size:13px;padding:4px 6px}
+ #drawers #online .symbol{display:none}
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl" data-ew-game="rozbiorka"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#172932">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="canonical" href="https://edek.kids/gry/rozbiorka/">
+<meta name="description" content="Symulator rozbiórki w porcie. Rozbujaj kulę, skrusz podpory i ocal turkusowy budynek. Graj solo lub w ekipie do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/rozbiorka/">
+<meta property="og:title" content="Rozbiórka | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edek.kids/gry/rozbiorka/cover.webp">
+<meta property="og:description" content="Symulator rozbiórki w porcie. Rozbujaj kulę, skrusz podpory i ocal turkusowy budynek. Graj solo lub w ekipie do 5 osób.">
+<meta name="twitter:card" content="summary_large_image">
+<title>Rozbiórka | EDEK World</title>
+<link rel="stylesheet" href="dock.css?v=fbd297c603">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#wait"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=371be7d614"></script>
+<script defer src="/js/zasady-gier.js?v=d88d43a51a" data-ew-help="rozbiorka"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="port" aria-label="3D"></canvas>
+<div id="vignette"></div>
+<div id="wait"><img src="/ew/word.webp" alt="EDEK World"><span id="loading"></span><i></i></div>
+<header><img id="word" src="/ew/word.webp" alt="EDEK World">
+<div id="utility"><button id="lang"></button><button id="sound"></button><button id="help">?</button><button id="pause">Ⅱ</button></div></header>
+<section id="menu" hidden>
+ <h1 class="sr"></h1>
+ <div id="stamp"></div>
+ <nav id="switchboard">
+  <div id="selector"><button id="prev"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div class="job"><small id="best"></small><b id="level"></b><span id="steps" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div><button id="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <div id="modes"><button class="hot" id="solo"><svg viewBox="0 0 32 32" class="play" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 5q0-4 4-2l18 11q3 2 0 4L10 29q-4 2-4-2z"/></svg><span id="soloName"></span></button><button id="online"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="10" r="5"/><path d="M3 27v-3a9 8 0 0118 0v3zM21 5a5 5 0 010 10m3 3q6 1 5 9h-3"/></svg><span><b id="crewName"></b><small id="crewSize"></small></span></button></div>
+ </nav>
+</section>
+<section id="hud" hidden>
+ <div id="score"><div id="objective"></div><div class="rail"><i id="progress"></i><b id="quota"></b></div><div id="shots"><div id="count"></div><div id="attempts" aria-hidden="true"></div></div><div id="safe"></div></div>
+ <div id="turn"></div>
+ <div id="tag"></div>
+ <div id="aim"><i></i></div>
+ <div id="guide"></div>
+ <div id="pad">
+  <div class="keys"><button data-d="l"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button data-d="r"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+  <div class="keys"><button data-d="d"><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button><button data-d="u"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></div>
+  <button id="method"><svg viewBox="0 0 28 28" aria-hidden="true"><g class="ball"><path d="M14 1v6m-3 1V5h6v3"/><circle cx="14" cy="17" r="9"/><path d="M6 16q9 3 16 0"/></g><path class="drop" d="M14 1v6M6 7h16v16H6zM7 11h14M7 19h14"/></svg><span id="tool"></span></button>
+  <button id="swing" class="hot"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 5h20l-5 5M15 6l5 13M4 13q0 12 9 14"/><circle cx="21" cy="23" r="6" fill="currentColor"/></svg><b></b><span class="meter"><i></i></span></button>
+ </div>
+ <button id="again"></button>
+ <button id="replay"></button>
+</section>
+<section id="layer" hidden><article id="paper"></article></section>
+<div id="speech" hidden><span></span><button>↻</button></div>
+<script src="game.js?v=66bb2b5f7f"></script>
+</body></html>

@@ -1,0 +1,26 @@
+{
+  "id": "rozbiorka",
+  "title": {
+    "pl": "Rozbiórka",
+    "en": "Wrecking Crew"
+  },
+  "description": {
+    "pl": "Symulator rozbiórki w porcie. Rozbujaj kulę, skrusz podpory i ocal turkusowy budynek. Graj solo lub w ekipie do 5 osób.",
+    "en": "A dockside demolition simulator. Swing the ball, break the supports and save the teal building. Play solo or in a crew of up to 5."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1200,
+  "accent": "#ec612d",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

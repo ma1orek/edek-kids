@@ -1,0 +1,25 @@
+ROZBIÓRKA / WRECKING CREW · EDEK World 50 · 22
+Gra dla EDEK World, 2026. Projekt, symulacja, scenografia portu, żuraw,
+narzędzia, interfejs, animacje i efekty dźwiękowe wykonane dla tej gry z pomocą Codex.
+Oryginalny model Edka i znaki EDEK należą do zespołu kanału Edek / MERA Robotics.
+Edek('pusta'), edek3d/edek_model.py. Montserrat Black i Poppins ExtraBold
+wytłoczone jako geometria. Nunito, Lilita One, Montserrat i Poppins, SIL OFL 1.1.
+
+Poly Haven assets / Zasoby CC0 1.0, https://polyhaven.com/license
+Concrete Road Barrier · Amal Kumar · https://polyhaven.com/a/concrete_road_barrier
+Barrel 03 · Serhii Khromov · https://polyhaven.com/a/barrel_03
+Concrete Floor Damaged 01 · Rob Tuytel · https://polyhaven.com/a/concrete_floor_damaged_01
+Chipped Concrete · Amal Kumar · https://polyhaven.com/a/chipped_concrete
+Industrial Sunset 02 · Sergej Majboroda · https://polyhaven.com/a/industrial_sunset_02
+Modele zaimportowane w Blenderze. Lokalne mapy materiałów w zmniejszonej rozdzielczości.
+
+ElevenLabs, głos Edka / Edek voice, lokalne nagrania MERA Robotics.
+EDEK Geo 2.0, voice/credits.json, pl/en-look, pl/en-close, pl/en-record.
+Traktor Edka, voice/pl5.mp3 oraz en5.mp3.
+Napisy / Captions
+look | Patrz uważnie! | Look closely!
+close | Lecimy bliżej... | Let’s fly closer!
+record | Mamy nowy rekord! | A new record!
+win | Brawo! | Well done!
+
+Three.js, GLTFLoader, HDRLoader i fflate, MIT. Zobacz licenses.txt.

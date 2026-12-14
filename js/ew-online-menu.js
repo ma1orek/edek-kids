@@ -153,13 +153,21 @@
   if (!menu || !open || !grid || !join) return
 
   const normal = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
+  // Read the same language-specific cover as the catalogue. Some historic
+  // tile ids differ from their game URL, so match by path.
+  const cards = new Map(Array.from(document.querySelectorAll('.game-preview[href^="/gry/"]'),
+    card => [card.pathname.split('/')[2], card]))
+  function posterFor(slug) {
+    const card = cards.get(slug)
+    const poster = card?.querySelector('.game-poster[data-l="' + lang() + '"]') || card?.querySelector('.game-poster')
+    return poster?.getAttribute('src') || '/gry/' + slug + '/cover.webp'
+  }
   for (const [slug, [max, pl, en]] of Object.entries(games)) {
     const tile = document.createElement('a')
     tile.href = room(slug)
     tile.dataset.names = normal(pl+' '+en)
     tile.dataset.players = max
-    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : (slug === 'restauracja' || slug === 'supermarket' || slug === 'fabryka-zabawek' || slug === 'policjanci-i-zlodzieje') && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
-    const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
+    const poster = posterFor(slug)
     tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
       '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)
     grid.append(tile)
@@ -199,13 +207,9 @@
       const url = new URL(tile.href)
       url.searchParams.set('lang',lang())
       tile.href = url.href
-      if (url.pathname === '/gry/chowany/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/gromada/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/policjanci-i-zlodzieje/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/korki/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/gdzie-jest-edek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/wielka-ucieczka/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
-      if (url.pathname === '/gry/fabryka-zabawek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
+      const img = tile.querySelector('img')
+      const poster = posterFor(url.pathname.split('/')[2])
+      if (img.getAttribute('src') !== poster) img.src = poster
     }
     join.href = '/graj/?lang=' + lang() + '#kod'
     menu.showModal()

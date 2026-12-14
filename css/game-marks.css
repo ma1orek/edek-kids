@@ -1,0 +1,82 @@
+/* Separate transparent title artwork for posters with a separate wordmark.
+   Each 16:9 panel has the Polish lettering above the English lettering.
+   The same image layer follows the poster into the room picker and search. */
+.game-preview::after,
+#ew-online-games a::after,
+.ek-result .ek-thumb::after{
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  inset:0;
+  background:var(--game-art,none) no-repeat center top / 100% 200%;
+}
+html[lang=en] :is(.game-preview,#ew-online-games a,.ek-result .ek-thumb)::after{background-position:center bottom}
+#ew-online-games a::after{bottom:auto;aspect-ratio:16/9}
+#ew-online #ew-online-games .ew-player-count{position:static;align-self:center;box-shadow:none;margin:0 auto 8px}
+.game-preview:has(video.on)::after,
+.ew-show-shots .game-preview:has(.ew-shot)::after{display:none}
+
+#ek-find .ek-thumb[data-kind="game"]{height:auto;aspect-ratio:16/9}
+
+/* These poster titles sit at the bottom of the frame. */
+.home-games .game-tile .game-preview:is(
+  [href*="/gry/piaskownica/"],[href*="/gry/skarby-edka/"],
+  [href*="/gry/edek-szczyt/"],[href*="/gry/glina/"],
+  [href*="/gry/lody-gigant/"],[href*="/gry/bar-mleczny/"],[href*="/gry/laboratorium/"],
+  [href*="/gry/na-rybach/"],[href*="/gry/wodna-arena/"]
+) ~ .stop{top:12px;bottom:auto}
+.home-games .game-tile .game-preview[href*="/gry/edek-miasto/"] ~ .stop{left:12px;right:auto}
+.home-games .game-tile .game-preview[href*="/gry/edek-party/"] ~ .stop{top:12px;bottom:auto;left:40%;right:auto}
+a[href*="/gry/domki-edka/"] :is(.game-poster,.ek-thumb img),#ew-online-games a[href*="/gry/domki-edka/"] img{object-position:center top}
+
+html[lang=en] a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="/gry/wielka-ucieczka/"]) :is(.game-poster,.ek-thumb img),
+html[lang=en] #ew-online-games a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="/gry/wielka-ucieczka/"]) img{object-position:left center}
+
+/* Original game assets. The ice-cream logo is already a two-language sprite. */
+a[href*="/gry/lody-gigant/"]{--game-art:url(/gry/lody-gigant/media/titles.webp)}
+:is(.game-preview[href*="/gry/lody-gigant/"],#ew-online-games a[href*="/gry/lody-gigant/"],.ek-result[href*="/gry/lody-gigant/"] .ek-thumb)::after{
+  inset:49% auto auto 48%;width:48%;aspect-ratio:2
+}
+a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-pl.svg)}
+html[lang=en] a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-en.svg)}
+:is(.game-preview[href*="/gry/pod-ziemia/"],#ew-online-games a[href*="/gry/pod-ziemia/"],.ek-result[href*="/gry/pod-ziemia/"] .ek-thumb)::after{
+  inset:56% auto auto 30%;width:40%;aspect-ratio:1000/540;background-size:contain
+}
+html[lang=pl] a[href*="/gry/kaucjomat/"]{--game-art:url(/gry/kaucjomat/tytul.svg)}
+html[lang=pl] :is(.game-preview[href*="/gry/kaucjomat/"],.ek-result[href*="/gry/kaucjomat/"] .ek-thumb)::after{
+  inset:60% auto auto 4%;width:47%;aspect-ratio:1000/411;background-size:contain
+}
+
+html[lang=en] a[href*="/gry/turbo-deska/"]{--game-art:url(/img/game-marks/turbo-deska.svg)}
+html[lang=en] a[href*="/gry/dziki-do-lasu/"]{--game-art:url(/img/game-marks/dziki-do-lasu.svg)}
+html[lang=en] a[href*="/gry/farma-edka/"]{--game-art:url(/img/game-marks/farma-edka.svg)}
+html[lang=en] a[href*="/gry/kaucjomat/"]{--game-art:url(/img/game-marks/kaucjomat.svg)}
+a[href*="/gry/kosiarka/"]{--game-art:url(/img/game-marks/kosiarka.svg)}
+a[href*="/gry/noc-w-muzeum/"]{--game-art:url(/img/game-marks/noc-w-muzeum.svg)}
+a[href*="/gry/quiz-edka/"]{--game-art:url(/img/game-marks/quiz-edka.svg)}
+a[href*="/gry/uratuj-edka/"]{--game-art:url(/img/game-marks/uratuj-edka.svg)}
+a[href*="/gry/robot-rush/"]{--game-art:url(/img/game-marks/robot-rush.svg)}
+a[href*="/gry/kanapa/"]{--game-art:url(/img/game-marks/kanapa.svg)}
+a[href*="/gry/glebia/"]{--game-art:url(/img/game-marks/glebia.svg)}
+a[href*="/gry/fryzjer-edek/"]{--game-art:url(/img/game-marks/fryzjer-edek.svg)}
+a[href*="/gry/bar-mleczny/"]{--game-art:url(/img/game-marks/bar-mleczny.svg)}
+a[href*="/gry/wyspy-przyjazni/"]{--game-art:url(/img/game-marks/wyspy-przyjazni.svg)}
+a[href*="/gry/turbo-gol/"]{--game-art:url(/img/game-marks/turbo-gol.svg)}
+a[href*="/gry/kolorowy-szal/"]{--game-art:url(/img/game-marks/kolorowy-szal.svg)}
+a[href*="/gry/mega-myjnia/"]{--game-art:url(/img/game-marks/mega-myjnia.svg)}
+a[href*="/gry/na-rybach/"]{--game-art:url(/img/game-marks/na-rybach.svg)}
+a[href*="/gry/balonowe-sumo/"]{--game-art:url(/img/game-marks/balonowe-sumo.svg)}
+a[href*="/gry/sciana-nadchodzi/"]{--game-art:url(/img/game-marks/sciana-nadchodzi.svg)}
+a[href*="/gry/rozmontuj-edka/"]{--game-art:url(/img/game-marks/rozmontuj-edka.svg)}
+a[href*="/gry/laboratorium/"]{--game-art:url(/img/game-marks/laboratorium.svg)}
+a[href*="/gry/edek-rush/"]{--game-art:url(/img/game-marks/edek-rush.svg)}
+a[href*="/gry/edek-stars/"]{--game-art:url(/img/game-marks/edek-stars.svg)}
+a[href*="/gry/wodna-arena/"]{--game-art:url(/img/game-marks/wodna-arena.svg)}
+a[href*="/gry/dino-wyprawa/"]{--game-art:url(/img/game-marks/dino-wyprawa.svg)}
+a[href*="/gry/turbo-wozek/"]{--game-art:url(/img/game-marks/turbo-wozek.svg)}
+a[href*="/gry/gitara-edka/"]{--game-art:url(/img/game-marks/gitara-edka.svg)}
+a[href*="/gry/mega-magnes/"]{--game-art:url(/img/game-marks/mega-magnes.svg)}
+a[href*="/gry/misja-kosmos/"]{--game-art:url(/img/game-marks/misja-kosmos.svg)}
+a[href*="/gry/kontra-ges/"]{--game-art:url(/img/game-marks/kontra-ges.svg)}
+a[href*="/gry/podloga-to-lawa/"]{--game-art:url(/img/game-marks/podloga-to-lawa.svg)}
+a[href*="/gry/odlotowy-garaz/"]{--game-art:url(/img/game-marks/odlotowy-garaz.svg)}

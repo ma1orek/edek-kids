@@ -101,10 +101,14 @@ function field(name) {
   box.append(input,clear)
   return {box,input,clear,translate}
 }
-const styles=document.createElement('link')
-styles.rel='stylesheet'
-styles.href='/css/szukaj.css?v=1'
-document.head.append(styles)
+function stylesheet(href) {
+  if(document.querySelector('link[rel="stylesheet"][href="'+href+'"]'))return
+  const link=document.createElement('link')
+  link.rel='stylesheet'
+  link.href=href
+  document.head.append(link)
+}
+stylesheet('/css/szukaj.css?v=1')
 
 export function gameSearch(zone, cards, refresh) {
   const row=zone.querySelector('.zone-row')
@@ -382,6 +386,7 @@ function mount() {
   window.visualViewport?.addEventListener('scroll',fitKeyboard)
   function open(source,kind) {
     if(dialog.open||document.querySelector('dialog[open]'))return
+    stylesheet('/css/game-marks.css?v=1')
     previous=source
     current=kind
     input.value=''

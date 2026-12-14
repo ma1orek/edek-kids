@@ -1,0 +1,21 @@
+AKWARIUM • AQUARIUM | 43 | EDEK World
+Produkcja lokalna dla MERA Robotics, 14.12.2026.
+
+Edek • model MERA Robotics z edek3d/edek_model.py, Edek('pusta'), Blender. Nowe ruchy na oryginalnym szkielecie przegubowym. Znak EDEK World z /ew/word.webp. Pliki projektu MERA do użytku w grze, bez osobnej licencji na redystrybucję postaci i głosu.
+Modele ławic, koralowców, roślin, zbiornika, dna, hali, przestrzenne liternictwo, reguły gry, animacje, kaustyka, otoczenie, muzyka i efekty dźwiękowe wykonane dla Akwarium.
+
+Skanowane modele 3D i mapy PBR z Poly Haven, CC0 1.0, przeskalowane, siatki zoptymalizowane, mapy zmniejszone.
+Lambis Shell • Kuutti Siitonen • https://polyhaven.com/a/lambis_shell
+Rock 07 • Jenelle van Heerden • https://polyhaven.com/a/rock_07
+Stone 01 • Dario Barresi i Rico Cilliers • https://polyhaven.com/a/stone_01
+https://polyhaven.com/license • https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js r183, GLTFLoader, SkeletonUtils, BufferGeometryUtils • autorzy Three.js • MIT, treść w LICENSE. Importy dostosowane do pracy lokalnej. https://github.com/mrdoob/three.js/tree/r183
+Lilita One, Nunito • SIL Open Font License 1.1 • w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt. Tytuły w Blenderze z Lilita One.
+
+Głos Edka • projekt MERA Robotics, nagrania ElevenLabs eleven_v3, lokalne pliki z edek-geo/voice, zgodnie z voice/credits.json. Bez syntezy w czasie gry.
+pl-look / en-look • Patrz uważnie! / Look closely!
+pl-hit / en-hit • Brawo! Jak blisko! / Wow! So close!
+pl-record / en-record • Mamy nowy rekord! / A new record!
+
+Wersja rozszerzona • autorskie modele welonki, pokolca, skalara, rozgwiazdy, skały, gąbek i koralowców w oaza.glb z Blendera, ilustracje SVG w art.js. Podglądy atlasu renderowane z modeli gry.

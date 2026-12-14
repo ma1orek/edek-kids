@@ -1,0 +1,22 @@
+{
+  "id": "akwarium",
+  "title": {
+    "pl": "Akwarium",
+    "en": "Aquarium"
+  },
+  "description": {
+    "pl": "Symulator podwodnego ogrodu. Posadź rośliny, wybierz ryby i zanurkuj z Edkiem wśród koralowców.",
+    "en": "Underwater garden simulator. Grow plants, choose fish and dive into a coral reef with Edek."
+  },
+  "category": {
+    "pl": "Symulatory",
+    "en": "Simulators"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "accent": "#007f8f",
+  "icon": "🐠",
+  "players": 1
+}

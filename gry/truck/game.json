@@ -1,0 +1,26 @@
+{
+  "id": "truck",
+  "title": {
+    "pl": "TRUCK",
+    "en": "Truck"
+  },
+  "description": {
+    "pl": "Symulator ciężarówki z Edkiem. 15 map Polski, trasy do 168 km, losowe wyzwania, 3 poziomy trudności i parkowanie przy rampie.",
+    "en": "A truck simulator with Edek. 15 Polish maps, routes up to 168 km, random challenges, three difficulty levels and trailer docking."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1000,
+  "accent": "#ff6528",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

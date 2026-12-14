@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="196" viewBox="0 0 510 196" role="img" aria-label="TRUCK • Symulator ciężarówki">
+<defs>
+<linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="#e3f2ff"/><stop offset=".51" stop-color="#8094a6"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#93b3cc"/></linearGradient>
+<path id="shape" fill-rule="evenodd" d="M25 51H110V73H81V140H53V73H25ZM118 51H189L203 64V97L191 106L207 140H177L162 110H146V140H118ZM146 73V90H176V73ZM211 51H239V118H269V51H297V126L283 140H226L211 126ZM307 65L321 51H380V74H335V117H380V140H321L307 126ZM389 51H417V84H424L446 51H478L447 95L479 140H445L424 107H417V140H389Z"/>
+</defs>
+<g transform="translate(24 0) skewX(-11)" stroke-linejoin="round"><use href="#shape" transform="translate(0 6)" fill="#061326" stroke="#061326" stroke-width="12"/><use href="#shape" fill="url(#chrome)" stroke="#071a2c" stroke-width="9"/><use href="#shape" fill="url(#chrome)" stroke="#d1efff" stroke-width="1.8"/>
+<path fill="#ff6126" d="M58 14H189L206 36H104ZM455 14H324L307 36H407ZM30 158H466L436 188H60Z"/>
+<text x="256" y="37" style="font:italic 1000 32px Arial,sans-serif;letter-spacing:4px" fill="#fff" text-anchor="middle" stroke="#0a1828" stroke-width="5" paint-order="stroke">EDEK</text>
+<text x="250" y="180" style="font:900 19px Arial,sans-serif;letter-spacing:3px" fill="#0b1625" text-anchor="middle">SYMULATOR CIĘŻARÓWKI</text>
+</g></svg>

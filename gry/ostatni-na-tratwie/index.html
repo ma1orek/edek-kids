@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl" data-ew-game="ostatni-na-tratwie">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#082c3e">
+<title>Ostatni na tratwie | EDEK World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="storm.css?v=1bf8416294">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<link rel="canonical" href="https://edek.kids/gry/ostatni-na-tratwie/">
+<meta name="description" content="Rekiny odrywają deski. Przeskocz falę i utrzymaj się na tratwie. Graj solo lub online w grupie od 2 do 20 osób.">
+<meta property="og:url" content="https://edek.kids/gry/ostatni-na-tratwie/">
+<meta property="og:title" content="Ostatni na tratwie | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Rekiny odrywają deski. Przeskocz falę i utrzymaj się na tratwie. Graj solo lub online w grupie od 2 do 20 osób.">
+<meta property="og:image" content="https://edek.kids/gry/ostatni-na-tratwie/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=2feb57b589"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="screen"></canvas>
+<div id="glass"></div>
+<div id="pins"></div>
+<main id="menu" hidden>
+<img src="/ew/word.webp" alt="EDEK World" id="word">
+<h1 id="title"></h1>
+<section id="dock">
+<button id="log" class="plate"></button>
+<div class="actions">
+<button id="solo" class="launch"></button>
+<button id="online" class="launch deep"></button>
+</div>
+<button id="guide" class="slim"></button>
+</section>
+</main>
+<div id="hud" hidden>
+<div id="meter"><b id="alive"></b><span id="seconds"></span></div>
+<div id="call"></div>
+<div id="track"><div id="power"></div></div>
+<div id="key"></div><button class="plate" id="restart" hidden></button>
+<div id="touch">
+<div id="stick"><i></i></div>
+<button id="brace" class="round"></button>
+<button id="jump" class="round"></button>
+</div>
+</div>
+<nav id="tools">
+<button id="lang" class="tool"></button>
+<button id="audio" class="tool"></button>
+<button id="pause" class="tool" hidden></button>
+</nav>
+<div id="caption" hidden></div>
+<div id="veil" hidden><section id="paper"><h2 id="heading"></h2><div id="copy"></div><footer id="buttons"></footer></section></div>
+<div id="load">⚓ <progress></progress></div>
+<script src="game.js?v=843f75837f"></script>
+</body></html>

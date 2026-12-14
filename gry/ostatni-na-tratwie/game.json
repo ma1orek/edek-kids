@@ -1,0 +1,12 @@
+{
+ "id":"ostatni-na-tratwie",
+ "title":{"pl":"Ostatni na tratwie","en":"Last on the Raft"},
+ "description":{"pl":"Rekiny odrywają deski, a fale przechylają pokład. Przeskocz nad pianą, zaprzyj się nogami i wróć z dryfującej deski. Kto najdłużej utrzyma się na tratwie?","en":"Sharks tear planks away as waves tilt the raft. Jump over the foam, brace your feet and leap back from drifting planks. Who can stay aboard the longest?"},
+ "category":{"pl":"Zręcznościowe","en":"Arcade"},
+ "unit":{"pl":"s","en":"s"},
+ "target":40,
+ "accent":"#ff6637",
+ "icon":"⚓",
+ "players":1,
+ "online":{"min":2,"max":20}
+}

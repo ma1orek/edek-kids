@@ -1,0 +1,20 @@
+OSTATNI NA TRATWIE | LAST ON THE RAFT
+EDEK World • 31 • 2026
+
+Edek, logo EDEK World i lektor Edka należą do projektu MERA Robotics.
+Edek pochodzi z edek3d/edek_model.py. Wariant pusta z otwartą ramką, czujnikiem i belką LED. Źródło i postać nie są objęte licencją CC0.
+Oryginalna gra, modele pomostu, boi, ratunkowego koła, latarni, zabudowań, lin i szyldu, ruch postaci, symulacja i efekty dźwiękowe powstały dla tej gry.
+
+Zasoby Poly Haven (CC0 1.0, https://polyhaven.com/license)
+• Rico Cilliers. Boulder 01, https://polyhaven.com/a/boulder_01
+• Dario Barresi i Rico Cilliers. Rock Face 02, https://polyhaven.com/a/rock_face_02
+• Dimitrios Savva i Rico Cilliers. Weathered Brown Planks, https://polyhaven.com/a/weathered_brown_planks
+• Greg Zaal i Jarod Guest. Kloppenheim 06 (Pure Sky), https://polyhaven.com/a/kloppenheim_06_puresky
+Użyto modeli po redukcji w Blenderze, tekstur i panoramy w niższej rozdzielczości.
+
+ElevenLabs, głos Edka PL i EN. Gotowe nagrania z Traktora Edka (voice/pl5.mp3, voice/en5.mp3) oraz EDEK Geo 2.0 (voice/*-hint.mp3, *-record.mp3 i *-look.mp3). Wykaz i źródła w GLOS.md w dokumentacji produkcyjnej.
+Czcionki • Alfa Slab One (OFL.txt, https://github.com/google/fonts/tree/main/ofl/alfaslabone), Lilita One i Nunito z EDEK World (/fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt).
+Three.js i fflate • licencje MIT w licenses.txt.
+Filmy porównawcze nie są składnikami gry.
+
+Rekin błękitny • autorski model, szczęka, płetwy i animacja zbudowane w tej produkcji, Rekin.blend, shark.py oraz sharks.js. Medal, wstęgi, ikony statystyk i animacja zwycięstwa są elementami własnego projektu.

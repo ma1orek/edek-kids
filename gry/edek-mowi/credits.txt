@@ -1,0 +1,10 @@
+Edek mówi / Edek Says | EDEK World | gra 27
+Projekt i postać Edek: MERA Robotics, zespół kanału Edek. Wewnętrzny materiał projektu.
+Oryginalny model Edka i przeguby z kanal-edek/edek3d/edek_model.py i ruchy.py. Wariant pusta zgodny z obrot.py i renderem twarz_0.jpg.
+Zabawki, radio, mikrofon, studio, scenariusz, rig gry, ruchy i kod tej gry: opracowanie na potrzeby EDEK World w sesji Codex. Brak kopiowanych postaci lub zasobów innych gier.
+Lektor PL/EN: głos Edka z projektu kanal-edek, ElevenLabs eleven_v3. Jedno archiwalne „Brawo!” z p1_liczenie, pozostałe kwestie przygotowane do gry. Pliki lokalne. Materiał głosowy do użytku w projekcie zgodnie z uprawnieniami MERA i planem ElevenLabs.
+Efekty muzyczne: własna synteza odgłosu mechanizmu i dźwięków instrumentu w Web Audio.
+Three.js r187, Copyright the three.js authors, MIT. Treść licencji w licenses.txt.
+Lilita One i Nunito: SIL Open Font License 1.1, pliki licencji platformy /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Litery na modelu Edka: Poppins ExtraBold, Indian Type Foundry, SIL OFL 1.1, zamienione na geometrię. Logo EDEK World i klient pokoi są materiałami platformy.
+Wersja lokalna, bez publikacji.

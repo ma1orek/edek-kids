@@ -8,6 +8,7 @@
 
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    'edek-mowi': [2, 'Edek mówi', 'Edek Says'],
     'zwierzakowo': [2, 'Zwierzakowo', 'Pet Town'],
     'ogrodek-edka': [4, 'Ogródek Edka', 'Edek’s Garden'],
     'wesole-cyferki': [2, 'Wesołe cyferki', 'Happy Numbers'],

@@ -1,0 +1,23 @@
+{
+  "id": "edek-mowi",
+  "title": {
+    "pl": "Edek mówi",
+    "en": "Edek Says"
+  },
+  "description": {
+    "pl": "Posłuchaj Edka i znajdź zabawki. Poznawaj kolory, liczby i rozmiary. Graj samodzielnie lub w parze.",
+    "en": "Listen to Edek and find the toys. Learn colours, numbers and sizes on your own or with a friend."
+  },
+  "category": {
+    "pl": "Dla najmłodszych",
+    "en": "Little ones"
+  },
+  "unit": {
+    "pl": "gwiazdki",
+    "en": "stars"
+  },
+  "target": 12,
+  "players": 2,
+  "accent": "#12B5B0",
+  "icon": "⭐"
+}

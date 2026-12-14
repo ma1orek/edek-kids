@@ -1,0 +1,22 @@
+KORKI / Cat Jam • EDEK World 50 • 03
+Oryginalny projekt gry dla EDEK World. Original game for EDEK World.
+Kod, koty, plansza, poduszki, koszyki na stole, włóczka, salon, animacja, logo, efekty i syntezowane mruczenie powstały na potrzeby tej gry.
+
+Edek • postać / character
+Źródło właściciela projektu, edek3d/edek_model.py i ruchy.py.
+Edek('pusta'), zachowane proporcje, hełm, LED, lidar, dłonie i napisy.
+Logo EDEK World, imię i nagrania Edka należą do projektu.
+Głos / Voice • gotowe lokalne nagrania ElevenLabs PL i EN. Bez połączeń z usługą głosową.
+
+Scenografia / Set dressing • Poly Haven CC0 1.0
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Sofa 03 • Fran Calvente • https://polyhaven.com/a/sofa_03
+Potted Plant 01 • Rico Cilliers • https://polyhaven.com/a/potted_plant_01
+Wicker Basket 01 • Kuutti Siitonen • https://polyhaven.com/a/wicker_basket_01
+Modele zaimportowane do Blendera, zredukowane na potrzeby tła. Zmienione skale i wybrane barwy. Wiklinowy kosz z zestawu zawiera włóczkę.
+
+Three.js z GLTFLoader, BufferGeometryUtils i RoomEnvironment oraz fflate, licencje MIT w licenses.txt.
+Lilita One, Nunito • SIL Open Font License 1.1 • /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+Logo /ew/word.webp i klient /js/edek-party-online.js z EDEK World.
+Filmy referencyjne spoza projektu nie są częścią wydania.

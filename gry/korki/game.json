@@ -1,0 +1,27 @@
+{
+  "id": "korki",
+  "title": {
+    "pl": "KORKI",
+    "en": "Cat Jam"
+  },
+  "description": {
+    "pl": "Ustaw koty tak, żeby jeden wyhamował drugiego. Zaprowadź wszystkie do koszyków na 15 planszach. Graj solo lub w zespole do 4 osób.",
+    "en": "Use one cat to stop another and guide them all into their baskets. Solve 15 puzzles solo or in a team of up to 4."
+  },
+  "category": {
+    "pl": "Łamigłówka",
+    "en": "Puzzle"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 300,
+  "accent": "#bd404d",
+  "icon": "🐈",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

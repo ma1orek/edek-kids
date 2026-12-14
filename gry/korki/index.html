@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl" data-ew-game="korki">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#552938">
+<title>KORKI • EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/korki/">
+<meta name="description" content="Ustaw koty tak, żeby jeden wyhamował drugiego. Zaprowadź wszystkie do koszyków na 15 planszach. Graj solo lub w zespole do 4 osób.">
+<meta property="og:url" content="https://edek.kids/gry/korki/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KORKI | EDEK World">
+<meta property="og:description" content="Ustaw koty tak, żeby jeden wyhamował drugiego. Zaprowadź wszystkie do koszyków na 15 planszach. Graj solo lub w zespole do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/korki/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="korki.css?v=87987607f9">
+<script src="/ew/ew-start.js?v=bd628df3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=461e399ddd"></script>
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="shade"></div>
+<main id="stage">
+<header><img src="/ew/word.webp" id="word" alt="EDEK World"><button id="back" class="round" hidden></button><div id="counter" hidden></div><div class="grow"></div><button id="language" class="round">EN</button><button id="audio" class="round"></button><button id="book" class="round">?</button></header>
+<section id="menu">
+<img id="title" alt="KORKI" src="korki.svg">
+<div class="ribbon">
+<button class="tag" id="levels"></button>
+<button id="solo" class="big"></button>
+<button id="online" class="tag"></button>
+</div>
+</section>
+<section id="play" hidden>
+<div id="guides"></div><div id="friends"></div><div id="plan" aria-live="polite"></div>
+<div id="tip"></div>
+<footer><button id="undo"></button><button id="hint"></button><button id="again"></button><button id="room" hidden></button></footer>
+</section>
+<div id="loading"><span></span><b>...</b></div>
+<div id="overlay" hidden><div id="patch"></div></div>
+<div id="subtitle" role="status" hidden></div>
+</main>
+<script src="game.js?v=89c2139c78"></script>
+</body></html>

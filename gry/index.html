@@ -49,8 +49,9 @@
 <style>#gry .game-scores ol li .ek-bot{display:inline-block;margin-left:6px;padding:1px 5px;background:#eceafb;border-radius:6px;color:#514783;font:900 10px/1.5 Nunito,sans-serif}#gry.zone .game-heading h3{overflow-wrap:anywhere}#gry.zone .game-heading .game-top{border:0;cursor:pointer}</style><style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
 <link rel="stylesheet" href="/ew/front.css">
 <link rel="stylesheet" href="/css/ew-online-menu.css?v=2">
-<script defer src="/js/ew-online-menu.js?v=7"></script>
-<link rel="preload" href="/ew/lagoon.webp" as="image"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script></head>
+<script defer src="/js/ew-online-menu.js?v=8"></script>
+<link rel="preload" href="/ew/lagoon.webp" as="image"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
+</head>
 <body class="collection pad games">
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="0 0 446 250" xmlns="http://www.w3.org/2000/svg"><image href="/img/edek-kids.svg" width="446" height="250"/></svg></a><nav id="menu" aria-label="Menu">
 <a href="/filmy/"><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Filmy</span><span data-l="en">Videos</span></a>
@@ -108,6 +109,24 @@
     <a href="#kreatywne" data-category="kreatywne" class="tag-kreatywne"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18h1a2 2 0 0 0 1-3.68 2 2 0 0 1 1-3.72h2a4 4 0 0 0 4-4C21 6 17 3 12 3ZM7 12h.2M10 8h.2M15 8h.2"/></svg><span data-l="pl">Kreatywne</span><span data-l="en" lang="en">Creative</span></a>
    </div>
   </div>
+ <aside class="room-invite" aria-labelledby="room-heading">
+  <div class="room-art"><img src="/img/edek-pad.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
+  <div class="room-pitch">
+   <div class="room-eyebrow"><span data-l="pl">Online · 2 do 4 graczy</span><span data-l="en">Online · 2 to 4 players</span></div>
+   <h2 id="room-heading"><span data-l="pl">Prywatny pokój</span><span data-l="en">Private room</span></h2>
+   <p><span data-l="pl">Wybierz grę i wyślij link znajomym. Możecie zmieniać gry w tym samym pokoju!</span><span data-l="en">Pick a game and send your friends a link. Switch games without leaving the room!</span></p>
+  </div>
+  <div class="room-actions">
+   <button id="room-create" type="button" aria-controls="ew-online" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg><span data-l="pl">Stwórz pokój</span><span data-l="en">Create a room</span></button>
+   <a data-l="pl" href="/graj/?lang=pl#kod">Mam kod</a><a data-l="en" href="/graj/?lang=en#kod">Enter a code</a>
+  </div>
+ </aside>
+ <aside class="league-overview" aria-labelledby="league-title">
+  <div><h2 id="league-title"><span data-l="pl">Liga Edka</span><span data-l="en">Edek League</span></h2>
+   <p><span data-l="pl">Łączne wyniki z gier ligowych</span><span data-l="en">Combined league game scores</span></p></div>
+  <div class="game-scores" data-ek-table="all"><p role="status">…</p><ol data-limit="3" aria-labelledby="league-title"></ol></div>
+  <button type="button" data-ek-open="all" aria-haspopup="dialog"><span data-l="pl">Pełny ranking</span><span data-l="en">Full leaderboard</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+ </aside>
  <div class="games-grid">
   <article data-categories="kreatywne dla-najmlodszych we-dwoje" class="game-tile" id="ubieramy-edka">
    <div class="cover">
@@ -948,7 +967,7 @@
 
 
  <script src="/js/ranking-names.js?v=4" defer></script>
- <script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
+ <script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe5"></script>
 
 
 </main>

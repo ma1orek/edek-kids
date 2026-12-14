@@ -34,10 +34,11 @@
 <script defer src="/js/little-ones.js?v=2"></script>
 <link rel="stylesheet" href="/game-help.css?v=3">
 <link rel="stylesheet" href="/css/ew-online-menu.css?v=2">
-<script defer src="/js/ew-online-menu.js?v=7"></script>
+<script defer src="/js/ew-online-menu.js?v=8"></script>
 <script defer src="/js/game-help.js?v=nowe6"></script>
 <style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
-<link rel="stylesheet" href="/ew/front.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script></head>
+<link rel="stylesheet" href="/ew/front.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
+</head>
 <body>
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="0 0 446 250" xmlns="http://www.w3.org/2000/svg"><image href="/img/edek-kids.svg" width="446" height="250"/></svg></a><nav id="menu" aria-label="Menu">
 <a href="/filmy/"><svg class="symbol film" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x=".6" y="3.5" width="22.8" height="17" rx="5"/><path fill="#fff" d="M9 7.4 17 12 9 16.6Z"/></svg><span data-l="pl">Filmy</span><span data-l="en">Videos</span></a>
@@ -522,6 +523,7 @@
    </div>
   </article>
  </div>
+ <a class="room-shortcut" href="/gry/#online"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m0-18a4 4 0 0 1 0 8m2 3a6 6 0 0 1 4 6"/></svg><span data-l="pl">Zaproś znajomych do prywatnego pokoju</span><span data-l="en">Invite friends to a private room</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
  <div class="games-actions">
   <button type="button" class="games-more" aria-controls="home-games-list" aria-expanded="false" hidden>
    <span class="games-next"><span data-l="pl">Zobacz więcej</span><span data-l="en" lang="en">Show more</span></span><span class="games-less"><span data-l="pl">Pokaż mniej</span><span data-l="en" lang="en">Show less</span></span>
@@ -531,7 +533,7 @@
  </div>
 </div></section>
 <script src="/js/home-games.js?v=2"></script>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe4"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=nowe5"></script>
  <dialog id="scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Turbo Deska</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
  <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Dystans</span><span data-l="en">Distance</span><span data-l="pl">Punkty</span><span data-l="en">Score</span></div><ol id="all-scores"></ol><p role="status" id="feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
  <div class="again"><a class="cta gold" href="/gry/turbo-deska/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Graj teraz</span><span data-l="en">Play now</span></a></div></dialog>

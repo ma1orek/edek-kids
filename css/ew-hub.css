@@ -1,0 +1,102 @@
+/* Game cards and the private-room entrance share the EDEK World palette. */
+#gry .game-tile{position:relative;container:ew-card / inline-size}
+#gry .game-body{gap:12px}
+#gry .game-heading{gap:8px}
+#gry .game-heading h3{min-width:0;overflow-wrap:anywhere;text-wrap:balance;font-size:clamp(22px,6.85cqw,35px)}
+#gry .game-top{min-height:40px;padding:6px 11px;font-size:clamp(12px,3.55cqw,16px);letter-spacing:0;white-space:nowrap;box-shadow:inset 0 -2px 0 #e2992026}
+#gry .game-top.league-link{color:#402386;background:#e8e1ff;box-shadow:inset 0 -2px 0 #5221b422}
+#gry .game-top.league-link:hover{background:#dad1ff}
+#gry .game-top.league-link .cup{color:#6e44c5}
+#gry .game-tile .clip-link{position:absolute;inset:auto auto 12px 12px;z-index:3;display:flex;align-items:center;gap:6px;margin:0;padding:7px 12px;min-height:36px;border-radius:22px;color:white;background:#100946e8;border:1px solid #fff9;font:900 14px/1 Nunito,Arial,sans-serif;text-decoration:none}
+#gry .game-tile .clip-link:hover{background:#4f25ba}
+#gry .game-tile .clip-link svg{color:#ffdc3f;flex:none;width:16px}
+#gry .game-tile:has(.game-duo) .clip-link{inset:10px auto auto 10px}
+#gry:not(.show-ranks) .little-badge{position:absolute;top:10px;right:10px;z-index:2;pointer-events:none;box-shadow:0 2px 5px #08103932}
+#gry:not(.show-ranks) .game-tile:not(:has(.clip-link,.game-duo)) .little-badge{inset:auto auto 12px 12px;margin:0}
+#gry .game-tile .cover{position:relative}
+#gry .room-invite,#gry .league-overview{scroll-margin-block-start:78px}
+#gry .game-tile .odlot-pilots{display:none}
+#gry .game-detail:not(.game-scores){color:#484367;font:800 clamp(15px,4.2cqw,19px)/1.4 Nunito,Arial,sans-serif;min-height:0}
+#gry.home-games .game-scores{min-height:7.45em;justify-content:center;gap:0;--score-h:2.33em;font-size:clamp(14px,4cqw,18px)}
+#gry .game-scores ol{display:grid;row-gap:.22em;list-style:none}
+#gry .game-scores ol li,#gry.zone.show-ranks .game-scores ol li{padding:.16em .5em .16em .23em;background:#f3efe6;min-height:var(--score-h);border:0;border-radius:.9em;gap:.45em;grid-template-columns:1.88em minmax(0,1fr) max-content}
+#gry.home-games .game-scores ol li:first-child{background:linear-gradient(95deg,#ffe6a3,#fff0cb)}
+#gry.home-games .game-scores ol li:nth-child(2){background:#e8eef9}
+#gry.home-games .game-scores ol li:nth-child(3){background:#fce5d8}
+#gry .game-scores ol li b{font:1000 .96em/1 Nunito,Arial,sans-serif;display:grid;place-items:center;border-radius:50%;box-sizing:border-box;color:#424580;background:white}
+#gry .game-scores ol li:nth-child(-n+3) b{box-shadow:inset 0 2px 0 #fff8,0 1px 2px #35103626;border:1.5px solid var(--rim);background:linear-gradient(155deg,var(--light),var(--rim));color:var(--digit)}
+#gry .game-scores li:first-child{--rim:#ffb30c;--light:#fff68a;--digit:#733800}
+#gry .game-scores li:nth-child(2){--rim:#a6bad6;--light:#fff;--digit:#24366c}
+#gry .game-scores li:nth-child(3){--rim:#e79257;--light:#ffe4ba;--digit:#672800}
+#gry .game-scores ol li strong{font-weight:1000;color:#033c53;white-space:nowrap;font-variant-numeric:tabular-nums}
+#gry .game-scores ol:has(li:nth-child(2):last-child)::after,#gry .game-scores ol:has(li:only-child)::after{
+ content:"Kto zdobędzie trzecie miejsce?";display:grid;place-items:center;min-height:var(--score-h);border:2px dashed #e2bf9d;border-radius:1em;font-size:.95em;color:#674036;text-align:center;padding:0 4px;box-sizing:border-box}
+#gry .game-scores ol:has(li:only-child)::after{content:"Jeszcze dwa miejsca na podium!";min-height:calc(var(--score-h)*2.1)}
+html[lang=en] #gry .game-scores ol:has(li:nth-child(2):last-child)::after{content:"Who will take third place?"}
+html[lang=en] #gry .game-scores ol:has(li:only-child)::after{content:"Two podium spots left!"}
+#gry .game-scores p:not([hidden]){display:flex;align-items:center;justify-content:center;text-align:center;gap:.8em;margin:0;color:#614006;padding:.85em;border:2px dashed #e9bd62;border-radius:18px;background:#fff2c9;min-height:7.45em;font-size:1em;line-height:1.3}
+#gry .game-scores p:not([hidden]):before{content:"";display:block;width:2.75em;height:2.75em;flex:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 7H2Q2 17 10 17M23 7h7q0 10-8 10M16 20v8M10 28h12' fill='none' stroke='%23c37412' stroke-linecap='round' stroke-width='3'/%3E%3Cpath fill='%23ffbf15' stroke='%23e6940a' d='M7 3h18v7q0 11-9 12-9-1-9-12Z'/%3E%3Cpath fill='%23fff' d='m16 6 1.7 3.5 4 .5-3 3 .6 4-3.3-2-3.3 2 .6-4-3-3 4-.5Z'/%3E%3C/svg%3E")}
+#gry .game-scores p[hidden]{display:none}
+#gry.zone.show-ranks .game-tile .game-scores{min-height:7.45em;justify-content:flex-start}
+#gry.zone.show-ranks .game-scores ol li+li{border-top:0}
+#gry.zone.show-ranks .game-tile .game-scores ol:not(:empty){flex:1;grid-auto-rows:1fr}
+#gry.zone.show-ranks .game-tile .game-scores ol:has(li:only-child)::after{min-height:var(--score-h)}
+#gry.zone.show-ranks .game-scores ol li:nth-child(n+4){background:#f2f2fa}
+#gry.zone.show-ranks .game-tile .game-scores p:not([hidden]){flex:1}
+#gry .zone-play{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:10px 8px;padding-top:0}
+#gry .zone-play>*{box-sizing:border-box;font-size:clamp(16px,4.45cqw,22px);gap:.33em;min-height:52px;padding:5px 6px;min-width:0}
+#gry .zone-play .game-start,#gry .zone-play:not(:has(.ew-game-online)) .zone-help{grid-column:1/-1}
+#gry .zone-play .game-start{font-size:clamp(20px,5.75cqw,26px)}
+#gry .zone-play .ew-game-online{display:grid;grid-template-columns:auto auto;place-content:center;justify-items:center;gap:2px .35em;line-height:1}
+#gry .zone-play .ew-game-online svg{grid-row:1/3;align-self:center}
+#gry .zone-play .ew-player-count{grid-column:2;padding:0;background:none;color:#95ffed;font-size:13px;font-weight:900}
+@container ew-card (max-width:359px){
+ #gry .game-top .arrow,#gry.zone .game-top .arrow,#gry .zone-play .zone-help svg{display:none}
+ #gry .game-top,#gry.zone.show-ranks .game-top{padding:5px 7px;gap:3px}
+ #gry .zone-play>*{font-size:16px}
+}
+@container ew-card (max-width:310px){
+ #gry .zone-play .ew-game-online svg{display:none}
+ #gry .zone-play .ew-game-online{grid-template-columns:auto}
+ #gry .zone-play .ew-player-count{grid-column:1}
+ #gry .game-heading{gap:4px}
+ #gry .game-heading h3{font-size:20px}
+}
+#gry .room-invite,#gry .league-overview{display:flex;align-items:center;gap:clamp(15px,2.1vw,36px);position:relative;isolation:isolate;overflow:hidden;padding:clamp(22px,2.35vw,38px) clamp(22px,3.5vw,56px);border:2px solid #ffffff5e;border-radius:30px;margin:0 0 clamp(25px,2.4vw,40px);color:white;box-shadow:0 8px 0 #0b194b60;background:radial-gradient(circle at 10% 126%,#1bd5ed 0 13%,transparent 13.2%),radial-gradient(circle at 12% 140%,#4695ff 0 23%,transparent 23.2%),linear-gradient(115deg,#2558cd 20%,#563bd3 66%,#47228e)}
+#gry .room-invite:before{content:"";inset:0;position:absolute;z-index:-1;background:radial-gradient(circle,#fff6 1px,transparent 1.5px) 2px 2px / 36px 36px;mask-image:linear-gradient(90deg,black,transparent 42%,black)}
+#gry .room-pitch{flex:1;min-width:0}
+#gry .room-art{width:24%;align-self:stretch}
+#gry .room-art img{position:absolute;bottom:-6%;left:-2%;height:104%;width:32%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 6px 9px #0e14505c)}
+#gry .room-eyebrow{display:inline-flex;font:1000 clamp(13px,1vw,16px)/1.2 Nunito,sans-serif;background:#92fae0;border-radius:22px;padding:5px 12px;color:#073550}
+#gry :is(.room-invite,.league-overview) h2{margin:8px 0 5px;font:400 clamp(31px,3.05vw,52px)/1 var(--font);letter-spacing:-.02em;color:white;text-shadow:0 3px #24145c4d}
+#gry .room-pitch p,#gry .league-overview>div:first-child p{font:800 clamp(16px,1.35vw,21px)/1.33 Nunito,sans-serif;margin:0;max-width:45ch;color:white}
+#gry .room-actions{display:grid;gap:12px;flex-shrink:0}
+#gry .room-actions>*,#gry .league-overview button,#gry .room-shortcut{display:flex;align-items:center;justify-content:center;gap:9px;font:400 clamp(19px,1.6vw,27px)/1.15 var(--font);border-radius:999px;min-height:50px;text-decoration:none;color:white;background:#17196494;border:2px solid #b2cbff;padding:8px 22px}
+#gry .room-actions button,#gry .league-overview button{background:#ffdf36;color:#102460;box-shadow:0 5px #e78d0b;border:none}
+#gry .room-actions svg,#gry .league-overview button svg,#gry .room-shortcut svg{width:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#gry .room-actions a:hover,#gry .room-shortcut:hover{background:#4231c1}
+#gry .room-actions button:hover,#gry .league-overview button:hover{background:#ffea71}
+#gry .room-shortcut{width:fit-content;margin:30px auto 0;background:#412ab0;text-align:center}
+#gry .league-overview{justify-content:space-between;background:linear-gradient(110deg,#3e2190,#2652ce 65%,#5943c8)}
+#gry .league-overview .game-scores{flex:1;max-width:530px;font-size:clamp(15px,1.4vw,18px)}
+#gry.show-ranks .room-invite,#gry:not(.show-ranks) .league-overview,html[lang=pl] #gry .room-actions [data-l=en],html[lang=en] #gry .room-actions [data-l=pl]{display:none}
+@media(max-width:850px){
+ #gry .room-invite,#gry .league-overview{padding:20px;gap:15px;display:grid;grid-template-columns:26% auto}
+ #gry .room-art img{top:0;width:36%;height:72%;left:-4%;object-position:center}
+ #gry .room-actions{grid-column:1/-1;display:flex;gap:10px}
+ #gry .room-actions>*{flex:1;min-width:0;padding:7px 9px;font-size:18px}
+ #gry .league-overview{grid-template-columns:1fr;text-align:center}
+ #gry .league-overview .game-scores{width:100%;margin:auto}
+}
+@media(max-width:550px){
+ #gry .room-invite{grid-template-columns:1fr;gap:12px;background:linear-gradient(130deg,#225ddd,#5225af);padding:16px}
+ #gry .room-pitch{display:grid;gap:8px}
+ #gry .room-art{position:absolute;top:0;right:0;width:34%;height:84px;overflow:hidden;mask-image:linear-gradient(black 80%,transparent)}
+ #gry .room-art img{width:146%;max-width:none;left:-24%;height:100%;object-position:top}
+ #gry .room-eyebrow{justify-self:start;font-size:12px}
+ #gry .room-pitch h2{width:68%;font-size:clamp(26px,7vw,34px);margin:0;min-height:33px}
+ #gry .room-pitch p{text-wrap:pretty;font-size:15px}
+ #gry .room-actions>*{padding:5px;font-size:16px}
+ #gry .room-actions svg{display:none}
+ #gry .room-shortcut{font-size:17px}
+}

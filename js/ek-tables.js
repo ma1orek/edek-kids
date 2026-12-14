@@ -3,6 +3,7 @@
 const api=window.EKRound
 if(!api)return
 const games={
+ 'all':['Liga Edka','pkt',0],
  'robot-rush':['Mayhem Dash','pkt',2750],
  'farma-edka':['Farma Edka','pkt',12010,'farma?level=0&league=1'],
  'dziki-do-lasu':['Dziki do lasu!','dzików',22,'dziki'],
@@ -39,7 +40,7 @@ const games={
  'lody-gigant':["Lody Gigant",'pkt',2400],
  'uratuj-edka':["Uratuj Edka!",'pkt',990]
 }
-const englishTitles={"wyspy-przyjazni":"Friendship Islands","kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!","na-rybach":"Fishing with Edek","balonowe-sumo":"Bubble Bump","rozmontuj-edka":"Edek Goes to Pieces","laboratorium":"Edek’s Critter Lab","edek-rush":"Edek Rush: Tower Defence","edek-stars":"Edek Stars","wodna-arena":"Splash Squad","pod-ziemia":"Edek Digs Deep","edek-geo":"Edek Geo","noc-w-muzeum":"Museum After Dark","quiz-edka":"Edek’s Big Quiz","lody-gigant":"Mega Scoops","uratuj-edka":"Save Edek!"}
+const englishTitles={"all":"Edek League","wyspy-przyjazni":"Friendship Islands","kolorowy-szal":"Colour Rush","turbo-gol":"Turbo Goal","fryzjer-edek":"Edek’s Salon","bar-mleczny":"Edek’s Polish Diner","mega-myjnia":"Super Wash","kanapa":"Carry Crew!","na-rybach":"Fishing with Edek","balonowe-sumo":"Bubble Bump","rozmontuj-edka":"Edek Goes to Pieces","laboratorium":"Edek’s Critter Lab","edek-rush":"Edek Rush: Tower Defence","edek-stars":"Edek Stars","wodna-arena":"Splash Squad","pod-ziemia":"Edek Digs Deep","edek-geo":"Edek Geo","noc-w-muzeum":"Museum After Dark","quiz-edka":"Edek’s Big Quiz","lody-gigant":"Mega Scoops","uratuj-edka":"Save Edek!"}
 const en=()=>document.documentElement.lang==='en'
 const t=(pl,eng)=>en()?eng:pl
 const unit=k=>en()?({pkt:'pts','gat.':'species','dzików':'boars'}[games[k][1]]||'m'):games[k][1]
@@ -111,6 +112,7 @@ async function show(k,type=main(k)){
  $('#ek-title').textContent=en() && englishTitles[k] || games[k][0]
  $('#close').ariaLabel=t('Zamknij','Close')
  const tabs=[...(official(k)?[['official',k==='farma-edka'?t('Wygrane','Wins'):k==='dziki-do-lasu'?t('Dziki','Boars'):t('Przejazdy','Runs')]]:[]),...(k==='dziki-do-lasu'?[['metres',t('Dystans','Distance')]]:[]),['best',t('Rekordy','Best')],['week',t('Tydzień','Week')],['last',t('Ostatnie','Latest')]]
+ if(k==='all')tabs.pop()
  $('nav').replaceChildren(...tabs.map(([code,label])=>{const b=dom('button',label);b.setAttribute('aria-pressed',String(code===tab));b.onclick=()=>show(k,code);return b}))
  $('#mine').textContent=t('Mój nick','My nickname')
  $('#mine').onclick=()=>show(k,'nick')
@@ -141,6 +143,7 @@ async function show(k,type=main(k)){
    tab==='last'?data.rows.length?t('Ostatnie rozgrywki, także poniżej rekordu.','Recent rounds, including scores below a personal best.'):t('Tu zobaczysz nowe rozgrywki.','New rounds will appear here.'):
    tab==='official'&&k==='farma-edka'?t('Wygrane na planszach, także powtórki. 20 różnych poziomów tworzy mapę.','Story wins including repeats. 20 different levels make a map.'):
    data.rank?t('Twoje miejsce','Your place')+' · '+data.rank+' / '+data.total:
+   k==='all'?t('Łączny wynik z gier ligowych','Combined league game scores'):
    tab==='official'||tab==='metres'?t('Najlepsze zweryfikowane wyniki','Best verified results'):t('Najlepszy wynik każdego gracza','Each player’s personal best')
   $('#rows').replaceChildren(list(k,tab,data,50,true))
  }catch{if(id===seq){msg.textContent=t('Brak połączenia.','Connection unavailable.');const retry=dom('button',t('Spróbuj ponownie','Try again'));retry.onclick=()=>show(k,tab);$('#rows').replaceChildren(retry)}}
@@ -156,6 +159,46 @@ $('form').onsubmit=async e=>{
  }catch(e){$('output').textContent=e.message==='nick'?t('Wybierz inny pseudonim.','Choose a different nickname.'):t('Nie udało się zapisać. Spróbuj ponownie.','Unable to save. Try again.')}
  finally{button.disabled=false}
 }
+// Wspólny układ kart. Gry bez osobnej tabeli mają dostęp do ligi, bez fikcyjnych rekordów.
+const template=document.querySelector('#gry .game-heading .game-top[data-ek-open]')
+function labels(pl,eng){
+ return [['pl',pl],['en',eng]].map(([lang,text])=>{const out=dom('span',text);out.dataset.l=lang;return out})
+}
+for(const tile of document.querySelectorAll('#gry .game-tile')){
+ const heading=tile.querySelector('.game-heading'),cover=tile.querySelector('.cover')
+ const button=heading.querySelector('.game-top'),story=tile.querySelector('.game-story')
+ const k=button?.dataset.ekOpen
+ const badge=tile.querySelector('.little-badge')
+ if(badge&&cover)cover.append(badge)
+ const film=tile.querySelector('.game-film,.game-versus')
+ if(film&&cover){
+  const words=film.id==='ge-concert'?['Koncert','Concert']:film.getAttribute('href')?.includes('gracze=2')?['Na jednym ekranie','One screen']:['Film','Video']
+  const content=Array.from(film.children)
+  const sr=dom('span',null,'game-sr')
+  for(const child of content)if(!child.matches('svg'))sr.append(child)
+  film.append(...labels(...words),sr)
+  film.classList.add('clip-link')
+  cover.append(film)
+ }
+ if(!button&&template){
+  const league=dom('button',null,'game-top league-link')
+  league.type='button';league.dataset.ekOpen='all'
+  league.setAttribute('aria-haspopup','dialog')
+  league.append(template.querySelector('.cup').cloneNode(true),...labels('Liga Edka','Edek League'),template.querySelector('.arrow').cloneNode(true))
+  heading.append(league)
+ }
+ if(story&&games[k]){
+  const panel=dom('div',null,'game-detail game-scores')
+  const status=dom('p','…'),ol=dom('ol')
+  status.setAttribute('role','status')
+  ol.dataset.limit=3
+  ol.setAttribute('aria-label',button.getAttribute('aria-label'))
+  panel.dataset.ekTable=k
+  panel.append(status,ol)
+  story.replaceWith(panel)
+  button.replaceChildren(template.querySelector('.cup').cloneNode(true),' TOP 3 ',template.querySelector('.arrow').cloneNode(true))
+ }
+}
 const cards=new Map()
 async function update(card){
  const view=cards.get(card)
@@ -169,6 +212,7 @@ async function update(card){
   status.hidden=data.rows.length>0
   status.textContent=status.hidden?'':t('Zagraj i zdobądź pierwszy wynik!','Play to set the first score!')
  }catch{
+  if(view.data?.rows.length)return
   status.hidden=false;status.textContent=t('Ranking jest teraz niedostępny. Możesz grać dalej.','Scores are unavailable. You can still play.')
  }finally{view.busy=false}
 }

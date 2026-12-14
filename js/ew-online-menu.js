@@ -107,6 +107,7 @@
     menu.scrollTop = 0
   }
   open.addEventListener('click', show)
+  document.getElementById('room-create')?.addEventListener('click', show)
   // Wejście z profilu. Po zamknięciu można wrócić do katalogu.
   function fromProfile() {
     if (location.hash === '#online' && !menu.open) show()

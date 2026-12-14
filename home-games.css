@@ -4,10 +4,19 @@
 .home-games .game-tile{background:var(--cream);border-radius:clamp(21px,2vw,30px);box-shadow:0 6px 0 #005b464d,0 12px 25px #00342d1f;display:flex;flex-direction:column;min-width:0;color:var(--ink);scroll-margin-block:20px;overflow:hidden}
 .home-games .game-tile .cover{background:var(--ink);aspect-ratio:16/9;min-height:0;height:auto;border-radius:0;flex:none}
 .home-games .game-preview{display:block;position:absolute;inset:0}
-.home-games .game-tile .stop,.home-games .game-tile .ge-song{bottom:11px;width:39px;height:39px;font-size:15px;right:12px;left:auto;top:auto;border:1.5px solid #ffffff94;background:#161638d9;color:white}
-.home-games .game-tile .ge-song{width:auto;right:58px;padding:0 12px;font-size:14px}
-.home-games .game-tile .stop:hover,.home-games .game-tile .ge-song:hover{background:#211454}
-.home-games .game-tile .stop:focus-visible,.home-games .game-tile .ge-song:focus-visible{outline-offset:1px}
+.home-games .game-preview video.race:not(.on){opacity:0}
+.home-games .game-tile .stop,.home-games .game-tile .ge-song{bottom:12px;width:46px;height:46px;font-size:15px;right:12px;left:auto;top:auto;border:2px solid #fff;background:#161638de;color:white;box-shadow:0 2px 6px #00153966}
+.home-games .game-tile .ge-song{width:auto;right:66px;padding:0 12px;font-size:14px}
+.home-games .game-tile .stop{background:var(--sun,#ffda39);color:var(--ink);padding:0}
+.home-games .game-tile .stop:before{width:17px;height:20px;border:0;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%);transform:translateX(2px)}
+.home-games .game-tile .stop:not(.is-playing):hover{background:#ffed89;transform:scale(1.06)}
+.home-games .game-tile .stop.is-playing,.home-games .game-tile .ge-song:hover{background:#151337e8;color:white}
+.home-games .game-tile .stop.is-playing:before{width:15px;height:15px;clip-path:none;transform:none;border-radius:2px}
+.home-games .game-tile .stop[aria-busy=true]:after{content:"";position:absolute;inset:3px;border-radius:50%;border:3px solid transparent;border-top-color:var(--sun);animation:preview-load .8s linear infinite}
+@keyframes preview-load{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.home-games .game-tile .stop[aria-busy=true]:after{animation:none}}
+.home-games .game-tile .stop:focus-visible,.home-games .game-tile .ge-song:focus-visible{outline:3px solid white;outline-offset:2px;box-shadow:0 0 0 7px var(--ink)}
+.ew-show-shots .home-games .game-tile .ge-song{display:none}
 .game-duo{position:absolute;bottom:12px;left:12px;pointer-events:none;display:inline-flex;align-items:center;gap:6px;border-radius:999px;color:white;background:#211745e8;box-shadow:0 2px 6px #0001;padding:7px 12px;font:800 14px/1 Nunito,Arial,sans-serif}
 .game-duo svg{color:#ffdc3f;width:22px}
 .game-body{display:flex;flex-direction:column;flex:1;padding:clamp(13px,1.25vw,22px) clamp(14px,1.45vw,24px) clamp(21px,1.65vw,28px);gap:10px}

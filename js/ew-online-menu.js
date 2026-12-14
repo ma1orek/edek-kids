@@ -95,7 +95,8 @@
     const tile = document.createElement('a')
     tile.href = room(slug)
     const cover = slug === 'turbo-deska' ? 'podglad.jpg' : 'cover.webp'
-    tile.innerHTML = '<img loading="lazy" src="/gry/' + slug + '/' + cover + '" width="320" height="180" alt="">' +
+    const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
+    tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
       '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)
     grid.append(tile)
   }

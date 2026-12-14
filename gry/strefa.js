@@ -29,7 +29,9 @@
   const image=document.createElement('img')
   image.alt=''
   image.className='zone-thumb'
-  image.src=card.querySelector('video').poster
+  image.loading='lazy'
+  image.decoding='async'
+  image.src=card.querySelector('.game-poster')?.src||card.querySelector('video').poster
   card.querySelector('.game-heading').prepend(image)
  }
  const row=zone.querySelector('.zone-row')

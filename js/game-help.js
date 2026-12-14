@@ -96,7 +96,7 @@
    for(const help of document.querySelectorAll('#gry .game-tile .zone-help')){
     const card=help.closest('.game-tile')
     const heading=card.querySelector('.game-heading h3')
-    const poster=card.querySelector('video[poster]')?.poster
+    const poster=card.querySelector('.game-poster')?.src||card.querySelector('video[poster]')?.poster
     const el=document.createElement('button')
     el.type='button'
     if(poster){

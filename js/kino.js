@@ -35,31 +35,102 @@
   }
   if(el.paused)el.play().catch(()=>{})
  }
- const rideControls=all('.race').map(race=>{
-  const pause=race.closest('.cover').querySelector('.stop')
-  let visible=false,stopped=false
-  const apply=()=>preview(race,visible&&!reduced&&!stopped)
-  function label(){
-   pause.setAttribute('aria-pressed',String(race.paused))
-   pause.setAttribute('aria-label',race.paused?'Odtwórz / Play':'Pauza / Pause')
+ // A card only acquires a video URL while its preview is selected.
+ const previews=all('.game-preview video.race')
+ const finePointer=matchMedia('(hover: hover) and (pointer: fine)')
+ let active=null,hoverTimer=0
+ function cancelHover(){
+  clearTimeout(hoverTimer)
+  hoverTimer=0
+ }
+ function label(video){
+  const card=video.closest('.game-tile'),button=card.querySelector('.stop')
+  const lang=document.documentElement.lang==='pl'?'pl':'en'
+  const title=card.querySelector('.game-heading h3 [data-l="'+lang+'"]')||card.querySelector('.game-heading h3')
+  const running=active?.video===video
+  const action=lang==='pl'?(running?'Zatrzymaj zwiastun':'Odtwórz zwiastun'):(running?'Stop preview':'Play preview')
+  button.title=action
+  button.setAttribute('aria-label',action+' · '+title.textContent.trim())
+  button.classList.toggle('is-playing',running)
+ }
+ const inView=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+   if(entry.target===active?.video&&!entry.isIntersecting)stopGame()
   }
-  race.addEventListener('playing',label)
-  race.addEventListener('pause',label)
-  pause.onclick=()=>{
-   if(reduced){if(race.paused)preview(race,true);else race.pause();return}
-   stopped=!race.paused;apply()
-  }
-  new IntersectionObserver(([e])=>{visible=e.isIntersecting;apply()},{threshold:.17}).observe(race)
-  label()
-  return apply
  })
+ function stopGame(){
+  cancelHover()
+  if(!active)return
+  const {video,button}=active
+  active=null
+  inView.unobserve(video)
+  video.classList.remove('on')
+  button.removeAttribute('aria-busy')
+  video.pause()
+  video.muted=true
+  video.removeAttribute('src')
+  video.load()
+  label(video)
+ }
+ function playGame(video,button,hover){
+  if(!playing()||!button.offsetWidth||!video.dataset.src)return
+  stopGame()
+  const session={video,button,hover}
+  active=session
+  label(video)
+  button.setAttribute('aria-busy','true')
+  inView.observe(video)
+  video.muted=true
+  video.src=video.dataset.clip||video.dataset.src
+  video.play().catch(()=>{if(active===session)stopGame()})
+ }
+ for(const video of previews){
+  const cover=video.closest('.cover'),button=cover.querySelector('.stop')
+  label(video)
+  video.addEventListener('playing',()=>{
+   if(active?.video!==video)return
+   button.removeAttribute('aria-busy')
+   video.classList.add('on')
+  })
+  video.addEventListener('pause',()=>{if(active?.video===video&&video.paused)stopGame()})
+  video.addEventListener('error',()=>{if(active?.video===video&&video.error)stopGame()})
+  button.onclick=()=>{
+   if(active?.video===video)stopGame()
+   else playGame(video,button,false)
+  }
+  // Require real mouse movement. Scrolling cards under a stationary pointer is free.
+  let entered=false
+  button.addEventListener('pointermove',e=>{
+   if(entered||e.pointerType!=='mouse'||!finePointer.matches||e.buttons)return
+   entered=true
+   if(reduced||navigator.connection?.saveData||active?.video===video)return
+   cancelHover()
+   hoverTimer=setTimeout(()=>{
+    if(button.matches(':hover')&&!reduced)playGame(video,button,true)
+   },350)
+  })
+  button.addEventListener('pointerdown',cancelHover)
+  button.addEventListener('pointerleave',()=>{entered=false;cancelHover()})
+  cover.addEventListener('pointerleave',()=>{
+   if(active?.video===video&&active.hover&&video.muted)stopGame()
+  })
+ }
+ if(previews.length){
+  new MutationObserver(()=>previews.forEach(label)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')stopGame()})
+  document.addEventListener('focusin',e=>{if(e.target.closest('dialog[open]'))stopGame()})
+  document.addEventListener('toggle',e=>{if(e.target.matches('dialog[open]'))stopGame()},true)
+  addEventListener('pagehide',stopGame)
+  addEventListener('scroll',cancelHover,{passive:true})
+ }
  function animate(){
   document.body.classList.toggle('still-page',reduced)
   motion.setAttribute('aria-pressed',String(reduced))
   motion.querySelector('[data-l=pl]').textContent=reduced?'Włącz animacje':'Zatrzymaj animacje'
   motion.querySelector('[data-l=en]').textContent=reduced?'Play animations':'Pause animations'
   if(reduced||!playing())all('video').forEach(v=>{if(document.hidden||!v.closest('dialog[open]'))v.pause()})
-  rideControls.forEach(apply=>apply());choose()
+  if(reduced||!playing())stopGame()
+  choose()
  }
  motion.onclick=()=>{reduced=!reduced;try{localStorage.setItem('edek.motion',reduced)}catch{}animate()}
  document.addEventListener('visibilitychange',animate)

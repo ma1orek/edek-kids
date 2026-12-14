@@ -56,7 +56,8 @@
   dialog.querySelector(".close").onclick=()=>dialog.close()
   dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()})
   dialog.addEventListener("close",()=>{
-   dialog.querySelector("video")?.pause()
+   const v=dialog.querySelector("video")
+   if(v){v.pause();v.removeAttribute("src");v.load()}
    if(opener?.isConnected)opener.focus({preventScroll:true})
    opener=null
   })
@@ -68,10 +69,11 @@
   const start=card.querySelector("a.game-start")
   const online=card.querySelector("a.ew-game-online")
   const video=card.querySelector("video")
+  const poster=card.querySelector(".game-poster")?.src||video?.poster
   const src=video?.dataset.src||video?.getAttribute("src")||""
   const list=rules[slug].map(([k,pl,en])=>'<li><b>'+icon(k)+'</b><span>'+both(esc(pl),esc(en))+'</span></li>').join("")
   const pane=dialog.querySelector(".guide-detail")
-  pane.innerHTML='<div class="guide-info"><div class="guide-left"><div class="guide-preview"><video muted loop playsinline controls preload="none"'+(video?.poster?' poster="'+video.poster+'"':"")+(src?' src="'+src+'"':"")+'></video></div></div><div class="guide-tips"><h3></h3><ul>'+list+'</ul></div></div><div class="guide-actions"></div>'
+  pane.innerHTML='<div class="guide-info"><div class="guide-left"><div class="guide-preview"><video muted loop playsinline controls preload="none"'+(poster?' poster="'+poster+'"':"")+(src?' src="'+src+'"':"")+'></video></div></div><div class="guide-tips"><h3></h3><ul>'+list+'</ul></div></div><div class="guide-actions"></div>'
   if(title)pane.querySelector("h3").append(...Array.from(title.childNodes,n=>n.cloneNode(true)))
   const actions=pane.querySelector(".guide-actions")
   if(online){const a=online.cloneNode(true);actions.append(a)}

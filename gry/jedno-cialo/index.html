@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Jedno ciało • Edek World</title><link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="play.css?v=6a2c2ca0ca">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#loader"></script>
+<link rel="canonical" href="https://edek.kids/gry/jedno-cialo/">
+<meta name="description" content="Rodzinny symulator równowagi. Poprowadź dłonie i stopy Edka od tostera przez schody aż do mety. Graj solo lub podzielcie się kończynami.">
+<meta property="og:url" content="https://edek.kids/gry/jedno-cialo/">
+<meta property="og:title" content="Jedno ciało | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Rodzinny symulator równowagi. Poprowadź dłonie i stopy Edka od tostera przez schody aż do mety. Graj solo lub podzielcie się kończynami.">
+<meta property="og:image" content="https://edek.kids/gry/jedno-cialo/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=fc36255f92"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="/js/zasady-gier.js?v=c5123955fe" data-ew-help="jedno-cialo"></script>
+</head><body>
+<canvas id="world"></canvas>
+<svg id="threads" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="marks"></div>
+<div id="home">
+ <img id="brand" src="/ew/word.webp" alt="Edek World">
+ <header id="title"></header>
+ <nav id="switches"><button id="lang"></button><button id="mute"></button><button id="how">?</button></nav>
+ <div id="ticket">
+  <div id="record"></div>
+  <div class="duet"><button id="solo" disabled></button><button id="online" disabled></button></div>
+  <div id="chapter"></div>
+ </div>
+</div>
+<div id="hud" hidden>
+ <div id="top"><div id="label"></div><div id="score"></div><button id="pause">Ⅱ</button></div>
+ <div id="help"></div><div id="balance"><i></i></div>
+ <div id="control"><div id="lineup"></div><div id="hint"></div></div>
+ <div id="pad"><b>▲</b><b>▶</b><b>▼</b><b>◀</b><i></i></div>
+ <div id="pop"></div>
+</div>
+<div id="curtain" hidden><section><h2></h2><div id="summary"></div><div id="options"></div></section></div>
+<button id="caption" hidden></button>
+<div id="loader"><strong>EDek</strong><progress max="1" value=".04"></progress></div>
+<script src="game.js?v=2d025fc3dd"></script>
+</body></html>

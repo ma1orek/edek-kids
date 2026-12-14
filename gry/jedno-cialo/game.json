@@ -1,0 +1,27 @@
+{
+  "id": "jedno-cialo",
+  "title": {
+    "pl": "Jedno ciało",
+    "en": "One Body"
+  },
+  "description": {
+    "pl": "Rodzinny symulator równowagi. Poprowadź dłonie i stopy Edka od tostera przez schody aż do mety. Graj solo lub podzielcie się kończynami.",
+    "en": "A family balance simulator. Guide Edek’s hands and feet from the toaster up the stairs and across the finish line. Play solo or share the controls."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2400,
+  "accent": "#cd3759",
+  "icon": "🧵",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

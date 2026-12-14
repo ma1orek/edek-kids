@@ -1,0 +1,18 @@
+JEDNO CIAŁO / ONE BODY · EDEK World 50 · 29
+
+Edek, marka i lokalny głos Edka © MERA Robotics. Oryginał edek_model.py, Edek('pusta'), zachowane hełm, belka, czujnik, dłonie i znaki EDEK na piersi oraz plecaku. Pliki źródłowe modelu pozostają w projekcie właściciela.
+Autorska scenografia, oświetlenie, geometria mebli, tostów i jajka, schody, roadster i ulica, logo, sterowanie, animacja, udźwiękowienie i kod gry powstały dla tej gry.
+
+Gotowe zasoby 3D zaimportowane i ponownie wyeksportowane z Blendera, z dopasowaniem skali i rozdzielczości map
+Avocado, Microsoft (2017), Public, CC0 1.0. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado
+Lantern, Microsoft, sbtron (2017) i Frank Galligan (2018), CC0 1.0. https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js r187, w tym GLTFLoader i RoomEnvironment. MIT, szczegóły w three-LICENSE.txt. https://github.com/mrdoob/three.js
+Lilita One i Nunito z Edek World, SIL Open Font License 1.1. /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+EdekParty i word.webp z lokalnego Edek World.
+
+ElevenLabs, Edek, istniejące nagrania z zasobów MERA Robotics, PL i EN
+look, hint, record z Edek Geo
+win z Traktora Edka (klip 5)
+fork z Pociągu kolorów
+Efekty instrumentów tworzy lokalnie Web Audio. Gra nie wysyła tekstu ani dźwięku do usług głosowych.

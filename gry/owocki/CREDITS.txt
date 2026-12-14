@@ -1,0 +1,23 @@
+OWOCKI / FRUIT SPLASH
+EDEK World • MERA Robotics
+
+Edek, szkielet mechaniczny i znak na pancerzu pochodzą z edek_model.py, Edek('pusta'). Bez zmian proporcji. Identyfikacja EDEK World i głos Edka należą do projektu MERA Robotics.
+Autorskie elementy Owocków obejmują projekt rozgrywki, kod, oba znaki Owocków, scenografię szklarni, wyciskarkę, dozownik, roślinność proceduralną, modele owoców do cięcia i tekstury przekrojów, animacje i dźwięki interakcji.
+
+Poly Haven, CC0 1.0, modele glTF wraz z mapami PBR. Zaimportowane do Blendera. Zmiana skali i rozmieszczenia, redukcja gęstych siatek w eksporcie gry.
+Bananas • Alexander Shulha • https://polyhaven.com/a/bananas
+Lemon • Kuutti Siitonen • https://polyhaven.com/a/lemon
+Potted Plant 02 • Rico Cilliers • https://polyhaven.com/a/potted_plant_02
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js r180 • MIT • https://github.com/mrdoob/three.js • three-LICENSE.txt
+Lilita One i Nunito • SIL Open Font License 1.1 • lokalne /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+Poppins ExtraBold • Indian Type Foundry • SIL Open Font License 1.1 • napis na oryginalnym modelu Edka w postaci siatki.
+EdekParty, /ew/word.webp i /fonts/ to lokalne zasoby EDEK World.
+
+Głos Edka • ElevenLabs • lokalne materiały projektu
+pl-hint, en-hint • EDEK Geo, eo409_mlotek_pioro
+pl-record, en-record • EDEK Geo 2.0
+pl-win, en-win • Traktor Edka, odpowiednio pl5.mp3 i en5.mp3
+Filmy referencyjne i gry innych wydawców posłużyły tylko do analizy ruchu. Gra nie zawiera ich treści.

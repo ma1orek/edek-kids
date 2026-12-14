@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pl" data-ew-game="owocki">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#073b36">
+<title>Owocki | EDEK World</title>
+<meta name="description" content="Owocki w EDEK World. Przecinaj owoce, uruchamiaj wir i mieszaj soki z Edkiem. Graj solo lub wspólnie w pokoju dla 2 do 4 osób.">
+<link rel="canonical" href="https://edek.kids/gry/owocki/">
+<meta property="og:image" content="https://edek.kids/gry/owocki/cover.webp">
+<meta property="og:title" content="Owocki • Fruit Splash | EDEK World">
+<link rel="icon" href="cap1.webp">
+<link rel="stylesheet" href="splash.css?v=4a50a475a1">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=7c70c2306b"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="garden"></canvas><canvas id="mist"></canvas><div id="light"></div>
+<div id="load"><div></div><b>OWOCKI</b><progress id="progress" max="4"></progress></div>
+<header id="tools" hidden><img src="/ew/word.webp" alt="EDEK World">
+<div><button id="lang">EN</button><button id="audio"></button><button id="help">?</button><button id="pause" hidden></button></div></header>
+<main id="menu" hidden>
+<h1><span id="marque"><img id="brand" alt="Owocki"><i></i><i></i><i></i></span></h1>
+<div id="controls">
+<div id="recipe"><button id="prev"></button><div id="stage"><div id="steps"></div><span id="level"></span><small id="goal"></small></div><button id="next"></button></div>
+<nav><button id="solo"></button><button id="online"></button></nav>
+</div>
+<button id="style" hidden></button>
+</main>
+<section id="hud" hidden>
+<div id="score"></div><div id="order"></div><div id="combo"></div>
+<div id="clock"><b></b></div>
+<div id="team"></div><div id="hint"></div>
+</section>
+<div id="caption" role="status" hidden></div>
+<button id="retry" hidden>↻</button>
+<aside id="veil" hidden><article id="paper"></article></aside>
+<div id="swoop" aria-hidden="true"><i></i><i></i><i></i></div>
+<div id="sparks" aria-hidden="true"></div>
+<script src="game.js?v=c1c9949a92"></script>
+</body></html>

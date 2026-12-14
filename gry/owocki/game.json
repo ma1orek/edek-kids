@@ -1,0 +1,27 @@
+{
+  "id": "owocki",
+  "title": {
+    "pl": "Owocki",
+    "en": "Fruit Splash"
+  },
+  "description": {
+    "pl": "Przetnij trzy owoce jednym ruchem, uruchom wir i wyciśnij sok z Edkiem. W szklarni czeka 12 przepisów. Graj solo lub wspólnie w pokoju dla 2 do 4 osób.",
+    "en": "Slice three fruits in one swipe, start a swirl and squeeze juice with Edek. Try 12 recipes in the greenhouse, solo or together with up to 4 players."
+  },
+  "category": {
+    "pl": "Zręcznościowa",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2100,
+  "accent": "#fc3f54",
+  "icon": "🍉",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

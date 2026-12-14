@@ -1,0 +1,12 @@
+Wielki Karton / Big Box
+EDEK World, MERA Robotics
+Edek, animacje, modele magazynu, kartony, grafika, dźwięki oraz nagrania Edka PL i EN (ElevenLabs) są materiałami projektu, z wyjątkiem poniższych elementów.
+
+Pallet Jack, Grab3D. CC0 1.0.
+https://grab3d.com/models/tools/pallet-jack/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js, Three.js Authors. MIT, zobacz three-LICENSE.txt.
+https://github.com/mrdoob/three.js
+Nunito, Lilita One i Montserrat. SIL Open Font License.
+https://openfontlicense.org/

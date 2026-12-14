@@ -1,0 +1,24 @@
+{
+  "id": "wielki-karton",
+  "title": {
+    "pl": "Wielki Karton",
+    "en": "Big Box"
+  },
+  "description": {
+    "pl": "Co 10 sekund kartony zamieniają się miejscami. Tylko twój ma strzałkę. Obserwuj klapy i zmyl rywali szelestem pustej paczki. Solo lub online dla 2-20 osób.",
+    "en": "Boxes shuffle every 10 seconds. Only yours has an arrow. Watch the flaps and trick your rivals with a rustling empty box. Play solo or online with 2-20 players."
+  },
+  "category": {
+    "pl": "Na spostrzegawczość",
+    "en": "Observation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 18,
+  "accent": "#bf392c",
+  "icon": "📦",
+  "players": 1,
+  "online": {"min": 2, "max": 20}
+}

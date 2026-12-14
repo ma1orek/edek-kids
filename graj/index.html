@@ -1,28 +1,164 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Dołącz do gry | EDEK World</title><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="robots" content="noindex">
-<link rel="icon" href="/img/edek-kids.png">
-<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><meta name="ew-share" content="https://edek.kids">
-<script src="/js/edek-party-online.js?v=44ead8518c"></script><script src="/js/edek-ghost.js?v=db54f5cb"></script>
-<style>
-html,body{margin:0;min-height:100%;background:linear-gradient(140deg,#172e78,#10163b 80%);color:#fff;font:800 18px/1.4 Nunito,system-ui,sans-serif}
-main{min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:16px;text-align:center;padding:24px}
-img{width:min(60vw,220px)}a,button{min-height:48px;padding:10px 20px;border:0;border-radius:16px;background:#ffd848;color:#0c1a47;font:inherit;text-decoration:none;cursor:pointer}
-p{margin:0;color:#d8e6ff;font-size:16px}
-</style></head>
-<body><main><img src="/ew/word.webp" alt="Edek World">
-<h1 id="msg">Łączę z pokojem…</h1><p id="sub">Za chwilę przeniesiemy Cię do gry.</p>
-<button id="code" type="button" hidden>Wpisz kod pokoju</button><a href="/gry/">Wszystkie gry</a></main>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dołącz do pokoju | EDEK World</title>
+<meta name="robots" content="noindex">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<link rel="icon" href="/ew/icon.webp">
 <script>
-// Strona z linku zaproszenia: https://edek.kids/graj/#KOD (pokój) albo #duch=KOD (przejazd Turbo).
-// edek-party-online.js sam dołącza i przenosi do gry pokoju, edek-ghost.js robi to samo dla duchów.
-(function(){
- var en=(navigator.language||'').slice(0,2)!=='pl';try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('edek.lang');if(l)en=l==='en'}catch(e){}
- var $=function(i){return document.getElementById(i)},h=location.hash.slice(1)
- if(en){document.documentElement.lang='en';document.title='Join a game | EDEK World';$('msg').textContent='Joining the room…';$('sub').textContent='You will be taken to the game in a moment.';$('code').textContent='Enter a room code';document.querySelector('a').textContent='All games'}
- var none=!h||(!/^[A-Za-z0-9]{12}$/.test(h)&&h.indexOf('party=')<0&&h.indexOf('duch=')<0)
- function ask(){$('msg').textContent=en?'Join a private room':'Dołącz do prywatnego pokoju';$('sub').textContent=en?'Ask the person who invited you for the code.':'Kod podaje osoba, która Cię zaprosiła.';$('code').hidden=false}
- $('code').onclick=function(){window.EdekParty&&EdekParty.open()}
- if(none)ask();else setTimeout(function(){if(!window.EdekParty||!EdekParty.state.connected)ask()},9000)
-})()
-</script></body></html>
+let roomLanguage=new URLSearchParams(location.search).get('lang')
+try{roomLanguage=roomLanguage||localStorage.getItem('edek.lang')}catch{}
+document.documentElement.lang=['pl','en'].includes(roomLanguage)?roomLanguage:navigator.language.startsWith('pl')?'pl':'en'
+if(document.documentElement.lang==='en')document.title='Join a room | EDEK World'
+</script>
+<style>
+@font-face{font-family:EWShow;src:url(/fonts/lilita-one-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:EWShow;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2);unicode-range:U+0100-024F;font-display:swap}
+@font-face{font-family:EWText;src:url(/fonts/nunito-latin-800-normal.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:EWText;src:url(/fonts/nunito-latin-ext-800-normal.woff2);font-weight:800;unicode-range:U+0100-024F;font-display:swap}
+*{box-sizing:border-box}
+[hidden],html:lang(en) [lang=pl],html:lang(pl) [lang=en]{display:none!important}
+:root{color-scheme:dark;--aqua:#80fff6;--ink:#071c57;--gold:#ffdf41;--line:#8cddff}
+body{margin:0;overflow-x:clip;color:white;background:#0a1e5b;font:800 17px/1.32 EWText,system-ui,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;isolation:isolate}
+body:before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,#040f4191 0%,#090f4809 35%,#0a1d5659 65%,#04123bd9 100%),url(/ew/lagoon.webp) center 42%/cover}
+button,input,a{font:inherit;color:inherit;touch-action:manipulation}
+button,a{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;text-decoration:none}
+button{border:0}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:max(14px,env(safe-area-inset-top)) clamp(15px,4vw,70px) 0}
+.brand img{width:clamp(115px,12vw,182px);height:auto;display:block;filter:drop-shadow(0 5px 5px #030e4b66)}
+.tools,.language{display:flex;align-items:center;gap:12px}
+.back,.language{background:#071951df;box-shadow:0 3px 0 #020c3999;border:1.5px solid #88cfff9c;border-radius:28px}
+.back{padding:0 18px;font-size:16px;min-height:50px}
+.language{gap:0;padding:2px}
+.language a{width:44px;border-radius:22px;font-size:15px}
+html:lang(pl) #pl,html:lang(en) #en{background:var(--aqua);color:var(--ink)}
+main{flex:1;display:grid;place-items:center;padding:8px 16px max(34px,env(safe-area-inset-bottom))}
+.gate{width:min(100%,516px);position:relative;text-align:center;min-width:0}
+.hero{height:clamp(132px,22vh,258px);display:flex;justify-content:center;position:relative;margin:0 auto -2px;isolation:isolate;pointer-events:none}
+.hero img{height:100%;width:auto;max-width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 2px 12px #00d9ff52)}
+.spark{position:absolute;height:19%;width:auto;aspect-ratio:1;fill:#fff6a4;stroke:none;filter:drop-shadow(0 0 8px #f7bd4c);left:20%;top:33%;transform:rotate(-12deg)}
+.spark.right{left:auto;right:23%;top:16%;height:13%;transform:rotate(12deg)}
+.card{position:relative;border-radius:34px;padding:clamp(20px,3vw,30px) clamp(20px,3vw,32px) 22px;background:radial-gradient(ellipse at 50% -18%,#185dbb 0%,transparent 66%),linear-gradient(156deg,#143682,#0b1957 80%);box-shadow:inset 0 3px 0 #6befff45,0 6px 0 #133174,0 9px 0 #05174a,0 24px 70px #040e4ec4;border:2px solid #8ce2ff}
+h1,p{margin:0}
+h1{font:400 clamp(31px,5.1vw,46px)/1.07 EWShow,system-ui,sans-serif;text-shadow:0 3px #081e6599;text-wrap:balance}
+.hint{color:#d9ecff;margin-top:8px;font-size:16px;text-wrap:balance}
+.form-label{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:16px;gap:8px}
+.form-label label{margin-right:auto}
+#progress{font-size:14px;color:#c6e1ff;font-variant-numeric:tabular-nums}
+#paste{background:none;padding:0 3px 0 5px;font-size:15px;color:var(--aqua);gap:5px}
+#paste svg{width:18px}
+#roomCode{border:2px solid #abd4f7;border-radius:17px;width:100%;height:68px;min-width:0;text-align:center;background:#fff;color:var(--ink);font:700 clamp(21px,6.6vw,35px)/1.15 Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.065em;word-spacing:.04em;text-transform:uppercase;box-shadow:inset 0 3px 0 #dcefff;padding:0 5px;caret-color:#1b52c5;direction:ltr}
+#roomCode::placeholder{color:#7b96b9;opacity:1}
+#roomCode:focus{border-color:var(--aqua);outline:3px solid #51fff34d;outline-offset:1px}
+#roomCode[aria-invalid=true]{border-color:#ff9c98}
+#roomMessage{color:#ffdc91;margin:10px 0 0;font-size:15px;text-wrap:balance}
+#roomMessage:empty{display:none}
+#join{margin:14px 0 0;width:100%;height:58px;background:linear-gradient(#ffed79,#ffd52b 72%);box-shadow:0 5px 0 #ed8c10,inset 0 2px 0 #fff8ac;color:#0b2056;border-radius:18px;font:400 27px/1 EWShow,sans-serif}
+#join svg{width:25px;height:25px}
+#join:active{transform:translateY(3px);box-shadow:0 2px 0 #d46b08}
+#join:disabled{background:#c9e8ff;box-shadow:0 4px #80abdf;cursor:progress}
+#join:not(:disabled) .waiting,#join:disabled .ready,#join:disabled svg{display:none}
+#join:disabled:before{content:'';width:19px;height:19px;border:3px solid #4c76a1;border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+#joinIdentity{margin-top:24px;padding-top:16px;border-top:1px solid #97c5ff57;text-align:left;min-height:72px}
+.create{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;margin:11px 0 -7px;font-size:16px;color:#cfddff}
+.create a{color:var(--aqua);gap:5px}
+.create svg{height:18px;width:18px}
+.safe{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:23px;font-size:14px;text-shadow:0 1px 5px #020530,0 0 9px #060e39}
+.safe svg{width:16px;height:16px;color:var(--aqua)}
+@media(hover:hover){a:hover,button:hover{filter:brightness(1.11)}.back:hover,.language a:hover{background:#174a9e}.create a:hover,#paste:hover{text-decoration:underline}}
+@media(max-height:840px){nav{padding-top:10px}.brand img{width:134px}.hero{height:clamp(104px,18vh,151px)}.card{padding-block:20px 16px}.safe{margin-top:20px}main{padding-top:0;padding-bottom:22px}}
+@media(max-width:600px){
+ body:before{background:linear-gradient(#06174755,#08174938,#071341d9),url(/ew/lagoon.webp) 83% center/cover}
+ nav{padding: max(10px,env(safe-area-inset-top)) 13px 0}.brand img{width:106px}
+ .tools{gap:7px}.back{width:46px;padding:0;min-height:46px}.back span{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .language a{width:40px;min-height:40px}
+ main{padding:4px 11px max(16px,env(safe-area-inset-bottom))}
+ .hero{height:clamp(95px,17svh,155px)}.spark{left:16%}.spark.right{right:18%}
+ .card{padding:20px 16px 14px;border-radius:26px}
+ .hint{font-size:15px;margin-top:7px}.form-label{margin-top:6px}
+ #roomCode{height:59px;font-size:clamp(21px,6.6vw,32px);letter-spacing:.04em}
+ #join{height:53px;font-size:25px;margin-top:11px}
+ #joinIdentity{margin-top:20px;padding-top:12px}.create{font-size:15px;margin-top:6px}.safe{font-size:13px;margin-top:19px}
+}
+@media(max-height:705px){
+ .hero{height:86px}.brand img{width:99px}.card{padding-block:14px 12px}h1{font-size:31px}
+ .hint{margin-top:5px;font-size:15px}.form-label{margin-top:1px}
+ #roomCode{height:53px}#join{height:48px;margin-top:10px}#joinIdentity{margin-top:17px;padding-top:9px;min-height:60px}
+ .safe{margin-top:16px}.create{margin-top:3px}
+}
+@media(max-height:600px){.hero{display:none}main{padding-top:12px}}
+@media(max-height:490px) and (min-width:600px){nav{position:absolute;left:0;right:0;top:0;align-items:flex-start}.tools{flex-direction:column-reverse}.back{padding:0;width:46px}.back span{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}.language{flex-direction:column}.brand img{width:74px}.gate{width:min(490px,calc(100vw - 200px))}main{pointer-events:none}.gate{pointer-events:auto}.card{padding-inline:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#replay{margin-top:20px;color:var(--aqua)}
+@media(max-height:490px) and (min-width:600px){
+ nav{padding-inline:10px}
+ .safe{display:none}.create{margin-top:2px}
+ main{padding-block:8px 12px}
+ .card{padding-block:8px}
+ .create{margin-bottom:-12px}
+ .form-label{height:39px}
+ #joinIdentity{margin-top:11px;padding-top:7px}
+}
+</style>
+<script defer src="/js/edek-ghost.js?v=db54f5cb"></script>
+<script defer src="/js/edek-party-online.js?v=91a84d315f"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="/js/analityka.js?v=2"></script>
+</head>
+<body>
+<nav>
+ <a class="brand" href="/gry/"><img src="/ew/word.webp" width="448" height="224" alt="EDEK World"></a>
+ <div class="tools">
+  <div class="language"><a id="pl" href="?lang=pl" hreflang="pl" aria-label="Polski">PL</a><a id="en" href="?lang=en" hreflang="en" aria-label="English">EN</a></div>
+  <a class="back" href="/gry/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span lang="pl">Wszystkie gry</span><span lang="en">All games</span></a>
+ </div>
+</nav>
+<main>
+ <section class="gate">
+  <div class="hero" aria-hidden="true">
+   <svg class="spark" viewBox="0 0 32 32"><path d="M16 0Q18 14 32 16Q18 18 16 32Q14 18 0 16Q14 14 16 0"/></svg>
+   <img src="/img/edek-pad.webp" alt="" fetchpriority="high">
+   <svg class="spark right" viewBox="0 0 32 32"><path d="M16 0Q18 14 32 16Q18 18 16 32Q14 18 0 16Q14 14 16 0"/></svg>
+  </div>
+  <div class="card">
+   <h1><span lang="pl">Dołącz do pokoju</span><span lang="en">Join a room</span></h1>
+   <p class="hint"><span lang="pl">Wpisz 12 znaków lub wklej link z zaproszenia.</span><span lang="en">Enter the 12-character code or paste your invite link.</span></p>
+   <p id="replay" role="status" hidden><span lang="pl">Wczytuję przejazd…</span><span lang="en">Loading replay…</span></p>
+   <form id="roomEntry" novalidate>
+    <div class="form-label">
+     <label for="roomCode"><span lang="pl">Kod pokoju</span><span lang="en">Room code</span></label>
+     <span id="progress">0 / 12</span>
+     <button id="paste" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="16" rx="2"/><rect x="9" y="3" width="6" height="5" rx="1" fill="#124399"/><path d="M9 12h6m-6 4h6"/></svg><span lang="pl">Wklej</span><span lang="en">Paste</span></button>
+    </div>
+    <input id="roomCode" type="text" inputmode="text" enterkeyhint="go" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-describedby="roomMessage" placeholder="•••• •••• ••••">
+    <p id="roomMessage" role="status" aria-live="polite"></p>
+    <button id="join" disabled>
+     <span class="ready"><span lang="pl">Dołącz</span><span lang="en">Join room</span></span>
+     <span class="waiting"><span lang="pl">Łączę…</span><span lang="en">Connecting…</span></span>
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+    </button>
+   </form>
+   <div id="joinIdentity"></div>
+   <div class="create"><span lang="pl">Nie masz kodu?</span><span lang="en">No code?</span>
+    <a id="create" href="/gry/#online"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg><span lang="pl">Stwórz pokój</span><span lang="en">Create a room</span></a>
+   </div>
+  </div>
+  <p class="safe"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span lang="pl">Udostępniaj kod tylko znajomym.</span><span lang="en">Only share your code with friends.</span></p>
+ </section>
+</main>
+<script>
+const language=document.documentElement.lang
+for(const link of document.querySelectorAll('a[href^="/gry/"]'))link.search='?lang='+language
+document.getElementById(language).setAttribute('aria-current','page')
+for(const link of document.querySelectorAll('.language a'))link.hash=location.hash
+addEventListener('DOMContentLoaded',()=>{
+ if(!window.EdekParty)document.getElementById('roomMessage').textContent=language==='pl'?'Nie udało się otworzyć pokoju. Odśwież stronę.':'Could not load rooms. Reload the page.'
+})
+</script>
+</body></html>

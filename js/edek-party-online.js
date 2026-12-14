@@ -2,9 +2,10 @@
 'use strict'
 // EDEK World: prywatne pokoje. Ten sam plik działa w LAN (serwer graj.mjs --lan) i przez internet
 // (serwer pokoi w Cloudflare). Tryb wynika z adresu w <meta name="ew-party">: inny host niż strona = internet.
-// Bez czatu. Nick tworzy się wyłącznie z dwóch słów z listy.
+// Bez czatu. Użytkownik może użyć własnego nicku lub dwóch słów z listy.
 if(window.EdekParty)return
 const games={"turbo-gol":[2,"Turbo Gol","Turbo Goal"],"kolorowy-szal":[2,"Kolorowy Szał","Colour Rush"],"wyspy-przyjazni":[2,"Wyspy Przyjaźni","Friendship Islands"],"kanapa":[2,"Wnosimy razem!","Carry Crew!"],"balonowe-sumo":[4,"Balonowe sumo","Bubble Bump"],"edek-geo":[2,"EDEK Geo 2.0","EDEK Geo 2.0"],"sciana-nadchodzi":[2,"Ściana nadchodzi!","Strike a Pose!"],"quiz-edka":[4,"Wielki quiz Edka","Edek’s Big Quiz"],"wodna-arena":[4,"Wodna arena","Splash Squad"],"edek-stars":[4,"Edek Stars","Edek Stars"],"robot-rush":[4,"Mayhem Dash","Mayhem Dash"],"turbo-deska":[2,"Turbo Deska","Turbo Board"],"turbo-wozek":[2,"Turbo Wózek","Turbo Cart"],"kontra-ges":[2,"Edek kontra Gęś","Edek vs Goose"],"podloga-to-lawa":[2,"Podłoga to lawa","The Floor Is Lava"],"mega-magnes":[2,"Mega Magnes","Mega Magnet"],"bar-mleczny":[2,"Bar mleczny Edka","Edek’s Polish Diner"],"noc-w-muzeum":[4,"Noc w muzeum","Museum After Dark"],"lody-gigant":[4,"Lody Gigant","Mega Scoops"],"glebia":[4,"Ocean Światła","Ocean of Light"],"fryzjer-edek":[4,"Edek fryzjer","Edek’s Salon"],"mega-myjnia":[4,"Mega Myjnia","Super Wash"],"na-rybach":[4,"Edek na rybach","Fishing with Edek"],"rozmontuj-edka":[4,"Edek w rozsypce","Edek Goes to Pieces"],"edek-rush":[4,"Edek Rush","Edek Rush"],"pod-ziemia":[4,"Edek pod ziemią","Edek Digs Deep"],"ping-pong-edka":[2,"Ping-pong Edka","Edek's Table Tennis"],"szachy-edka":[2,"Szachy Edka","Edek Chess"],"turbo-basket":[2,"Turbo Basket","Turbo Basket"],"mistrz-wiezy":[4,"Mistrz Wieży","Tower Master"],"cymbergaj-edka":[2,"Cymbergaj Edka","Edek's Air Hockey"],"warcaby-edka":[2,"Warcaby Edka","Edek’s Checkers"],"edek-na-linie":[4,"Edek na linie","Edek on a Line"],"neon-drift":[4,"NEON Drift","NEON Drift"],"wielka-zjezdzalnia":[4,"Wielka Zjeżdżalnia","Mega Slide"],"magiczna-kolorowanka":[4,"Magiczna kolorowanka","Magic Colours"],"klocki-3d-edka":[4,"Klocki 3D Edka","Edek Bricks"],"wesole-cyferki":[2,"Wesołe cyferki","Happy Numbers"],"ogrodek-edka":[4,"Ogródek Edka","Edek’s Garden"],"zwierzakowo":[2,"Zwierzakowo","Pet Town"],"tajny-rysunek":[2,"Tajny Rysunek","Secret Sketch"],"domki-edka":[4,"Domki Edka","Edek’s Playhouses"],"edek-mowi":[2,"Edek mówi","Edek Says"],"pociag-kolorow":[2,"Pociąg kolorów","Colour Train"],"edek-szczyt":[4,"EDEK Szczyt","Edek Summit"],"skarby-edka":[4,"Skarby Edka","Treasure Hunt"],"magiczne-ksztalty":[2,"Magiczne kształty","Magic Shapes"],"edek-kart":[4,"EDEK Kart","EDEK Kart"],"edek-band":[4,"EDEK Band","EDEK Band"],"galaretkowe-edki":[4,"Galaretkowe Edki","Jelly Eds"],"kto-tak-robi":[2,"Kto tak robi?","What Makes That Sound?"],"moje-zoo":[4,"Moje Zoo","My Zoo"],"turbo-snieg":[4,"Turbo Śnieg","Turbo Snow"],"edek-parkour":[4,"EDEK Parkour","Edek Parkour"],"ubieramy-edka":[4,"Ubieramy Edka","Dress Up Edek"],"edek-miasto":[4,"EDEK Miasto","Edek City"],"traktor-edka":[4,"Traktor Edka","Edek’s Tractor"],"minigolf":[4,"Minigolf","Minigolf"],"pociag-donikad":[4,"Pociąg donikąd","Runaway Railway"],"edek-party":[4,"EDEK Party","EDEK Party"],"piaskownica":[4,"Piaskownica","Sandcastle Bay"],"dobranoc-edku":[2,"Dobranoc Edku","Goodnight Edek"],"wyspa-edka":[4,"Wyspa Edka","Edek Island"],"edek-kurier":[4,"Edek Kurier","Edek Express"],"edek-lampiony":[4,"Szlak lampionów","Lantern Trail"]}
+const portal=document.getElementById('roomEntry')
 const page=location.pathname.split('/')[2]
 const store=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem('ew.party.'+k);if(v)sessionStorage.setItem('ew.party.'+k,v);else sessionStorage.removeItem('ew.party.'+k)}catch{}}
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem('ew.party.'+k);localStorage.setItem('ew.party.'+k,v)}catch{}}
@@ -85,7 +86,11 @@ function fail(reason){
   lastJoin=(reason==='full'||reason==='offline'||reason==='limit')&&valid(want)?want:''
   cancel();want=''
   const labels={replaced:t('Pokój jest już otwarty w drugiej karcie.','Your room is open in another tab.'),limit:t('Spróbuj ponownie za chwilę.','Try again in a moment.'),full:t('Pokój jest pełny albo zamknięty.','This room is full or locked.'),expired:t('Nie ma takiego pokoju. Poproś o nowy kod.','Room not found. Ask for a new code.'),removed:t('Pokój jest teraz zamknięty.','The room is closed.')}
-  message=labels[reason]||t('Pokój jest niedostępny. Nadal możesz zagrać na tym urządzeniu.','Room unavailable. You can still play on this device.')
+  message=labels[reason]||t('Brak połączenia z pokojem. Sprawdź internet i spróbuj ponownie.','Cannot reach the room. Check your connection and try again.')
+  if(portal&&location.hash!=='#kod'){
+   history.replaceState(null,'','#kod')
+   for(const link of document.querySelectorAll('.language a'))link.hash='#kod'
+  }
   update(blank());show()
 }
 function connect(join='',game=page,again=false){
@@ -106,7 +111,7 @@ function connect(join='',game=page,again=false){
   if(online)uri.search=join?'?room='+join+(resume?'&resume=1':''):'?new='+encodeURIComponent(game)
   let active
   try{ws=active=new WebSocket(uri)}catch{return fail('offline')}
-  if(modal?.open)draw()
+  if(portal||modal?.open)draw()
   timer=setTimeout(()=>{if(ws===active){active.onclose=null;active.close();lost(active)}},10000)
   active.onopen=()=>{if(ws===active)send(join?{type:'join',room:join,token:resume,page,nick:wireNick(),...me()}:{type:'create',game,nick:wireNick(),...me()})}
   active.onmessage=e=>{
@@ -167,6 +172,7 @@ function connect(join='',game=page,again=false){
 function lost(active){
   if(ws===active)ws=null
   const limit=online?12:3
+  if(portal&&!state.room&&retry>=2)return fail('offline')
   const room=state.room||want
   if(room&&retry<limit){
     retry++
@@ -186,7 +192,7 @@ function element(tag,text,cls=''){
 function button(label,fn,cls=''){
   const b=element('button',label,cls);b.type='button';b.onclick=fn;return b
 }
-function speak(status){const el=shadow?.querySelector('.status');if(el)el.textContent=status}
+function speak(status){const el=portal?document.getElementById('roomMessage'):shadow?.querySelector('.status');if(el)el.textContent=status}
 // Pokój korzysta z istniejącego kanału danych. Odpowiedź z /graj/ nie oznacza jeszcze gotowości gry.
 let phase='lobby', ready=new Set(), acks=new Set(), tick=0, poll=0, trial=0, lastGo=0, sound, previous=[], feedbackTimer=0
 const host=()=>state.connected&&state.me===state.host
@@ -268,7 +274,7 @@ function refresh(){
  if(!b||phase!=='lobby')return
  const ok=canStart(), waiting=state.players.length<2
  b.disabled=!ok
- const txt=selecting?t('Zmieniamy grę…','Changing game…'):pending?t('Wczytujemy grę…','Loading game…'):ok?t('Zagraj!','Play!'):waiting?t('Czekamy na gracza (1/2)','Waiting for a player (1/2)'):t('Wczytujemy grę…','Loading game…')
+ const txt=selecting?t('Zmieniamy grę…','Changing game…'):pending?t('Wczytujemy grę…','Loading game…'):ok?t('Zagraj!','Play!'):waiting?(state.locked?t('Otwórz pokój, aby kogoś zaprosić','Unlock the room to invite a player'):t('Czekamy na drugiego gracza','Waiting for a second player')):t('Wczytujemy grę…','Loading game…')
  if(b.textContent!==txt)b.replaceChildren(...(ok?[icon('play')]:[]),document.createTextNode(txt))
 }
 function standby(){
@@ -543,7 +549,9 @@ function nickRow(){
   if(draft){hide();return}
   draft=nick.slice();editPart=0;handleDraft=handle;handleError='';fill(event.detail===0)
   requestAnimationFrame(()=>{
-   if(!box.isConnected||!modal.open)return
+   if(!box.isConnected)return
+   if(portal){box.scrollIntoView({block:'nearest'});return}
+   if(!modal.open)return
    const gap=box.getBoundingClientRect().top-modal.getBoundingClientRect().top
    if(gap>12)modal.scrollTop+=gap-12
   })
@@ -830,7 +838,12 @@ function invitation(){
   }
   copy(invite(),big)
  },'aqua')
- row.append(codeBtn,small,big);return row
+ if(groupSize()>=state.capacity){
+  const full=element('span',t('Pokój pełny','Room full'),'full')
+  full.prepend(icon('group'))
+  row.append(codeBtn,small,full)
+ }else row.append(codeBtn,small,big)
+ return row
 }
 async function copy(txt,where){
  let ok=false
@@ -846,6 +859,91 @@ async function copy(txt,where){
  bubble.id='copied';bubble.setAttribute('role','status');bubble.prepend(icon('check'));where.append(bubble)
  feedbackTimer=setTimeout(()=>bubble.remove(),2300)
 }
+// Jedno pole na cały kod. Spacje służą tylko do wyświetlania, także przy edycji w środku.
+function wireCode(form,input,submit){
+ const counter=form.querySelector('#progress'),paste=form.querySelector('#paste')
+ const hint=t('Kod ma 12 znaków. Wpisz go lub wklej link z zaproszenia.','Enter the 12-character code or paste the invite link.')
+ const chars=t('Sprawdź kod. Nie zawiera liter I, O ani cyfr 0, 1.','Check your code. It never contains I, O, 0 or 1.')
+ const read=x=>code(x).replace(/\s/g,'')
+ function warn(msg){
+  input.setAttribute('aria-invalid','true')
+  speak(msg)
+  input.focus()
+ }
+ function format(){
+  const raw=input.value
+  const head=read(raw.slice(0,input.selectionStart)).replace(/[^A-Z0-9]/g,'').length
+  const value=read(raw).replace(/[^A-Z0-9]/g,'').slice(0,12)
+  input.value=value.match(/.{1,4}/g)?.join(' ')||''
+  const pos=Math.min(input.value.length,head+Math.max(0,Math.floor((head-1)/4)))
+  input.setSelectionRange(pos,pos)
+  if(counter)counter.textContent=value.length+' / 12'
+  const bad=/[IO01]/.test(value)
+  input.setAttribute('aria-invalid',String(bad))
+  speak(bad?chars:'')
+ }
+ function pasted(raw){
+  const text=raw.trim()
+  const match=text.match(/#(?:party=)?([A-Za-z0-9 -]+)$/i)
+  const value=read(match?match[1]:text)
+  if(!match&&/^[A-Z0-9]{1,11}$/.test(value)){
+   const combined=read(input.value.slice(0,input.selectionStart)+value+input.value.slice(input.selectionEnd))
+   if(combined.length<=12){
+    input.setRangeText(value,input.selectionStart,input.selectionEnd,'end')
+    format();input.focus();return
+   }
+  }
+  if(!/^[A-Z0-9]{12}$/.test(value)){warn(hint);input.select();return}
+  input.value=value;format();input.focus()
+ }
+ input.onbeforeinput=e=>{
+  const p=input.selectionStart
+  if(p!==input.selectionEnd)return
+  if(e.inputType==='deleteContentBackward'&&input.value[p-1]===' ')input.setSelectionRange(p-2,p)
+  if(e.inputType==='deleteContentForward'&&input.value[p]===' ')input.setSelectionRange(p,p+2)
+ }
+ input.oninput=format
+ input.onpaste=e=>{
+  const raw=e.clipboardData?.getData('text')
+  if(!raw)return
+  e.preventDefault();pasted(raw)
+ }
+ if(paste&&navigator.clipboard?.readText){
+  paste.hidden=false
+  paste.onclick=async()=>{
+   try{const raw=await navigator.clipboard.readText();if(!input.disabled)pasted(raw)}
+   catch{input.focus();speak(t('Wklej kod bezpośrednio w białym polu.','Paste your code directly into the white field.'))}
+  }
+ }
+ if(input.value)format()
+ form.onsubmit=e=>{
+  e.preventDefault()
+  if(submit.disabled||ws)return
+  const value=read(input.value)
+  if(!valid(value))return warn(value.length===12?chars:hint)
+  if(nameBusy)return
+  connect(value)
+ }
+}
+function joinScreen(){
+ const input=document.getElementById('roomCode'),go=document.getElementById('join')
+ const form=input.form
+ if(!form.dataset.ready){
+  form.dataset.ready='true'
+  if(valid(incoming))input.value=incoming
+  wireCode(form,input,go)
+  if(online)shadow.append(nickRow())
+  if(location.hash&&!valid(incoming)&&!['#online','#kod'].includes(location.hash)&&!window.EdekGhost?.incoming()){
+   message=t('Ten link jest niepełny. Wpisz kod albo poproś o nowe zaproszenie.','This link is incomplete. Enter the code or ask for another invite.')
+  }
+ }
+ const busy=!!(ws||want||going)
+ input.disabled=go.disabled=document.getElementById('paste').disabled=busy
+ form.setAttribute('aria-busy',String(busy))
+ speak(busy&&!retry?'':message)
+}
+
+
 function entry(){
  if(!endpoint)return pane.append(element('p',t('Tu działa tryb lokalny.','Local play is available here.')))
  const game=Object.hasOwn(games,page)
@@ -855,24 +953,19 @@ function entry(){
   create.disabled=!!ws
   pane.append(create,element('p',t('Zaproś znajomego linkiem.','Invite a friend with a link.')))
  }
- const form=element('form',''),input=document.createElement('input')
+ const form=element('form','','roomJoin'),input=document.createElement('input')
  input.placeholder=t('Kod pokoju','Room code');input.maxLength=14;input.autocomplete='off'
  input.setAttribute('aria-label',input.placeholder);input.autocapitalize='characters';input.spellcheck=false
- input.oninput=()=>{input.value=code(input.value).replace(/[^A-Z0-9]/g,'').slice(0,12).match(/.{1,4}/g)?.join(' ')||''}
- if(lastJoin){input.value=lastJoin;input.oninput()}
- input.onpaste=e=>{
-  const raw=e.clipboardData?.getData('text')?.trim()||''
-  const m=raw.match(/#(?:party=)?([A-HJ-NP-Z2-9]{12})$/i)
-  if(m){e.preventDefault();input.value=m[1];input.oninput()}
- }
+ if(lastJoin)input.value=lastJoin
  const go=button(t('Dołącz','Join'),null,'aqua');go.type='submit';go.disabled=!!ws;form.append(input,go)
- form.onsubmit=e=>{e.preventDefault();if(!valid(code(input.value)))return speak(t('Wpisz 12 znaków z zaproszenia.','Enter 12 characters from the invite.'));connect(input.value)}
+ wireCode(form,input,go)
  pane.append(element('h3',game?t('Masz kod?','Have a code?'):t('Wpisz kod od znajomego','Enter your friend’s code')),form)
  if(online)pane.append(nickRow())
- pane.append(element('p',t('Konto jest opcjonalne. Bez czatu. Graj tylko ze znajomymi.','Optional account. No chat. Only play with people you know.')))
+ pane.append(element('p',t('Graj tylko ze znajomymi. Konto nie jest wymagane.','Only play with friends. No account needed.')))
 }
 function draw(){
  if(!pane)return
+ if(portal)return joinScreen()
  const st=state,lead=host(),playing=phase==='playing'
  const y=modal.scrollTop,open=modal.open
  const oldStrip=open&&lead&&shelfRoom===st.room?byId('gameChoices'):null
@@ -907,7 +1000,7 @@ function draw(){
  }else{
   if(lead&&!playing){
    const steps=element('ol','','steps')
-   const labels=[t('Wyślij link','Send link'),t('Poczekaj na znajomego','Wait for a friend'),t('Zagraj!','Play!')]
+   const labels=[t('Wyślij zaproszenie','Send invite'),t('Poczekaj na gracza','Wait for a player'),t('Zagraj!','Play!')]
    labels.forEach((s,i)=>{
     const done=st.players.length>1&&i<2
     const li=element('li',s,done?'done':i===(st.players.length>1?2:0)?'now':'')
@@ -916,7 +1009,7 @@ function draw(){
    pane.append(steps)
   }
   if(!lead){
-   pane.append(element('h3',t('Gospodarz','Host')+' • '+(shownName(st.host)||t('Gospodarz','Host'))),tile(st.game,false))
+   pane.append(element('h3',t('Gra wybrana przez gospodarza','Host’s choice')),tile(st.game,false))
    if(st.online)pane.append(nickRow())
   }
   if(lead&&!st.locked&&!playing)pane.append(invitation())
@@ -941,7 +1034,7 @@ function draw(){
    const start=button('',startSelected,'sun start')
    start.id='launch';foot.append(start);refresh()
   }else{
-   const wait=element('div',t('Czekasz, aż gospodarz zacznie grę','Waiting for the host to start'),'waiting')
+   const wait=element('div',t('Czekamy na start gry','Waiting for the host to start'),'waiting')
    wait.setAttribute('role','status');foot.append(wait)
   }
 
@@ -973,7 +1066,7 @@ function dock(){
  bar.classList.toggle('offline',!live)
  bar.querySelector('.face').hidden=!live||phase!=='playing'||state.players.length<2
  bar.hidden=!on
- if(!on)bar.classList.remove('open')
+ if(!on||bar.querySelector('.face').hidden||modal.open){bar.classList.remove('open');bar.querySelector('.face').setAttribute('aria-expanded','false')}
 }
 function pop(from,e){
  if(!bubbles)return
@@ -984,7 +1077,9 @@ function pop(from,e){
 }
 function mount(){
  if(shadow||!document.body)return
- const root=element('div','');root.id='ew-party';document.body.appendChild(root)
+ const root=element('div','');root.id='ew-party'
+ const container=portal?document.getElementById('joinIdentity'):document.body
+ container.appendChild(root)
  const fonts=element('style',`@font-face{font-family:EWShow;src:url(/fonts/lilita-one-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:EWShow;src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F}
 @font-face{font-family:EWText;src:url(/fonts/nunito-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
@@ -993,7 +1088,7 @@ function mount(){
  shadow=root.attachShadow({mode:'open'})
  shadow.innerHTML=`<style>
 
- :host{font:800 16px/1.26 EWText,system-ui,sans-serif;color-scheme:light;letter-spacing:normal;word-spacing:normal;white-space:normal;text-transform:none;text-shadow:none}
+ :host{--sky:#65f4ff;--sun:#ffda3d;--muted:#c0d7ff;font:800 16px/1.26 EWText,system-ui,sans-serif;color-scheme:light;letter-spacing:normal;word-spacing:normal;white-space:normal;text-transform:none;text-shadow:none}
  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
  [hidden],:empty:is(footer,.status){display:none!important}
  dialog{scroll-padding-bottom:132px;--muted:#c0d7ff;--sky:#65f4ff;--sun:#ffda3d;--pad:22px;position:fixed;inset:0;margin:auto;padding:0;width:min(94vw,730px);max-width:100%;max-height:95dvh;color:#fff;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:#6584c9 transparent;border:2px solid #799dff80;border-radius:32px;text-align:center;background:radial-gradient(ellipse at 82% -15%,#275ac4 0%,transparent 55%),linear-gradient(155deg,#1d348b,#10194e 75%);box-shadow:0 25px 85px #030623af,inset 0 2px #ffffff18;animation:open .24s ease-out}
@@ -1026,6 +1121,9 @@ function mount(){
  .invite{border-radius:19px;padding:8px 9px 11px;background:#dff5ff;color:#0c1c56;display:grid;grid-template-columns:minmax(0,1fr) auto auto}
  .invite button:focus-visible{outline-color:#1546b4}
  .invite .aqua{padding-inline:16px}
+ .invite .full{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;color:#0b475d;background:#98eee4;border:1px solid #68d4ca;border-radius:15px;padding-inline:12px;font:400 20px/1.1 EWShow,sans-serif}
+ @media(min-width:681px){.invite .full{min-width:214px}}
+ @media(max-width:370px){.invite .full{font-size:18px}}
  @media(min-width:681px) and (max-width:760px){.invite .aqua{font-size:19px;padding-inline:10px}}
  .invite button{position:relative;white-space:nowrap}
  .digits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:center;font:700 clamp(25px,3.8vw,32px)/1.05 Consolas,ui-monospace,monospace;font-variant-numeric:tabular-nums;letter-spacing:.025em;padding:3px 0;background:white;box-shadow:inset 0 0 0 1px #a5cee9;color:#081d5b;direction:ltr}
@@ -1066,7 +1164,7 @@ function mount(){
  .shelf{min-width:0;gap:5px}
  .shelf button.tile:not(:disabled):is(:hover,:active){transform:none}
  .pickHead{margin:0;min-width:0}
- .pickHead.open{position:sticky;top:0;z-index:2;background:#152763;padding:6px 6px 8px;border-radius:16px;box-shadow:0 6px 10px #08133c66}
+ .pickHead.open{position:sticky;top:var(--head-height,74px);z-index:2;background:#152763;padding:6px 6px 8px;border-radius:16px;box-shadow:0 6px 10px #08133c66}
  .pickTitle{display:flex;align-items:center;justify-content:space-between;gap:5px}
  .pickTitle h3{margin:0}
  .allGames{min-height:44px;gap:7px;padding:7px 13px;border:1px solid #a6fffd;font:400 20px/1 EWShow,sans-serif;color:#092155;background:linear-gradient(#8ffff8,#39dbea);box-shadow:0 3px #1387bd;white-space:nowrap}
@@ -1179,6 +1277,11 @@ function mount(){
  .leave svg{width:18px}
  form input,.manual{flex:1;width:100%;background:#eef7ff;color:#0d204c;cursor:text;user-select:text;font-size:17px;text-transform:uppercase;letter-spacing:1px}
  .manual{text-transform:none}
+ form.roomJoin input{font:700 clamp(16px,4.7vw,21px)/1.15 Consolas,ui-monospace,monospace;text-align:center;padding:8px 4px;letter-spacing:0;border:2px solid #90caff}
+ form.roomJoin input:focus{outline-color:var(--sky)}
+ form.roomJoin input[aria-invalid=true]{border-color:#ffb1a3}
+ form.roomJoin input::placeholder{font:800 16px EWText,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#466392}
+ @media(max-width:350px){form.roomJoin{flex-direction:column}form.roomJoin button.aqua{width:100%}}
  .counting{width:min(86vw,440px);padding:30px 0}
  .counter{font-size:min(39dvh,180px);color:var(--sun);text-shadow:0 8px #fa8416,0 14px #08104f}
  .pop{animation:pop .38s ease-out}
@@ -1199,11 +1302,13 @@ function mount(){
  @keyframes up{0%{opacity:0;transform:translateY(8px)}10%,80%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8px)}}
  #emo .face,#emo .home{width:48px;height:48px;padding:0;border-radius:50%;background:#101b57db;color:white}
  #emo .set{display:none;grid-template-columns:1fr 1fr}
- #emo.open .set{display:grid}
+ #emo.open .set{display:grid;position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%);border:1px solid #7398ec;box-shadow:0 10px 24px #020f4266}
+ @media(max-height:410px){#emo.open .set{grid-template-columns:repeat(4,1fr)}}
  #emo .set button{width:48px;height:48px}
  @media(max-width:680px){
  dialog,dialog.compact{--pad:14px;inset:auto 0 0;width:100%;margin:0 auto;border-radius:26px 26px 0 0;border-bottom:0;max-height:calc(100dvh - max(10px,env(safe-area-inset-top)))}
  dialog.counting{margin:auto;inset:0;border-radius:28px;width:86%}
+ dialog.wide{--head-height:65px}
  header{height:65px}header img{width:72px;height:46px}
  main,.compact main{gap:9px}
  .steps{padding:6px 5px;align-items:flex-start;font-size:13px;gap:4px;line-height:1.13}
@@ -1244,6 +1349,7 @@ function mount(){
  .roomAnswers button{min-height:50px;padding:8px 4px;font:400 clamp(17px,4.6vw,21px)/1.1 EWShow,system-ui,sans-serif}
  @media(max-height:350px){.roomQuestion img{display:none}}
  @media(min-width:681px) and (max-height:820px){
+  dialog.wide{--head-height:60px}
   header.inRoom{height:60px;padding-block:5px}
   dialog.wide main{gap:7px}
   dialog.wide .steps{padding-block:5px}
@@ -1280,8 +1386,13 @@ function mount(){
  </style><dialog aria-labelledby="title"><header><img src="/ew/word.webp" alt="EDEK World"><h2 id="title"></h2></header><main></main><div class="status" role="status"></div><footer></footer></dialog><div id="emo" hidden><button class="face" aria-label="${t('Emotki','Emotes')}">😀</button><div class="set"></div></div><div id="pops" aria-live="polite"></div>`
  modal=shadow.querySelector('dialog');pane=shadow.querySelector('main')
  bar=shadow.getElementById('emo');bubbles=shadow.getElementById('pops')
- bar.querySelector('.face').onclick=()=>bar.classList.toggle('open')
- EMOTES.forEach((x,i)=>{const b=button(x,()=>{send({type:'emote',e:i});bar.classList.remove('open')});b.setAttribute('aria-label',x);bar.querySelector('.set').append(b)})
+ const face=bar.querySelector('.face')
+ const setOpen=value=>{bar.classList.toggle('open',value);face.setAttribute('aria-expanded',String(value))}
+ setOpen(false)
+ face.onclick=()=>setOpen(!bar.classList.contains('open'))
+ document.addEventListener('pointerdown',e=>{if(bar.classList.contains('open')&&!e.composedPath().includes(bar))setOpen(false)},true)
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){setOpen(false);face.focus({preventScroll:true})}})
+ EMOTES.forEach((x,i)=>{const b=button(x,()=>{send({type:'emote',e:i});setOpen(false)});b.setAttribute('aria-label',x);bar.querySelector('.set').append(b)})
  // Dotyk i kliknięcia w emotkach nie mogą sterować grą pod spodem.
  for(const type of ['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup'])bar.addEventListener(type,e=>e.stopPropagation())
  const close=action('close',t('Zamknij','Close'),dismiss,'close',true)
@@ -1290,7 +1401,7 @@ function mount(){
  roomInfo.setAttribute('role','status')
  summary.append(byId('title'),roomInfo)
  head.append(summary,action('exit',t('Opuść pokój','Leave room'),confirmLeave,'exitRoom'),close)
- const home=action('group',t('Pokój','Room'),show,'home',true)
+ const home=action('group',t('Pokój','Room'),()=>{setOpen(false);show()},'home',true)
  home.append(element('span',''))
  bar.prepend(home)
  bar.append(action('exit',t('Opuść pokój','Leave room'),confirmLeave,'exitDock',true))
@@ -1298,7 +1409,7 @@ function mount(){
  for(const type of ['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup','click'])modal.addEventListener(type,e=>e.stopPropagation())
  draw();dock()
 }
-function show(){mount();draw();if(modal&&!modal.open){modal.showModal();modal.scrollTop=0}}
+function show(){mount();draw();if(!portal&&modal&&!modal.open){modal.showModal();modal.scrollTop=0}}
 
 // Finał wspólny dla różnych silników. Gra podaje wyniki,
 // a nazwy i pozy zawsze pochodzą z aktywnego pokoju.
@@ -1599,7 +1710,22 @@ function onlineMenu(){
 
 function boot(){
  onlineMenu()
- if(online)mount()
+ if(online||portal)mount()
+ if(portal){
+  document.addEventListener('keydown',e=>{if(nickKeys(e))e.stopPropagation()})
+  if(window.EdekGhost?.incoming()){
+   const checkGhost=()=>{
+    if(document.documentElement.dataset.ghost!=='missing')return
+    observer.disconnect()
+    message=t('Ten przejazd jest niedostępny. Poproś o nowy link.','This replay is unavailable. Ask for a new link.')
+    portal.hidden=false;document.getElementById('replay').hidden=true;draw()
+   }
+   const observer=new MutationObserver(checkGhost)
+   observer.observe(document.documentElement,{attributes:true,attributeFilter:['data-ghost']})
+   portal.hidden=true;document.getElementById('replay').hidden=false
+   checkGhost()
+  }
+ }
  if(page==='turbo-wozek'){
   const observer=new MutationObserver(()=>{
    if(!document.getElementById('onlinePanel'))return
@@ -1629,6 +1755,6 @@ for(const type of ['keydown','keyup','keypress'])window.addEventListener(type,e=
 // Rekord z ligi edek.kids (ek-rounds.js) trafia też do profilu, żeby był widoczny na innym urządzeniu.
 window.addEventListener('ek:saved',e=>{const d=e.detail;if(api&&d&&typeof d.slug==='string'&&Number.isInteger(d.score)&&d.score>0)fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'best',pid:profile.pid,game:d.slug,score:d.score}),keepalive:true}).catch(()=>{})})
 window.addEventListener('pagehide',()=>{going=true;cancel()})
-window.addEventListener('pageshow',e=>{if(e.persisted){going=false;if(state.room)connect(state.room,page,true)}})
+window.addEventListener('pageshow',e=>{if(e.persisted){going=false;if(state.room)connect(state.room,page,true);else if(portal){want='';retry=0;message='';draw()}}})
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot()
 })()

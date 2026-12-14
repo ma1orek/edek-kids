@@ -101,9 +101,12 @@
   const join = document.getElementById('ew-online-join')
   if (!menu || !open || !grid || !join) return
 
+  const normal = s => s.toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
   for (const [slug, [max, pl, en]] of Object.entries(games)) {
     const tile = document.createElement('a')
     tile.href = room(slug)
+    tile.dataset.names = normal(pl+' '+en)
+    tile.dataset.players = max
     const cover = slug === 'turbo-deska' ? 'podglad.jpg' : 'cover.webp'
     const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
     tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
@@ -111,7 +114,41 @@
     grid.append(tile)
   }
 
+  // Match PL / EN titles including searches without Polish accents.
+  const search = document.getElementById('online-search')
+  const filters = Array.from(menu.querySelectorAll('[data-capacity]'))
+  const empty = document.getElementById('online-empty')
+  let capacity = 0
+  function filterGames() {
+    const query = normal(search.value)
+    for (const button of filters) button.setAttribute('aria-pressed',String(Number(button.dataset.capacity)===capacity))
+    let count = 0
+    for (const tile of grid.children) {
+      tile.hidden = !!(capacity && Number(tile.dataset.players)!==capacity) || !tile.dataset.names.includes(query)
+      if (!tile.hidden) count++
+    }
+    empty.hidden = count!==0
+    document.getElementById('online-number').textContent = count
+  }
+  if (search) {
+    search.addEventListener('input',filterGames)
+    for (const btn of filters) btn.onclick = () => { capacity=Number(btn.dataset.capacity);filterGames() }
+    document.getElementById('online-reset').onclick = () => { search.value='';capacity=0;filterGames();search.focus() }
+    filterGames()
+  }
+
+
   function show() {
+    if (search) {
+      search.placeholder = lang()==='pl' ? 'Szukaj gry' : 'Find a game'
+      search.setAttribute('aria-label',search.placeholder)
+      search.value='';capacity=0;filterGames()
+    }
+    for (const tile of grid.children) {
+      const url = new URL(tile.href)
+      url.searchParams.set('lang',lang())
+      tile.href = url.href
+    }
     join.href = '/graj/?lang=' + lang() + '#kod'
     menu.showModal()
     menu.scrollTop = 0

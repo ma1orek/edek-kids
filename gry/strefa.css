@@ -2,7 +2,6 @@
 .games .zone-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:1.1em}
 .games .zone-hero-actions .cta,.games .zone-hero-actions #watch-games{margin:0;gap:.45em;font-size:clamp(16px,1.31vw,23px);padding:.66em .96em;min-height:2.6em}
 .games .zone-hero-actions .cup{width:1.18em;height:1.18em;color:#994313}
-.games .zone-hero-actions .zone-two{color:white;background:#5839cb;--under:#402396}
 #gry.zone{padding-block:clamp(30px,3.8vw,66px)}
 #gry.zone .zone-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 14px;margin-bottom:clamp(22px,1.9vw,34px);scroll-margin-top:15px}
 .zone-title,.zone-title h2,.zone-how,.zone-nav,.zone-genres,.zone-row a{display:flex;align-items:center}
@@ -16,7 +15,6 @@
 .zone-nav a{background:#005e4b;font:400 clamp(17px,1.32vw,23px)/1 var(--font);padding:.61em .8em}
 .zone-nav a.tag-rankingi{background:#ffda35;color:#35224e}
 .zone-nav a.tag-rankingi svg{color:#924b05}
-.zone-nav a.tag-we-dwoje{background:#5736c6;color:white}
 .zone-nav a b{font:800 .75em/1 Nunito,Arial,sans-serif;background:#ffffff30;min-width:1.6em;text-align:center;padding:.3em .4em;border-radius:99px}
 .zone-nav a.tag-rankingi b{background:#ffeeb2}
 .zone-genres{flex-basis:100%}
@@ -104,7 +102,6 @@
 }
 .zone-quick:not([hidden]){position:fixed;display:flex;align-items:center;justify-content:center;top:0;left:0;right:0;z-index:12;gap:8px;padding:calc(8px + env(safe-area-inset-top)) 5px 8px;background:#fff9eb;box-shadow:0 3px 0 #09203e44,0 6px 16px #15133d26}
 .zone-quick button,.zone-quick a{display:flex;align-items:center;justify-content:center;gap:.42em;white-space:nowrap;min-height:44px;background:#006949;color:#fff;border-radius:99px;font:400 clamp(17px,1.3vw,22px)/1.1 var(--font);padding:0 1em}
-.zone-quick .tag-we-dwoje{background:#5736c6}
 .zone-quick .tag-rankingi{background:#ffda35;color:#35224e}
 .zone-quick :is(a,button):hover{filter:brightness(1.09)}
 @media(max-width:520px){
@@ -113,4 +110,38 @@
 }
 @media(max-width:365px){
  .zone-quick button,.zone-quick a{padding:0 .46em;font-size:13px}
+}
+
+/* Przycisk „Przejdź do strefy gier” w nagłówku katalogu */
+.games .ew-sky .ew-actions a.zone-go{color:#0a2058;background:linear-gradient(#b6fff9,#6ee9e2 70%,#4fd6d2);border:2px solid #fff;box-shadow:0 4px #138f99,0 7px 12px #080f4559}
+.games .zone-hero-actions .zone-go .gi{width:1.1em;height:1.1em}
+
+/* Filtry: wszystkie nieaktywne wyglądają tak samo, aktywny jest żółty z białą obwódką,
+   także pod kursorem i po dotknięciu. */
+body.games.collection #gry .zone-nav a{font-size:clamp(16px,1.22vw,21px);padding:.58em .72em}
+body.games.collection #gry .zone-nav a:not([aria-current]){background:#fff;color:#123073}
+body.games.collection #gry .zone-nav a:not([aria-current]) b{background:#e3ebff;color:#123073}
+body.games.collection #gry .zone-nav a:not([aria-current]):hover{background:#d8ecff}
+body.games.collection #gry :is(.zone-nav,.zone-genres) a[aria-current]{background:#ffdd39;color:#102363;box-shadow:0 0 0 3px #fff,0 6px 14px #0007}
+body.games.collection #gry :is(.zone-nav,.zone-genres) a[aria-current] svg{color:#102363}
+body.games.collection #gry .zone-nav a[aria-current] b{background:#fff3b3;color:#102363}
+#gry .zone-nav .tag-online:not([aria-current]) svg{color:#1d58c8}
+#gry .zone-nav .tag-jeden-ekran:not([aria-current]) svg{color:#5736c6}
+#gry .zone-nav .tag-little:not([aria-current]) svg{color:#0b8a6c}
+
+/* Pasek „Pokazujemy 12 z 65 gier” z powrotem do wszystkich */
+.zone-status:not([hidden]){display:flex;flex-basis:100%;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;padding:8px 8px 8px 18px;border-radius:22px;background:#0a1f5d;border:2px solid #ffdd39;color:#fff}
+.zone-status p{margin:0;font:800 clamp(16px,1.2vw,20px)/1.25 Nunito,Arial,sans-serif}
+.zone-status p b{color:#ffe46a}
+#gry .zone-row .zone-status .zone-all{display:inline-flex;align-items:center;gap:.4em;min-height:44px;padding:0 1em;border-radius:99px;background:#fff;color:#102363;font:400 clamp(17px,1.25vw,21px)/1.1 var(--font);box-shadow:0 4px #8fb3ff}
+#gry .zone-row .zone-status .zone-all:hover{background:#d8ecff}
+@media(max-width:760px){
+ body.games.collection #gry.zone .zone-nav a.tag-gry{grid-column:1/-1}
+ body.games.collection #gry.zone .zone-nav a.tag-gry b{display:inline-block}
+ body.games.collection #gry.zone .zone-nav a{white-space:normal;text-align:center;line-height:1.1}
+ .zone-status:not([hidden]){padding:8px 8px 8px 14px}
+}
+@media(max-width:420px){
+ .zone-status:not([hidden]){justify-content:center;text-align:center;padding:8px}
+ #gry .zone-row .zone-status .zone-all{flex:1;justify-content:center}
 }

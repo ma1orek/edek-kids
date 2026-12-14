@@ -7,15 +7,15 @@
 .home-games .zone-help{display:flex;align-items:center;justify-content:center;gap:.37em;font:400 clamp(16px,1.37vw,24px)/1.1 var(--font);padding:.58em .76em;white-space:nowrap;background:#ebe6ff;color:#47259d;border-radius:99px;box-shadow:0 4px #b4a2ed}
 .home-games .zone-help:hover{background:#ded3ff}
 .home-games .zone-help:active{transform:translateY(3px);box-shadow:0 1px #b4a2ed}
-#game-help{padding:0;margin:auto;max-width:none;width:min(94vw,920px);max-height:92dvh;background:var(--cream);border-radius:29px;box-shadow:0 12px 0 #32207277,0 24px 95px #09042463;color:var(--ink)}
-#game-help::backdrop{background:#111132b8;backdrop-filter:blur(5px)}
-#game-help header{position:sticky;top:0;z-index:3;display:flex;align-items:center;padding:17px 24px;gap:14px;background:#5636c5;color:white}
-#game-help header>b{display:grid;place-items:center;background:var(--sun);color:#311e84;width:47px;height:47px;border-radius:15px;transform:rotate(-7deg);font-size:24px}
-#game-help h2{font-size:clamp(27px,3vw,40px);margin:0}
-#game-help .close{position:static;margin-left:auto;background:#321f86;color:white;width:44px;height:44px;font-size:23px}
-#game-help .close:hover{background:#211453}
-#game-help .close:focus-visible{outline:3px solid #ffdc37;outline-offset:3px}
-#game-help .close .gi{stroke-width:3}
+:is(#game-help,#game-rules){padding:0;margin:auto;max-width:none;width:min(94vw,920px);max-height:92dvh;background:var(--cream);border-radius:29px;box-shadow:0 12px 0 #32207277,0 24px 95px #09042463;color:var(--ink)}
+:is(#game-help,#game-rules)::backdrop{background:#111132b8;backdrop-filter:blur(5px)}
+:is(#game-help,#game-rules) header{position:sticky;top:0;z-index:3;display:flex;align-items:center;padding:17px 24px;gap:14px;background:#5636c5;color:white}
+:is(#game-help,#game-rules) header>b{display:grid;place-items:center;background:var(--sun);color:#311e84;width:47px;height:47px;border-radius:15px;transform:rotate(-7deg);font-size:24px}
+:is(#game-help,#game-rules) h2{font-size:clamp(27px,3vw,40px);margin:0}
+:is(#game-help,#game-rules) .close{position:static;margin-left:auto;background:#321f86;color:white;width:44px;height:44px;font-size:23px}
+:is(#game-help,#game-rules) .close:hover{background:#211453}
+:is(#game-help,#game-rules) .close:focus-visible{outline:3px solid #ffdc37;outline-offset:3px}
+:is(#game-help,#game-rules) .close .gi{stroke-width:3}
 .guide-detail,.guide-pick{padding:clamp(16px,2.1vw,30px)}
 .guide-info{display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(19px,2vw,28px);align-items:center}
 .guide-left,.guide-tips{min-width:0}
@@ -50,9 +50,9 @@
 @media(max-width:760px){
  .guide-info{grid-template-columns:minmax(0,1fr);gap:17px}
  .guide-pick{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
- #game-help{width:min(94vw,510px);border-radius:23px}
- #game-help header{padding:11px 15px;gap:10px}
- #game-help header>b{width:39px;height:39px;border-radius:12px;font-size:20px}
+ :is(#game-help,#game-rules){width:min(94vw,510px);border-radius:23px}
+ :is(#game-help,#game-rules) header{padding:11px 15px;gap:10px}
+ :is(#game-help,#game-rules) header>b{width:39px;height:39px;border-radius:12px;font-size:20px}
  .guide-left{width:100%}
  .guide-tips h3{margin-bottom:12px}
  .guide-tips b{height:42px;width:42px;border-radius:12px;font-size:21px}
@@ -82,10 +82,10 @@
  .guide-actions .cta{box-shadow:0 4px var(--under)}
 }
 @media(max-height:520px) and (min-width:600px){
- #game-help{width:min(96vw,860px);max-height:97dvh;border-radius:18px}
- #game-help header{padding:5px 15px}
- #game-help header>b{width:36px;height:36px;border-radius:11px;font-size:18px}
- #game-help h2{font-size:26px}
+ :is(#game-help,#game-rules){width:min(96vw,860px);max-height:97dvh;border-radius:18px}
+ :is(#game-help,#game-rules) header{padding:5px 15px}
+ :is(#game-help,#game-rules) header>b{width:36px;height:36px;border-radius:11px;font-size:18px}
+ :is(#game-help,#game-rules) h2{font-size:26px}
  .guide-detail{padding:10px 15px 14px}
  .guide-info{grid-template-columns:1fr 1.3fr;gap:16px}
  .guide-tips h3{font-size:23px;margin-bottom:8px}
@@ -101,4 +101,32 @@
  .home-games .zone-help{padding-inline:.55em}
  .home-games .home-shortcuts a{font-size:16px;gap:.32em;padding-inline:.67em}
  .guide-tips li{font-size:15px}
+}
+
+/* Jednolite przyciski w każdym kafelku gry, w tej samej kolejności i tej samej wysokości:
+   „Zagraj teraz”, „Zagraj online” (gdy gra ma pokoje), „Jak grać?” (gdy gra ma zasady). */
+.home-games .zone-play{display:flex;flex-direction:column;align-items:stretch;gap:10px;margin-top:auto;padding-top:6px}
+.home-games .zone-play>a,.home-games .zone-play>button{order:3;flex:none;width:100%;margin:0;min-height:52px;padding:.35em .7em;gap:.42em;font-size:clamp(17px,1.32vw,23px);white-space:nowrap}
+.home-games .zone-play .game-start{order:1;font-size:clamp(19px,1.5vw,26px)}
+.home-games .zone-play .ew-game-online{order:2}
+.home-games .zone-play .zone-help{order:3;border:0;cursor:pointer}
+.home-games .zone-play .ew-player-count{font-size:13px;padding:4px 8px}
+@media(max-width:980px){
+ .home-games .zone-play>a,.home-games .zone-play>button{font-size:clamp(17px,2.2vw,21px)}
+ .home-games .zone-play .game-start{font-size:clamp(18px,2.4vw,23px)}
+}
+@media(max-width:610px){
+ .home-games .zone-play{gap:9px}
+ .home-games .zone-play>a,.home-games .zone-play>button{min-height:50px;font-size:clamp(17px,4.9vw,21px)}
+ .home-games .zone-play .game-start{font-size:clamp(19px,5.4vw,23px)}
+}
+@media(max-width:360px){
+ .home-games .zone-play>a,.home-games .zone-play>button{font-size:16px;padding-inline:.4em}
+ .home-games .zone-play .ew-player-count{font-size:12px;padding:3px 6px}
+}
+#game-rules .guide-actions{justify-content:flex-end;flex-wrap:wrap}
+#game-rules .guide-actions .ew-game-online{margin:0;padding:.5em 1em;min-height:48px;font-size:clamp(18px,1.6vw,23px)}
+#game-rules .guide-tips li span{min-width:0}
+@media(max-width:490px){
+ #game-rules .guide-actions>*{flex:1 1 100%}
 }

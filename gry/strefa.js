@@ -2,6 +2,16 @@
  const zone=document.querySelector('#gry.zone')
  if(!zone)return
  const cards=Array.from(zone.querySelectorAll('.game-tile'))
+ // Dwie uczciwe kategorie zamiast jednej „we dwoje”: pokoje przez internet (lista z ew-online-menu.js)
+ // i gra na jednym urządzeniu (kafelki z plakietką „2 osoby · 1 ekran”, „2 graczy · PC” itd.).
+ for(const card of cards){
+  const tags=new Set((card.dataset.categories||'').split(' ').filter(Boolean))
+  tags.delete('we-dwoje')
+  if(card.querySelector('.ew-game-online'))tags.add('z-przyjaciolmi')
+  if(card.querySelector('.game-duo'))tags.add('jeden-ekran')
+  card.dataset.categories=[...tags].join(' ')
+ }
+ const aliases={'we-dwoje':'jeden-ekran'}
  const filters=Array.from(zone.querySelectorAll('[data-category]'))
  const heading=document.getElementById('category-heading')
  const original=heading.cloneNode(true)
@@ -29,7 +39,7 @@
  quick.hidden=true
  quick.setAttribute('aria-label','Skróty do gier / Game shortcuts')
  quick.innerHTML='<button type="button"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 9v6l-4 2v-8z"/></svg><span data-l="pl">Filtry</span><span data-l="en" lang="en">Filters</span></button>'
- for(const el of zone.querySelectorAll('.zone-nav .tag-we-dwoje,.zone-nav .tag-rankingi')){
+ for(const el of zone.querySelectorAll('.zone-nav .tag-gry,.zone-nav .tag-rankingi')){
   const shortcut=el.cloneNode(true)
   shortcut.removeAttribute('data-category')
   shortcut.querySelector('b')?.remove()
@@ -58,9 +68,22 @@
    toFilters()
   }
  })
+ // Pasek pod filtrami: ile gier widać i jak wrócić do wszystkich.
+ const status=document.createElement('div')
+ status.className='zone-status'
+ status.hidden=true
+ status.setAttribute('role','status')
+ status.innerHTML='<p><span data-l="pl">Pokazujemy <b class="zone-shown"></b> z <b class="zone-total"></b> gier</span><span data-l="en" lang="en">Showing <b class="zone-shown"></b> of <b class="zone-total"></b> games</span></p>'+
+  '<a href="#gry" class="zone-all"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Pokaż wszystkie</span><span data-l="en" lang="en">Show all</span></a>'
+ for(const el of status.querySelectorAll('.zone-total'))el.textContent=String(cards.length)
+ row.append(status)
  let current='gry'
  function view(initial=false){
-  const key=location.hash.slice(1)||'gry'
+  let key=location.hash.slice(1)||'gry'
+  if(aliases[key]){
+   key=aliases[key]
+   history.replaceState(history.state,'','#'+key)
+  }
   const selected=filters.find(el=>el.dataset.category===key&&!el.hidden)
   if(!selected)return
   const ranks=key==='rankingi'
@@ -74,7 +97,11 @@
    if(ranks||card.hidden)card.querySelector('video')?.pause()
   }
   const label=key==='gry'?original:selected
-  heading.replaceChildren(...Array.from(label.querySelectorAll('[data-l]'),el=>el.cloneNode(true)))
+  const shown=cards.filter(card=>!card.hidden).length
+  for(const el of status.querySelectorAll('.zone-shown'))el.textContent=String(shown)
+  status.hidden=key==='gry'
+  zone.classList.toggle('is-filtered',key!=='gry')
+  heading.replaceChildren(...Array.from(label.querySelectorAll(':scope > [data-l]'),el=>el.cloneNode(true)))
   if(location.hash&&(initial||current!==key)){
    const delta=row.getBoundingClientRect().top
    if(initial||delta<0||delta>100)row.scrollIntoView({block:'start',behavior:'instant'})

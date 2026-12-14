@@ -1,11 +1,5 @@
 (() => {
   'use strict'
-  const menu = document.getElementById('ew-online')
-  const open = document.getElementById('ew-online-open')
-  const grid = document.getElementById('ew-online-games')
-  const join = document.getElementById('ew-online-join')
-  if (!menu || !open || !grid || !join) return
-
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
     'ubieramy-edka': [4, 'Ubieramy Edka', 'Dress Up Edek'],
@@ -64,29 +58,43 @@
     'pod-ziemia': [4, "Edek pod ziemią", "Edek Digs Deep"],
     'sciana-nadchodzi': [2, 'Ściana nadchodzi!', 'Strike a Pose!']
   }
+  // Katalog i strona główna czytają tę listę, żeby oznaczyć gry z pokojami online.
+  window.edekOnlineGames = games
   const lang = () => document.documentElement.lang === 'pl' ? 'pl' : 'en'
   const label = (pl, en) => '<span data-l="pl">' + pl + '</span><span data-l="en">' + en + '</span>'
+  const globe = '<svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>'
+  const room = slug => '/gry/' + slug + '/?lang=' + lang() + '#nowy-pokoj'
+  const players = max => {
+    const count = max === 2 ? '2' : '2-' + max
+    return '<span class="ew-player-count">' + label(count + ' graczy', count + ' players') + '</span>'
+  }
+
+  // Przycisk „Zagraj online” w kafelku gry: zawsze w tym samym bloku co „Zagraj teraz”,
+  // zaraz pod nim, także na stronie głównej, gdzie nie ma okna z listą pokoi.
+  for (const [slug, [max, pl, en]] of Object.entries(games)) {
+    const play = document.querySelector('#gry .game-tile .zone-play a.game-start[href^="/gry/' + slug + '/"]')?.closest('.zone-play')
+    if (!play || play.querySelector('.ew-game-online')) continue
+    const shortcut = document.createElement('a')
+    shortcut.className = 'ew-game-online'
+    shortcut.href = room(slug)
+    shortcut.innerHTML = globe + label('Zagraj online', 'Play online') + players(max) +
+      '<span class="game-sr">' + label(pl, en) + '</span>'
+    play.querySelector('.game-start').after(shortcut)
+  }
+
+  const menu = document.getElementById('ew-online')
+  const open = document.getElementById('ew-online-open')
+  const grid = document.getElementById('ew-online-games')
+  const join = document.getElementById('ew-online-join')
+  if (!menu || !open || !grid || !join) return
 
   for (const [slug, [max, pl, en]] of Object.entries(games)) {
     const tile = document.createElement('a')
-    tile.href = '/gry/' + slug + '/?lang=' + lang() + '#nowy-pokoj'
+    tile.href = room(slug)
     const cover = slug === 'turbo-deska' ? 'podglad.jpg' : 'cover.webp'
-    const count = max === 2 ? '2' : '2–' + max
-    const badge = '<span class="ew-player-count">' + label(count + ' graczy', count + ' players') + '</span>'
     tile.innerHTML = '<img loading="lazy" src="/gry/' + slug + '/' + cover + '" width="320" height="180" alt="">' +
-      '<span class="ew-game-name">' + label(pl, en) + '</span>' + badge
+      '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)
     grid.append(tile)
-
-    // The catalog's language switcher (/ew/links.js) keeps all /gry/ links up to date.
-    const play = document.querySelector('.game-tile .zone-play a.game-start[href^="/gry/'+slug+'/"]')?.closest('.zone-play')||document.getElementById(slug)?.querySelector('.zone-play')
-    if (!play) continue
-    const shortcut = document.createElement('a')
-    shortcut.className = 'ew-game-online'
-    shortcut.href = tile.getAttribute('href')
-    shortcut.append(open.querySelector('svg').cloneNode(true))
-    shortcut.insertAdjacentHTML('beforeend', label('Zagraj online', 'Play online') + badge +
-      '<span class="game-sr">' + label(pl, en) + '</span>')
-    play.after(shortcut)
   }
 
   function show() {

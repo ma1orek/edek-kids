@@ -127,3 +127,14 @@ html[lang=en] #gry .game-scores #wozek-ek-leaders strong:after{content:" pts"}
 @media(max-width:365px){
  #gry.zone .zone-nav .tag-little .gi{display:none}
 }
+
+/* Strona główna: wyraźne wejście do strefy gier i informacja o grze online */
+.home-games .home-zone-link{display:inline-flex;align-items:center;justify-content:center;gap:.45em;background:#ffdd39;color:#102363;font:400 clamp(18px,1.66vw,28px)/1.1 var(--font);padding:.57em 1em;border-radius:99px;box-shadow:0 4px #c98a00;white-space:nowrap}
+.home-games .home-zone-link:hover{background:#ffea85}
+.home-games .home-zone-link .arrow{width:1em}
+.home-online-note{display:flex;align-items:center;gap:.6em;margin:-.4em 0 clamp(18px,1.6vw,26px);padding:.6em 1em;border-radius:18px;background:#0a1f5dcc;border:1px solid #65d8ff88;color:#fff;font:800 clamp(15px,1.15vw,19px)/1.35 Nunito,Arial,sans-serif;width:fit-content;max-width:100%}
+.home-online-note .gi{color:#78f5ed;width:1.4em;height:1.4em}
+@media(max-width:570px){
+ #gry .home-shortcuts .home-zone-link{grid-column:1/-1}
+ .home-online-note{margin-top:0;align-items:flex-start}
+}

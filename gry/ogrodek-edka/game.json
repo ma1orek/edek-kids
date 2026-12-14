@@ -1,0 +1,8 @@
+{
+ "id":"ogrodek-edka",
+ "title":{"pl":"Ogródek Edka","en":"Edek’s Garden"},
+ "description":{"pl":"Posadź kwiaty, podlej je w odpowiedniej chwili i zbierz bukiet. Zaproś znajomych do ogrodu i odkryjcie razem złote, tęczowe i świecące odmiany.","en":"Plant flowers, time your watering and pick a bouquet. Invite friends to your garden and discover golden, rainbow and glowing blooms together."},
+ "category":{"pl":"Symulacja","en":"Simulation"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":1400,"accent":"#14ae83","players":4,"icon":"🌻"
+}

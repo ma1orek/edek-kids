@@ -1,0 +1,43 @@
+# Ogródek Edka | Edek’s Garden
+
+Projekt i wykonanie dla EDEK World. Oryginalny kod gry, proceduralne modele ogrodu, roślin, konewki, animacje, ilustracje SVG i dźwięk syntezowany powstały w tej sesji Codex. Zasoby projektu EDEK World do użytku wewnątrz gry.
+
+Edek, logo i pokoje graczy pochodzą z projektu właściciela. Źródłem robota jest edek3d/edek_model.py wraz z ruchy.py. Litery na tabliczce pochodzą z Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1) i są częścią geometrii. Logo /ew/word.webp i ikona /ew/icon.webp pozostają w katalogu platformy.
+
+Lilita One i Nunito są udostępniane na licencji SIL Open Font License 1.1. Teksty licencji zawierają pliki /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt platformy. Głos Edka w obu wersjach językowych pochodzi wyłącznie z ElevenLabs, model eleven_v3, głos projektu kanal-edek. PL pochodzi z s4_roslinka (fasolka, sadzimy, koniec). EN pochodzi z trzech nagrań własnych do tej gry. Pliki źródłowe i cache pozostają poza pakietem gry. Import Three.js obejmuje GLTFLoader i SkeletonUtils. Licencję MIT dołączono w licenses.txt.
+
+
+## Tekstury i otoczenie
+
+Poly Haven udostępnia zasoby na licencji [CC0](https://polyhaven.com/license). Materiały w res są lokalnymi wariantami z dopasowaną rozdzielczością i kompresją. Oryginały i metadane pozostały w assets. Gra nie wysyła żądań do Poly Haven.
+
+- Amal Kumar, [Farm Soil](https://polyhaven.com/a/farm_soil). Ziemia w skrzynkach.
+- Rob Tuytel, [Mossy Rock](https://polyhaven.com/a/mossy_rock), [Brown Planks 03](https://polyhaven.com/a/brown_planks_03), [Rusty Metal 02](https://polyhaven.com/a/rusty_metal_02). Mech, drewno, mikronierówności metalu i terakoty.
+- Charlotte Baglioni, [Mossy Brick Floor](https://polyhaven.com/a/mossy_brick_floor). Posadzka.
+- Greg Zaal, [Spruit Sunrise](https://polyhaven.com/a/spruit_sunrise). Mapa otoczenia HDR do światła i odbić.
+
+Fraunces pochodzi z @fontsource/fraunces 5.3.2. Użyto odmian 600 normal i 500 italic, Latin oraz Latin Extended. Licencję SIL OFL i autorów zawiera res/LICENSE. Faktura papieru, strużki, ziarna, szron, krople i grafiki saszetek powstały w projekcie. Biblioteka Three.js obejmuje też HDRLoader. Filmy referencyjne i ich kadry nie są zasobami gry.
+
+
+Three.js 0.187.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

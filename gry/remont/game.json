@@ -1,0 +1,27 @@
+{
+  "id": "remont",
+  "title": {
+    "pl": "REMONT",
+    "en": "Renovation"
+  },
+  "description": {
+    "pl": "Symulator remontu. Zmień zajezdnię w kino, scenę jazzową i galerię. Sprawdź każdy szczegół z perspektywy Edka.",
+    "en": "Renovation simulator. Turn a depot into a cinema, jazz club and gallery. Check your work through Edek’s eyes."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1500,
+  "accent": "#d65433",
+  "icon": "🎨",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

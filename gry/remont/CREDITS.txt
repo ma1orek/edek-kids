@@ -1,0 +1,18 @@
+REMONT / Renovation | EDEK World 17
+
+Projekt gry, kod, interakcje, autorski wystrój hali, wyposażenie, narzędzia, wzór tapety, znak, ilustracje, rig ruchu i efekty dźwiękowe przygotowane dla tej produkcji.
+Oryginalny model EDEK z projektu Bartosza, edek3d/edek_model.py, Edek('pusta'), wg MODEL_GOTOWY.txt. Oznaczenie EDEK World i gotowe kwestie Edka z lokalnej biblioteki projektu. Prawa do materiałów projektu pozostają przy właścicielach. Nie są objęte licencją CC0.
+
+Poly Haven • CC0 1.0, https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Wooden Ladder, Miroslav Turura, https://polyhaven.com/a/wooden_ladder
+Metal Toolbox, Mateusz Sadek, https://polyhaven.com/a/metal_toolbox
+Red Brick 03, Rob Tuytel, https://polyhaven.com/a/red_brick_03
+Wood Floor Deck, Dimitrios Savva, https://polyhaven.com/a/wood_floor_deck
+Rough Plaster 03, Rob Tuytel, https://polyhaven.com/a/rough_plaster_03
+Modele zaimportowane do Blendera i wyeksportowane do GLB. Mapy renderowane lokalnie z plików WebP.
+
+Biblioteki Three.js i fflate, MIT. Pełne licencje w licenses.txt.
+Lilita One i Nunito z biblioteki projektu, SIL Open Font License w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Głos Edka, zatwierdzone lokalne nagrania ElevenLabs PL i EN, odpowiedniki voice/pl5.mp3 i en5.mp3 z Traktora Edka.
+Materiały filmowe użyte wyłącznie do analizy rozgrywki. Gra nie zawiera fragmentów, muzyki ani modeli z filmów referencyjnych.

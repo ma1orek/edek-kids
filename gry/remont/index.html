@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl" data-ew-game="remont">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="icon" href="/ew/icon.webp"><title>REMONT | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/remont/">
+<meta name="description" content="Symulator remontu. Zmień zajezdnię w kino, klub jazzowy i galerię. Sprawdź widok z każdego rzędu. Graj solo lub w ekipie do 4 osób.">
+<meta name="theme-color" content="#153a3e">
+<meta property="og:url" content="https://edek.kids/gry/remont/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="REMONT | EDEK World">
+<meta property="og:description" content="Symulator remontu. Zmień zajezdnię w kino, klub jazzowy i galerię. Sprawdź widok z każdego rzędu. Graj solo lub w ekipie do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/remont/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css?v=79d62a0912">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#boot"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=180fffda20"></script>
+<script defer src="/js/zasady-gier.js?v=0c4c0609b0" data-ew-help="remont"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="game"></canvas><div id="tags"></div>
+<div id="menu">
+<a id="brand" href="/gry/"><img src="/ew/word.webp" alt="EDEK World"></a>
+<div class="tools"><button id="lang">EN</button><button id="mute"></button><button id="help">?</button></div>
+<section id="choices">
+<div class="caption" id="subtitle"></div>
+<div class="sample"><button id="prev">‹</button><div><small id="jobid"></small><b id="job"></b></div><button id="next">›</button></div>
+<div class="start"><button class="swatch" id="solo"></button><button id="online" class="swatch"></button></div>
+</section>
+</div>
+<main id="hud" hidden>
+<header><div class="paper"><small id="label"></small><strong id="action"></strong><div class="track"><i id="bar"></i></div></div><button id="pause">Ⅱ</button></header>
+<div id="reticle" hidden></div>
+<div id="tray"><div id="hint"></div><div id="palette" hidden></div>
+<div id="install" hidden></div>
+<div id="controls" hidden><div class="switch"><button id="back">‹</button><b id="sel"></b><button id="forward">›</button></div>
+<div class="switch"><button id="less">−</button><b id="number"></b><button id="more">+</button></div>
+<button id="eye"></button><button class="red" id="finish" hidden></button></div>
+</div></main>
+<div id="result" hidden><div id="compare"><img id="after"><img id="before"><i id="line"></i><div id="captionA"></div><div id="captionB"></div><input id="slider" type="range" min="0" max="100" value="44"></div>
+<div id="score"><small id="rank"></small><strong id="points"></strong><span id="record"></span></div>
+<section id="end"><b id="unlock"></b><div><button id="home"></button><button id="again"></button><button class="red" id="advance"></button></div></section></div>
+<div id="narrate" hidden><span></span><button id="replay" aria-label="Replay">↻</button><button id="silence">♪</button></div>
+<div id="modal" hidden><article><small id="guideid"></small><h2 id="heading"></h2><p id="guide"></p><div><button id="music"></button><button id="quit"></button><button class="red" id="go"></button></div></article></div>
+<div id="boot"><b>17</b><div></div><span>REMONT</span></div>
+<script src="game.js?v=2e27981a83" defer></script>
+</body></html>

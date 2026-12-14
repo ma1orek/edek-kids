@@ -1,0 +1,30 @@
+Tajny Rysunek / Secret Sketch • EDEK World • 2026
+Projekt gry, ilustracje, animacje, geometria pracowni i dźwięk wykonane dla EDEK World w sesji Codex. Materiały własne do użytku w projekcie. Gra nie zawiera zewnętrznych zestawów rysunków.
+Edek, logo, klient pokoi i materiały marki należą do projektu EDEK. Postać z edek_model.py i ruchy.py dostarczonych przez właściciela. Napis na piersi stanowi geometrię modelu z kroju Poppins ExtraBold, Indian Type Foundry, SIL OFL 1.1.
+Lilita One i Nunito, SIL OFL 1.1. Lokalne pliki i licencje EDEK World w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Blender 5.3 do produkcji. Silnik i GLTFLoader z Three.js na licencji MIT, tekst poniżej w pliku licenses.txt.
+Nagrania Edka PL i EN • ElevenLabs, głos projektu kanal-edek, model eleven_v3, ustawienia glos3d.py. PL start i good pochodzą z nagrań odcinka 06_zgadywanka, odpowiednio start.wav od 4,26 s i odp1.wav od 1,64 s. PL part i retry oraz cztery kwestie EN przygotowano dla tej gry. Licencja w zakresie uprawnień projektu, bez prawa oferowania głosu jako oddzielnego zasobu. Odtwarzanie wyłącznie z lokalnych plików MP3.
+
+
+three 0.187.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

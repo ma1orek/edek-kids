@@ -1,0 +1,23 @@
+{
+  "id": "tajny-rysunek",
+  "title": {
+    "pl": "Tajny Rysunek",
+    "en": "Secret Sketch"
+  },
+  "description": {
+    "pl": "Co rysuje Edek? Zgaduj obrazkami lub ułóż tajny rysunek dla drugiej osoby w prywatnym pokoju.",
+    "en": "What is Edek drawing? Pick a picture or build a secret sketch for a friend in a private room."
+  },
+  "category": {
+    "pl": "Zagadki",
+    "en": "Puzzles"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 400,
+  "accent": "#12b4ae",
+  "icon": "🎨",
+  "players": 2
+}

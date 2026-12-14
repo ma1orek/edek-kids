@@ -1,0 +1,27 @@
+{
+  "id": "chowany",
+  "title": {
+    "pl": "Chowany",
+    "en": "Prop Hideout"
+  },
+  "description": {
+    "pl": "Zamień się w mebel i zmyl tropiącego. Ukryj się w domu olbrzyma albo w sklepie meblowym. Szukaj z Edkiem lub graj ze znajomymi w grupie do 5 osób.",
+    "en": "Turn into furniture and leave a decoy. Hide in a giant’s house or a furniture store. Play with Edek or with up to 5 players."
+  },
+  "category": {
+    "pl": "Rodzinne",
+    "en": "Family"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 6,
+  "players": 1,
+  "accent": "#216a68",
+  "online": {
+    "min": 2,
+    "max": 5
+  },
+  "icon": "🔍"
+}

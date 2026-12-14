@@ -2,6 +2,7 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "chowany": [5,"Chowany","Prop Hideout"],
     "policjanci-i-zlodzieje": [20,"Policjanci i złodzieje","Cops and Robbers"],
     "kamper-na-spolke": [5,"Kamper na spółkę","Camper Crew"],
     "gdzie-jest-edek": [5,"Gdzie jest Edek?","Where is Edek?"],
@@ -189,6 +190,7 @@
       const url = new URL(tile.href)
       url.searchParams.set('lang',lang())
       tile.href = url.href
+      if (url.pathname === '/gry/chowany/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/gromada/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/policjanci-i-zlodzieje/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/korki/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')

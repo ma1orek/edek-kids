@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 -53 822 305" role="img" aria-label="Minigolf">
+<defs>
+ <linearGradient id="pearl" x2="0" y2="1">
+  <stop stop-color="#fff"/><stop offset=".43" stop-color="#fffdf3"/><stop offset=".46" stop-color="#f8f5de"/><stop offset=".87" stop-color="#fff7d1"/><stop offset="1" stop-color="#ecd093"/>
+ </linearGradient>
+ <linearGradient id="gold" x2="0" y2="1">
+  <stop stop-color="#fff7a8"/><stop offset=".17" stop-color="#ffe565"/><stop offset=".46" stop-color="#ffd13f"/><stop offset=".49" stop-color="#ffc525"/><stop offset="1" stop-color="#ff9217"/>
+ </linearGradient>
+ <linearGradient id="gilt" x1="0" y1="0" x2=".35" y2="1">
+  <stop stop-color="#fff9cd"/><stop offset=".22" stop-color="#ffc45f"/><stop offset=".51" stop-color="#d58230"/><stop offset=".77" stop-color="#ffed96"/><stop offset="1" stop-color="#b66a24"/>
+ </linearGradient>
+ <linearGradient id="wave" x2=".26" y2=".88"><stop stop-color="#35e4ac"/><stop offset="1" stop-color="#008269"/></linearGradient>
+ <linearGradient id="red"><stop stop-color="#ff8f53"/><stop offset=".45" stop-color="#f74b2c"/><stop offset=".82" stop-color="#bd1825"/><stop offset="1" stop-color="#ff7740"/></linearGradient>
+ <radialGradient id="ball" cx=".28" cy=".2" r=".8">
+  <stop stop-color="white"/><stop offset=".45" stop-color="#fffff9"/><stop offset=".66" stop-color="#f2f6ec"/><stop offset=".92" stop-color="#aecbd0"/><stop offset="1" stop-color="#799693"/>
+ </radialGradient>
+ <linearGradient id="pore" x2=".6" y2="1"><stop stop-color="#508496" stop-opacity=".85"/><stop offset=".54" stop-color="#86abb8" stop-opacity=".26"/><stop offset="1" stop-color="#fff"/></linearGradient>
+ <path id="i" d="M0 10Q0 2 9 2H31Q39 2 39 10V103Q39 111 31 111H8Q0 111 0 103Z"/>
+ <g id="mini">
+  <path d="M0 103V10Q0 2 9 2H32Q40 2 43 9L60 46L77 9Q80 2 88 2H111Q120 2 120 10V103Q120 111 112 111H94Q86 111 86 103V60L71 91Q69 97 64 97H56Q51 97 49 91L34 60V103Q34 111 26 111H8Q0 111 0 103Z"/>
+  <use xlink:href="#i" x="130"/>
+  <path d="M179 103V10Q179 2 187 2H205Q212 2 216 9L247 57V10Q247 2 255 2H274Q282 2 282 10V103Q282 111 274 111H255Q248 111 245 105L214 57V103Q214 111 206 111H187Q179 111 179 103Z"/>
+  <use xlink:href="#i" x="292"/>
+ </g>
+ <g id="golf">
+  <path d="M400 0Q426 0 442 13Q447 17 443 23L430 40Q427 44 420 40Q411 34 401 34C368 34 368 82 401 82Q408 82 414 80V70H401Q396 70 396 65V51Q396 46 401 46H441Q447 46 447 52V95Q447 101 441 104Q426 114 399 114C319 114 319 0 400 0Z"/>
+  <circle cx="511" cy="57" r="55"/>
+  <path d="M575 103V10Q575 2 583 2H606Q614 2 614 10V78H645Q653 78 653 86V103Q653 111 645 111H583Q575 111 575 103Z"/>
+  <path d="M661 103V10Q661 2 669 2H741Q748 2 748 10V28Q748 36 741 36H700V49H731Q738 49 738 56V72Q738 79 731 79H700V103Q700 111 692 111H669Q661 111 661 103Z"/>
+ </g>
+ <g id="words"><use xlink:href="#mini"/><use xlink:href="#golf"/></g>
+ <path id="star" d="M0-19Q1-2 17 0Q1 2 0 19Q-1 2-17 0Q-1-2 0-19"/>
+ <ellipse id="pit" rx="4.3" ry="4.7" fill="url(#pore)"/>
+ <g id="pits"><use xlink:href="#pit"/><use xlink:href="#pit" x="13"/><use xlink:href="#pit" x="26"/><use xlink:href="#pit" x="39"/></g>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+ <g transform="translate(49 78) rotate(-3.2 370 50) skewX(-8)">
+  <path d="M99 143C319 115 520 132 722 94Q603 161 382 151Q207 142 99 143Z" fill="#082d2a" stroke="#09201e" stroke-width="15"/>
+  <path d="M99 143C319 115 520 132 722 94Q603 161 382 151Q207 142 99 143Z" fill="url(#wave)" stroke="url(#gilt)" stroke-width="6"/>
+  <path d="M233 139Q507 141 664 117Q534 150 233 139" fill="#8af5bd"/>
+  <g fill="#052521">
+   <use xlink:href="#words" stroke="#061918" stroke-width="36" y="12"/>
+   <use xlink:href="#words" stroke="url(#gilt)" stroke-width="33" y="9"/>
+   <use xlink:href="#words" stroke="#08362f" stroke-width="26" y="6"/>
+   <use xlink:href="#words" stroke="#0a2222" stroke-width="15"/>
+   <use xlink:href="#words" stroke="#04231e" stroke-width="7" y="8"/>
+  </g>
+  <use xlink:href="#mini" y="7" fill="#ac7846"/>
+  <use xlink:href="#golf" y="7" fill="#b9480b"/>
+  <use xlink:href="#mini" y="-3" fill="white"/>
+  <use xlink:href="#golf" y="-3" fill="#fffdb1"/>
+  <use xlink:href="#mini" fill="url(#pearl)"/>
+  <use xlink:href="#golf" fill="url(#gold)"/>
+  <g transform="translate(511 55) skewX(8)">
+   <path d="M0-48V-108" stroke="#062923" stroke-width="13"/>
+   <path d="M0-48V-108" stroke="#fffeda" stroke-width="5"/>
+   <path d="M3-104C35-126 59-82 97-99Q77-79 51-79Q20-92 3-72Z" fill="url(#red)" stroke="#0b3028" stroke-width="7"/>
+   <path d="M6-101C35-118 55-86 83-94Q64-86 40-96Q25-103 6-94Z" fill="#ffb45c"/>
+   <circle cy="-110" r="7" fill="#ffcf44" stroke="#0a2b22" stroke-width="4"/>
+   <circle r="53" fill="#092b26"/>
+   <circle r="49" fill="url(#ball)"/>
+   <g transform="rotate(-16)">
+    <use xlink:href="#pits" x="-14" y="0" opacity=".23"/>
+    <use xlink:href="#pits" x="-20" y="12" opacity=".43"/>
+    <use xlink:href="#pit" x="32" y="12" opacity=".42"/>
+    <use xlink:href="#pits" x="-14" y="24" opacity=".64"/>
+    <use xlink:href="#pit" x="-27" y="23" opacity=".54"/>
+    <use xlink:href="#pit" x="-20" y="34" opacity=".61"/>
+    <use xlink:href="#pit" x="-7" y="36" opacity=".68"/>
+    <use xlink:href="#pit" x="6" y="36" opacity=".63"/>
+    <use xlink:href="#pit" x="19" y="34" opacity=".62"/>
+    <use xlink:href="#pit" x="31" y="-12" opacity=".38"/>
+    <use xlink:href="#pit" x="38" y="0" opacity=".53"/>
+    <use xlink:href="#pit" x="-33" y="10" opacity=".32"/>
+   </g>
+  </g>
+  <path d="M7 27V14Q7 8 13 8H29M186 29V14Q186 8 192 8H204M589 9H606M670 24V11H719" fill="none" stroke="#fff" opacity=".85" stroke-width="4.5"/>
+ </g>
+ <g fill="#fffbd0" stroke="#e49e3c" stroke-width="2">
+  <use xlink:href="#star" transform="translate(93 78) scale(1.13)"/>
+  <use xlink:href="#star" transform="translate(65 56) scale(.43)"/>
+  <use xlink:href="#star" transform="translate(734 172) scale(1.2)"/>
+  <use xlink:href="#star" transform="translate(755 151) scale(.45)"/>
+ </g>
+</g></svg>

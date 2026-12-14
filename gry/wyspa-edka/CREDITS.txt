@@ -1,0 +1,29 @@
+WYSPA EDKA | EDEK ISLAND
+Gra nr 12 w serii EDEK World. Produkcja dla Bartosza i MERA Robotics, 13.12.2026.
+Projekt, kod, procedury ruchu, modele 3D otoczenia i sąsiadów, interfejs, muzyka oraz efekty przygotowane dla tej gry w sesji Wyspa Edka w Codex. Brak wbudowanych reklam i zewnętrznych usług wykonawczych.
+Edek, logo EDEK World oraz klient pokoi należą do projektu EDEK World / kanał Edek. Użyte na zlecenie właściciela. Bez udzielania licencji na dalszą dystrybucję postaci. Wzorzec postaci z kanal-edek/edek3d/edek_model.py (twarz pusta, otwarta ramka i belka LED) i ruchy.py, z napisami modelu z czcionki Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1). W grze tylko geometria napisu. Warsztat Blender 5.3, eksport glTF.
+Głos Edka z ElevenLabs, model eleven_v3, głos projektu kanal-edek. PL start i finał z nagrań edek3d (s2_grawitacja/glos/start.wav, 06_zgadywanka/glos/odp1.wav). Pozostałe wypowiedzi wyprodukowano dla Wyspy Edka. W grze lokalne pliki audio. Prawa do nagrań według warunków konta projektu, https://elevenlabs.io/terms-of-use
+Fonty Lilita One (Juan Montoreano) oraz Nunito (Nunito Project Authors), SIL Open Font License 1.1. Lokalne pliki i licencje platformy w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Biblioteka three.js 0.180.0 z GLTFLoader i SkeletonUtils, MIT. https://github.com/mrdoob/three.js
+Narzędzia kompilacji i testów nie są dołączone do gry.
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

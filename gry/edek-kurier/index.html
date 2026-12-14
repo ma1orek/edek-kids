@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl" data-ew-game="edek-kurier">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0c2032">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="ui.css">
+<title>Edek Kurier | EDEK World</title>
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=d44b42e6c49d"></script>
+<script defer src="jak-grac.js?v=14" data-ew-help="edek-kurier"></script>
+</head>
+<body>
+<canvas id="scene"></canvas><div id="vignette"></div>
+<div id="load"><img src="/ew/word.webp" alt="EDEK World"><div class="bar"></div><span id="status"></span></div>
+<main id="menu" hidden>
+<header><img src="/ew/word.webp" alt="EDEK World"><nav><button id="lang"></button><button id="sound"></button><button id="help">?</button></nav></header>
+<section id="title">
+<h1><b>EDEK</b><em id="brand">KURIER</em></h1>
+<div id="actions">
+<div id="ticket"><span id="ticketlabel"></span><b id="mileage">EW-19</b><div class="barcode"></div></div>
+<div id="picker"><button id="less"></button><div><small id="level"></small><strong id="route"></strong><span id="steps"></span></div><button id="more"></button></div>
+<button id="play" class="sun"></button>
+<button id="online" class="aqua"></button>
+</div></section>
+</main>
+<main id="game" hidden>
+<div id="sorting"><span id="part"></span><button id="scan"></button><div class="gate"><i></i></div></div>
+<div id="job" class="dark"><div id="arrow"></div><div><small id="task"></small><strong id="where"></strong></div><span id="meters"></span></div>
+<div id="top"><div class="dark" id="clock"><span id="parcelCount"></span><strong id="seconds"></strong></div><button id="pause"></button></div>
+<div id="labels"></div><div id="news"></div>
+<div id="mapBox" class="dark"><canvas id="map" width="270" height="270"></canvas><div id="speed"></div></div>
+<div id="guide"></div><div id="board"></div>
+<div id="tools"><button id="camera"></button><button id="tow"></button></div>
+<div id="steering"><button id="left"></button><button id="right"></button></div>
+<div id="pedals"><button id="reverse"></button><button id="gas"></button></div>
+<button id="use"></button>
+</main>
+<main id="veil" hidden><section id="card"></section></main>
+<div id="caption" role="status" hidden></div>
+<div id="shutter"></div>
+<script src="game.js"></script>
+</body></html>

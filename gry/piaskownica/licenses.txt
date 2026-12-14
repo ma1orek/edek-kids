@@ -1,0 +1,59 @@
+EDEK World 09 • Piaskownica / Sandcastle Bay
+Projekt, kod, dźwięki syntetyczne, animacja, modele plaży i narzędzi wykonane na zamówienie Bartosza do EDEK World w sesji Codex. Materiały własne projektu.
+Edek, logo EDEK World i edek-party.js: EDEK World, materiały projektu udostępnione przez właściciela. Model z edek_model.py i ruchy.py, z napisem EDEK z Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1).
+Lilita One i Nunito: SIL Open Font License 1.1. Kopie w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Coast Sand 01 • Rob Tuytel https://polyhaven.com/a/coast_sand_01 (barwa, normalne OpenGL i szorstkość, konwersja do WebP)
+Qwantani Sunset (Pure Sky) • Greg Zaal i Jarod Guest https://polyhaven.com/a/qwantani_sunset_puresky (HDR 1k)
+Materiały obu zestawów na licencji CC0 https://polyhaven.com/license
+Blender 5.3 (produkcja), esbuild (pakowanie).
+Głos Edka PL i EN z ElevenLabs eleven_v3, projekt kanal-edek. Brawo z nagrania s2_wiatr/glos/koniec.wav. Pozostałe wypowiedzi wyprodukowano dla Piaskownicy.
+
+Liternictwo Piaskownicy i Sandcastle Bay, koło ratunkowe i piktogramy narzędzi zaprojektowano do tej gry.
+
+
+three 0.187.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+fflate 0.8.4
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

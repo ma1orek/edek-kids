@@ -1,0 +1,8 @@
+MINIGOLF | EDEK World 06
+Projekt i wykonanie na zlecenie Bartosza, MERA Robotics, 2026. Gra, pola, modele mechanizmów i pracowni, animacje, materiały i dźwięk powstały w tej sesji dla EDEK World.
+Edek i ruchy bazowe, identyfikacja EDEK World, edek-party.js, /ew/word.webp oraz /ew/icon.webp należą do projektu zamawiającego. Model z edek_model.py i ruchy.py. Użycie wewnątrz EDEK World.
+Wersja z 14 grudnia wykorzystuje oryginalną otwartą ramkę „pusta” z obrot.py i pełną siatkę. Litery i ilustrację w minigolf.svg oraz profil pucharu wykonano specjalnie dla tej gry.
+Lilita One i Nunito z pakietu EDEK World. SIL Open Font License 1.1. Pełne licencje i autorzy w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Three.js 0.180.0 w tym GLTFLoader, RoomEnvironment i RoundedBoxGeometry, MIT. Pełny tekst w licenses.txt.
+Głos Edka z ElevenLabs eleven_v3, ustawienia glos3d.py. PL-cup to fragment 0 do 0,876 s z 06_zgadywanka/glos/koniec.wav. PL-start, EN-start i EN-cup nagrano do gry za zgodą zamawiającego.
+Brak zewnętrznych usług, tekstur, próbek audio i modeli innych gier w pakiecie Minigolfa.

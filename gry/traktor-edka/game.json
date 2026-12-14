@@ -1,0 +1,27 @@
+{
+  "id": "traktor-edka",
+  "title": {
+    "pl": "Traktor Edka",
+    "en": "Edek’s Tractor"
+  },
+  "description": {
+    "pl": "Pomóż Edkowi skosić pszenicę, posadzić i podlać marchewki, nakarmić zwierzęta i zebrać jajka.",
+    "en": "Help Edek harvest wheat, plant and water carrots, feed the animals and collect eggs."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 3500,
+  "accent": "#f6ac18",
+  "icon": "🚜",
+  "players": 4,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

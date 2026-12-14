@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl" data-ew-game="piaskownica"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#26bdf4">
+<title>Piaskownica | EDEK World</title><link rel="icon" href="kolo.svg">
+<link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><link rel="stylesheet" href="bay.css?v=8.2"><link rel="stylesheet" href="piasek.css?v=8.2">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=d44b42e6c49d"></script>
+<script defer src="jak-grac.js?v=14" data-ew-help="piaskownica"></script>
+</head>
+<body>
+<canvas id="island"></canvas>
+<section id="loading" role="status"><img src="/ew/word.webp" alt="EDEK World"><div class="loader"><img src="kolo.svg" alt=""></div></section>
+<main id="menu" hidden>
+ <button id="how">?</button>
+ <div id="flags"><button id="lang"></button><button id="sfx"></button></div>
+ <h1><img alt="" draggable="false"></h1>
+ <nav><button id="solo" class="sun"></button><button id="online" class="sea"></button><button id="free"></button></nav>
+</main>
+<main id="game" hidden>
+ <div id="peers"></div>
+ <div id="top">
+  <button id="pause"></button>
+  <div id="task" role="button" tabindex="0"><span></span><b></b></div>
+  <button id="sound"></button>
+ </div>
+ <div id="float"></div>
+ <div id="toolbar"></div>
+ <div id="view"><button id="pov"></button><button id="left"></button><button id="zoom"></button><button id="right"></button></div>
+ <div id="toast" role="status" hidden></div>
+</main>
+<section id="shade" hidden><article role="dialog" aria-modal="true" aria-labelledby="modal-heading"></article></section>
+<button hidden id="voice-retry"></button>
+<script src="piasek.js?v=8.2"></script>
+</body></html>

@@ -2,6 +2,16 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "edek-miasto": [4,"EDEK Miasto","Edek City"],
+    "traktor-edka": [4,"Traktor Edka","Edek’s Tractor"],
+    "minigolf": [4,"Minigolf","Minigolf"],
+    "pociag-donikad": [4,"Pociąg donikąd","Runaway Railway"],
+    "edek-party": [4,"EDEK Party","EDEK Party"],
+    "piaskownica": [4,"Piaskownica","Sandcastle Bay"],
+    "dobranoc-edku": [2,"Dobranoc Edku","Goodnight Edek"],
+    "wyspa-edka": [4,"Wyspa Edka","Edek Island"],
+    "edek-kurier": [4,"Edek Kurier","Edek Express"],
+    "edek-lampiony": [4,"Szlak lampionów","Lantern Trail"],
     'ubieramy-edka': [4, 'Ubieramy Edka', 'Dress Up Edek'],
     'edek-parkour': [4, 'EDEK Parkour', 'Edek Parkour'],
     'kto-tak-robi': [2, 'Kto tak robi?', 'What Makes That Sound?'],

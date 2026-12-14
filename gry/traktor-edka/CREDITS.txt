@@ -1,0 +1,22 @@
+TRAKTOR EDKA | EDEK’S TRACTOR
+EDEK World • 03 • 2026
+
+Edek, logo i głos / Edek, logo and voice
+Bartosz i zespół EDEK World, kanał Edek. Materiały własne projektu.
+Original EDEK World project assets, used with the project owner's permission.
+Model Edka z edek3d/edek_model.py i ruchy.py. Otwarta ramka i belka LED wg EDEK_02.
+Logo gry / Game title artwork, Lilita One and original farm artwork.
+Polskie „Brawo!” pochodzi z pierwszego odcinka o liczeniu.
+Nagrania Edka / Edek voice recordings, ElevenLabs eleven_v3, PL + EN.
+Voice files for local playback only. No voice service connection during play.
+
+Kod gry, modele farmy, oprawa, muzyka i efekty dźwiękowe
+Original game code, farm models, visuals, music and sound effects
+Projekt Traktor Edka dla EDEK World, wykonany z pomocą Codex.
+Blender 5.3, Three.js, Web Audio. Brak zapożyczonych modeli z innych gier.
+
+Biblioteki / Libraries
+Three.js, including GLTFLoader, and fflate, MIT. Full notices in licenses.txt.
+Lilita One and Nunito, SIL Open Font License 1.1.
+Shared fonts and copyright notices in /fonts/lilita-one-LICENSE.txt and /fonts/nunito-LICENSE.txt.
+Logo /ew/word.webp, icon /ew/icon.webp and client /js/edek-party.js supplied by EDEK World.

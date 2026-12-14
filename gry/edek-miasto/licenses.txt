@@ -1,0 +1,34 @@
+# EDEK Miasto | EDEK World 02
+
+Oryginalny projekt, kod, modele miasta, pojazdy, odzież, generowane materiały i dźwięk opracowane dla Bartosza i MERA Robotics w tym zadaniu. Brak zapożyczeń scen lub postaci z innych gier.
+
+Model Edka, ruchy i znak EDEK World pochodzą z projektu właściciela. Materiały bazowe przygotował zespół EDEK. Źródła lokalne kanal-edek/edek3d/edek_model.py i ruchy.py oraz /ew/word.webp i /ew/globe.webp. Sygnał muzyczny i animacja startowa przygotowane w ramach gry 02. Użycie wewnątrz EDEK World zgodnie ze zleceniem. Pokoje i emotki pochodzą z /js/edek-party.js.
+
+Lilita One i Nunito z /fonts/, SIL OFL 1.1. Teksty licencji /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt. Poppins ExtraBold (Indian Type Foundry, SIL OFL 1.1) z zasobów kanal-edek/czcionki, wykorzystany do geometrii napisów. Bez dystrybucji pliku Poppins.
+
+Three.js r187 z GLTFLoader, SkeletonUtils i zależnościami przykładów. Licencja MIT poniżej w pliku licenses.txt gry.
+
+Głos Edka w PL i EN pochodzi z ElevenLabs, ustawienia kanal-edek/edek3d/glos3d.py. Piętnaście nowych nagrań w pamięci podręcznej projektu. Wykorzystano również fragment odcinki/06_zgadywanka/glos/odp1.wav. Nagrania lokalne, bez usługi TTS w grze.
+
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

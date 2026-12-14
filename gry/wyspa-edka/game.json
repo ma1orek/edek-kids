@@ -1,0 +1,27 @@
+{
+  "id": "wyspa-edka",
+  "title": {
+    "pl": "Wyspa Edka",
+    "en": "Edek Island"
+  },
+  "description": {
+    "pl": "Odwiedź Polę, łów ryby, łap owady i urządzaj domek. Wypełnij muzeum razem ze znajomymi.",
+    "en": "Meet Pola, go fishing, catch bugs and decorate a cottage. Fill the island museum with your friends."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 150,
+  "accent": "#23BBA4",
+  "icon": "🏝️",
+  "players": 4,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

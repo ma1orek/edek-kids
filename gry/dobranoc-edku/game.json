@@ -1,0 +1,7 @@
+{
+ "id":"dobranoc-edku",
+ "title":{"pl":"Dobranoc Edku","en":"Goodnight Edek"},
+ "description":{"pl":"Umyj ząbki królikowi i kotkowi, wybierz piżamę dla Edka i otul całą trójkę. Zgaś lampkę i posłuchaj kołysanki.","en":"Brush Bunny’s and Kitten’s teeth, pick Edek’s pajamas and tuck everyone in. Turn off the lamp and listen to a lullaby."},
+ "category":{"pl":"Dla maluchów","en":"For little ones"},
+ "unit":{"pl":"gwiazdki","en":"stars"},"target":5,"players":2,"accent":"#8466db","icon":"🌙"
+}

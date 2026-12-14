@@ -1,0 +1,23 @@
+{
+  "id": "pociag-donikad",
+  "title": {
+    "pl": "Pociąg donikąd",
+    "en": "Runaway Railway"
+  },
+  "description": {
+    "pl": "Zbuduj mosty, wydrąż tunele i ułóż tory, zanim rozpędzony parowóz dojedzie do luki. Samodzielnie lub z załogą!",
+    "en": "Build bridges, dig tunnels and lay rails before the steam train catches up. Play solo or with a crew!"
+  },
+  "category": {
+    "pl": "Współpraca",
+    "en": "Co-op"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1300,
+  "accent": "#ffbf37",
+  "icon": "🚂",
+  "players": 4
+}

@@ -1,0 +1,23 @@
+{
+  "id": "minigolf",
+  "title": {
+    "pl": "Minigolf",
+    "en": "Minigolf"
+  },
+  "description": {
+    "pl": "Dziewięć pól w pracowni Edka. Odbij piłkę od bandy, omiń wirniki i zdobądź puchar Edka.",
+    "en": "Nine workshop holes. Bank shots off the rails, dodge the spinners and win Edek’s cup."
+  },
+  "category": {
+    "pl": "Sport",
+    "en": "Sports"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2100,
+  "players": 4,
+  "accent": "#175a4f",
+  "icon": "⛳"
+}

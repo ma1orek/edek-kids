@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl" data-ew-game="traktor-edka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Traktor Edka | EDEK World</title>
+<meta name="theme-color" content="#83d9ff">
+<meta name="description" content="Skoś pszenicę, posadź marchewki i nakarm zwierzęta z Edkiem. Graj samodzielnie lub razem ze znajomymi.">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="preload" href="/ew/word.webp" as="image">
+<link rel="stylesheet" href="farm.css?v=slonce8">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#boot"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=d44b42e6c49d"></script>
+<script defer src="jak-grac.js?v=14" data-ew-help="traktor-edka"></script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="skyline"></div>
+<div id="home" hidden>
+ <section id="title">
+  <img src="/ew/word.webp" alt="EDEK World" id="logo">
+  <h1><picture><source id="badgePort" media="(max-aspect-ratio: 7/10)"><img id="badge" alt="Traktor Edka"></picture></h1>
+ </section>
+ <div id="actions" class="fascia"><button id="solo" class="pill primary"></button><span aria-hidden="true" class="sunflower"><i></i></span><button id="net" class="pill blue" data-room-ui></button></div>
+</div>
+<div id="hud" hidden>
+ <div id="quest" class="fascia"><div id="taskIcon"></div><div id="goal"><div id="task"></div><div id="meter"><div id="fill"></div></div></div><div id="tally"></div></div>
+ <div id="phase"></div><div id="gifts"></div>
+ <button id="wheel"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" stroke="#284966" fill="#97dfff37" stroke-width="10"/><circle cx="50" cy="50" r="45" stroke="#93dafa" fill="none" stroke-width="1.5"/><path d="M7 43L46 46L49 91H54L55 46L93 43" stroke="#325977" stroke-width="9" stroke-linejoin="round" fill="none"/><path d="M6 42L50 47L94 42M50 50V93" stroke="#9bddff" stroke-width="3"/><circle cx="50" cy="50" r="16" stroke="#fff4cc" fill="#16a657" stroke-width="3"/><path d="M44 56L50 42L56 56" stroke="#ffffff" stroke-width="3" fill="none"/><path d="M46 6H54" stroke="#ffbe1c" stroke-width="8"/></svg></button><button id="lens"></button><div id="advice"></div><div id="path"></div><div id="pins"></div><div id="labels"></div><div id="toast" role="status"></div>
+</div>
+<nav id="tools" hidden><button id="lang"></button><button id="sound"></button><button id="help">?</button><button id="pause"></button></nav>
+<button id="retryVoice" hidden></button>
+<section id="popup" hidden><article id="card"></article></section>
+<div id="boot"><img src="/ew/word.webp" alt="EDEK World"><div class="loader"></div></div>
+<script src="game.js?v=slonce8"></script>
+</body></html>

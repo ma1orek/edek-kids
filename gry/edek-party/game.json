@@ -1,0 +1,5 @@
+{
+ "id":"edek-party","title":{"pl":"EDEK Party","en":"EDEK Party"},
+ "description":{"pl":"Cztery losowe rundy, pięć aren i jedno podium. Zagraj z Edkiem na kanapie lub online!","en":"Four random rounds, five arenas and one podium. Play with Edek on the couch or online!"},
+ "category":{"pl":"Towarzyskie","en":"Party"},"unit":{"pl":"pkt","en":"pts"},"target":280,"accent":"#ff386a","icon":"🏆","players":4
+}

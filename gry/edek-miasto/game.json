@@ -1,0 +1,23 @@
+{
+  "id": "edek-miasto",
+  "title": {
+    "pl": "EDEK Miasto",
+    "en": "Edek City"
+  },
+  "description": {
+    "pl": "Spotkaj znajomych na rynku, wybierz strój, ścigaj się gokartem i wyruszcie razem do kolejnej gry.",
+    "en": "Meet friends in the square, pick an outfit, race a kart and head to the next game together."
+  },
+  "category": {
+    "pl": "Przygoda",
+    "en": "Adventure"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "accent": "#bf3e29",
+  "icon": "🏙️",
+  "players": 4
+}

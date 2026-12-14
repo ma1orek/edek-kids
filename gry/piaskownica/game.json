@@ -1,0 +1,5 @@
+{
+ "id":"piaskownica","title":{"pl":"Piaskownica","en":"Sandcastle Bay"},
+ "description":{"pl":"Wykop kanał dla kaczuszki, ulep babki i zbuduj zamki razem z Edkiem.","en":"Dig a stream for the duckling, make sand cakes and build castles with Edek."},
+ "category":{"pl":"Budowanie","en":"Building"},"unit":{"pl":"pkt","en":"pts"},"target":300,"accent":"#00b8dc","players":4,"icon":"🏖️"
+}

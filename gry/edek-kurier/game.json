@@ -1,0 +1,11 @@
+{
+ "id":"edek-kurier",
+ "title":{"pl":"Edek Kurier","en":"Edek Express"},
+ "description":{"pl":"Prowadź furgonetkę Edka po deszczu. Zaparkuj przy witrynie i zanieś paczkę do drzwi. Ścigaj się z przyjaciółmi na trzech trasach.","en":"Drive Edek’s van through rain-soaked streets, park by the shop and carry the parcel to the door. Race your friends on three routes."},
+ "category":{"pl":"Symulacja","en":"Simulation"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":1400,
+ "accent":"#ffbd27",
+ "icon":"📦",
+ "players":4
+}

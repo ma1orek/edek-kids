@@ -2,6 +2,16 @@
 // „Jak grać?” i opisie gry w katalogu.
 (() => {
  const rules={
+ "edek-miasto":[["tap","Ruszaj drążkiem. Dotknij bursztynowego przycisku na przystanku.","Use the stick to move. Tap the amber button at a stop."],["keys","Poruszaj się klawiszami WASD. Naciśnij E przy drzwiach.","Move with WASD. Press E at a door."],["star","Przesuń palcem po ulicy, żeby rozejrzeć się po mieście.","Swipe across the street to look around town."]],
+ "traktor-edka":[["tap","Dotknij znaku na polu, potem obracaj kierownicę.","Tap a field marker, then turn the wheel."],["keys","Jedź strzałkami. Spacja wybiera najbliższy cel.","Drive with the arrows. Space picks the nearest task."],["star","Wciśnij C, żeby zobaczyć pole z innej strony.","Press C to see the field from another angle."]],
+ "minigolf":[["tap","Odciągnij piłkę do tyłu i wyceluj w dołek.","Pull back on the ball and aim for the cup."],["keys","Celuj strzałkami w bok. Ustaw siłę strzałkami w górę i w dół. Uderz spacją.","Aim with Left and Right. Set power with Up and Down. Press Space to putt."],["star","Spróbuj odbić piłkę od bandy, żeby ominąć przeszkodę.","Bounce off the side to get around a tricky obstacle."]],
+ "pociag-donikad":[["tap","Dotknij znaku tam, gdzie brakuje torów, mostu lub tunelu.","Tap the sign where the track, bridge or tunnel is missing."],["keys","Klawisz 1 wybiera tory, 2 most, a 3 tunel.","Press 1 for track, 2 for a bridge or 3 for a tunnel."],["star","Zacznij od przerwy najbliżej lokomotywy.","Fix the gap closest to the engine first."]],
+ "edek-party":[["tap","W pierwszej zabawie z kwiatem dotknij sceny, gdy pąk rozkwitnie na zielono.","In the flower game, tap the stage when the bud blooms green."],["keys","Spacją skacz i łap rytm. Strzałkami utrzymuj równowagę.","Jump and keep the beat with Space. Balance with the arrows."],["star","Każdy gra do końca. Cztery rundy wyłonią zwycięzcę.","Everyone plays all four rounds. The highest total wins."]],
+ "piaskownica":[["tap","Przesuwaj palcem po piasku, żeby kopać. Dotknij miejsca na babkę.","Drag through the sand to dig. Tap to place a sand mould."],["keys","Wybierz narzędzie klawiszami od 1 do 5. Przeciągnij myszą.","Pick a tool with keys 1 to 5. Drag with the mouse."],["star","Wykop fosę i wlej do niej wodę.","Dig a moat and fill it with water."]],
+ "dobranoc-edku":[["tap","Potrzyj każdy ząbek dwa razy. Dopasuj misia do serduszka.","Brush each tooth twice. Match teddy to the heart."],["keys","Wybieraj strzałkami. Potwierdzaj spacją lub klawiszem Enter.","Choose with the arrows. Press Space or Enter to confirm."],["star","Pociągnij kołdrę w górę, a potem zgaś lampkę.","Pull up the blanket and turn off the light."]],
+ "wyspa-edka":[["tap","Dotknij miejsca na wyspie. Przy wodzie użyj przycisku akcji.","Tap a spot on the island. Use the action button by the water."],["keys","Chodź strzałkami. Spacją zarzuć wędkę lub zacznij rozmowę.","Move with the arrows. Press Space to fish or chat."],["star","Zajrzyj do torby i sprawdź swój album.","Open the bag to see your collection."]],
+ "edek-kurier":[["tap","Użyj przycisku akcji przy paczce. Prawy pedał rusza autem.","Tap the action button by the parcel. Use the right pedal to drive."],["keys","Jedź klawiszami WASD. Naciśnij E, żeby zeskanować lub oddać paczkę.","Drive with WASD. Press E to scan or hand over the parcel."],["star","Zatrzymaj auto i wysiądź przy celu.","Stop and get out at the destination."]],
+ "edek-lampiony":[["tap","Prowadź łódkę palcem po wodzie. Zapalaj lampiony w rytm melodii.","Drag across the water to steer. Light the lanterns to the tune."],["keys","Steruj strzałkami. Spacja zapala lampion. Q powtarza melodię.","Steer with the arrows. Space lights a lantern. Q replays the tune."],["star","Najpierw posłuchaj całej melodii. Potem powtórz kolejność świateł.","Listen to the whole tune first. Then repeat the lights in order."]],
  "ubieramy-edka":[["tap","Znajdź taki sam obrazek i dotknij go!","Tap the matching picture!"],["duo","Zbierz 9 gwiazdek. Online zbieracie je razem!","Collect 9 stars. Online, you collect them together!"],["tap","W garderobie przeciągnij ubranie na Edka.","In the wardrobe, drag an outfit onto Edek."],["keys","1-6 wybiera, strzałki obracają, spacja włącza taniec.","1-6 to pick, arrows to turn, space to dance."]],
  "edek-parkour":[["keys","Użyj strzałek, WASD lub drążka. Dobiegnij do klucza w 3 minuty.","Use arrows, WASD or the stick. Reach the key in 3 minutes."],["keys","Spacja lub Skok. Po chwycie skocz ponownie. Bęben wybija wyżej.","Press Space or tap Jump. Jump again to climb. Drums launch you higher."],["star","Zbieraj gwiazdy. Wygraj na czas! Masz 20 s od mety lidera.","Collect stars. Fastest wins! Finish within 20 s of the leader."]],
  "kto-tak-robi":[["tap","Dotknij zabawki, którą słyszysz.","Tap the toy that makes the sound."],["duo","Dwie gwiazdki za pierwszym razem. Jedna po pomyłce.","Two stars on your first try. One if you try again."],["duo","Online zgadujecie razem. Na jednym ekranie gracie na zmianę.","Guess together online. Take turns on one screen."]],
@@ -75,6 +85,14 @@
   const pane=dialog.querySelector(".guide-detail")
   pane.innerHTML='<div class="guide-info"><div class="guide-left"><div class="guide-preview"><video muted loop playsinline controls preload="none"'+(poster?' poster="'+poster+'"':"")+(src?' src="'+src+'"':"")+'></video></div></div><div class="guide-tips"><h3></h3><ul>'+list+'</ul></div></div><div class="guide-actions"></div>'
   if(title)pane.querySelector("h3").append(...Array.from(title.childNodes,n=>n.cloneNode(true)))
+  if(slug!=="sciana-nadchodzi"){
+   const tour=document.createElement("a")
+   tour.className="guide-switch"
+   tour.style.cssText="margin-top:10px;width:100%;text-decoration:none"
+   tour.href="/gry/"+slug+"/prezentacja/"+(lang()==="en"?"en/":"")
+   tour.innerHTML=icon("play")+both("Poznaj grę","Explore the game")
+   pane.querySelector(".guide-left").append(tour)
+  }
   const actions=pane.querySelector(".guide-actions")
   if(online){const a=online.cloneNode(true);actions.append(a)}
   if(start){

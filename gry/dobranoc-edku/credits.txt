@@ -1,0 +1,6 @@
+Dobranoc Edku / Goodnight Edek | EDEK World | 2026
+Edek, logo Edek World, klient EdekParty i zasoby marki należą do projektu Bartosza. Model postaci z edek3d/edek_model.py i ruchy.py dostarczonych w projekcie. Napis na obudowie wg modelu, Poppins ExtraBold, SIL OFL.
+Kod gry, modele otoczenia, zwierzęta, materiały, strój, animacja, ikony, dźwięki i kompozycja kołysanki powstały dla tej gry w sesji Codex. Brak zapożyczonych modeli, nagrań lub tekstur. Kwestie Edka, ElevenLabs eleven_v3, głos projektu kanal-edek. PL 8-9 z odcinka s3_spimy (nawyki i koniec), pozostałe nagrane do gry.
+Three.js oraz fflate na licencji MIT, patrz licenses.txt.
+Kroje z lokalnej platformy: Lilita One, Nunito, SIL Open Font License 1.1. Tekst licencji w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Liternictwo tytułu według znaku EDEK Kids. Własny układ glifów Montserrat Black z zasobów platformy. Interfejs Baloo 2 i Nunito. Montserrat i Baloo 2 na licencji SIL OFL 1.1. Licencja Baloo 2 w /fonts/baloo-2-LICENSE.txt.

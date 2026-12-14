@@ -1,0 +1,30 @@
+{
+  "id": "ubieramy-edka",
+  "title": {
+    "pl": "Ubieramy Edka",
+    "en": "Dress Up Edek"
+  },
+  "description": {
+    "pl": "Połącz w pary ubrania, wymyśl własny strój i zatańcz z Edkiem na wybiegu. W pokoju zbierajcie gwiazdki razem!",
+    "en": "Match the pieces, create a costume and dance on stage. Play online to earn stars together!"
+  },
+  "category": {
+    "pl": "Dla najmłodszych",
+    "en": "Little ones"
+  },
+  "unit": {
+    "pl": "gwiazdki",
+    "en": "stars"
+  },
+  "target": 9,
+  "accent": "#ff3976",
+  "players": 4,
+  "online": {
+    "min": 2,
+    "max": 4
+  },
+  "local": {
+    "min": 1,
+    "max": 2
+  }
+}

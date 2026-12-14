@@ -4,7 +4,7 @@
 // (serwer pokoi w Cloudflare). Tryb wynika z adresu w <meta name="ew-party">: inny host niż strona = internet.
 // Bez czatu. Nick tworzy się wyłącznie z dwóch słów z listy.
 if(window.EdekParty)return
-const games={"turbo-gol":[2,"Turbo Gol","Turbo Goal"],"kolorowy-szal":[2,"Kolorowy Szał","Colour Rush"],"wyspy-przyjazni":[2,"Wyspy Przyjaźni","Friendship Islands"],"kanapa":[2,"Wnosimy razem!","Carry Crew!"],"balonowe-sumo":[4,"Balonowe sumo","Bubble Bump"],"edek-geo":[2,"EDEK Geo 2.0","EDEK Geo 2.0"],"sciana-nadchodzi":[2,"Ściana nadchodzi!","Strike a Pose!"],"quiz-edka":[4,"Wielki quiz Edka","Edek’s Big Quiz"],"wodna-arena":[4,"Wodna arena","Splash Squad"],"edek-stars":[4,"Edek Stars","Edek Stars"],"robot-rush":[4,"Mayhem Dash","Mayhem Dash"],"turbo-deska":[2,"Turbo Deska","Turbo Board"],"turbo-wozek":[2,"Turbo Wózek","Turbo Cart"],"kontra-ges":[2,"Edek kontra Gęś","Edek vs Goose"],"podloga-to-lawa":[2,"Podłoga to lawa","The Floor Is Lava"],"mega-magnes":[2,"Mega Magnes","Mega Magnet"],"bar-mleczny":[2,"Bar mleczny Edka","Edek’s Polish Diner"],"noc-w-muzeum":[4,"Noc w muzeum","Museum After Dark"],"lody-gigant":[4,"Lody Gigant","Mega Scoops"],"glebia":[4,"Ocean Światła","Ocean of Light"],"fryzjer-edek":[4,"Edek fryzjer","Edek’s Salon"],"mega-myjnia":[4,"Mega Myjnia","Super Wash"],"na-rybach":[4,"Edek na rybach","Fishing with Edek"],"rozmontuj-edka":[4,"Edek w rozsypce","Edek Goes to Pieces"],"edek-rush":[4,"Edek Rush","Edek Rush"],"pod-ziemia":[4,"Edek pod ziemią","Edek Digs Deep"],"szachy-edka":[2,"Szachy Edka","Edek Chess"],"ping-pong-edka":[2,"Ping-pong Edka","Edek's Table Tennis"],"turbo-basket":[2,"Turbo Basket","Turbo Basket"],"mistrz-wiezy":[4,"Mistrz Wieży","Tower Master"],"cymbergaj-edka":[2,"Cymbergaj Edka","Edek's Air Hockey"],"warcaby-edka":[2,"Warcaby Edka","Edek’s Checkers"],"edek-na-linie":[4,"Edek na linie","Edek on a Line"],"neon-drift":[4,"NEON Drift","NEON Drift"],"magiczna-kolorowanka":[4,"Magiczna kolorowanka","Magic Colours"],"wielka-zjezdzalnia":[4,"Wielka Zjeżdżalnia","Mega Slide"],"klocki-3d-edka":[4,"Klocki 3D Edka","Edek Bricks"],"wesole-cyferki":[2,"Wesołe cyferki","Happy Numbers"],"ogrodek-edka":[4,"Ogródek Edka","Edek’s Garden"],"zwierzakowo":[2,"Zwierzakowo","Pet Town"],"edek-mowi":[2,"Edek mówi","Edek Says"],"tajny-rysunek":[2,"Tajny Rysunek","Secret Sketch"],"pociag-kolorow":[2,"Pociąg kolorów","Colour Train"],"domki-edka":[4,"Domki Edka","Edek’s Playhouses"],"edek-szczyt":[4,"EDEK Szczyt","Edek Summit"],"skarby-edka":[4,"Skarby Edka","Treasure Hunt"],"magiczne-ksztalty":[2,"Magiczne kształty","Magic Shapes"],"galaretkowe-edki":[4,"Galaretkowe Edki","Jelly Eds"],"edek-band":[4,"EDEK Band","EDEK Band"],"edek-kart":[4,"EDEK Kart","EDEK Kart"],"moje-zoo":[4,"Moje Zoo","My Zoo"],"turbo-snieg":[4,"Turbo Śnieg","Turbo Snow"],"kto-tak-robi":[2,"Kto tak robi?","What Makes That Sound?"],"edek-parkour":[4,"EDEK Parkour","Edek Parkour"],"ubieramy-edka":[4,"Ubieramy Edka","Dress Up Edek"],"edek-miasto":[4,"EDEK Miasto","Edek City"],"traktor-edka":[4,"Traktor Edka","Edek’s Tractor"],"minigolf":[4,"Minigolf","Minigolf"],"pociag-donikad":[4,"Pociąg donikąd","Runaway Railway"],"edek-party":[4,"EDEK Party","EDEK Party"],"piaskownica":[4,"Piaskownica","Sandcastle Bay"],"dobranoc-edku":[2,"Dobranoc Edku","Goodnight Edek"],"wyspa-edka":[4,"Wyspa Edka","Edek Island"],"edek-kurier":[4,"Edek Kurier","Edek Express"],"edek-lampiony":[4,"Szlak lampionów","Lantern Trail"]}
+const games={"turbo-gol":[2,"Turbo Gol","Turbo Goal"],"kolorowy-szal":[2,"Kolorowy Szał","Colour Rush"],"wyspy-przyjazni":[2,"Wyspy Przyjaźni","Friendship Islands"],"kanapa":[2,"Wnosimy razem!","Carry Crew!"],"balonowe-sumo":[4,"Balonowe sumo","Bubble Bump"],"edek-geo":[2,"EDEK Geo 2.0","EDEK Geo 2.0"],"sciana-nadchodzi":[2,"Ściana nadchodzi!","Strike a Pose!"],"quiz-edka":[4,"Wielki quiz Edka","Edek’s Big Quiz"],"wodna-arena":[4,"Wodna arena","Splash Squad"],"edek-stars":[4,"Edek Stars","Edek Stars"],"robot-rush":[4,"Mayhem Dash","Mayhem Dash"],"turbo-deska":[2,"Turbo Deska","Turbo Board"],"turbo-wozek":[2,"Turbo Wózek","Turbo Cart"],"kontra-ges":[2,"Edek kontra Gęś","Edek vs Goose"],"podloga-to-lawa":[2,"Podłoga to lawa","The Floor Is Lava"],"mega-magnes":[2,"Mega Magnes","Mega Magnet"],"bar-mleczny":[2,"Bar mleczny Edka","Edek’s Polish Diner"],"noc-w-muzeum":[4,"Noc w muzeum","Museum After Dark"],"lody-gigant":[4,"Lody Gigant","Mega Scoops"],"glebia":[4,"Ocean Światła","Ocean of Light"],"fryzjer-edek":[4,"Edek fryzjer","Edek’s Salon"],"mega-myjnia":[4,"Mega Myjnia","Super Wash"],"na-rybach":[4,"Edek na rybach","Fishing with Edek"],"rozmontuj-edka":[4,"Edek w rozsypce","Edek Goes to Pieces"],"edek-rush":[4,"Edek Rush","Edek Rush"],"pod-ziemia":[4,"Edek pod ziemią","Edek Digs Deep"],"ping-pong-edka":[2,"Ping-pong Edka","Edek's Table Tennis"],"szachy-edka":[2,"Szachy Edka","Edek Chess"],"turbo-basket":[2,"Turbo Basket","Turbo Basket"],"mistrz-wiezy":[4,"Mistrz Wieży","Tower Master"],"cymbergaj-edka":[2,"Cymbergaj Edka","Edek's Air Hockey"],"warcaby-edka":[2,"Warcaby Edka","Edek’s Checkers"],"edek-na-linie":[4,"Edek na linie","Edek on a Line"],"neon-drift":[4,"NEON Drift","NEON Drift"],"wielka-zjezdzalnia":[4,"Wielka Zjeżdżalnia","Mega Slide"],"magiczna-kolorowanka":[4,"Magiczna kolorowanka","Magic Colours"],"klocki-3d-edka":[4,"Klocki 3D Edka","Edek Bricks"],"wesole-cyferki":[2,"Wesołe cyferki","Happy Numbers"],"ogrodek-edka":[4,"Ogródek Edka","Edek’s Garden"],"zwierzakowo":[2,"Zwierzakowo","Pet Town"],"tajny-rysunek":[2,"Tajny Rysunek","Secret Sketch"],"domki-edka":[4,"Domki Edka","Edek’s Playhouses"],"edek-mowi":[2,"Edek mówi","Edek Says"],"pociag-kolorow":[2,"Pociąg kolorów","Colour Train"],"edek-szczyt":[4,"EDEK Szczyt","Edek Summit"],"skarby-edka":[4,"Skarby Edka","Treasure Hunt"],"magiczne-ksztalty":[2,"Magiczne kształty","Magic Shapes"],"edek-kart":[4,"EDEK Kart","EDEK Kart"],"edek-band":[4,"EDEK Band","EDEK Band"],"galaretkowe-edki":[4,"Galaretkowe Edki","Jelly Eds"],"kto-tak-robi":[2,"Kto tak robi?","What Makes That Sound?"],"moje-zoo":[4,"Moje Zoo","My Zoo"],"turbo-snieg":[4,"Turbo Śnieg","Turbo Snow"],"edek-parkour":[4,"EDEK Parkour","Edek Parkour"],"ubieramy-edka":[4,"Ubieramy Edka","Dress Up Edek"],"edek-miasto":[4,"EDEK Miasto","Edek City"],"traktor-edka":[4,"Traktor Edka","Edek’s Tractor"],"minigolf":[4,"Minigolf","Minigolf"],"pociag-donikad":[4,"Pociąg donikąd","Runaway Railway"],"edek-party":[4,"EDEK Party","EDEK Party"],"piaskownica":[4,"Piaskownica","Sandcastle Bay"],"dobranoc-edku":[2,"Dobranoc Edku","Goodnight Edek"],"wyspa-edka":[4,"Wyspa Edka","Edek Island"],"edek-kurier":[4,"Edek Kurier","Edek Express"],"edek-lampiony":[4,"Szlak lampionów","Lantern Trail"]}
 const page=location.pathname.split('/')[2]
 const store=(k,v)=>{try{if(v===undefined)return sessionStorage.getItem('ew.party.'+k);if(v)sessionStorage.setItem('ew.party.'+k,v);else sessionStorage.removeItem('ew.party.'+k)}catch{}}
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem('ew.party.'+k);localStorage.setItem('ew.party.'+k,v)}catch{}}
@@ -42,8 +42,10 @@ const profile=(()=>{let p;try{p=JSON.parse(localStorage.getItem('edek.profile.v1
 const api=online&&(()=>{try{const u=new URL(endpoint,location.href);u.protocol=u.protocol==='ws:'?'http:':'https:';u.pathname=u.pathname.replace(/party$/,'profile');u.search='';return u.href}catch{return ''}})()
 const name=n=>Array.isArray(n)&&n.length===2?(pl?WORDS[0][n[0]]+' '+WORDS[1][n[1]]:WORDS[2][n[0]]+' '+WORDS[3][n[1]]):''
 const wireNick=()=>nick.slice()
-const shownName=id=>id===state.me&&id?name(nick):name(state.nicks?.[id])
-function me(){return online?{pid:profile.pid,avatar:profile.avatar}:{}}
+const validHandle=v=>typeof v==='string'&&/^[a-zA-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż]{2,13}[0-9]{0,3}$/u.test(v)?v:''
+let handle=validHandle(keep('handle')), handleDraft=null, nameBusy=false, handleError=''
+const shownName=id=>state.handles?.[id]||(id===state.me&&id?name(nick):name(state.nicks?.[id]))
+function me(){return online?{pid:profile.pid,avatar:profile.avatar,handles:true}:{}}
 // Po 30 s wspólnej gry online prosimy serwer o wpis do historii meczów (raz na grę w pokoju).
 let together=0
 const played=new Set()
@@ -136,10 +138,18 @@ function connect(join='',game=page,again=false){
       return
     }
     if(location.hash!=='#party='+m.room)history.replaceState(null,'','#party='+m.room)
-    const nicks={},avatars={}
+    const nicks={},handles={},avatars={}
+    if(m.handles)for(const id of m.players){
+     const verified=validHandle(m.handles[id])
+     if(verified)handles[id]=verified
+    }
+    if(handles[m.me]&&handles[m.me]!==handle&&!nameBusy){
+     handle=handles[m.me]
+     keep('handle',handle)
+    }
     if(m.nicks&&typeof m.nicks==='object')for(const id of m.players)if(nickOK(m.nicks[id]))nicks[id]=Object.freeze(m.nicks[id].slice(0,2))
     if(m.avatars&&typeof m.avatars==='object')for(const id of m.players)if(Number.isInteger(m.avatars[id])&&m.avatars[id]>=0&&m.avatars[id]<848)avatars[id]=m.avatars[id]
-    update(Object.freeze({connected:true,me:m.me,host:m.host,room:m.room,players:Object.freeze(m.players.slice()),game:m.game,locked:m.locked,capacity:m.capacity,occupied:Math.max(m.players.length,Number.isInteger(m.occupied)?m.occupied:0),nicks:Object.freeze(nicks),avatars:Object.freeze(avatars),online}))
+    update(Object.freeze({connected:true,me:m.me,host:m.host,room:m.room,players:Object.freeze(m.players.slice()),game:m.game,locked:m.locked,capacity:m.capacity,occupied:Math.max(m.players.length,Number.isInteger(m.occupied)?m.occupied:0),nicks:Object.freeze(nicks),handles:Object.freeze(handles),avatars:Object.freeze(avatars),online}))
 
   }
   active.onclose=e=>{
@@ -432,7 +442,12 @@ function matchStorage(){
   if(/^\d{1,2},\d{1,2}$/.test(raw))n=raw.split(',').map(Number)
  }catch{return}
  if(!profileOK(p)||!nickOK(n)||p.fromServer)return
- const changed=profile.avatar!==p.avatar||nick.join()!==n.join()
+ const nextHandle=validHandle(keep('handle')), changedHandle=handle!==nextHandle
+ const changed=changedHandle||profile.avatar!==p.avatar||nick.join()!==n.join()
+ if(changedHandle){
+  handle=nextHandle
+  if(state.connected)send({type:'handle'})
+ }
  profile.pid=p.pid
  if(!changed)return
  if(nick.join()!==n.join()){draft=null}
@@ -440,7 +455,7 @@ function matchStorage(){
  syncNick()
 }
 window.addEventListener('storage',e=>{
- if(e.key==='ew.party.nick'||e.key==='edek.profile.v1')matchStorage()
+ if(e.key==='ew.party.handle'||e.key==='ew.party.nick'||e.key==='edek.profile.v1')matchStorage()
 })
 function syncNick(){
  sendIdentity=true;clearTimeout(nickTimer);nickTimer=setTimeout(shareIdentity,90)
@@ -452,13 +467,50 @@ function syncNick(){
  }
  const card=shadow?.querySelector('.person.self')
  if(card){
-  card.querySelector('.who strong').textContent=name(nick)
+  card.querySelector('.who strong').textContent=shownName(state.me)
   const prev=card.querySelector('.avatar'),next=avatar(profile.avatar)
   next.append(prev.querySelector('.dot'));prev.replaceWith(next)
  }
 }
-function chooseNick(next){
- if(!nickOK(next))return
+async function saveHandle(value){
+ if(!api||nameBusy)return false
+ nameBusy=true
+ handleError=''
+ const showNote=()=>{
+  const n=byId('handleStatus')
+  if(n)n.textContent=handleError||(nameBusy?t('Zapisuję…','Saving…'):'')
+  if(byId('handleSave'))byId('handleSave').disabled=nameBusy
+  if(byId('nickCustom'))byId('nickCustom').disabled=nameBusy
+ }
+ showNote()
+ try{
+  const result=await fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'handle',pid:profile.pid,value}),credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:globalThis.AbortSignal?.timeout?.(12000)})
+  if(!result.ok)throw Object.assign(Error('handle'),{status:result.status})
+  const data=await result.json()
+  if(data.handle!==value)throw Error('handle')
+  handle=value;keep('handle',handle)
+  handleDraft=null
+  if(state.connected)send({type:'handle'})
+  return true
+ }catch(e){
+  handleError=e.status===400?t('Spróbuj innego nicku.','Try another nickname.'):
+   e.status===429?t('Odczekaj 15 sekund.','Wait 15 seconds.'):
+   e.status===403?t('Po zgłoszeniach przez dobę wybieraj gotowe słowa.','Following reports, use preset words for 24 hours.'):
+   t('Nie udało się zapisać. Spróbuj za chwilę.','Could not save. Try again.')
+  if(!byId('handleStatus'))speak(handleError)
+  return false
+ }finally{nameBusy=false;showNote()}
+}
+async function chooseNick(next,confirmed=false){
+ if(!nickOK(next)||nameBusy)return
+ if(handle){
+  const question=t('Zastąpić własny nick?','Replace your nickname?')
+  const description=t('Twój nowy nick to ','Your new name will be ')+name(next)+'.'
+  if(!confirmed&&state.room)return askRoom(question,description,t('Zmień','Change'),()=>chooseNick(next,true))
+  if(!confirmed&&!confirm(question+' '+description))return
+  if(!await saveHandle(''))return
+ }
+ handleDraft=null;handleError=''
  draft=null
  const changed=nick.join()!==next.join()
  nick=next.slice()
@@ -489,7 +541,7 @@ function nickRow(){
  box.id='nickname'
  const toggle=button('',event=>{
   if(draft){hide();return}
-  draft=nick.slice();editPart=0;fill(event.detail===0)
+  draft=nick.slice();editPart=0;handleDraft=handle;handleError='';fill(event.detail===0)
   requestAnimationFrame(()=>{
    if(!box.isConnected||!modal.open)return
    const gap=box.getBoundingClientRect().top-modal.getBoundingClientRect().top
@@ -498,7 +550,7 @@ function nickRow(){
  },'nickpick')
  toggle.id='pickName'
  const info=element('span','','nick')
- info.append(element('strong',name(nick)),element('small',t('Wybierz dwa słowa','Pick two words')))
+ info.append(element('strong',handle||name(nick)),element('small',t('Zmień nick','Change name')))
  toggle.append(avatar(profile.avatar),info,icon('right'))
  toggle.setAttribute('aria-controls','nickEditor')
  const dice=action('dice',t('Losuj','Shuffle'),()=>{
@@ -514,7 +566,7 @@ function nickRow(){
  const edit=element('div','','nickedit');edit.id='nickEditor'
  box.append(row,edit)
  function hide(){
-  draft=null;fill();toggle.focus({preventScroll:true})
+  draft=null;handleDraft=null;handleError='';fill();toggle.focus({preventScroll:true})
  }
  function fill(focus=false){
   toggle.setAttribute('aria-expanded',String(!!draft));edit.hidden=!draft
@@ -546,6 +598,31 @@ function nickRow(){
   },'aqua')
   save.id='nickDone'
   actions.append(button(t('Anuluj','Cancel'),hide),save)
+  if(api){
+   const form=element('form','','nickcustom'),input=document.createElement('input')
+   input.id='nickCustom';input.maxLength=16;input.required=true
+   input.placeholder=t('Twój nick','Your nickname');input.setAttribute('aria-label',input.placeholder)
+   input.setAttribute('aria-describedby','nameRules handleStatus')
+   input.autocomplete='off';input.spellcheck=false;input.autocapitalize='off';input.setAttribute('autocorrect','off')
+   input.value=handleDraft??handle
+   const submit=button(t('Zapisz','Save'),null,'aqua')
+   submit.id='handleSave';submit.type='submit';submit.disabled=input.disabled=nameBusy
+   const rules=element('div',t('Od 2 do 13 liter i do 3 cyfr na końcu. Bez danych osobowych.','Use 2 to 13 letters and up to 3 digits at the end. No personal details.'),'nameRules')
+   rules.id='nameRules'
+   const msg=element('div',handleError,'handleStatus')
+   msg.id='handleStatus';msg.setAttribute('role','status')
+   input.oninput=()=>{handleDraft=input.value;msg.textContent=handleError=''}
+   form.onsubmit=async e=>{
+    e.preventDefault()
+    const value=input.value.normalize('NFC').trim()
+    if(!value){input.focus();return}
+    if(!await saveHandle(value))return
+    draft=null;syncNick()
+    byId('pickName')?.focus({preventScroll:true})
+   }
+   form.append(input,submit)
+   edit.append(form,rules,msg,element('div',t('lub wybierz dwa słowa','or pick two words'),'nameOr'))
+  }
   edit.append(swap,words,actions)
   const selected=words.children[draft[editPart]]
   if(focus){selected.focus({preventScroll:true});words.scrollTop=selected.offsetTop-words.offsetTop-words.clientHeight/2+22}
@@ -712,6 +789,15 @@ function roster(){
    if(id===state.host){role.prepend(icon('crown'));role.className='gold'}
    if(own)role.append(badge(t('Ty','You')))
    text.append(role,element('strong',shownName(id)||t('Gracz ','Player ')+(i+1)))
+   if(!own&&state.handles?.[id]){
+    const value=state.handles[id]
+    const flag=button(t('Zgłoś nick','Report name'),()=>{
+     askRoom(t('Zgłosić nick?','Report this name?'),t('Ukryjemy go dla wszystkich w tym pokoju. Zostaną dwa słowa.','Everyone in this room will see two preset words instead.'),t('Zgłoś','Report'),()=>{
+      if(state.handles?.[id]===value)send({type:'reportHandle',id,value})
+     })
+    },'reportName')
+    text.append(flag)
+   }
    card.append(av,text)
    if(host()&&!own)card.append(action('close',t('Usuń gracza','Remove player'),()=>{
     askRoom(t('Usunąć gracza?','Remove player?'),shownName(id)+' · '+t('Zamkniemy też wejście do pokoju.','This also locks the room.'),t('Usuń gracza','Remove'),()=>{if(host()&&state.players.includes(id))send({type:'remove',id})})
@@ -1039,6 +1125,14 @@ function mount(){
  .nick strong,.nickpart strong{overflow-wrap:anywhere}
  .nick small{font-size:13px;color:var(--sky)}
  .dice,.profile{font-size:14px;color:var(--sky);background:#162663;border:1px solid #597ac6;flex:none}
+ .who .reportName{font-weight:700;line-height:1.1;font-size:12px;min-height:32px;margin:3px auto 0;padding:4px 8px;border-radius:10px;color:#d4edff;box-shadow:none;background:#102153a6;text-decoration:underline;text-underline-offset:2px}
+ .nickedit .nickcustom{display:flex;padding:0;margin:0 0 6px;gap:8px;width:100%;background:none}
+ .nickedit .nickcustom input{font-size:16px;text-transform:none;text-align:left;letter-spacing:normal;padding:7px 10px;min-height:44px;width:0;flex:1}
+ .nickedit .nickcustom button{flex:none;padding:6px 12px}
+ .nameRules,.nameOr,.handleStatus{font-size:13px;font-weight:600;line-height:1.3;color:#d3e6ff;text-align:center}
+ .nameOr{display:flex;align-items:center;gap:9px;margin:7px 0}
+ .nameOr:before,.nameOr:after{content:'';height:1px;background:#8198d885;flex:1}
+ .handleStatus{color:#ffe478}
  .nickedit{border-radius:17px;padding:8px;background:#07164c9c;margin-top:8px}
  .nickparts,.nickwords,.nickactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
  .nickedit button{min-height:44px;font-size:15px;gap:5px;border-radius:12px;padding:4px}

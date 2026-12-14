@@ -265,3 +265,14 @@ progress::-webkit-progress-bar{background:#ffffff1a}progress::-webkit-progress-v
 
 .nav .dockid{font-size:11px;color:#ffe1a3}
 @media(max-width:700px){.nav small{font-size:10px;letter-spacing:0}.nav .dockid{font-size:9px}.convoy .nav b{font-size:14px}}
+
+/* Leave the button to return to the road entirely in view on a short screen. */
+@media(max-height:500px) and (orientation:landscape){
+ .veil article:has(#pauseAssist){padding:9px 14px;max-height:97dvh}
+ .veil article:has(#pauseAssist)>small{display:none}
+ .veil article:has(#pauseAssist) h2{margin:0 0 4px;font-size:22px}
+ .veil article:has(#pauseAssist) p{font-size:14px;line-height:1.22;margin:5px 0}
+ .veil article:has(#pauseAssist) .row{margin-top:5px}
+ .veil article:has(#pauseAssist) .row button,.veil article:has(#pauseAssist)>#close{height:44px;min-height:44px;margin-top:0;font-size:15px}
+ .veil article:has(#pauseAssist)>#close{margin-top:7px}
+}

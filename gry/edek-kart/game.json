@@ -1,0 +1,24 @@
+{
+  "id": "edek-kart",
+  "title": {
+    "pl": "EDEK Kart",
+    "en": "Edek Kart"
+  },
+  "description": {
+    "pl": "Wybierz pojazd, rozpędź się na zakręcie i przeskocz nad kanałem. Ścigaj się solo, we dwoje na jednym ekranie lub w pokoju dla czterech osób.",
+    "en": "Pick a kart, drift through bends and jump the canal. Race solo, share a split screen or play online with up to four drivers."
+  },
+  "category": {
+    "pl": "Wyścigi",
+    "en": "Racing"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 6000,
+  "accent": "#fe4e29",
+  "icon": "🏁",
+  "players": 2,
+  "onlinePlayers": 4
+}

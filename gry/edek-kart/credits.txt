@@ -1,0 +1,10 @@
+EDEK World • 01 • EDEK Kart
+Wydanie WWW, 14.12.2026
+
+Projekt i prawa do materiałów serii należą do ich właścicieli. Gra wykonana dla Bartosza w projekcie EDEK World.
+Kod gry, modele samochodów, scenografia, opracowanie stanowiska kierowcy, logika animacji, motyw muzyczny i efekty powstały na potrzeby tej gry. Modele wykonano skryptami do Blendera 5.3.
+Edek, logo EDEK World, głos Edka i klient pokoi pochodzą z materiałów projektu. Znak EDEK Kart opracowany z pomocą generatora obrazów na podstawie logo EDEK World. Materiały wewnętrzne, bez licencji na niezależną redystrybucję.
+Kwestie wypowiadane przez Edka w obu językach powstały przy użyciu ElevenLabs eleven_v3. Pliki MP3 działają lokalnie.
+Three.js 0.187.0 i fflate są udostępniane na licencji MIT. Pełne teksty w licenses.txt.
+Montserrat Black, Lilita One i Nunito są udostępniane na licencji SIL Open Font License 1.1. Font Montserrat Black pochodzi z lokalnego katalogu EDEK World. Teksty licencji Lilita One i Nunito znajdują się w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Okładka, miniatury i film przedstawiają własną grę. Nie ma materiałów z obcych gier.

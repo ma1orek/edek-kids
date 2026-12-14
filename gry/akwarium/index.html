@@ -7,7 +7,7 @@
 <link rel="icon" href="/ew/icon.webp">
 <title>Akwarium • EDEK World</title>
 <link rel="stylesheet" href="reef.css?v=23512c871b">
-<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#load"></script>
+<script src="/ew/ew-start.js?v=cad2265ef0" data-loader="#load"></script>
 <link rel="canonical" href="https://edek.kids/gry/akwarium/">
 <meta name="description" content="Symulator podwodnego ogrodu. Posadź rośliny, wybierz ryby i zanurkuj z Edkiem wśród koralowców.">
 <meta property="og:url" content="https://edek.kids/gry/akwarium/">
@@ -15,7 +15,10 @@
 <meta property="og:type" content="website">
 <meta property="og:description" content="Symulator podwodnego ogrodu. Posadź rośliny, wybierz ryby i zanurkuj z Edkiem wśród koralowców.">
 <meta property="og:image" content="https://edek.kids/gry/akwarium/cover.webp">
-<script defer src="/js/zasady-gier.js?v=edd9bfd7e1" data-ew-help="akwarium"></script>
+<script defer src="/js/zasady-gier.js?v=14d98e4a23" data-ew-help="akwarium"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=7f2a13a85b"></script>
 </head>
 <body>
 <canvas id="ocean" aria-label="Akwarium 3D"></canvas>
@@ -29,7 +32,7 @@
 <section id="menu" hidden>
 <h1></h1>
 <p id="slogan"></p>
-<div id="rail"><button id="solo"></button><i></i><button id="online" hidden disabled></button></div>
+<div id="rail"><button id="solo"></button><i></i><button id="online"></button></div>
 <div id="under"><button id="restore"></button><span id="best"></span></div>
 </section>
 <section id="game" hidden>
@@ -42,5 +45,5 @@
 <div id="toast" role="status" hidden></div>
 <button id="caption" hidden></button>
 <dialog id="dialog" aria-labelledby="dialogTitle"><button id="dismiss" hidden>×</button><small id="tag"></small><div id="picture"></div><h2 id="dialogTitle"></h2><p></p><div id="detail"></div><div id="options"></div></dialog>
-<script type="module" src="main.js?v=6fb31e646a"></script>
+<script type="module" src="main.js?v=1df288be63"></script>
 </body></html>

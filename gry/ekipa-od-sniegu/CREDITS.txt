@@ -1,0 +1,12 @@
+EKIPA OD ŚNIEGU • SNOW CREW • 13 / EDEK World
+Bartosz i zespół EDEK World. Gra, modele i projekt wykonane z pomocą Codex.
+Oryginalny pług, kamienice, sklepiki, szpital, wieża zegarowa, góry, świerki, zaspy, latarnie, materiał śniegu, efekty, znak gry i dźwięki Web Audio powstały na potrzeby tej gry.
+Postać i oznaczenia EDEK World, edek_model.py, twarz „pusta”, projekt właściciela. Bez odrębnej licencji na redystrybucję poza projektem.
+Nagrania Edka PL i EN z ElevenLabs, gotowe nagrania projektu. Początek „Jedziemy!” / “Let's go!” i finał „Brawo!” / “Well done!” z Traktora Edka. „Którędy jedziemy?” / “Which way shall we go?” z Pociągu kolorów. Brak połączeń z usługą głosową.
+Kenney, City Kit Commercial 2.1, building-skyscraper-a, -b, -d. Tło. Skala i materiały zmienione. CC0 1.0.
+https://kenney.nl/assets/city-kit-commercial
+https://opengameart.org/content/city-kit-commercial
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js + GLTFLoader + BufferGeometryUtils, fflate • MIT • licenses.txt
+Nunito i Lilita One • SIL OFL 1.1 • /fonts/nunito-LICENSE.txt i /fonts/lilita-one-LICENSE.txt
+Poppins ExtraBold • SIL OFL 1.1 • napis 3D w źródłowym modelu Edka. https://github.com/google/fonts/tree/main/ofl/poppins

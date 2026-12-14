@@ -18,5 +18,9 @@
   },
   "target": 15,
   "accent": "#bd414a",
-  "players": 1
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
 }

@@ -18,5 +18,9 @@
   },
   "accent": "#007f8f",
   "icon": "🐠",
-  "players": 1
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
 }

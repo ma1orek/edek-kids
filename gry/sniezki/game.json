@@ -1,0 +1,22 @@
+{
+  "id": "sniezki",
+  "title": {
+    "pl": "Śnieżki",
+    "en": "Snowballs"
+  },
+  "description": {
+    "pl": "Rzucaj śnieżkami i rób uniki na zimowym rynku.",
+    "en": "Throw snowballs and dodge in a snowy village."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 25,
+  "players": 4,
+  "accent": "#167bab"
+}

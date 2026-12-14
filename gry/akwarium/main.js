@@ -56,7 +56,7 @@ function words(){
  button('solo','solo',t('Graj solo','Play solo'));button('online','online',t('Zagraj online','Play online'))
  txt('restore',t('Wróć do rafy','Resume reef'))
  $('restore').hidden=!store('garden')
- txt('best',score?t('Rekord ','Best ')+score:t('1 gracz','1 player'))
+ txt('best',score?t('Rekord ','Best ')+score:t('1 gracz lub 2 do 5 online','1 player or 2 to 5 online'))
  artLabel('dive','mask',t('Nurkuj','Dive'));artLabel('pulse','sonar','Sonar')
  artLabel('atlas',3,t('Atlas ryb','Fish guide'));artLabel('info','book',t('Jak grać','How to play'))
  $('oIcon').innerHTML=art('oxygen');$('pIcon').innerHTML=art('shell')

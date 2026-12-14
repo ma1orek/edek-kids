@@ -1,0 +1,27 @@
+{
+  "id": "ekipa-od-sniegu",
+  "title": {
+    "pl": "Ekipa od śniegu",
+    "en": "Snow Crew"
+  },
+  "description": {
+    "pl": "Symulator odśnieżania miasta. Sam prowadź pług i odśnież 100% miasta. Oczyść całą szerokość 12 ulic oraz 9 skrzyżowań.",
+    "en": "A city snow plow simulator. Drive freely and clear 100% of the city. Sweep all 12 streets and 9 intersections from curb to curb."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 4000,
+  "accent": "#ffa737",
+  "icon": "❄",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

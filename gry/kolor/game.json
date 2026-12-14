@@ -1,0 +1,27 @@
+{
+  "id": "kolor",
+  "title": {
+    "pl": "KOLOR!",
+    "en": "COLOUR!"
+  },
+  "description": {
+    "pl": "Stań z Edkiem na właściwym znaku, zanim podłoga zniknie. Zbieraj znaki po kolei i odtwórz drogę z pamięci. Zagraj solo albo w klasie do 20 osób.",
+    "en": "Find the matching panel before the floor drops. Follow the symbols and retrace the path from memory. Play solo or with up to 20 players."
+  },
+  "category": {
+    "pl": "Zręczność i pamięć",
+    "en": "Action and memory"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1000,
+  "accent": "#7049f5",
+  "icon": "◆",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

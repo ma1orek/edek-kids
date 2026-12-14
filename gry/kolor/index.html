@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl" data-ew-game="kolor">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#090c24">
+<link rel="canonical" href="https://edek.kids/gry/kolor/">
+<meta name="description" content="Stań z Edkiem na właściwym znaku, zanim podłoga zniknie. Zbieraj znaki po kolei i odtwórz drogę z pamięci. Zagraj solo albo w klasie do 20 osób.">
+<meta property="og:url" content="https://edek.kids/gry/kolor/">
+<meta property="og:title" content="KOLOR! | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Stań z Edkiem na właściwym znaku, zanim podłoga zniknie. Zbieraj znaki po kolei i odtwórz drogę z pamięci. Zagraj solo albo w klasie do 20 osób.">
+<meta property="og:image" content="https://edek.kids/gry/kolor/cover.webp">
+<title>KOLOR! • EDEK World</title>
+<link rel="icon" href="/ew/word.webp">
+<link rel="stylesheet" href="style.css?v=bfcac51dd8">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=5b4628cda7"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="kolor.js?v=0686b4e37b"></script>
+</head>
+<body>
+<canvas id="studio" tabindex="0"></canvas>
+<main>
+ <div id="brand"><img src="/ew/word.webp" alt="EDEK World"></div>
+ <div class="tools">
+  <button id="lang">EN</button>
+  <button id="sound" aria-label="Dźwięk"></button>
+  <button id="help">?</button>
+  <button id="pause" hidden></button>
+ </div>
+ <section id="home" hidden>
+  <div id="mark"></div>
+  <div id="console">
+   <div id="strap"></div>
+   <div class="row">
+    <button id="solo" class="key lime"></button>
+    <button id="online" class="key blue"></button>
+   </div>
+   <div id="records"><span id="best"></span><button id="style" hidden></button><button id="speed" hidden></button></div>
+  </div>
+ </section>
+ <section id="arena" hidden>
+  <div id="total"><b id="rd"></b><div id="pts"><span id="medal"></span><span id="score"></span></div><div id="steps"></div></div>
+  <div id="request"><div id="goal"></div><div id="meter"><div class="track"><div id="bar"></div></div><b id="seconds"></b></div></div>
+  <div id="you"></div>
+  <div id="hint" role="status"></div>
+ </section>
+ <div id="speech" hidden><span></span><button hidden id="replay"></button></div>
+ <div id="message" hidden></div>
+ <section id="modal" hidden><article id="paper" role="dialog" aria-modal="true" aria-labelledby="heading"></article></section>
+ <div id="loading"><div class="spinner"></div><b>KOLOR!</b></div>
+</main>
+</body></html>

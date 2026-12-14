@@ -1,0 +1,11 @@
+KOLOR! / COLOUR! · EDEK World 47
+Gra autorska. Program, mechanika etapów, liternictwo, kasety, kolumny, obrotowe żaluzje, reflektory, kratownice, pierścienie i aureola do tej gry. Dźwięki instrumentów i sygnały generowane lokalnie w Web Audio.
+
+Edek i znak EDEK World • wewnętrzne materiały MERA Robotics i kanału Edek. Źródło edek3d/edek_model.py, Edek('pusta'), ruchy.py, z własnymi modyfikacjami animacji do gry. Poppins ExtraBold w geometrii napisu na postaci, Indian Type Foundry, SIL OFL 1.1.
+Głos Edka • zatwierdzone nagrania projektu ElevenLabs PL i EN z „Edek mówi”, pliki again, bravo, super, finish. Do użytku w projekcie w zakresie praw MERA. Bez zdalnej syntezy.
+Light Stand • Quaternius, CC0 1.0, https://poly.pizza/m/9L6lLUl9sD . Import GLB, zmiana skali i materiałów. Ustawiony na obwodzie sceny.
+Studio Small 09 • Sergej Majboroda, Poly Haven, CC0 1.0, https://polyhaven.com/a/studio_small_09 . Mapa światła HDR 1K.
+CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+Three.js r183, w tym GLTFLoader i HDRLoader • MIT, three-LICENSE.txt.
+Nunito i Lilita One • SIL Open Font License 1.1, /fonts/nunito-LICENSE.txt i /fonts/lilita-one-LICENSE.txt.
+Klient pokoi EdekParty i wspólne pliki /ew oraz /fonts są częścią platformy EDEK World.

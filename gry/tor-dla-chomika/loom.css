@@ -316,3 +316,8 @@ progress::-webkit-progress-value{background:linear-gradient(90deg,#ff784a,#ffdd6
 #map button .double .model{position:absolute;width:47px;height:37px;left:-2px;top:-2px}
 #map button .double .model+img{left:18px;top:11px;transform:rotate(-9deg);filter:drop-shadow(0 1px 2px #30204e70)}
 #map button:disabled .double .model+img{filter:grayscale(.45) drop-shadow(0 1px 2px #30204e70)}
+
+#pageDown{width:40px;height:36px;min-height:36px;padding:3px;margin:0 0 5px;flex:none}
+#pageDown svg{transform:rotate(90deg)}
+#pageDown.up svg{transform:rotate(-90deg)}
+@media(max-height:500px){#paper.map h2{margin-bottom:4px}}

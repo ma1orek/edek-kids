@@ -95,10 +95,19 @@ function guide(){
 }
 function map(){
  const passed=data.best.filter((x,i)=>i!==5&&x>0).length
- sheet('map','<h2>'+face('solo')+text('Moje trasy','My tracks')+' <small>'+passed+'/10</small></h2><div id="map">'+routesOrder.map(i=>{
+ sheet('map','<h2>'+face('solo')+text('Moje trasy','My tracks')+' <small>'+passed+'/10</small>'+btn('pageDown','','sec','go',attrs(text('Przewiń trasy','Scroll tracks')))+'</h2><div id="map">'+routesOrder.map(i=>{
    const g=stages[i],blocked=i>data.level
    return btn('level'+i,stageArt(i)+'<span><b>'+number(i)+' · '+g.name[lang]+'</b><small>'+(blocked?text('Do odkrycia','Locked'):data.best[i]?text('Rekord ','Best ')+data.best[i]+'/100':i===5?text('Bez ograniczeń','Free build'):text('Zbuduj tor','Build a track'))+'</small></span>'+icon(blocked?'lock':'go'),data.best[i]?'won':'','',blocked?'disabled':'')
  }).join('')+'</div>'+btn('close',text('Wróć','Back'),'sec'))
+ const list=$('#map'),arrow=$('#pageDown')
+ const syncArrow=()=>{
+   arrow.hidden=list.scrollHeight<=list.clientHeight+3
+   arrow.classList.toggle('up',list.scrollTop+list.clientHeight>=list.scrollHeight-3)
+ }
+ syncArrow()
+ list.onscroll=syncArrow
+ arrow.onclick=()=>list.scrollTo({top:arrow.classList.contains('up')?0:list.scrollTop+list.clientHeight*.8,behavior:'smooth'})
+
 }
 function pauseScreen(){
  sheet('pause','<h2>'+face('coach')+text('Przerwa','Take a break')+'</h2><p>'+text('Rekord','Best')+' '+data.best[s.level]+'/100</p><div class="buttons">'+btn('resume',text('Wznów','Resume'),'cta','go')+btn('help',text('Jak grać?','How to play?'),'sec')+(!online?btn('mapBtn',text('Trasy','Tracks'),'sec')+btn('home',text('Menu','Menu'),'sec','home'):lead()?btn('room',text('Do pokoju','Lobby'),'sec','team'):btn('leave',text('Opuść pokój','Leave room'),'sec'))+'</div>')
@@ -107,7 +116,9 @@ function goals(){
  const L=stages[s.level],check=ok=>ok?'✓ ':''
  return [...Array.from(new Set(L.need),n=>{const target=L.need.filter(t=>t===n).length,cnt=s.tiles.filter(t=>t===n).length;return check(cnt>=target)+names(n)+(target>1?' '+Math.min(target,cnt)+'/'+target:'')}),...(L.nuts.length?[text('Przysmaki ','Snacks ')+L.nuts.filter(n=>s.route.includes(n)).length+'/'+L.nuts.length]:[]),...(L.min?[text('Wygoda ','Comfort ')+L.min+'+']:[])].join(' · ')
 }
+addEventListener('resize',()=>{if(view==='map')requestAnimationFrame(()=>$('#map')?.onscroll?.())})
 function advice(){
+ if(run.win&&s.level===2&&run.score>=92&&run.advice==='curve')return text('Tak jest! Z kolebki prosto na miękkie łapki!','That’s it! Off the rocker and straight onto my paws!')
  if(run.advice==='perfect'){
    const cheers=[
     ['Dwa tunele i ani jednego otarcia wąsów!','Two tunnels and not a whisker out of place!'],
@@ -160,7 +171,7 @@ function draw(){
  if(s.pause)pauseScreen();else close()
 }
 function reached(){
- s.mode='result';s.time=run.duration;s.mark=run.focus;s.seq++
+ s.mode='result';s.time=run.duration;s.mark=run.win&&s.level===2&&run.score>=92&&run.advice==='curve'?stages[2].end:run.focus;s.seq++
  comparison=lastRatings[s.level]||null
  lastRatings[s.level]=[run.comfort,run.flow,run.fun]
  if(run.win){

@@ -1,0 +1,34 @@
+Kolorowe kulki / Marble Falls
+EDEK World • 39 • MERA Robotics
+
+Gra, geometria gabloty, zapory, rynny, scenografia, logo i kod
+Game, case design, mechanisms, workshop, lettering and code
+Oryginalny projekt dla EDEK World. Symulacja kulek i dynamiczna siatka piasku powstały na potrzeby tej gry.
+
+Edek
+edek_model.py • Edek('pusta')
+MODEL_GOTOWY.txt, ruchy.py, obrot.py. Własne pozy, przeguby i IK źródłowego modelu.
+Logo EDEK World i model Edka są materiałami projektu MERA. Bez osobnej licencji do dalszego rozpowszechniania.
+
+Głos / Voice
+Gotowe nagrania Edka ElevenLabs eleven_v3, PL i EN, z biblioteki EDEK World.
+magiczna-kolorowanka/{pl,en}-{joy,end}.mp3, edek-mowi/audio/{pl,en}-again.mp3.
+Prawa do wykorzystania w projekcie zgodnie z uprawnieniami MERA i planem ElevenLabs. Bez zdalnej syntezy.
+Efekty szkła generowane lokalnie przez Web Audio.
+
+Modele, tekstury i światło / Models, maps and light
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Potted Plant 04 • James Ray Cock • https://polyhaven.com/a/potted_plant_04
+CheeseBox_01 • Gabriel Radić • https://polyhaven.com/a/CheeseBox_01
+Coast Sand 05 • Rob Tuytel, Dario Barresi • https://polyhaven.com/a/coast_sand_05
+Wood Table • Dimitrios Savva • https://polyhaven.com/a/wood_table
+Workshop • Dimitrios Savva, Jarod Guest • https://polyhaven.com/a/workshop
+
+Three.js 0.180.0, GLTFLoader, HDRLoader, BufferGeometryUtils • MIT
+https://github.com/mrdoob/three.js/tree/r180 • THREE-LICENSE.txt
+Local modules, import paths adjusted.
+
+Lilita One, Nunito • SIL Open Font License 1.1
+/fonts/lilita-one-LICENSE.txt • /fonts/nunito-LICENSE.txt
+EDEK World rooms • /js/edek-party-online.js • EDEK World.

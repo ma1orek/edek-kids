@@ -1,0 +1,27 @@
+{
+  "id": "kolorowe-kulki",
+  "title": {
+    "pl": "Kolorowe kulki",
+    "en": "Marble Falls"
+  },
+  "description": {
+    "pl": "Symulator szklanych kaskad. Kop tunele, otwieraj zapory i mieszaj kolory razem z Edkiem. Graj solo lub zaproś do czterech osób.",
+    "en": "A glass marble simulator. Dig tunnels, open gates and mix colours with Edek. Play solo or invite up to four friends."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 5500,
+  "accent": "#4721bd",
+  "icon": "🔵",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

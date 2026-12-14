@@ -83,10 +83,11 @@ button:active{transform:translateY(3px) scale(.977);filter:brightness(.93)}
 #you.pin:after{top:12%;left:10%;width:80%;height:68%;border:0;transform:none;clip-path:inherit;background:#faff53}
 /* Instrukcja, pauza i wynik */
 #modal,#loading{z-index:4;display:grid;grid-template-rows:minmax(0,1fr);place-items:center;pointer-events:auto;background:#070426ae;padding:var(--top) var(--edge) calc(var(--foot) + 10px)}
-#paper{max-height:100%;overflow:auto;touch-action:pan-y;max-width:620px;width:100%;text-align:center;border-radius:32px;padding:clamp(18px,3.8vh,38px);font-size:clamp(16px,2.38vh,22px);overscroll-behavior:contain;animation:open .24s cubic-bezier(.15,.83,.3,1.15)}
+#paper{max-height:100%;overflow:auto;touch-action:pan-y;width:min(620px,100%);min-width:0;text-align:center;border-radius:32px;padding:clamp(18px,3.8vh,38px);font-size:clamp(16px,2.38vh,22px);overscroll-behavior:contain;animation:open .24s cubic-bezier(.15,.83,.3,1.15)}
 @keyframes open{from{transform:translateY(12px) scale(.96);opacity:.2}}
 h1,h2{font:400 2.15em/1.03 Lilita;margin:0;text-shadow:0 3px #0e0a36}
 p{margin:.65em 0;line-height:1.28}
+#modal #paper[data-ew-frame="sheet"]{max-height:100%!important}
 #paper .row{flex-wrap:wrap;margin-top:1.05em;gap:14px}
 #paper .key{min-width:0;font-size:1.27em;min-height:46px}
 #paper .row button:not(.key){padding:.55em 1.15em}

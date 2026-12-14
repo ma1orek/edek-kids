@@ -1,0 +1,11 @@
+SQUISHY 40 | EDEK World | MERA Robotics
+Scena, autorskie formy gniotków, litery, procedury ruchu i gra powstały lokalnie w ramach produkcji EDEK 50.
+Oryginalny model Edek, wariant pusta, autor projektu MERA, edek3d/edek_model.py. Logo EDEK World z /ew/word.webp. Prawa do materiałów własnych pozostają przy właścicielach.
+Głos Edka z lokalnych nagrań ElevenLabs eleven_v3, projekt MERA. pl/en-good z Galaretkowych Edków, pl/en-record z EDEK Geo 2.0. Efekty syntezowane lokalnie przez Web Audio.
+Kenney, Furniture Kit 2.0, modele plantSmall2, books, lampRoundTable. Materiały i rozmieszczenie dostosowane w Blenderze. CC0 1.0.
+https://kenney.nl/assets/furniture-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js r179 (0.179.1), GLTFLoader, BufferGeometryUtils, RoomEnvironment, MIT, pełne warunki w THREE-LICENSE.txt.
+https://github.com/mrdoob/three.js/tree/r179
+Fonty Lilita One i Nunito z EDEK World, SIL Open Font License. /fonts/lilita-one-LICENSE.txt oraz /fonts/nunito-LICENSE.txt.
+Filmy referencyjne nie wchodzą w skład gry.

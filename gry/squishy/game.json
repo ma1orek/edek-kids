@@ -1,0 +1,27 @@
+{
+  "id": "squishy",
+  "title": {
+    "pl": "SQUISHY",
+    "en": "Squishy"
+  },
+  "description": {
+    "pl": "Symulator gniotków 3D. Wybierz spośród 20 kształtów. Dodaj wzór, buźkę i ozdoby. Ustaw miękkość, zgniataj bez limitu i wypróbuj gniotki przyjaciół.",
+    "en": "A 3D squishy simulator. Pick from 20 shapes. Add a print, a face and accessories. Adjust the softness, squish freely and play with your friends’ designs."
+  },
+  "players": 1,
+  "category": {
+    "pl": "Pracownia",
+    "en": "Workshop"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 300,
+  "accent": "#ff5383",
+  "online": {
+    "min": 2,
+    "max": 4
+  },
+  "icon": "🫧"
+}

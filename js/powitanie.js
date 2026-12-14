@@ -506,7 +506,7 @@ function createHero(packed) {
 var panel = document.getElementById("edek3d");
 var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 async function welcome() {
-  const res = await fetch("3d/edek-kids.bin");
+  const res = await fetch("/3d/edek-kids.bin");
   if (!res.ok) return;
   const { root, b } = createHero(new Uint8Array(await res.arrayBuffer()));
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(29, 1, 0.05, 12);
@@ -551,7 +551,8 @@ async function welcome() {
   }
   const hello = new Audio();
   hello.preload = "none";
-  hello.src = "/3d/czesc.mp3";
+  const helloClip = () => document.documentElement.lang === "en" ? "/gry/ogrodek-edka/voice/en-hello.mp3" : "/3d/czesc.mp3";
+  hello.src = helloClip();
   panel.onclick = () => {
     started = performance.now() / 1e3;
     instant = true;
@@ -560,6 +561,7 @@ async function welcome() {
       muted = localStorage.getItem("edek.turbodeska.sound") === "0";
     } catch {
     }
+    if (hello.getAttribute("src") !== helloClip()) hello.src = helloClip();
     if (!muted && hello.paused) hello.play().catch(() => {
     });
   };

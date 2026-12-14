@@ -77,14 +77,65 @@ async function load(k,tab){
  const result=await api.leaders(k,tab==='week'?'week':'all')
  return tab==='last'?{rows:result.latest||[]}:result
 }
+// Public boards can have only the league alias. Don't infer a profile by nickname.
+const palettes=['#ffde5b','#62e7f7','#ff95bc','#a0ef83','#c5a3ff','#ffac67','#86bcff','#ecf6ff']
+function portrait(row,featured){
+ const el=dom('span',null,'face')
+ el.setAttribute('aria-hidden','true')
+ const img=new Image()
+ let value=row.avatar
+ if(row.mine){
+  try{value=JSON.parse(localStorage.getItem('edek.profile.v1'))?.avatar??value}catch{}
+ }
+ let h=2166136261
+ for(const a of String(row.alias??row.badge??row.name))h=Math.imul(h^a.charCodeAt(0),16777619)>>>0
+ const real=Number.isInteger(value)&&value>=0&&value<848
+ const image=real?Math.floor(value/8):6+h%100
+ el.style.setProperty('--swatch',palettes[real?value%8:(h>>>11)%8])
+ if(image>=6)img.className=featured?'gallery':'gallery mini'
+ img.alt='';img.decoding='async'
+ img.loading=featured?'eager':'lazy'
+ img.onerror=()=>{img.onerror=null;img.src='/ew/icon.webp'}
+ img.src='/profil/av/'+image+'.webp'
+ el.append(img)
+ return el
+}
+const shapes={
+ crown:'M2 6l5.5 4L12 3l4.5 7L22 6l-2.5 12h-15zM5 21h14',
+ cup:'M7 3h10v7a5 5 0 0 1-10 0zM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 1h8',
+ week:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2zm2-3v6m10-6v6M3 11h18M8 16h1m5 0h1',
+ profile:'M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM4 21a8 7 0 0 1 16 0',
+ record:'M4 20v-8h5v8zm5 0V4h6v16zm6 0V9h5v11z',
+ info:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 11v6m0-10v.2'
+}
+function glyph(name){
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path')
+ svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true')
+ path.setAttribute('d',shapes[name]);svg.append(path);return svg
+}
+
 function list(k,tab,data,limit,detail=false){
  const farm=k==='farma-edka',verified=tab==='official',distance=tab==='metres',last=tab==='last'
  const board=dom('ol')
  const rows=data.rows.slice(0,limit)
+ const podium=detail&&!last&&rows.length>=3
+ if(podium)board.className='podium'
  if(detail&&data.own&&data.rank>limit)rows.push({...data.own,index:data.rank})
  for(const [i,row] of rows.entries()){
   const li=dom('li',null,row.mine?'mine':'')
-  const label=dom('span',row.name)
+  const label=dom('span',row.name,detail?'player':'')
+  if(detail){
+   if(podium&&i<3){
+    li.classList.add('winner','rank-'+(i+1))
+    if(i===0)li.append(glyph('crown'))
+   }
+   if(k==='all'&&Number.isInteger(row.count)&&row.count>0){
+    const c=row.count
+    const word=en()?(c===1?'game':'games'):c===1?'gra':c%10>=2&&c%10<=4&&(c%100<12||c%100>14)?'gry':'gier'
+    const extra=dom('small',num(c)+' '+word,'ek-sub')
+    label.append(extra)
+   }
+  }
   const value=num(row.score)+' '+(farm&&verified?t('wygr.','wins'):distance?'m':unit(k,row.score))
   if(row.mine&&detail)label.append(dom('small',t('Ty','You'),'ek-you'))
   if(detail){
@@ -95,13 +146,15 @@ function list(k,tab,data,limit,detail=false){
    else if(verified&&row.metres!=null)extra=num(row.metres)+' m'
    if(extra)label.append(dom('small',extra,'ek-sub'))
   }
-  li.append(dom('b',last?'•':row.index||i+1),label,dom('strong',value));board.append(li)
+  li.append(dom('b',last?'•':row.index||i+1))
+  if(detail)li.append(portrait(row,i<3))
+  li.append(label,dom('strong',value));board.append(li)
  }
  return board
 }
 const host=dom('div');host.id='ek-board-root';document.body.append(host)
 const root=host.attachShadow({mode:'open'})
-root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=3"><dialog aria-labelledby="ek-title"><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a id="myRecords" href="/profil/#ranking"></a><a id="policy" href="/wyniki/"></a></footer></dialog>'
+root.innerHTML='<link rel="stylesheet" href="/ek-board.css?v=e4a45f8dd8"><dialog aria-labelledby="ek-title"><header><div><small style="margin:0 0 3px"><img src="/ew/word.webp" width="84" height="42" style="display:block;object-fit:contain;max-width:100%" alt="Edek World"></small><h2 id="ek-title"></h2></div><button id="close" type="button">×</button></header><nav></nav><section><p role="status"></p><div id="rows"></div><form hidden><label for="nick"></label><input id="nick" type="text" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off"><small id="hint"></small><button class="gold" type="submit"></button><output></output></form></section><footer><button id="mine"></button><button id="local"></button><a id="myRecords" href="/profil/#ranking"></a><a id="policy" href="/wyniki/"></a></footer></dialog>'
 const $=s=>root.querySelector(s), dialog=$('dialog')
 let current,tab,seq=0
 $('#close').onclick=()=>dialog.close()
@@ -120,7 +173,8 @@ async function show(k,type=main(k)){
  $('#close').ariaLabel=t('Zamknij','Close')
  const tabs=[...(official(k)?[['official',k==='farma-edka'?t('Wygrane','Wins'):k==='dziki-do-lasu'?t('Dziki','Boars'):t('Przejazdy','Runs')]]:[]),...(k==='dziki-do-lasu'?[['metres',t('Dystans','Distance')]]:[]),['best',t('Rekordy','Best')],['week',t('Tydzień','Week')],['last',t('Ostatnie','Latest')]]
  if(k==='all')tabs.pop()
- $('nav').replaceChildren(...tabs.map(([code,label])=>{const b=dom('button',label);b.setAttribute('aria-pressed',String(code===tab));b.onclick=()=>show(k,code);return b}))
+ $('nav').replaceChildren(...tabs.map(([code,label])=>{const b=dom('button',label);b.setAttribute('aria-pressed',String(code===tab));if(tabs.length===2)b.prepend(glyph(code==='week'?'week':'cup'))
+  b.onclick=()=>{show(k,code);$('nav [aria-pressed=true]')?.focus({preventScroll:true})};return b}))
  $('#mine').textContent=t('Mój nick','My nickname')
  $('#mine').onclick=()=>show(k,'nick')
  $('#local').hidden=!api.old?.open||api.old.embeddedBoard
@@ -129,6 +183,9 @@ async function show(k,type=main(k)){
  $('#policy').textContent=t('Dane','Data')
  $('#myRecords').textContent=t('Moje rekordy','My records')
  $('#myRecords').href='/profil/?lang='+(en()?'en':'pl')+'#ranking'
+ $('#mine').prepend(glyph('profile'))
+ $('#myRecords').prepend(glyph('record'))
+ $('#policy').prepend(glyph('info'))
  $('#rows').replaceChildren()
  $('form').hidden=tab!=='nick'
  const msg=$('p')
@@ -155,6 +212,10 @@ async function show(k,type=main(k)){
    k==='all'?t('Łączny wynik z gier ligowych','Combined league game scores'):
    tab==='official'||tab==='metres'?t('Najlepsze zweryfikowane wyniki','Best verified results'):t('Najlepszy wynik każdego gracza','Each player’s personal best')
   $('#rows').replaceChildren(list(k,tab,data,50,true))
+  if(k==='all'&&data.rows.length){
+   const note=dom('p',t('Portrety rywali są przypisane do ich pseudonimów.','Rival portraits are assigned to their league aliases.'),'note')
+   $('#rows').append(note)
+  }
  }catch{if(id===seq){msg.textContent=t('Brak połączenia.','Connection unavailable.');const retry=dom('button',t('Spróbuj ponownie','Try again'));retry.onclick=()=>show(k,tab);$('#rows').replaceChildren(retry)}}
 }
 $('form').onsubmit=async e=>{

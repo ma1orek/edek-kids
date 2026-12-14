@@ -22,21 +22,101 @@
   function choice() { try { return localStorage.getItem(KEY) } catch (e) { return null } }
   function save(v) { try { localStorage.setItem(KEY, v) } catch (e) {} }
   var loaded = false, bar = null
+// Match MERA's estimate: foreground time, a recent input and a 5s minimum.
+  // Never send a nickname, result, raw query string, room code or URL fragment.
+  var game = D.currentScript && D.currentScript.hasAttribute('data-game') &&
+    /^\/gry\/([a-z0-9-]{2,40})\/(?:index\.html)?$/.exec(location.pathname)
+  function safeLocation() {
+    var url = new URL(location.pathname, location.origin)
+    var query = new URLSearchParams(location.search)
+    ;['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (key) {
+      var value = query.get(key)
+      if (value && /^[a-z0-9_.-]{1,64}$/i.test(value)) url.searchParams.set(key, value)
+    })
+    return url.href
+  }
+  function referrer() {
+    try { var u = new URL(D.referrer); return u.origin + u.pathname } catch (e) { return '' }
+  }
+  var running = false
+  function measurePlay() {
+    if (!game || running) return
+    running = true
+    var started = false, lastInput = 0, visible = 0, seconds = 0, pending = 0
+    function send(event, delta) {
+      if (!loaded || choice() !== 'granted' || W['ga-disable-' + ID]) return
+      var params = {game_id: game[1], game_language: lang(), page_location: safeLocation(), page_referrer: referrer()}
+      if (delta) params.value = params.active_seconds = delta
+      W.gtag('event', event, params)
+    }
+    function arm() {
+      if (started || !lastInput || visible < 5 || D.visibilityState !== 'visible') return
+      started = true
+      send('edek_game_start')
+    }
+    function input(e) {
+      if (!loaded || !e.isTrusted || D.visibilityState !== 'visible') return
+      if (e.type === 'keydown' && /^(Tab|Shift|Control|Alt|Meta|CapsLock|Escape|F\d+)$/.test(e.key || '')) return
+      if (e.target.closest && e.target.closest('a[href],header,nav,footer,input,textarea,select,[contenteditable=true]')) return
+      lastInput = Date.now()
+      arm()
+    }
+    function flush() {
+      if (pending > 0) send('edek_game_time', pending)
+      pending = 0
+    }
+    ;['pointerdown', 'touchstart', 'keydown'].forEach(function (k) {
+      D.addEventListener(k, input, {capture: true, passive: true})
+    })
+    setInterval(function () {
+      if (!loaded || D.visibilityState !== 'visible' || seconds >= 3600) return
+      visible += 5
+      if (started && Date.now() - lastInput <= 60000) {
+        seconds += 5
+        pending += 5
+      }
+      arm()
+      if (pending >= 60) flush()
+    }, 5000)
+    D.addEventListener('visibilitychange', function () { if (D.visibilityState !== 'visible') flush() })
+    W.addEventListener('pagehide', flush)
+    W.addEventListener('pageshow', function (e) {
+      if (e.persisted) {
+        started = false
+        lastInput = visible = seconds = pending = 0
+        if (loaded && choice() === 'granted') W.gtag('event', 'page_view', {page_location: safeLocation(), page_referrer: referrer()})
+      }
+    })
+  }
+  W.addEventListener('storage', function (e) {
+    if (e.key && e.key !== KEY) return
+    if (choice() !== 'granted') { if (loaded) stop() }
+    else if (!loaded && !skip()) { close(); load() }
+  })
   function load() {
     if (loaded || !onSite) return
     loaded = true
+    if (W.gtag && W['ga-disable-' + ID]) {
+      W['ga-disable-' + ID] = false
+      W.gtag('consent', 'update', {analytics_storage: 'granted'})
+      return
+    }
     W['ga-disable-' + ID] = false
     W.dataLayer = W.dataLayer || []
     W.gtag = function () { W.dataLayer.push(arguments) }
     W.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' })
     W.gtag('js', new Date())
-    W.gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false })
+    W.gtag('config', ID, { page_location: safeLocation(), page_referrer: referrer(), allow_google_signals: false, allow_ad_personalization_signals: false })
     var s = D.createElement('script')
     s.async = true
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID
+    s.referrerPolicy = "origin"
     D.head.appendChild(s)
+    measurePlay()
   }
   function stop() {
+    loaded = false
+    if (W.gtag) W.gtag('consent', 'update', {analytics_storage: 'denied'})
     W['ga-disable-' + ID] = true
     try {
       D.cookie.split(';').forEach(function (c) {
@@ -46,8 +126,8 @@
     } catch (e) {}
   }
   var TXT = {
-    pl: ['Rodzicu, czy możemy liczyć odwiedziny w Google Analytics? Dzięki temu wiemy, które filmy i gry się podobają. Bez reklam.', 'Zgadzam się', 'Nie zgadzam się', 'Więcej'],
-    en: ['Parents: may we count visits with Google Analytics? It shows us which videos and games are liked. No ads.', 'I agree', 'I do not agree', 'More']
+    pl: ['Rodzicu, czy możemy mierzyć w Google Analytics odwiedziny, rozpoczęcia gier i czas grania? Bez reklam.', 'Zgadzam się', 'Nie zgadzam się', 'Więcej'],
+    en: ['Parents: may we measure visits, game starts and play time with Google Analytics? No ads.', 'I agree', 'I do not agree', 'More']
   }
   function lang() { return /^en/i.test(D.documentElement.lang || '') ? 'en' : 'pl' }
   function close() { if (bar) { bar.remove(); bar = null } }

@@ -73,6 +73,74 @@
   saveOrder()
  }
  arrange()
+// An optional local shelf. Store only game slugs on this device.
+const favouritesKey='edek.favourites.v1'
+const favouriteLink=document.querySelector('#ew-favourites')
+function savedGames(){
+ try{
+  const values=JSON.parse(localStorage.getItem(favouritesKey))
+  return new Set(Array.isArray(values)?values.filter(s=>typeof s==='string'&&/^[a-z0-9-]+$/.test(s)):[])
+ }catch{return new Set()}
+}
+let saved=savedGames()
+const memory=new Map()
+const notice=document.createElement('span')
+notice.className='game-sr'
+notice.setAttribute('role','status')
+grid.before(notice)
+function updateShelf(){
+ let total=0
+ for(const [card,b] of memory){
+  const active=saved.has(slug(card))
+  if(active)total++
+  const tags=new Set((card.dataset.categories||'').split(' ').filter(Boolean))
+  if(active)tags.add('ulubione');else tags.delete('ulubione')
+  card.dataset.categories=[...tags].join(' ')
+  b.setAttribute('aria-pressed',String(active))
+  b.title=(language()==='pl'?(active?'Usuń z ulubionych':'Dodaj do ulubionych'):(active?'Remove from favourites':'Add to favourites'))+' · '+label(card)
+  b.setAttribute('aria-label',b.title)
+ }
+ const count=full?total:saved.size
+ if(favouriteLink){
+  favouriteLink.hidden=!count
+  const badge=favouriteLink.querySelector('b')
+  if(badge)badge.textContent=String(count)
+ }
+ if(full&&!count&&location.hash==='#ulubione')history.replaceState(history.state,'','#gry')
+ zone.dispatchEvent(new Event('ew:shelf'))
+}
+function restoreSaved(){saved=savedGames();updateShelf()}
+for(const card of cards){
+ const head=card.querySelector('.game-heading')
+ if(!head)continue
+ const star=document.createElement('button')
+ star.className='save-game'
+ star.type='button'
+ star.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4l2.96 6.05 6.69.96-4.83 4.7 1.14 6.66L12 17.63l-5.96 3.14 1.14-6.66-4.83-4.7 6.69-.96Z"/></svg>'
+ star.onclick=()=>{
+  const id=slug(card),added=!saved.has(id)
+  if(added)saved.add(id);else saved.delete(id)
+  let written=false
+  try{
+   if(saved.size)localStorage.setItem(favouritesKey,JSON.stringify([...saved]))
+   else localStorage.removeItem(favouritesKey)
+   written=true
+  }catch{}
+  updateShelf()
+  notice.textContent=label(card)+(language()==='pl'?(added?' w ulubionych.':' poza ulubionymi.'):(added?' added to favourites.':' removed from favourites.'))+(written?'':language()==='pl'?' Tylko na tej stronie.':' On this page only.')
+  if(card.hidden||location.hash==='#gry'&&!saved.size&&!added){
+   const next=grid.querySelector('.game-tile:not([hidden]) .save-game')
+   if(location.hash==='#ulubione'&&next)next.focus()
+   else if(!saved.size)zone.querySelector('.tag-gry')?.focus()
+  }
+ }
+ head.prepend(star)
+ memory.set(card,star)
+}
+updateShelf()
+window.addEventListener('pageshow',e=>{if(e.persisted)restoreSaved()})
+window.addEventListener('storage',e=>{if(!e.key||e.key===favouritesKey)restoreSaved()})
+new MutationObserver(updateShelf).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
  window.addEventListener('hashchange',saveOrder)
  document.addEventListener('click',event=>{
   const link=event.target.closest('a.game-start,a.game-preview,a.ew-game-online,a.game-duo,a.ew-pick,a.ew-port-link,#ew-online-games>a')

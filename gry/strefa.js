@@ -121,5 +121,6 @@
  }
  window.addEventListener('hashchange',()=>view())
  window.addEventListener('pageshow',e=>{if(e.persisted)view()})
+ zone.addEventListener('ew:shelf',()=>view(false,true))
  view(true)
 })()

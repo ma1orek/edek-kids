@@ -68,3 +68,34 @@
  #player .film-game{font-size:14px;padding:6px 10px}
  #player .film-game svg{display:none}
 }
+/* Saved titles use the same local shelf on Kids and World. */
+#gry .game-heading .save-game{order:5;flex:0 0 42px;display:inline-grid;place-items:center;min-height:42px;width:42px;border-radius:50%;border:1px solid #c8d5fa;background:#f0f4ff;color:#274599;padding:0;cursor:pointer}
+#gry .save-game svg{display:block;width:24px;height:24px;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;fill:transparent}
+#gry .save-game[aria-pressed=true]{color:#884300;background:#ffed9b;border-color:#ffc327}
+#gry .save-game[aria-pressed=true] svg{fill:#ffc627}
+#gry .save-game:hover{background:#ffefb0;color:#6b3901}
+#gry .game-heading h3{margin-right:auto;min-width:0;overflow-wrap:anywhere;hyphens:auto}
+#gry .save-game:focus-visible,#ew-favourites:focus-visible{outline:3px solid #0da3d7;outline-offset:3px}
+#gry.show-ranks .save-game,#gry #ew-favourites[hidden]{display:none}
+#gry #ew-favourites{color:#172d63;border-color:#ffd233;background:#fff2ba;text-decoration:none;min-height:44px}
+#gry #ew-favourites svg{color:#8e5304;fill:#ffd42f;width:20px;height:20px;stroke:currentColor;stroke-width:1.8}
+#gry #ew-favourites[aria-current]{background:#ffd542;box-shadow:0 0 0 2px #fff}
+#gry #ew-favourites b{color:#172d63;background:#fff;border-radius:50px;padding:3px 6px}
+#gry.home-games:not(.zone) #ew-favourites{display:inline-flex;align-items:center;gap:7px;justify-content:center;padding:7px 15px;border-radius:24px;margin:0 0 15px;font-weight:900}
+@container(max-width:370px){
+ #gry .game-heading .game-top .arrow{display:none}
+ #gry .game-heading .game-top{font-size:12px;padding:5px 8px;gap:3px}
+ #gry .game-heading h3{font-size:21px}
+}
+@media(max-width:365px){
+ #gry .game-heading .game-top .arrow,#gry .game-heading .game-top .cup{display:none}
+ #gry .game-heading .game-top{padding:4px 7px;font-size:12px}
+ #gry .game-heading h3{font-size:20px}
+}
+.ew-intl{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:15px auto 0}
+.ew-intl a{font:800 15px/1.2 Nunito,sans-serif;color:inherit;text-underline-offset:4px;padding:10px 12px}
+.ew-intl a:focus-visible{outline:2px solid currentColor}
+#gry .game-heading h3 [data-l]{overflow-wrap:anywhere}
+#gry:has(#ew-favourites[aria-current]) .room-invite{display:none}
+#gry.zone .zone-nav #ew-favourites{grid-column:1/-1}
+@media(prefers-reduced-motion:no-preference){#gry .save-game[aria-pressed=true] svg{animation:edek-pop .25s ease-out}@keyframes edek-pop{40%{transform:scale(1.17) rotate(8deg)}}}

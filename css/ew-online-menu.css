@@ -9,6 +9,9 @@
 #ew-online {
   --inset:clamp(14px,3vw,26px);
   width:min(940px,94vw);
+  /* Keep the search and close buttons stationary as results change. */
+  height:min(92dvh,980px);
+  scrollbar-gutter:stable;
   max-width:100%;
   margin:auto;
   padding:0;
@@ -58,12 +61,42 @@
   font:400 clamp(18px,1.46vw,27px)/1.1 var(--font);
   text-decoration:none;
 }
-#ew-online-join {
+#ew-online .room-links {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(8px,2vw,16px);
+  max-width:720px;
   margin:0 auto 22px;
-  max-width:335px;
-  min-height:54px;
-  padding:10px 12px;
-  font-size:clamp(20px,4.7vw,24px);
+}
+#ew-online .room-links a {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:60px;
+  border-radius:18px;
+  margin:0;
+  padding:7px 10px;
+  font:400 clamp(18px,3.8vw,24px)/1.07 var(--font);
+  text-decoration:none;
+  text-wrap:balance;
+}
+#ew-online .club-link {
+  flex-direction:column;
+  gap:3px;
+  color:#fff;
+  background:linear-gradient(#08798a,#075368);
+  border:1px solid #68f5e1;
+  box-shadow:0 4px #033d55;
+}
+#ew-online .club-link small {font:800 clamp(12px,2.4vw,14px)/1.15 Nunito,Arial,sans-serif;color:#c7fffa}
+#ew-online .room-links a:focus-visible {outline:3px solid white;outline-offset:3px}
+@media(hover:hover){#ew-online .room-links a:hover{filter:brightness(1.12)}}
+@media(max-width:500px){
+  #ew-online .room-links a{padding:7px 4px;border-radius:15px;gap:4px}
+  #ew-online-join .symbol{width:20px;height:20px;flex-shrink:0}
+}
+@media(max-width:380px){#ew-online-join .symbol{display:none}}
+#ew-online-join {
   background:linear-gradient(#fff486,#ffdb2d 68%,#ffc424);
   color:#142455;
   box-shadow:0 4px #d86609,0 6px 12px #080f4559;
@@ -161,18 +194,17 @@
   #ew-online-games .ew-player-count {font-size:13px;padding:4px 7px}
   #ew-online .ew-online-head img {width:76px}
   #ew-online .ew-online-body {padding-top:14px}
-  body:not(.still-page) #ew-online[open] {animation:ew-online-rise .24s ease-out}
 }
 @media(max-height:500px) {
-  #ew-online {max-height:100dvh}
+  #ew-online {height:100dvh;max-height:100dvh}
   #ew-online .ew-online-head {padding-block:5px}
   #ew-online .ew-online-head img {width:74px}
   #ew-online-title {font-size:26px}
   #ew-online .ew-online-body {padding-top:8px}
-  #ew-online-join {margin-bottom:10px;min-height:48px;font-size:19px}
+  #ew-online .room-links{margin-bottom:12px}
+  #ew-online .room-links a{min-height:49px;font-size:19px;padding-block:5px}
   #ew-online p {margin-bottom:8px}
 }
-@keyframes ew-online-rise {from{transform:translateY(70px);opacity:0}}
 @media(prefers-reduced-motion:reduce) {
   #ew-online[open] {animation:none!important}
 }
@@ -196,7 +228,7 @@
  #ew-online .online-filters button{font-size:clamp(13px,3.8vw,16px);min-height:44px;padding-inline:3px}
  #ew-online .online-filters{gap:5px}
  #ew-online .ew-online-body{padding-top:10px}
- #ew-online #ew-online-join{margin-bottom:16px}
+ #ew-online .room-links{margin-bottom:16px}
  #ew-online p{font-size:15px;margin-bottom:12px;text-wrap:balance}
 }
 @media(max-height:500px){

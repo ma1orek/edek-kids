@@ -48,7 +48,7 @@
 <script defer src="/js/game-help.js?v=b6cd42eecd"></script>
 <style>#gry .game-scores ol li .ek-bot{display:inline-block;margin-left:6px;padding:1px 5px;background:#eceafb;border-radius:6px;color:#514783;font:900 10px/1.5 Nunito,sans-serif}#gry.zone .game-heading h3{overflow-wrap:anywhere}#gry.zone .game-heading .game-top{border:0;cursor:pointer}</style><style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
 <link rel="stylesheet" href="/ew/front.css">
-<link rel="stylesheet" href="/css/ew-online-menu.css?v=afa270ba0c">
+<link rel="stylesheet" href="/css/ew-online-menu.css?v=aa95c2a3a6">
 <script defer src="/js/ew-online-menu.js?v=b48aa62060"></script>
 <link rel="preload" href="/ew/lagoon.webp" as="image"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
 <link rel="stylesheet" href="/css/ew-player-bar.css?v=8311099b7"><script defer src="/js/ew-player-bar.js?v=8311099b7"></script>
@@ -79,11 +79,16 @@
   <button type="button" class="close" autofocus><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg><span class="game-sr" data-l="pl">Zamknij</span><span class="game-sr" data-l="en">Close</span></button>
  </div>
  <div class="ew-online-body">
-  <a href="/gry/klub-edka/" style="display:flex;flex-direction:column;background:#075669;color:#fff;text-align:center;padding:14px;border-radius:18px;text-decoration:none;margin-bottom:12px"><strong data-l="pl">Klub Edka · Otwarty port bez kodu →</strong><strong data-l="en">Edek Club · Open harbour, no code →</strong></a>
-  <a id="ew-online-join" href="/graj/#kod">
-   <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-8M2 12h12m-5-5 5 5-5 5"/></svg>
-   <span data-l="pl">Dołącz z kodem</span><span data-l="en">Join with a code</span>
-  </a>
+  <div class="room-links">
+   <a class="club-link" href="/gry/klub-edka/">
+    <span data-l="pl">Klub Edka</span><span data-l="en">Edek Club</span>
+    <small data-l="pl">Otwarty port bez kodu</small><small data-l="en">Open harbour, no code</small>
+   </a>
+   <a id="ew-online-join" href="/graj/#kod">
+    <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-8M2 12h12m-5-5 5 5-5 5"/></svg>
+    <span data-l="pl">Dołącz z kodem</span><span data-l="en">Join with a code</span>
+   </a>
+  </div>
   <h3><span data-l="pl">Stwórz pokój</span><span data-l="en">Create a room</span></h3>
   <p><span data-l="pl">Wybierz grę, a potem wyślij znajomym kod lub link.</span><span data-l="en">Pick a game, then share the code or link with friends.</span></p>
   <div class="online-choices">

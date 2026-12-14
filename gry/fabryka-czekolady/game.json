@@ -5,8 +5,8 @@
     "en": "Chocolate Factory"
   },
   "description": {
-    "pl": "Symulator czekoladziarni z Edkiem. Roztop czekoladę, wybierz nadzienie, odkryj nowe foremki i zapakuj własne słodkości w złotko.",
-    "en": "A chocolatier simulator with Edek. Melt chocolate, choose the filling, unlock new moulds and wrap your treats in gold foil."
+    "pl": "Symulator czekoladziarni z Edkiem. Napełnij wirujące foremki, dodaj nadzienie i zapakuj słodkości w złotko. Twórz własne receptury solo lub w zespole do 5 osób.",
+    "en": "A chocolatier simulator with Edek. Pour into spinning moulds, add a filling and wrap your treats in foil. Make your own recipes solo or with up to 5 players."
   },
   "category": {
     "pl": "Symulacja",
@@ -18,5 +18,9 @@
   },
   "target": 100,
   "accent": "#8b2437",
-  "players": 1
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
 }

@@ -1,0 +1,27 @@
+{
+  "id": "winda-do-chmur",
+  "title": {
+    "pl": "Winda do chmur",
+    "en": "Elevator to the Clouds"
+  },
+  "description": {
+    "pl": "Rodzinny symulator windy. Rozstaw pasażerów z bagażem, wyważ kabinę i zaplanuj postoje w drodze ponad chmury. Graj solo lub w zespole do 4 osób.",
+    "en": "A family elevator simulator. Place the riders and their luggage, balance the car and plan your stops above the clouds. Play solo or in a team of up to 4."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 2900,
+  "accent": "#19877c",
+  "icon": "🛗",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

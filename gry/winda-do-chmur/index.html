@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl" data-ew-game="winda-do-chmur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#11383b">
+<title>Winda do chmur | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/winda-do-chmur/">
+<meta name="description" content="Rodzinny symulator windy. Rozstaw pasażerów z bagażem, wyważ kabinę i zaplanuj postoje w drodze ponad chmury. Graj solo lub w zespole do 4 osób.">
+<meta property="og:url" content="https://edek.kids/gry/winda-do-chmur/">
+<meta property="og:title" content="Winda do chmur | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Rodzinny symulator windy. Rozstaw pasażerów z bagażem, wyważ kabinę i zaplanuj postoje w drodze ponad chmury. Graj solo lub w zespole do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/winda-do-chmur/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="style.css?v=828dc91f93">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=7fbe6c75a0"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="world"></canvas><div id="vignette"></div>
+<header><img alt="EDEK World" id="word" src="/ew/word.webp"><div id="tools">
+<button id="lang">EN</button><button id="sound" aria-label="Dźwięk"></button><button id="help">?</button><button id="pause" hidden>Ⅱ</button>
+</div></header>
+<main id="menu">
+<img id="title" alt="Winda do chmur" src="logo-pl.svg">
+<div id="call"><div id="best"></div>
+<nav><button id="solo" disabled></button><button id="online" disabled></button></nav>
+<button id="express" hidden></button><div id="tag"></div></div>
+</main>
+<section id="play" hidden>
+<div id="score"></div><div id="crew"></div>
+<span id="ticketMark" hidden></span>
+<div id="instruction">
+<div id="dial"><div id="nums"></div><i id="needle"></i><strong id="level"></strong></div>
+<div id="prompt" aria-live="polite"><div id="objective"></div><div id="tip"></div></div>
+</div>
+<div id="notice" role="status"></div>
+<div id="people"></div>
+<div id="pads"><button data-seat="0"></button><button data-seat="1"></button><button data-seat="2"></button></div>
+<div id="panel">
+<section id="manifest"><div class="label"><strong id="queue"></strong><b id="load"></b><button id="undo" hidden>↶</button></div>
+<div id="tickets"></div></section>
+<section id="balanceBox"><div class="label" id="status"></div>
+<div id="balance"><button id="left">←</button><div id="meter">
+<div id="track"><span></span><i></i></div><b id="scale"></b>
+</div><button id="right">→</button></div></section>
+<section id="route"><div class="label" id="stops"></div><div id="floors"></div></section>
+</div>
+</section>
+<div id="subtitle" role="status"></div>
+<div id="shade" hidden><article><h2 id="caption"></h2><div id="info"></div><div id="actions"></div></article></div>
+<div id="loading"><span>↑</span><div id="progress">Winda do chmur</div></div>
+<script src="game.js?v=e9e5f88417"></script>
+</body></html>

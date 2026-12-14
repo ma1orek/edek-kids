@@ -1,0 +1,25 @@
+WINDA DO CHMUR  •  ELEVATOR TO THE CLOUDS
+EDEK World 06, symulator windy dla 1 do 4 graczy.
+
+Edek, animowany oryginalny model projektu
+Edek('pusta')
+Znaki EDEK, EDEK World i klient EdekParty pochodzą z projektu właściciela.
+Projekt sceny Aurelia, kabina i mechanika, ornamenty, figurki pasażerów, budynki, szyldy, sterowanie, dźwięki syntetyczne i animacje przygotowane do tej gry.
+
+Furniture Pack 1.0, Kenney (www.kenney.nl), CC0 1.0
+https://opengameart.org/content/furniture-kit
+https://kenney.nl/assets/furniture-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+Modele loungeSofa, benchCushion, tableCoffee, radio, books, plantSmall2, lampRoundFloor, kitchenBar, kitchenCoffeeMachine, stoolBar, bookcaseOpen, loungeChair, desk, chairDesk i lampRoundTable.
+Własne materiały, krawędzie, skala i kompozycja w Blenderze.
+
+Głos Edka z lokalnych, gotowych nagrań projektu w ElevenLabs eleven_v3. Pliki dostępne do użycia w projekcie EDEK.
+pl-door.mp3 i en-door.mp3 z edek-kurier/voice/pl-walk.mp3 i en-walk.mp3
+pl-win.mp3 i en-win.mp3 z traktor-edka/voice/pl5.mp3 i en5.mp3
+PL „Teraz do drzwi!” oraz „Brawo!”
+EN “Now to the door!” and “Well done!”
+Autorski walc na 16 taktów oraz efekty windy, dzwonka, przycisków, kroków i fanfary generowane lokalnie przez Web Audio.
+Szyldy PL i EN z autorskimi ornamentami i konturami liter z Lilita One (SIL OFL). Własne ilustracje pasażerów na biletach.
+
+Three.js z GLTFLoader, MIT. Nunito, Lilita One z /fonts/, SIL OFL. Treść licencji w licenses.txt.
+Filmy referencyjne i gry innych twórców służyły analizie, załączone do gry są wyłącznie wymienione powyżej elementy.

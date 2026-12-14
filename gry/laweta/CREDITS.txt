@@ -1,0 +1,13 @@
+LAWETA | Recovery Truck | EDEK World 50, 25
+Autorska gra i scenografia przygotowane dla Bartosza, MERA Robotics. Własne modele w Laweta.blend, models.py, fleet.py, serviceyard.py i bakery.py. Autorskie znaki LAWETA i RECOVERY TRUCK, hak, sylwetki aut i ikony obsługi. Laweta, pickup, kompakt, coupé, furgonetka, kombi, terenówka, wózek, zblocze, wyposażenie, ładunek, zabudowania, roślinność i oznaczenia. Oryginalny model Edka i znak EDEK World są materiałami projektu, bez udzielenia licencji na ich dalsze wykorzystanie.
+Edek. edek_model.py, Edek('pusta'), MODEL_GOTOWY.txt, oryginalny układ przegubów i IK. Poppins ExtraBold jako krój napisów 3D projektu.
+Głos Edka. Zatwierdzone lokalne pliki z Traktora Edka, /gry/traktor-edka/voice/pl5.mp3 i en5.mp3, ElevenLabs PL i EN. Efekty i tło syntezowane w urządzeniu, bez syntezy mowy.
+Poly Haven. CC0 1.0, https://polyhaven.com/license i https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/a/rock_moss_set_01 | Kless Gyzen | fragment zestawu nr 03, redukcja w Blenderze, tekstura
+https://polyhaven.com/a/fir_tree_01 | Rob Tuytel i Rico Cilliers | mapy gałęzi na własnej geometrii iglaków
+https://polyhaven.com/a/brown_mud_02 | Rob Tuytel | kolor, normalne i szorstkość gliny
+https://polyhaven.com/a/forest_ground_04 | Rob Tuytel i Rico Cilliers | kolor, normalne i szorstkość podszytu
+https://polyhaven.com/a/kloppenheim_06_puresky | Greg Zaal i Jarod Guest | środowisko HDR
+Fonty serwisu Nunito i Lilita One, SIL OFL, /fonts/nunito-LICENSE.txt i /fonts/lilita-one-LICENSE.txt.
+Three.js, fflate i mechanizm ładowania glTF. Powiadomienia licencyjne w licenses.txt.
+Filmy wydawców i materiały referencyjne użyte wyłącznie do analizy ruchu. Gra nie zawiera ich fragmentów.

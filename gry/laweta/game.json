@@ -1,0 +1,27 @@
+{
+  "id": "laweta",
+  "title": {
+    "pl": "LAWETA",
+    "en": "Recovery Truck"
+  },
+  "description": {
+    "pl": "Symulator pomocy drogowej. Podejmij sześć zgłoszeń z Edkiem. Wyciągnij pickupa z błota, podłóż wózek pod przebitą oponę i odholuj terenówkę z przełęczy.",
+    "en": "Roadside assistance simulator. Take six calls with Edek. Recover a stuck pickup, fit a skate to a flat tyre and winch a heavy SUV out of the snow."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "accent": "#ffa627",
+  "icon": "🚚",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

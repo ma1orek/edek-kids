@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 106 129"><defs><linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".44" stop-color="#dde7f1"/><stop offset=".455" stop-color="#adbdc9"/><stop offset=".98" stop-color="#f6f7ea"/></linearGradient>
+<linearGradient id="signal" x2=".3" y2="1"><stop stop-color="#ffe692"/><stop offset=".39" stop-color="#ffbf31"/><stop offset=".52" stop-color="#ffa313"/><stop offset="1" stop-color="#fa7207"/></linearGradient>
+<pattern id="notches" patternUnits="userSpaceOnUse" width="17" height="13" patternTransform="skewX(-31)">
+ <path d="M0 0H9V13H0Z" fill="#ffb42c"/></pattern></defs><g stroke-linejoin="round" stroke-linecap="round">
+ <path d="M22 18L32 2H69L79 18L70 54H31Z" fill="#091624" stroke="#091624" stroke-width="8"/>
+ <path d="M30 0H72V14H30Z" fill="url(#steel)" stroke="#0c1a22" stroke-width="5"/>
+ <path d="M15 19L28 9H73L84 19L75 46L61 54H40L24 45Z" fill="url(#signal)" stroke="#071626" stroke-width="6"/>
+ <path fill="#091d2a" d="M24 21L31 16H46L31 39L28 38ZM45 38L59 16H70L75 20L63 38Z"/>
+ <path d="M29 40H71" stroke="#ffe081" stroke-width="3"/>
+ <path d="M44 50L60 50V63C59 73 37 71 38 85Q38 96 53 94Q69 90 81 65C88 88 77 112 54 115C28 119 11 99 18 78Q21 64 44 59Z" fill="url(#signal)" stroke="#071626" stroke-width="6"/>
+ <path d="M61 60L77 80" stroke="#0f1b25" stroke-width="8"/>
+ <path d="M64 63L77 80" stroke="#eff4ee" stroke-width="4"/>
+ <path d="M27 86Q27 74 40 69" stroke="#ffe9a7" stroke-width="4" fill="none"/>
+ <path d="M42 54H61" stroke="url(#steel)" stroke-width="7"/>
+</g></svg>

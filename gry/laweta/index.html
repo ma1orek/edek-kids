@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pl" data-ew-game="laweta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="description" content="Laweta. Symulator pomocy drogowej. Sześć zgłoszeń, różne samochody, sprzęt i trasy. Od błota po zaśnieżoną przełęcz. Solo lub w ekipie do 5 osób.">
+<title>LAWETA | EDEK World</title>
+<link rel="icon" href="hook.svg">
+<link rel="stylesheet" href="laweta.css?v=7ec9f7635d">
+<link rel="stylesheet" href="depot.css?v=d15aa3c470">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loading"></script>
+<link rel="canonical" href="https://edek.kids/gry/laweta/">
+<meta name="theme-color" content="#122637">
+<meta property="og:url" content="https://edek.kids/gry/laweta/">
+<meta property="og:title" content="Laweta | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Symulator pomocy drogowej. Wyciągnij pickupa z błota, podłóż wózek pod przebite koło i uratuj terenówkę w śniegu. Sześć zleceń solo lub w ekipie do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/laweta/cover.webp">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=b4e64805dd"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<script defer src="game.js?v=c50bf0228e"></script>
+</head>
+<body data-screen="menu">
+<canvas id="view"></canvas><div id="shade"></div>
+<header><img id="brand" src="/ew/word.webp" alt="EDEK World"><div id="tools">
+<button id="help">?</button><button id="lang">EN</button>
+<button id="audio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9H7L12 5V19L7 15H3Z"/><path id="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/></svg></button><button id="pause" hidden>Ⅱ</button>
+</div></header>
+<div id="menu">
+ <div id="title"><img id="logo" alt="Laweta" src="znak-pl.svg"><b id="sub"></b></div>
+ <div id="bench"><nav id="calls"></nav><div id="console">
+  <div class="route"><button id="prev">‹</button><div><small id="km"></small><strong id="level"></strong><small id="record"></small></div><button id="next">›</button></div>
+  <div class="actions"><button id="play" class="ignition" disabled></button><button id="online" disabled></button></div></div><div id="ticket"></div>
+ </div>
+</div>
+<main id="hud" hidden>
+ <section id="gauge"><small id="stage"></small><b id="hint"></b><div class="rail"><i id="progress"></i></div></section>
+ <div id="meters"><span id="meter"></span><span id="health"></span></div>
+ <div id="sight"><i></i><b></b></div>
+ <div id="crew"></div>
+ <button id="cabin" hidden></button>
+ <div id="keys">
+  <div id="steer"><button data-k="4">◀<small>A</small></button><button data-k="8">▶<small>D</small></button></div>
+  <div id="foot"><button id="brake" data-k="2"></button><button id="power" class="ignition" data-k="1"></button></div>
+ </div>
+</main>
+<div id="review" hidden><span></span><button id="back"></button></div>
+<div id="panel" hidden><article aria-labelledby="heading"><div id="stamp" aria-hidden="true"></div><small id="tag"></small><h1 id="heading"></h1><div id="details"></div><div id="choices"></div></article></div>
+<div id="subtitle" role="status" hidden></div>
+<div id="loading" role="status"><div><img src="hook.svg" alt=""></div><span id="loadText">LAWETA</span></div>
+</body></html>

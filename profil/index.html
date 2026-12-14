@@ -35,7 +35,7 @@ header .btn{font:400 18px var(--l);border-radius:24px;padding:10px 20px;min-heig
 .aqua{background:linear-gradient(#99ffff,#39e6fd 62%,#23c9ef);box-shadow:inset 0 2px 0 #d9ffff,0 4px #0973bf,0 6px 12px #0c0b473d;color:#091f59}
 .ico{width:21px;height:21px;overflow:visible;flex:none;stroke:currentColor;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.star,.trophy{stroke:none;filter:drop-shadow(0 3px 3px #1e074366)}
 .hero{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 46px;justify-items:center;position:relative;margin:0 auto 4px;width:min(100%,895px);padding-bottom:0}
-.hero:before{content:"";position:absolute;z-index:-1;inset:0 -4% -8%;background:radial-gradient(ellipse at center,#05094888,#0d105340 62%,transparent 72%);pointer-events:none}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0 -2% -8%;background:radial-gradient(ellipse at center,#05094888,#0d105340 62%,transparent 72%);pointer-events:none}
 .portrait{position:relative;display:grid;place-items:center;--size:clamp(178px,15.2vw,220px);width:var(--size);aspect-ratio:1}
 .portrait:before{content:"";position:absolute;inset:-9%;background:radial-gradient(circle,#fff7a6 20%,#ffc52566 50%,#ff78f922 60%,transparent 72%);border-radius:50%;filter:blur(8px)}
 .orb{width:100%;aspect-ratio:1;border-radius:50%;position:relative;padding:8px;background:linear-gradient(155deg,#fffadb 4%,#ffe652 30%,#fd9700 52%,#fffda5 73%,#ec7c09);box-shadow:inset 0 2px white,inset 0 -3px #de6d06,0 3px 1px 3px #502475,0 9px 16px #0a084e8a}
@@ -683,14 +683,15 @@ async function league(){
   const a=await R.leaders('all')
   score('points',a.own?.score??0);score('rank',a.own?a.rank:null)
   if(a.own&&version===leagueVersion){
-   if(typeof a.own.nick==='string'&&a.own.nick){
-    R.member.nick=a.own.nick
+   const serverNick=typeof a.own.nick==='string'?a.own.nick:''
+   if((R.member.nick||'')!==serverNick){
+    R.member.nick=serverNick
     const saved=read('edek.scores.v3')
     if(saved?.key===R.member.key)try{localStorage.setItem('edek.scores.v3',JSON.stringify(R.member))}catch{}
    }
    showLeague()
   }
-  if(!a.own)$('rankingError').textContent=t('Zagraj w pierwszą grę, żeby zdobyć punkty w lidze.','Play your first game to earn league points.')
+  if(!a.own)$('rankingError').textContent=t('Twój nick pojawi się w lidze, gdy zdobędziesz pierwsze punkty.','Your name will appear in the league when you score your first points.')
  }catch{
   score('points',null);score('rank',null)
   $('rankingError').textContent=t('Nie udało się wczytać ligi. Sprawdź połączenie.','The league could not load. Check your connection.')

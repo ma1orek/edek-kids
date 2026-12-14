@@ -1,0 +1,10 @@
+Schronisko / Pet Shelter, EDEK World 2026
+Projekt, interfejs, animacje, zwierzęta, konstrukcja schroniska, muzyka i efekty powstały na potrzeby tej gry.
+Model Edek i znak EDEK World należą do projektu MERA Robotics. Oryginał Blender edek3d/edek_model.py, twarz pusta, według MODEL_GOTOWY.txt. Bez licencji na niezależną dystrybucję postaci.
+Głos Edka PL i EN, MERA Robotics, ElevenLabs eleven_v3. Nagrania z zasobów EDEK World, metadane i SHA-256 w audio/credits.json.
+Three.js 0.187.0 wraz z GLTFLoader, MIT, zob. three-LICENSE.txt.
+Lilita One i Nunito, SIL Open Font License 1.1. Wspólne pliki /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Materiały Poly Haven, CC0 1.0, https://polyhaven.com/license i https://creativecommons.org/publicdomain/zero/1.0/
+Potted Plant 02, Rico Cilliers, https://polyhaven.com/a/potted_plant_02 (model wczytany w Blenderze, uproszczona siatka i mapy).
+Brown Planks 03, Rob Tuytel, https://polyhaven.com/a/brown_planks_03 (kolor, normalne, szorstkość).
+Studio Small 09, Sergej Majboroda, https://polyhaven.com/a/studio_small_09 (zmniejszona mapa odbić).

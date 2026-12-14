@@ -1,0 +1,27 @@
+{
+  "id": "schronisko",
+  "title": {
+    "pl": "Schronisko",
+    "en": "Pet Shelter"
+  },
+  "description": {
+    "pl": "Symulator schroniska 3D z Edkiem. Poznaj 12 psów i kotów, wyczyść im futerka, pobaw się i znajdź im domy. Graj solo lub online w 2–5 osób.",
+    "en": "A 3D pet shelter simulator with Edek. Meet 12 cats and dogs, groom them, play together and find them homes. Play solo or online with 2–5 players."
+  },
+  "category": {
+    "pl": "Opieka",
+    "en": "Pet care"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "players": 5,
+  "accent": "#1e6860",
+  "icon": "🐾",
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

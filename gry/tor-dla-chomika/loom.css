@@ -321,3 +321,13 @@ progress::-webkit-progress-value{background:linear-gradient(90deg,#ff784a,#ffdd6
 #pageDown svg{transform:rotate(90deg)}
 #pageDown.up svg{transform:rotate(-90deg)}
 @media(max-height:500px){#paper.map h2{margin-bottom:4px}}
+
+/* The catalogue supplies a second finish icon and a larger heading. Keep Peanut and the complete score together. */
+body #totals h2[data-ew-heading]::before{content:none!important;display:none!important}
+body #totals h2[data-ew-heading]{font-family:Lili,sans-serif!important;font-size:clamp(20px,2.1vw,26px)!important;flex-wrap:wrap;overflow-wrap:normal;word-break:normal;gap:6px;align-items:center}
+body #totals h2 strong,body #totals h2 small{white-space:nowrap!important;overflow-wrap:normal;flex-shrink:0}
+body #totals h2[data-ew-heading] .face{width:42px;height:42px;flex-shrink:0}
+@media(max-height:520px), (max-width:410px){
+ body #totals h2[data-ew-heading]{font-size:21px!important;gap:4px}
+ body #totals h2[data-ew-heading] .face{width:34px;height:34px}
+}

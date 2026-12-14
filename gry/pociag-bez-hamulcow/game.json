@@ -1,0 +1,27 @@
+{
+  "id": "pociag-bez-hamulcow",
+  "title": {
+    "pl": "Pociąg bez hamulców",
+    "en": "Runaway Train"
+  },
+  "description": {
+    "pl": "Przemierzaj nawet 16 wagonów. Dobieraj znaki, podawaj rdzenie i zatrzymaj ekspres na sześciu trasach. Graj solo lub w zespole 2–5 osób.",
+    "en": "Race across up to 16 cars. Match symbols, pass cores and stop the express on six routes. Play solo or in a team of 2–5."
+  },
+  "category": {
+    "pl": "Współpraca",
+    "en": "Co-op"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 4800,
+  "accent": "#0b4168",
+  "icon": "🚆",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

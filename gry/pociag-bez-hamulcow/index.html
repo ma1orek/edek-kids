@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl" data-ew-game="pociag-bez-hamulcow">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#071734">
+<title>Pociąg bez hamulców • EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/pociag-bez-hamulcow/">
+<meta name="description" content="Przemierzaj nawet 16 wagonów. Dobieraj znaki, podawaj rdzenie i zatrzymaj ekspres na sześciu trasach. Graj solo lub w zespole 2–5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/pociag-bez-hamulcow/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="express.css?v=d7d5d1d751">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<script src="/js/edek-party-online.js?v=cb1cd54072"></script>
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="load"><div>⇆ &nbsp; E 33</div><progress></progress></div>
+<main id="menu" hidden>
+<header><img alt="EDEK World" src="/ew/word.webp"><nav><button id="info">?</button><button id="lang">EN</button></nav></header>
+<div id="station">
+<h1 id="brand"><img alt="" draggable="false"></h1>
+<section id="console">
+<div id="route">
+<button id="prev"><svg viewBox="0 0 24 24"><path d="M15 5L8 12l7 7"/></svg></button>
+<div id="print"><div id="routeNo"></div><b id="routeName"></b><small id="best"></small></div>
+<button id="next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div class="ticket">
+<button id="solo"><svg viewBox="0 0 24 24"><path d="M4 4Q4 0 8 2L22 10Q25 12 22 14L8 22Q4 24 4 20Z"/></svg><span></span></button>
+<button id="online"><svg viewBox="0 0 30 24"><circle cx="10" cy="6" r="5"/><circle cx="22" cy="7" r="4"/><path d="M0 21a10 9 0 0 1 20 0q0 2-2 2H2Q0 23 0 21M22 22q0-6-4-9q10-2 12 7q0 2-2 2Z"/></svg><span></span></button>
+</div></section></div>
+</main>
+<button id="sound" hidden aria-label="Audio"></button>
+<main id="game" hidden>
+<section id="board">
+ <div id="clock"><b></b><small></small></div>
+ <div id="aim"><div id="mission"><b id="goal"></b><strong id="pairs"></strong></div><div id="line"></div></div>
+ <button id="pause">Ⅱ</button>
+</section>
+<div id="guide"></div><div id="markers"></div><div id="msg"></div>
+<div id="keys"></div>
+<div id="touch"><div id="stick"><i></i></div><button id="rush" hidden></button><button id="act"></button></div>
+</main>
+<section id="modal" hidden><div class="paper">
+<div class="serial"></div>
+<h2></h2><div id="details"></div><div id="buttons"></div></div></section>
+<div id="caption" role="status"></div>
+<script src="game.js?v=b3c4fed750"></script>
+</body></html>

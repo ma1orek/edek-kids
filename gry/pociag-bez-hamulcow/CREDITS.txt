@@ -1,0 +1,10 @@
+Ekspres 33 | Pociąg bez hamulców • Runaway Train
+Koncepcja i materiały serii: EDEK World. Model Edek z edek_model.py, wariant pusta. Znak /ew/word.webp i nagrania Edka z lokalnych zasobów projektu, prawa pozostają u ich właścicieli.
+Kwestie finałowe "Brawo!" i "Well done!", ElevenLabs, pl5.mp3 i en5.mp3 z Traktora Edka. Efekty i sekwencer przygotowane do tej gry.
+Modele wagonów, lokomotywy, wnętrz, wiaduktu, rekwizytów i gór, animacje oraz kod autorskie dla EDEK World.
+Kenney, Nature Kit, CC0 1.0, https://kenney.nl/assets/nature-kit
+tree_pine.glb, tree_oak.glb, rock_large.glb. Źródło kopii https://github.com/syuhei176/ai-game-assets/tree/main/models/environment
+Wood Table 001, Dimitrios Savva (zdjęcia), Rico Cilliers (obróbka), Poly Haven, CC0 1.0. https://polyhaven.com/a/wood_table_001
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js i GLTFLoader, MIT, licencja w licenses.txt. Lilita One i Nunito z EDEK World, SIL Open Font License, /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Filmy referencyjne spoza projektu nie wchodzą do wydania.

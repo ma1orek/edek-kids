@@ -126,7 +126,7 @@
   const globe = '<svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>'
   const room = slug => '/gry/' + slug + '/?lang=' + lang() + '#nowy-pokoj'
   const players = max => {
-    const count = max === 2 ? '2' : '2-' + max
+    const count = max === 2 ? '2' : '2–' + max
     return '<span class="ew-player-count">' + label(count + ' graczy', count + ' players') + '</span>'
   }
 
@@ -162,7 +162,12 @@
     const poster = card?.querySelector('.game-poster[data-l="' + lang() + '"]') || card?.querySelector('.game-poster')
     return poster?.getAttribute('src') || '/gry/' + slug + '/cover.webp'
   }
-  for (const [slug, [max, pl, en]] of Object.entries(games)) {
+  const maxPlayers = Math.max(...Object.values(games).map(g => g[0]))
+  for (const span of document.querySelectorAll('[data-room-max]')) span.textContent = maxPlayers
+  // The dialog follows the same varied order as the first page of the catalogue.
+  const roster = [...new Set([...cards.keys(),...Object.keys(games)])].filter(k=>Object.hasOwn(games,k))
+  for (const slug of roster) {
+    const [max,pl,en] = games[slug]
     const tile = document.createElement('a')
     tile.href = room(slug)
     tile.dataset.names = normal(pl+' '+en)
@@ -175,33 +180,44 @@
 
   // Match PL / EN titles including searches without Polish accents.
   const search = document.getElementById('online-search')
-  const filters = Array.from(menu.querySelectorAll('[data-capacity]'))
+  const size = document.getElementById('online-size')
   const empty = document.getElementById('online-empty')
-  let capacity = 0
+  const number = document.getElementById('online-number')
+  if (size) {
+    for(let n=2; n<=maxPlayers; n++) size.add(new Option(String(n), String(n)))
+  }
   function filterGames() {
     const query = normal(search.value)
-    for (const button of filters) button.setAttribute('aria-pressed',String(Number(button.dataset.capacity)===capacity))
+    const needed = Number(size?.value || 0)
     let count = 0
     for (const tile of grid.children) {
-      tile.hidden = !!(capacity && Number(tile.dataset.players)!==capacity) || !tile.dataset.names.includes(query)
+      tile.hidden = Number(tile.dataset.players) < needed || !tile.dataset.names.includes(query)
       if (!tile.hidden) count++
     }
     empty.hidden = count!==0
-    document.getElementById('online-number').textContent = count
+    number.textContent = count
+    number.setAttribute('aria-label',(lang()==='pl'?'Liczba gier: ':'Games: ')+count)
+  }
+  function reset(){
+    search.value=''
+    if (size) {
+      size.options[0].text = lang()==='pl' ? 'Dowolna' : 'Any'
+      size.value = '0'
+    }
+    filterGames()
   }
   if (search) {
     search.addEventListener('input',filterGames)
-    for (const btn of filters) btn.onclick = () => { capacity=Number(btn.dataset.capacity);filterGames() }
-    document.getElementById('online-reset').onclick = () => { search.value='';capacity=0;filterGames();search.focus() }
-    filterGames()
+    size?.addEventListener('change',filterGames)
+    document.getElementById('online-reset').onclick = () => { reset();search.focus() }
+    reset()
   }
-
 
   function show() {
     if (search) {
       search.placeholder = lang()==='pl' ? 'Szukaj gry' : 'Find a game'
       search.setAttribute('aria-label',search.placeholder)
-      search.value='';capacity=0;filterGames()
+      reset()
     }
     for (const tile of grid.children) {
       const url = new URL(tile.href)
@@ -212,6 +228,7 @@
       if (img.getAttribute('src') !== poster) img.src = poster
     }
     join.href = '/graj/?lang=' + lang() + '#kod'
+    menu.querySelector('.club-link').href = '/gry/klub-edka/?lang=' + lang()
     menu.showModal()
     menu.scrollTop = 0
   }

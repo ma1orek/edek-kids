@@ -3,15 +3,7 @@
  const button=document.querySelector('#gry .games-more')
  if(!grid||!button)return
  const games=Array.from(grid.children)
- // Shuffle DOM nodes once per visit, before the video and ranking observers attach.
- // Expanding or collapsing keeps both the selection and the tab order stable.
- for(let i=games.length-1;i>0;i--){
-  const j=Math.floor(Math.random()*(i+1))
-  const card=games[i]
-  games[i]=games[j]
-  games[j]=card
- }
- grid.replaceChildren(...games)
+ // ew-discover.js already arranged the original grid before pagination.
  const step=6
  if(games.length<=step)return
  let shown=step

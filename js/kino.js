@@ -169,6 +169,28 @@
   const clips=(window.S||[]).filter(x=>new Date(x[1]+'T17:45:00+01:00')<=Date.now()).reverse()
   const fileSet=new Set(['tecza','deszcz','wulkan','prad','ksiezyc','zeby','kompas'])
   const stage=q('.stage'),source=q('.source'),next=q('.next')
+  // Each full episode gets one optional related game. The viewer stays in control.
+  const related=new Map([["Bi0IP1QhcvE", ["odlot", "ODLOT", "ODLOT"]],
+   ["zp_rqZrSlY0", ["port", "Port", "Harbour"]],
+   ["ufY2BESzURE", ["pociag-kolorow", "Pociąg kolorów", "Colour Train"]],
+   ["3eO32cL5vV0", ["farma-edka", "Farma Edka", "Edek’s Farm"]],
+   ["PtlBtAfurQg", ["misie-u-lekarza", "Misie u lekarza", "Teddy Clinic"]],
+   ["0CuVjMuSa6s", ["turbo-snieg", "Turbo Śnieg", "Turbo Snow"]],
+   ["Lzm-TZmKNk4", ["misja-kosmos", "Misja Kosmos", "Space Mission"]],
+   ["KgvyDd73xjY", ["moje-zoo", "Moje Zoo", "My Zoo"]],
+   ["k3DeZb4lhtY", ["kto-tak-robi", "Kto tak robi?", "Animal Sounds"]]])
+  const gameLink=q('#player .film-game')
+  function relatedGame(key){
+   if(!gameLink)return
+   const item=related.get(key)
+   gameLink.hidden=!item
+   if(!item){gameLink.removeAttribute('href');return}
+   const [slug,pl,en]=item
+   const english=document.documentElement.lang==='en'
+   gameLink.href='/gry/'+slug+'/?lang='+(english?'en':'pl')
+   gameLink.querySelector('span').textContent=english?'Play · '+en:'Zagraj · '+pl
+   gameLink.onclick=()=>{try{sessionStorage.setItem('edek.lastGame',slug)}catch{}}
+  }
   let index=0,previous
   function play(el,idx){
    previous=el;index=idx
@@ -182,6 +204,7 @@
    source.href='https://www.youtube.com/watch?v='+key+(start?'&t='+start+'s':'')
    player.classList.toggle('vertical',idx>=0||el.dataset.portrait==='1')
    next.hidden=idx<0
+   relatedGame(!player.classList.contains("vertical")&&el.classList.contains("movie")?key:null)
    stage.replaceChildren(frame)
    if(!player.open)player.showModal()
   }

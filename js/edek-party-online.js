@@ -699,19 +699,34 @@ function tile(key,interactive){
  return el
 }
 // Kolejność ustalamy przy wejściu do pokoju. Zmiana gry przesuwa wyłącznie zaznaczenie.
-let shelfRoom='',firstGame='',shelfLeft=0,allShown=false,seats=0
+let shelfRoom='',shelfOrder=[],shelfLeft=0,allShown=false,seats=0
 function shelf(){
- if(shelfRoom!==state.room){shelfRoom=state.room;firstGame=state.game;shelfLeft=0;allShown=false;seats=0}
+ if(shelfRoom!==state.room||!shelfOrder.length){
+  shelfRoom=state.room;shelfLeft=0;allShown=false;seats=0
+  shelfOrder=Object.keys(games).filter(k=>k!==state.game)
+  for(let i=shelfOrder.length-1;i>0;i--){
+   const j=Math.floor(Math.random()*(i+1))
+   ;[shelfOrder[i],shelfOrder[j]]=[shelfOrder[j],shelfOrder[i]]
+  }
+  shelfOrder.unshift(state.game)
+ }
  const total=groupSize()
- const keys=[firstGame,...Object.keys(games).filter(k=>k!==firstGame)]
-  .filter(k=>k===state.game||!allowed||allowed.has(k))
- const good=keys.filter(k=>games[k][0]>=total),small=keys.filter(k=>games[k][0]<total)
+ const keys=shelfOrder.filter(k=>k===state.game||!allowed||allowed.has(k))
+ const minimum=Math.max(2,total)
+ const largest=Math.max(minimum,...keys.map(k=>games[k][0]))
+ if(seats<minimum||seats>largest)seats=0
+ const good=keys.filter(k=>games[k][0]>=minimum)
  const head=element('div','','pickHead'),row=element('div','','pickTitle')
  const title=element('h3','')
- const options=element('div','','gameFilters'),note=element('div','','gameReason')
+ const options=element('label','','gameFilters'),note=element('div','','gameReason')
  const box=element('div','','shelf'),strip=element('div','','strip')
  strip.id='gameChoices';strip.setAttribute('aria-label',t('Wybierz grę','Choose a game'))
- options.setAttribute('role','group');options.setAttribute('aria-label',t('Liczba graczy','Number of players'))
+ const size=element('select','')
+ size.setAttribute('aria-controls',strip.id)
+ size.add(new Option(t('Cała grupa','Current group'),'0'))
+ for(let n=minimum;n<=largest;n++)size.add(new Option(String(n),String(n)))
+ size.onchange=()=>{seats=Number(size.value);paint();head.scrollIntoView({block:'start'})}
+ options.append(element('span',t('Liczba graczy','Group size')),size)
  note.setAttribute('role','status')
  const l=action('left',t('Poprzednie gry','Previous games'),()=>step(-1),'arrow',true)
  const r=action('right',t('Następne gry','More games'),()=>step(1),'arrow',true)
@@ -742,42 +757,17 @@ function shelf(){
  },'allGames')
  toggle.setAttribute('aria-controls',strip.id)
  row.append(title,toggle)
- for(const [n,label] of [[0,t('Wszystkie','All')],[2,t('Tylko 2','2 only')],[4,t('2-4 osoby','2-4 players')]]){
-  if(n&&!keys.some(k=>games[k][0]===n))continue
-  const b=button(label,()=>{
-   seats=n;paint();head.scrollIntoView({block:'start'})
-  })
-  b.dataset.seats=n;b.setAttribute('aria-controls',strip.id)
-  options.append(b)
- }
- function reason(k){
-  note.classList.add('notice')
-  note.textContent=displayGame(k)+t(' ma tylko 2 miejsca. Jest was ',' only has 2 spots. Your group has ')+total+t('. Wybierz „2-4 osoby”.','. Pick “2-4 players”.')
- }
- function limitTile(k){
-  const b=button('',()=>reason(k),'gameLimit')
-  const cap=badge(t('Tylko 2','2 only'));cap.prepend(icon('lock'))
-  b.append(gameCover(k),element('strong',displayGame(k)),cap)
-  b.setAttribute('aria-label',displayGame(k)+t('. Tylko dla 2 osób. Dlaczego?','. Two players only. Why?'))
-  return b
- }
  function paint(){
   box.classList.toggle('all',allShown);head.classList.toggle('open',allShown)
   title.textContent=allShown?t('Wybierz grę','Choose a game'):t('Gra w pokoju','Room game')
   toggle.replaceChildren(icon(allShown?'close':'games'),document.createTextNode(allShown?t('Zwiń','Show less'):t('Zmień grę','Change game')))
   if(!allShown)toggle.append(element('span',keys.length))
   toggle.setAttribute('aria-expanded',String(allShown))
-  options.hidden=!allShown||options.children.length<3
-  for(const b of options.children)b.setAttribute('aria-pressed',String(+b.dataset.seats===seats))
-  note.classList.remove('notice')
-  note.textContent=''
-  if(allShown&&small.length){
-   if(seats===2)note.textContent=t('Jest was ','Your group has ')+total+t('. Tu mogą grać tylko 2 osoby.','. These games only fit 2.')
-   else note.textContent=t('Jest was ','Your group has ')+total+t('. Możecie grać w ','. You can play ')+good.length+t(' gier.',' games.')
-  }
-  strip.replaceChildren()
-  good.forEach(k=>{const el=tile(k,true);el.hidden=!!seats&&games[k][0]!==seats;strip.append(el)})
-  if(allShown&&seats!==4)small.forEach(k=>strip.append(limitTile(k)))
+  options.hidden=!allShown||largest<=2
+  size.value=String(seats)
+  const choices=good.filter(k=>games[k][0]>=seats)
+  note.textContent=allShown?t('W pokoju: ','In room: ')+total+t(' · Pasujące gry: ',' · Games that fit: ')+choices.length:''
+  strip.replaceChildren(...choices.map(k=>tile(k,true)))
   requestAnimationFrame(edges)
  }
  strip.onscroll=edges
@@ -1185,9 +1175,9 @@ function mount(){
  .allGames span{font:900 13px/1 EWText,system-ui;background:#0b3071;color:white;padding:5px;border-radius:20px;min-width:25px}
  .allGames[aria-expanded=true]{color:white;background:#2c4389;border-color:#94b3fb;box-shadow:none}
  .allGames svg{width:19px;height:19px}
- .gameFilters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px}
- .gameFilters button{font-size:15px;min-height:44px;padding:4px 2px;border-radius:12px;background:#243d86;border:1px solid #5273c2}
- .gameFilters button[aria-pressed=true]{color:#10215a;background:var(--sun);border-color:#fff196}
+ .gameFilters{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;font-size:15px;font-weight:900}
+ .gameFilters select{min-width:42%;max-width:58%;border-radius:12px;font:inherit;min-height:44px;padding:4px 9px;border:1px solid #91f9e3;background:#91f9e3;color:#10215a;cursor:pointer}
+ .gameFilters select:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
  .gameReason{padding:7px 5px 0;color:#cbfaff;font-size:14px}
  .gameReason.notice{color:#fff08a}
  .gameReason:empty{display:none}
@@ -1204,9 +1194,9 @@ function mount(){
  @media(max-width:470px){
   .shelf.all .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pickTitle h3{font-size:19px}.allGames{font-size:17px;padding:7px 9px;gap:5px}
-  .gameFilters button,.gameReason{font-size:13px}
+  .gameFilters,.gameReason{font-size:13px}
  }
- @media(max-width:355px){.pickTitle h3{font-size:17px}.allGames{font-size:16px}.gameFilters button{font-size:12px}}
+ @media(max-width:355px){.pickTitle h3{font-size:17px}.allGames{font-size:16px}.gameFilters{font-size:12px}}
  @media(max-height:490px){.pickHead.open{position:static}.shelf.all :is(.tile,.gameLimit){scroll-margin-top:10px}}
 
  .strip{display:flex;align-items:stretch;gap:9px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;touch-action:pan-x pan-y;scrollbar-width:none;padding:3px;scroll-padding:3px}

@@ -29,13 +29,13 @@
 
 <link rel="stylesheet" href="/gry/gitara-edka/preview.css">
 <script defer src="/gry/gitara-edka/preview.js"></script>
-<link rel="preload" as="script" href="/js/home-games.js?v=2">
+<link rel="preload" as="script" href="/js/home-games.js?v=2cf6dda1aa">
 <link rel="stylesheet" href="/home-games.css?v=6">
 <link rel="stylesheet" href="/css/game-marks.css?v=2">
 <script defer src="/js/little-ones.js?v=2"></script>
 <link rel="stylesheet" href="/game-help.css?v=3">
 <link rel="stylesheet" href="/css/ew-online-menu.css?v=aa95c2a3a6">
-<script defer src="/js/ew-online-menu.js?v=dedcbd3aae"></script>
+<script defer src="/js/ew-online-menu.js?v=65a0bcdacd"></script>
 <script defer src="/js/game-help.js?v=b6cd42eecd"></script>
 <style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
 <link rel="stylesheet" href="/ew/front.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
@@ -50,6 +50,7 @@
 </style>
 <link rel="stylesheet" href="/css/ew-player-bar.css?v=8311099b7"><script defer src="/js/ew-player-bar.js?v=8311099b7"></script>
 <style>#gry .game-scores p.ek-personal:not([hidden]):before{width:1.55em;height:1.55em}#gry .game-tile .game-scores p.ek-personal:not([hidden]){min-height:44px;max-height:none;gap:6px;flex:0 0 auto!important;border:1px solid #bad5fa;color:#283589;background:#e4eeff;padding:7px 10px;margin:3px 0 8px;border-radius:12px;line-height:1.28;font:800 14px/1.35 Nunito,system-ui;text-align:center}#gry .game-scores p.ek-personal[hidden]{display:none}</style>
+<link rel="stylesheet" href="/css/ew-discover.css?v=865fc3f470">
 </head>
 <body>
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="0 0 446 250" xmlns="http://www.w3.org/2000/svg"><image href="/img/edek-kids.svg" width="446" height="250"/></svg></a><nav id="menu" aria-label="Menu">
@@ -67,7 +68,7 @@
  <div class="wrap">
   <div class="welcome">
    <h1><span data-l="pl">Hej, tu</span><span data-l="en">Hi, I’m</span><strong>Edek!</strong><svg class="flower orange" viewBox="0 0 120 120" aria-hidden="true"><g fill="currentColor"><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(0.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(30.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(60.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(90.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(120.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(150.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(180.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(210.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(240.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(270.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(300.0 60 60)"/><ellipse cx="60" cy="33" rx="14.8" ry="32" transform="rotate(330.0 60 60)"/></g><g class="blink" fill="#17183c"><ellipse cx="50" cy="51" rx="4" ry="9"/><ellipse cx="71" cy="51" rx="4" ry="9"/></g><path d="M37 67C43 89 78 90 84 67" stroke="#17183c" fill="none" stroke-width="4.7" stroke-linecap="round"/></svg></h1>
-   <div class="actions"><a class="cta berry" href="/filmy/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Oglądaj bajki</span><span data-l="en">Watch videos</span></a><svg class="swish" aria-hidden="true" viewBox="0 0 93 47"><path stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M90 1Q56 66 8 24m14-3L5 22l6 17"/></svg></div>
+   <div class="actions"><a class="cta berry" href="/filmy/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Oglądaj bajki</span><span data-l="en">Watch videos</span></a><a href="/gry/" class="cta world-play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6h10c3 0 4 4 5 10 1 5-3 5-6 0H8c-3 5-7 5-6 0C3 10 4 6 7 6Z"/><path d="M6 11h4m-2-2v4m7-1h.1m2.8-2h.1"/></svg><span data-l="pl">Zagraj z Edkiem</span><span data-l="en" lang="en">Play with Edek</span></a><svg class="swish" aria-hidden="true" viewBox="0 0 93 47"><path stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M90 1Q56 66 8 24m14-3L5 22l6 17"/></svg></div>
   </div>
   <div class="actor">
    <div class="burst"></div>
@@ -89,9 +90,9 @@
  <div class="home-games-head">
   <h2><a href="/gry/" class="ew-home-link"><img src="/ew/word.webp" alt="Edek World" class="ew-home-mark" width="156" height="78"></a><span data-l="pl">Gry z Edkiem</span><span data-l="en">Games with Edek</span></h2>
   <div class="home-game-labels">
-   <span data-game-label="dla-najmlodszych"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.2q1.7-3 3.4 0l2.2 4.1 4.6.8q3.3.6.9 3.1l-3.2 3.4.6 4.7q.5 3.4-2.6 1.9L12 19.1l-4.2 2.1q-3.1 1.5-2.6-1.9l.6-4.7-3.2-3.4q-2.4-2.5.9-3.1l4.6-.8z"/><path d="M9.3 11v.4m5.4-.4v.4M10 14q2 2 4 0"/></svg><span data-l="pl">Dla najmłodszych</span><span data-l="en" lang="en">Little ones</span></span>
-   <span><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-1a6 6 0 0 1 12 0v1 M12 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M16 4a3.5 3.5 0 0 1 0 7m1 3q5 1 5 6"/></svg><span data-l="pl">Gry we dwoje</span><span data-l="en" lang="en">Two players</span></span>
-   <span><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Multiplayer online</span><span data-l="en" lang="en">Online multiplayer</span></span>
+   <a href="/gry/#dla-najmlodszych" data-game-label="dla-najmlodszych"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.2q1.7-3 3.4 0l2.2 4.1 4.6.8q3.3.6.9 3.1l-3.2 3.4.6 4.7q.5 3.4-2.6 1.9L12 19.1l-4.2 2.1q-3.1 1.5-2.6-1.9l.6-4.7-3.2-3.4q-2.4-2.5.9-3.1l4.6-.8z"/><path d="M9.3 11v.4m5.4-.4v.4M10 14q2 2 4 0"/></svg><span data-l="pl">Dla najmłodszych</span><span data-l="en" lang="en">Little ones</span></a>
+   <a href="/gry/#jeden-ekran"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20v-1a6 6 0 0 1 12 0v1 M12 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0M16 4a3.5 3.5 0 0 1 0 7m1 3q5 1 5 6"/></svg><span data-l="pl">Gry we dwoje</span><span data-l="en" lang="en">Two players</span></a>
+   <a href="/gry/#online"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Multiplayer online</span><span data-l="en" lang="en">Online multiplayer</span></a>
   </div>
   <div class="home-shortcuts">
    <a class="home-zone-link" href="/gry/"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Przejdź do strefy gier</span><span data-l="en" lang="en">Go to the game zone</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
@@ -100,11 +101,157 @@
  </div>
  <a class="ew-port-link" href="/gry/klub-edka/">
   <img src="/gry/klub-edka/cover.webp" width="720" height="405" alt="" loading="lazy">
-  <span><b data-l="pl">Klub Edka</b><b data-l="en">Edek Club</b><small data-l="pl">Dołącz do otwartego portu i zagraj z innymi bez kodu.</small><small data-l="en">Meet other players in the open harbour. No code needed.</small></span>
-  <strong><span data-l="pl">Wejdź do klubu</span><span data-l="en">Enter the club</span> ›</strong>
+  <span><b data-l="pl">Klub Edka</b><b data-l="en">Edek Club</b><small data-l="pl">Otwarty port dla maksymalnie 32 graczy. Dołącz bez kodu.</small><small data-l="en">An open harbour for up to 32 players. No code needed.</small></span>
+  <strong><span data-l="pl">Zagraj online</span><span data-l="en">Play online</span> ›</strong>
  </a>
  <!-- Jedna gra na kafel. Na start pokazujemy sześć, resztę odsłania przycisk pod siatką. -->
  <div class="games-grid" id="home-games-list">
+  <article data-categories="wyscigi zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="turbo-snieg">
+   <div class="cover">
+    <a class="game-preview" href="/gry/turbo-snieg/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/turbo-snieg-3afb15083e.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/turbo-snieg/podglad.mp4" data-clip="/klipy/game-cards/turbo-snieg-5e56cf9c1c.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <a class="game-duo" href="/gry/turbo-snieg/?gracze=2"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 osoby · 1 ekran</span><span data-l="en" lang="en">2 players · 1 screen</span></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Turbo Śnieg</span><span data-l="en" lang="en">Turbo Snow</span></h3><button class="game-top" type="button" data-ek-open="turbo-snieg" aria-haspopup="dialog" aria-label="Turbo Śnieg · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="turbo-snieg"><p role="status">…</p><ol data-limit="5" aria-label="Turbo Śnieg · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/turbo-snieg/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Turbo Śnieg</span></a></div>
+   </div>
+  </article>
+  <article data-categories="wyscigi zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="edek-kart">
+   <div class="cover">
+    <a class="game-preview" href="/gry/edek-kart/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/edek-kart-6ab7601f43.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/edek-kart/podglad.mp4" data-clip="/klipy/game-cards/edek-kart-58cfe2bb5d.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <a class="game-duo" href="/gry/edek-kart/?gracze=2"><svg width="24" height="18" viewBox="0 0 28 20" fill="currentColor" aria-hidden="true"><circle cx="9" cy="5" r="4.3"/><circle cx="20" cy="6" r="3.6"/><path d="M1 17a8 7 0 0 1 16 0q0 2-2 2H3q-2 0-2-2m18 2q2-4-2.6-7.5 10-3 10.6 6 0 1.5-2 1.5Z"/></svg><span data-l="pl">2 osoby · 1 ekran</span><span data-l="en" lang="en">2 players · 1 screen</span></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">EDEK Kart</span><span data-l="en" lang="en">EDEK Kart</span></h3><button class="game-top" type="button" data-ek-open="edek-kart" aria-haspopup="dialog" aria-label="EDEK Kart · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="edek-kart"><p role="status">…</p><ol data-limit="5" aria-label="EDEK Kart · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/edek-kart/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · EDEK Kart</span></a></div>
+   </div>
+  </article>
+  <article data-categories="muzyka zrecznosciowe we-dwoje rankingi" class="game-tile has-scores" id="edek-band">
+   <div class="cover">
+    <a class="game-preview" href="/gry/edek-band/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/edek-band-28e470898a.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/edek-band/podglad.mp4" data-clip="/klipy/game-cards/edek-band-7e234dcac1.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">EDEK Band</span><span data-l="en" lang="en">EDEK Band</span></h3><button class="game-top" type="button" data-ek-open="edek-band" aria-haspopup="dialog" aria-label="EDEK Band · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="edek-band"><p role="status">…</p><ol data-limit="5" aria-label="EDEK Band · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/edek-band/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · EDEK Band</span></a></div>
+   </div>
+  </article>
+  <article data-categories="logiczne we-dwoje rankingi" class="game-tile has-scores" id="kto-tak-robi">
+   <div class="cover">
+    <a class="game-preview" href="/gry/kto-tak-robi/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/kto-tak-robi-6e2b5ff09f.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/kto-tak-robi/podglad.mp4" data-clip="/klipy/game-cards/kto-tak-robi-d36473c870.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Kto tak robi?</span><span data-l="en" lang="en">What Makes That Sound?</span></h3><button class="game-top" type="button" data-ek-open="kto-tak-robi" aria-haspopup="dialog" aria-label="Kto tak robi? · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="kto-tak-robi"><p role="status">…</p><ol data-limit="5" aria-label="Kto tak robi? · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/kto-tak-robi/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Kto tak robi?</span></a></div>
+   </div>
+  </article>
+  <article data-categories="logiczne we-dwoje rankingi" class="game-tile has-scores" id="magiczne-ksztalty">
+   <div class="cover">
+    <a class="game-preview" href="/gry/magiczne-ksztalty/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/magiczne-ksztalty-89c33685a2.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/magiczne-ksztalty/podglad.mp4" data-clip="/klipy/game-cards/magiczne-ksztalty-4fa5a80c61.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Magiczne kształty</span><span data-l="en" lang="en">Magic Shapes</span></h3><button class="game-top" type="button" data-ek-open="magiczne-ksztalty" aria-haspopup="dialog" aria-label="Magiczne kształty · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="magiczne-ksztalty"><p role="status">…</p><ol data-limit="5" aria-label="Magiczne kształty · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/magiczne-ksztalty/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Magiczne kształty</span></a></div>
+   </div>
+  </article>
+  <article data-categories="kreatywne we-dwoje dla-najmlodszych rankingi" class="game-tile has-scores" id="moje-zoo">
+   <div class="cover">
+    <a class="game-preview" href="/gry/moje-zoo/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/moje-zoo-6d5b8a3b7e.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/moje-zoo/podglad.mp4" data-clip="/klipy/game-cards/moje-zoo-0e8882ea6f.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Moje Zoo</span><span data-l="en" lang="en">My Zoo</span></h3><button class="game-top" type="button" data-ek-open="moje-zoo" aria-haspopup="dialog" aria-label="Moje Zoo · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="moje-zoo"><p role="status">…</p><ol data-limit="5" aria-label="Moje Zoo · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/moje-zoo/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Moje Zoo</span></a></div>
+   </div>
+  </article>
+  <article data-categories="przygody zrecznosciowe we-dwoje" class="game-tile" id="ostatni-na-tratwie">
+   <div class="cover">
+    <a class="game-preview" href="/gry/ostatni-na-tratwie/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/ostatni-na-tratwie/cover.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/ostatni-na-tratwie/podglad.mp4" data-clip="/gry/ostatni-na-tratwie/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Ostatni na tratwie</span><span data-l="en" lang="en">Last on the Raft</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Rekiny odrywają deski. Przeskocz falę i utrzymaj się na tratwie. Graj solo lub online w grupie od 2 do 20 osób.</span><span data-l="en">Sharks tear away the planks. Leap over waves and stay on the raft. Play solo or online with 2 to 20 players.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/ostatni-na-tratwie/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Ostatni na tratwie</span></a></div>
+   </div>
+  </article>
+  <article data-categories="kreatywne zrecznosciowe logiczne we-dwoje" class="game-tile" id="supermarket">
+   <div class="cover">
+    <a class="game-preview" href="/gry/supermarket/" tabindex="-1" aria-hidden="true"><img data-l="pl" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/supermarket/cover.webp"><img data-l="en" lang="en" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/supermarket/cover-en.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/supermarket/podglad.mp4" data-clip="/gry/supermarket/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Supermarket</span><span data-l="en" lang="en">Supermarket</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Rodzinny symulator supermarketu. Rozłóż 12 produktów na półkach i w lodówkach, przygotuj napoje w barze i obsłuż dwie kasy. Zagraj solo lub w ekipie do 5 osób.</span><span data-l="en" lang="en">Run a family supermarket simulator. Stock 12 products on shelves and in fridges, mix drinks at the juice bar and work both tills. Play solo or with up to 5 players.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/supermarket/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Supermarket</span></a></div>
+   </div>
+  </article>
+  <article data-categories="logiczne we-dwoje rankingi" class="game-tile has-scores" id="pociag-kolorow">
+   <div class="cover">
+    <a class="game-preview" href="/gry/pociag-kolorow/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/img/game-cards/pociag-kolorow-64eb7b1fc6.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/pociag-kolorow/podglad.mp4" data-clip="/klipy/game-cards/pociag-kolorow-980cd32ea2.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Pociąg kolorów</span><span data-l="en" lang="en">Colour Train</span></h3><button class="game-top" type="button" data-ek-open="pociag-kolorow" aria-haspopup="dialog" aria-label="Pociąg kolorów · Ranking / Leaderboard"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> <span data-l="pl">Ranking</span><span data-l="en" lang="en">Scores</span> <svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="game-detail game-scores" data-ek-table="pociag-kolorow"><p role="status">…</p><ol data-limit="5" aria-label="Pociąg kolorów · Ranking"></ol></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/pociag-kolorow/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Pociąg kolorów</span></a></div>
+   </div>
+  </article>
+  <article data-categories="logiczne zrecznosciowe we-dwoje" class="game-tile" id="wielki-karton">
+   <div class="cover">
+    <a class="game-preview" href="/gry/wielki-karton/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/wielki-karton/cover.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/wielki-karton/podglad.mp4" data-clip="/gry/wielki-karton/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Wielki Karton</span><span data-l="en" lang="en">Big Box</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Co 10 sekund kartony zamieniają się miejscami. Tylko twój ma strzałkę. Obserwuj klapy i zmyl rywali szelestem pustej paczki. Solo lub online dla 2-20 osób.</span><span data-l="en" lang="en">Boxes shuffle every 10 seconds. Only yours has an arrow. Watch the flaps and trick your rivals with a rustling empty box. Play solo or online with 2-20 players.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/wielki-karton/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Wielki Karton</span></a></div>
+   </div>
+  </article>
+  <article data-categories="budowanie kreatywne logiczne we-dwoje" class="game-tile" id="tor-dla-chomika">
+   <div class="cover">
+    <a class="game-preview" href="/gry/tor-dla-chomika/" tabindex="-1" aria-hidden="true"><img data-l="pl" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/tor-dla-chomika/cover.webp"><img data-l="en" lang="en" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/tor-dla-chomika/cover-en.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/tor-dla-chomika/podglad.mp4" data-clip="/gry/tor-dla-chomika/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Tor dla chomika</span><span data-l="en" lang="en">Hamster Run</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Symulator budowy toru. Zbuduj 10 tras z tunelami i mostkami, popraw zakręty po próbie Fistaszka i zaprojektuj własny tor. Solo lub razem w 2–4 osoby.</span><span data-l="en" lang="en">Track building simulator. Build 10 courses with tunnels and bridges, smooth out the turns after Peanut’s test run and design your own track. Solo or with 2–4 players.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/tor-dla-chomika/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Tor dla chomika</span></a></div>
+   </div>
+  </article>
+  <article data-categories="przygody zrecznosciowe we-dwoje" class="game-tile" id="straz-pozarna">
+   <div class="cover">
+    <a class="game-preview" href="/gry/straz-pozarna/" tabindex="-1" aria-hidden="true"><img data-l="pl" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/straz-pozarna/cover.webp"><img data-l="en" lang="en" class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/straz-pozarna/cover-en.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/straz-pozarna/podglad.mp4" data-clip="/gry/straz-pozarna/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Straż pożarna</span><span data-l="en" lang="en">Fire Brigade</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Rodzinny symulator straży pożarnej. Poprowadź wóz Edka, gaś pożary i ratuj zwierzątka. Zdobądź 12 medali w czterech dzielnicach solo lub w ekipie do 5 osób.</span><span data-l="en" lang="en">A family fire brigade simulator. Drive Edek’s engine, put out fires and rescue pets. Earn 12 medals in four districts solo or in a crew of up to 5.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/straz-pozarna/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Straż pożarna</span></a></div>
+   </div>
+  </article>
   <article class="game-tile" id="krol-kanapy">
    <div class="cover">
     <a class="game-preview" href="/gry/krol-kanapy/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/krol-kanapy/cover.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/krol-kanapy/podglad.mp4" data-clip="/gry/krol-kanapy/clip.mp4" tabindex="-1" aria-hidden="true"></video></a>
@@ -567,7 +714,9 @@
   <a class="games-zone cta" href="/gry/"><img class="ew-menu-mark" src="/ew/word.webp" width="118" height="59" alt="Edek World"><span data-l="pl">Przejdź do strefy gier</span><span data-l="en" lang="en">Go to the game zone</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
  </div>
 </div></section>
-<script src="/js/home-games.js?v=2"></script>
+<script src="/js/ew-discover.js?v=a76d419a9b"></script>
+<script defer src="/js/zasady-gier.js?v=202ce4c94e"></script>
+<script src="/js/home-games.js?v=2cf6dda1aa"></script>
 <script src="/js/ek-rounds.js?v=5ab5882e44"></script><script defer src="/js/ek-tables.js?v=7ecc0fe6d0"></script>
  <dialog id="scores"><div class="scores-top"><h3><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg> Turbo Deska</h3><button class="close" aria-label="Zamknij / Close">×</button></div>
  <div class="labels"><b>#</b><span data-l="pl">Nick</span><span data-l="en">Player</span><span data-l="pl">Dystans</span><span data-l="en">Distance</span><span data-l="pl">Punkty</span><span data-l="en">Score</span></div><ol id="all-scores"></ol><p role="status" id="feed"><span data-l="pl">Wczytuję…</span><span data-l="en">Loading…</span></p>
@@ -637,7 +786,7 @@
  <div class="sign">EDEK Kids &nbsp; · &nbsp; <a href="https://warchocki.pl" rel="noopener">Edward Warchocki</a>
  <button id="motion" aria-pressed="false"><span data-l="pl">Zatrzymaj animacje</span><span data-l="en">Pause animations</span></button></div>
 </div></footer>
-<dialog id="player"><div class="stage"></div><div class="bar"><a class="source" href="https://www.youtube.com/@edekkids" target="_blank" rel="noopener"><span data-l="pl">Otwórz na YouTube</span><span data-l="en">Watch on YouTube</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><button type="button" class="next"><span data-l="pl">Dalej</span><span data-l="en">Next</span><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg></button><button type="button" class="close" aria-label="Zamknij / Close" autofocus>×</button></div></dialog>
+<dialog id="player"><div class="stage"></div><div class="bar"><a class="source" href="https://www.youtube.com/@edekkids" target="_blank" rel="noopener"><span data-l="pl">Otwórz na YouTube</span><span data-l="en">Watch on YouTube</span><svg class="symbol arrow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a class="film-game" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6h10c3 0 4 4 5 10 1 5-3 5-6 0H8c-3 5-7 5-6 0C3 10 4 6 7 6Z"/><path d="M6 11h4m-2-2v4m7-1h.1m2.8-2h.1"/></svg><span></span></a><button type="button" class="next"><span data-l="pl">Dalej</span><span data-l="en">Next</span><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg></button><button type="button" class="close" aria-label="Zamknij / Close" autofocus>×</button></div></dialog>
 <script>
 (()=>{
  const d=document.documentElement,buttons=document.querySelectorAll('.lang button')
@@ -666,7 +815,7 @@
    ['ftC1sRTOhO8','2026-12-12','kompas','Jak działa kompas?'],['B2l2Mug6K-U','2026-12-13','dzien_noc','Dlaczego jest dzień i noc?'],['LZtxKqUSMxY','2026-12-14','rybki','Jak oddychają rybki?'],
    ['q0ws3XLsFJM','2026-12-15','magnes_pion1','Dlaczego magnes przyciąga? (1/2)'],['HAjA2VUeARg','2026-12-16','magnes_pion2','Dlaczego magnes przyciąga? (2/2)'],
    ['_a2b5hBMQPo','2026-12-17','snieg_pion1','Skąd się bierze śnieg? (1/2)'],['xd9bon242Hw','2026-12-18','snieg_pion2','Skąd się bierze śnieg? (2/2)']];</script>
-<script src="/js/kino.js?v=szukaj1" defer></script>
+<script src="/js/kino.js?v=b04f484fd4" defer></script>
 <script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
 <script type="module" src="/js/powitanie.js"></script>
 <dialog id="ge-film" aria-label="Gitara Edka · Wulkan">

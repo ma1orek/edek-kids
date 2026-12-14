@@ -173,8 +173,8 @@ footer .extra svg{height:16px;width:16px}
     ${tip?'<aside><i>'+glyph('bulb')+'</i><div><small>'+pick('Rada Edka','Edek’s tip')+'</small><p>'+tip+'</p></div></aside>':''}
    </main>
    <footer>${game?'<button id="ok" type="button" class="sun">'+glyph('check')+pick('Rozumiem!','Got it!')+'</button>'+(more?'<button id="more" type="button">'+glyph('book')+pick('Więcej','More')+'</button>':'') :
-   '<a class="sun" href="'+escape(start.href)+'">'+glyph('play')+pick('Graj','Play')+'</a>'+
-    (online?'<a href="'+escape(online.href)+'">'+glyph('duo')+pick('Graj online','Play online')+'</a>':'')+
+   '<a class="sun" href="'+escape(start.href)+'">'+glyph('play')+(online===start?pick('Zagraj online','Play online'):pick('Graj','Play'))+'</a>'+
+    (online&&online!==start?'<a href="'+escape(online.href)+'">'+glyph('duo')+pick('Graj online','Play online')+'</a>':'')+
     (page?'<a class="extra" href="'+escape(page)+'">'+pick('Zobacz prezentację','Explore the game')+glyph('right')+'</a>':'')}</footer></dialog>`
   document.body.append(node)
   const dlg=root.querySelector('dialog')
@@ -558,6 +558,14 @@ body [data-ew-outcome] p[data-ew-page=active]::before{background:#2954b8}
   if(!start)continue
   const slug=new URL(start.href,location.href).pathname.split('/')[2]
   if(!rules[slug])continue
+  // Explain the goal on the cover. The ranking button and rankings view keep the full table.
+  const table=card.querySelector('.game-scores,.game-story')
+  if(table&&rules[slug][1]){
+   const hint=document.createElement('div')
+   hint.className='game-detail game-goal'
+   hint.innerHTML=both(...rules[slug][1].map(escape))
+   table.before(hint)
+  }
   let btn=play.querySelector('.zone-help')
   if(!btn){
    btn=document.createElement('button')

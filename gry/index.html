@@ -50,10 +50,11 @@
 <style>#gry .game-scores ol li .ek-bot{display:inline-block;margin-left:6px;padding:1px 5px;background:#eceafb;border-radius:6px;color:#514783;font:900 10px/1.5 Nunito,sans-serif}#gry.zone .game-heading h3{overflow-wrap:anywhere}#gry.zone .game-heading .game-top{border:0;cursor:pointer}</style><style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
 <link rel="stylesheet" href="/ew/front.css">
 <link rel="stylesheet" href="/css/ew-online-menu.css?v=aa95c2a3a6">
-<script defer src="/js/ew-online-menu.js?v=dedcbd3aae"></script>
+<script defer src="/js/ew-online-menu.js?v=65a0bcdacd"></script>
 <link rel="preload" href="/ew/lagoon.webp" as="image"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
 <link rel="stylesheet" href="/css/ew-player-bar.css?v=8311099b7"><script defer src="/js/ew-player-bar.js?v=8311099b7"></script>
 <style>#gry .game-scores p.ek-personal:not([hidden]):before{width:1.55em;height:1.55em}#gry .game-tile .game-scores p.ek-personal:not([hidden]){min-height:44px;max-height:none;gap:6px;flex:0 0 auto!important;border:1px solid #bad5fa;color:#283589;background:#e4eeff;padding:7px 10px;margin:3px 0 8px;border-radius:12px;line-height:1.28;font:800 14px/1.35 Nunito,system-ui;text-align:center}#gry .game-scores p.ek-personal[hidden]{display:none}</style>
+<link rel="stylesheet" href="/css/ew-discover.css?v=865fc3f470">
 </head>
 <body class="collection pad games">
 <header class="mast"><div class="wrap"><a class="brand" aria-label="EDEK Kids" href="/"><svg id="channelLogo" role="img" aria-label="EDEK Kids" viewBox="0 0 446 250" xmlns="http://www.w3.org/2000/svg"><image href="/img/edek-kids.svg" width="446" height="250"/></svg></a><nav id="menu" aria-label="Menu">
@@ -73,7 +74,7 @@
   <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
   <span data-l="pl">Zagraj online</span><span data-l="en">Play online</span>
  </button>
-<a class="zone-go cta" href="#gry"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Przejdź do strefy gier</span><span data-l="en" lang="en">Go to the game zone</span><svg class="gi zone-go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a><a class="cta" href="#rankingi"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Rankingi</span><span data-l="en" lang="en">Leaderboards</span></a><a class="cta" id="watch-games" href="#zwiastun" aria-haspopup="dialog"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 2Q1 0 3 1L15 8Q16.5 9 15 10L3 17Q1 18 1 16Z"/></svg><span data-l="pl">Zobacz zwiastun</span><span data-l="en">Watch trailer</span><span>0:44</span></a></div></div>
+<a class="zone-go cta" href="#gry"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Wybierz grę</span><span data-l="en" lang="en">Choose a game</span><svg class="gi zone-go-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></a><a class="cta" href="#rankingi"><svg class="symbol cup" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14v4Q19 14 14 16v3h3q2 0 2 3H5q0-3 2-3h3v-3Q5 14 5 6"/><path fill="none" stroke="currentColor" stroke-width="2.1" d="M6 4H1Q1 12 8 12M18 4h5q0 8-7 8"/><path fill="#fffce1" d="m12 4 1.3 2.8 3 .3-2.3 2 .6 3-2.6-1.6-2.6 1.6.6-3-2.3-2 3-.3Z"/></svg><span data-l="pl">Rankingi</span><span data-l="en" lang="en">Leaderboards</span></a><a class="cta" id="watch-games" href="#zwiastun" aria-haspopup="dialog"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 2Q1 0 3 1L15 8Q16.5 9 15 10L3 17Q1 18 1 16Z"/></svg><span data-l="pl">Zobacz zwiastun</span><span data-l="en">Watch trailer</span><span>0:44</span></a></div></div>
 <dialog id="ew-online" aria-labelledby="ew-online-title">
  <div class="ew-online-head">
   <img src="/ew/word.webp" width="448" height="224" alt="Edek World">
@@ -84,7 +85,7 @@
   <div class="room-links">
    <a class="club-link" href="/gry/klub-edka/">
     <span data-l="pl">Klub Edka</span><span data-l="en">Edek Club</span>
-    <small data-l="pl">Otwarty port bez kodu</small><small data-l="en">Open harbour, no code</small>
+    <small data-l="pl">Bez kodu · do 32 graczy</small><small data-l="en">No code · up to 32 players</small>
    </a>
    <a id="ew-online-join" href="/graj/#kod">
     <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-8M2 12h12m-5-5 5 5-5 5"/></svg>
@@ -92,23 +93,18 @@
    </a>
   </div>
   <h3><span data-l="pl">Stwórz pokój</span><span data-l="en">Create a room</span></h3>
-  <p><span data-l="pl">Wybierz grę, a potem wyślij znajomym kod lub link.</span><span data-l="en">Pick a game, then share the code or link with friends.</span></p>
+  <p><span data-l="pl">Wybierz grę, a potem wyślij znajomym kod lub link. Grę zmienisz w pokoju.</span><span data-l="en">Pick a game and share a code or link. You can switch games in the room.</span></p>
   <div class="online-choices">
    <label class="online-find">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
     <input id="online-search" type="search" autocomplete="off" spellcheck="false" aria-controls="ew-online-games" placeholder="Szukaj gry" aria-label="Szukaj gry">
     <span id="online-number" role="status"></span>
    </label>
-   <div class="online-filters" style="flex-wrap:wrap">
-    <button type="button" data-capacity="0" aria-pressed="true"><span data-l="pl">Wszystkie</span><span data-l="en">All games</span></button>
-    <button type="button" data-capacity="2" aria-pressed="false"><span data-l="pl">Tylko 2</span><span data-l="en">2 only</span></button>
-    <button type="button" data-capacity="4" aria-pressed="false"><span data-l="pl">2-4 osoby</span><span data-l="en">2-4 players</span></button>
-    <button type="button" data-capacity="5" aria-pressed="false"><span data-l="pl">2-5 osób</span><span data-l="en">2-5 players</span></button>
-    <button type="button" data-capacity="10" aria-pressed="false"><span data-l="pl">2-10 osób</span><span data-l="en">2-10 players</span></button>
-    <button type="button" data-capacity="20" aria-pressed="false"><span data-l="pl">2-20</span><span data-l="en">2-20</span></button>
-   </div>
+   <label class="party-size"><span data-l="pl">Liczba graczy</span><span data-l="en" lang="en">Group size</span>
+    <select id="online-size" aria-controls="ew-online-games"><option value="0">Dowolna</option></select>
+   </label>
   </div>
-  <div id="online-empty" hidden><span data-l="pl">Nie ma takiej gry.</span><span data-l="en">No games found.</span>
+  <div id="online-empty" hidden><span data-l="pl">Nie ma gry pasującej do tego wyboru.</span><span data-l="en">No games match your selection.</span>
    <button id="online-reset" type="button"><span data-l="pl">Pokaż wszystkie</span><span data-l="en">Show all games</span></button>
   </div>
   <div id="ew-online-games"></div>
@@ -127,7 +123,7 @@
    <div class="zone-nav" role="group" aria-label="Gry / Games">
     <a href="#gry" data-category="gry" class="tag-gry" aria-current="true"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Wszystkie gry</span><span data-l="en" lang="en">All games</span></a>
     <a href="#dla-najmlodszych" data-category="dla-najmlodszych" class="tag-little"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.2q1.7-3 3.4 0l2.2 4.1 4.6.8q3.3.6.9 3.1l-3.2 3.4.6 4.7q.5 3.4-2.6 1.9L12 19.1l-4.2 2.1q-3.1 1.5-2.6-1.9l.6-4.7-3.2-3.4q-2.4-2.5.9-3.1l4.6-.8z"/><path d="M9.3 11v.4m5.4-.4v.4M10 14q2 2 4 0"/></svg><span data-l="pl">Dla najmłodszych</span><span data-l="en" lang="en">Little ones</span></a>
-    <a href="#z-przyjaciolmi" data-category="z-przyjaciolmi" class="tag-online" title="Pokoje dla 2-20 osób przez internet / Rooms for 2-20 players over the internet"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Online z przyjaciółmi</span><span data-l="en" lang="en">Online with friends</span></a>
+    <a href="#z-przyjaciolmi" data-category="z-przyjaciolmi" class="tag-online" title="Prywatne pokoje i otwarty Klub Edka / Private rooms and the open Edek Club"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Gry online</span><span data-l="en" lang="en">Online games</span></a>
     <a href="#jeden-ekran" data-category="jeden-ekran" class="tag-jeden-ekran" title="Dwie osoby przy jednym urządzeniu / Two players on one device"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M8 21h8M12 16v5M12 3v13"/></svg><span data-l="pl">We dwoje na jednym ekranie</span><span data-l="en" lang="en">Two on one screen</span></a>
     <a href="#rankingi" data-category="rankingi" class="tag-rankingi"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0Z M6 5H2q0 6 5 6m11-6h4q0 6-5 6m-5 3v6m-5 1h10"/></svg><span data-l="pl">Rankingi</span><span data-l="en" lang="en">Leaderboards</span></a>
    </div>
@@ -144,9 +140,9 @@
  <aside class="room-invite" aria-labelledby="room-heading">
   <div class="room-art"><img src="/img/edek-pad.webp" width="1536" height="1024" loading="lazy" decoding="async" alt=""></div>
   <div class="room-pitch">
-   <div class="room-eyebrow"><span data-l="pl">Online · 2 do 4 graczy</span><span data-l="en">Online · 2 to 4 players</span></div>
+   <div class="room-eyebrow"><span data-l="pl">Online · 2–<span data-room-max>20</span> graczy</span><span data-l="en">Online · 2–<span data-room-max>20</span> players</span></div>
    <h2 id="room-heading"><span data-l="pl">Prywatny pokój</span><span data-l="en">Private room</span></h2>
-   <p><span data-l="pl">Wybierz grę i wyślij link znajomym. Możecie zmieniać gry w tym samym pokoju!</span><span data-l="en">Pick a game and send your friends a link. Switch games without leaving the room!</span></p>
+   <p><span data-l="pl">Wybierz grę dla swojej grupy i wyślij link znajomym. Liczba miejsc zależy od gry.</span><span data-l="en">Pick a game for your group and share a link with friends. Room size depends on the game.</span></p>
   </div>
   <div class="room-actions">
    <button id="room-create" type="button" aria-controls="ew-online" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg><span data-l="pl">Stwórz pokój</span><span data-l="en">Create a room</span></button>
@@ -159,17 +155,23 @@
   <div class="game-scores" data-ek-table="all"><p role="status">…</p><ol data-limit="3" aria-labelledby="league-title"></ol></div>
   <button type="button" data-ek-open="all" aria-haspopup="dialog"><span data-l="pl">Pełny ranking</span><span data-l="en">Full leaderboard</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
  </aside>
+ <div class="discovery">
+  <button type="button" id="mix-games" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2c6 0 6 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-4M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></svg><span data-l="pl">Pomieszaj gry</span><span data-l="en" lang="en">Shuffle games</span></button>
+  <a id="last-game" hidden><span data-l="pl">Ostatnia gra</span><span data-l="en" lang="en">Last game</span> <b></b> ›</a>
+  <span class="game-sr" id="mix-report" role="status"></span>
+ </div>
  <div class="games-grid">
   <article data-categories="przygody zrecznosciowe we-dwoje" class="game-tile" id="klub-edka">
    <div class="cover">
     <a class="game-preview" href="/gry/klub-edka/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/klub-edka/cover.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/klub-edka/podglad.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <span class="club-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Online bez kodu</span><span data-l="en" lang="en">Online · No code</span></span>
     <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
    </div>
    <div class="game-body">
     <div class="game-heading"><h3><span data-l="pl">Klub Edka</span><span data-l="en" lang="en">Edek Club</span></h3></div>
-    <div class="game-detail"><span data-l="pl">Otwarty port dla 32 graczy. Pięć gier, stroje i domki. Wejdź bez kodu i zagraj z innymi.</span><span data-l="en">An open harbour for 32 players. Five games, outfits and houses. Meet other players without a code.</span></div>
+    <div class="game-detail"><span data-l="pl">Spotkaj innych w otwartym porcie. Zagraj w pięć minigier, wybierz strój i urządź domek.</span><span data-l="en">Meet other players in the open harbour. Try five mini-games, pick an outfit and decorate your house.</span></div>
     <div class="zone-play">
-    <a class="game-start cta gold" href="/gry/klub-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Klub Edka</span></a></div>
+    <a class="game-start ew-game-online club-play" href="/gry/klub-edka/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-l="pl">Zagraj online</span><span data-l="en" lang="en">Play online</span><span class="ew-player-count"><span data-l="pl">do 32 graczy</span><span data-l="en" lang="en">up to 32 players</span></span><span class="game-sr"> · <span data-l="pl">Klub Edka</span><span data-l="en" lang="en">Edek Club</span></span></a></div>
    </div>
   </article>
   <article data-categories="przygody zrecznosciowe we-dwoje" class="game-tile" id="ostatni-na-tratwie">
@@ -1711,7 +1713,8 @@
   </article>
  </div>
 </div></section>
-<script defer src="/js/zasady-gier.js?v=14d98e4a23"></script>
+<script src="/js/ew-discover.js?v=a76d419a9b"></script>
+<script defer src="/js/zasady-gier.js?v=202ce4c94e"></script>
 <script src="/gry/strefa.js?v=szukaj1" defer></script>
  <dialog id="zwiastun" aria-labelledby="trailer-title">
   <header><span id="trailer-title">Turbo Deska • Dziki do lasu! • Farma Edka</span><button class="close" aria-label="Zamknij / Close" type="button" autofocus><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path stroke="currentColor" stroke-width="4" stroke-linecap="round" d="M5 5l14 14m0-14L5 19"/></svg></button></header>

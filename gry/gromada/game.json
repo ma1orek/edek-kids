@@ -1,0 +1,27 @@
+{
+  "id": "gromada",
+  "title": {
+    "pl": "Gromada",
+    "en": "The Crowd"
+  },
+  "description": {
+    "pl": "Przeskakuj piankowe ramiona i uciekaj z cienia popcornu. Kto najdłużej utrzyma się na ruchomym placu? Graj solo, we dwoje lub online do 20 osób.",
+    "en": "Jump over foam arms and dodge falling popcorn. Who can stay on the tilting platform the longest? Play solo, share a screen or go online with up to 20 players."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "s",
+    "en": "s"
+  },
+  "players": 2,
+  "online": {
+    "min": 2,
+    "max": 20
+  },
+  "accent": "#d92951",
+  "icon": "🎪",
+  "target": 35
+}

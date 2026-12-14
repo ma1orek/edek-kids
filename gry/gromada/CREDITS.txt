@@ -1,0 +1,12 @@
+GROMADA | THE CROWD • EDEK World 2026
+Projekt i autorska scenografia festynu, znaki PL/EN, fizyka, sterowanie, efekty i aranżacja sygnałów dźwiękowych wykonane dla EDEK World.
+Edek, animacje i polskie oraz angielskie nagrania ElevenLabs należą do projektu EDEK World. Model edek_model.py, twarz pusta, ruchy.py, zintegrowane z grą. Nagrania Hop z Wielkiej Zjeżdżalni, Brawo / Well done z Warcabów Edka. Użyte wewnątrz serii.
+Poly Haven • CC0 1.0 • https://polyhaven.com/license • https://creativecommons.org/publicdomain/zero/1.0/
+Street Lamp 01 • Josh Dean • https://polyhaven.com/a/street_lamp_01
+Painted Wooden Bench • Kirill Sannikov • https://polyhaven.com/a/painted_wooden_bench
+Wood Floor Deck • Dimitrios Savva • https://polyhaven.com/a/wood_floor_deck
+Venice Sunset HDRI • Greg Zaal • https://polyhaven.com/a/venice_sunset
+Three.js 0.187.0 • MIT • https://github.com/mrdoob/three.js • three-license.txt
+Lilita One, Nunito • SIL Open Font License • /fonts/lilita-one-LICENSE.txt, /fonts/nunito-LICENSE.txt
+EDEK World • /ew/word.webp, /js/edek-party.js
+Nagrania porównawcze oraz obrazy innych gier nie są użyte w grze.

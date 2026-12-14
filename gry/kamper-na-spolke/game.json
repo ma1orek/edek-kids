@@ -1,0 +1,26 @@
+{
+  "id": "kamper-na-spolke",
+  "title": {
+    "pl": "Kamper na spółkę",
+    "en": "Camper Crew"
+  },
+  "description": {
+    "pl": "Rodzinny symulator wypraw po Karpatach. Sześć tras, slalom, zdjęcia i dostawy do schronisk. Prowadź, naprawiaj i wyciągaj kamper razem z załogą.",
+    "en": "A family expedition simulator in the Carpathians. Six trails with slalom gates, photos and deliveries. Drive, repair and winch your camper with the crew."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 4800,
+  "accent": "#d74329",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

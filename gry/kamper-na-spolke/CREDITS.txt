@@ -1,0 +1,33 @@
+KAMPER NA SPÓŁKĘ | CAMPER CREW
+EDEK World 04 · 2026
+
+Watra, wnętrze kampera, bagaż, wyciągarka, szlaki, zasady, naszywka, ruch,
+teren, obozy i oprawa dźwiękowa zostały zaprojektowane dla tej gry w EDEK World.
+Original vehicle, routes, gameplay, equipment, art direction, animation and sound design.
+Edek, logo EDEK World oraz nagrania Edka należą do projektu Bartosza i MERA Robotics.
+Edek geometry from edek3d/edek_model.py, Edek('pusta'), without face glass, smile or eyes.
+Edek voice recordings from the project's ElevenLabs library, Polish and English.
+edek-kurier (start), edek-geo (look, record), traktor-edka (win). Local files only.
+
+Poly Haven | CC0 1.0 | https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Rock Moss Set 01 · Kless Gyzen · https://polyhaven.com/a/rock_moss_set_01
+Six rock meshes and materials adapted in Blender, reduced triangle counts.
+Grass Path 2 · Rob Tuytel · https://polyhaven.com/a/grass_path_2
+Gravelly Sand · Dario Barresi · https://polyhaven.com/a/gravelly_sand
+Kloppenheim 06 Pure Sky · Greg Zaal, Jarod Guest · https://polyhaven.com/a/kloppenheim_06_puresky
+Fir Tree 01 · Rob Tuytel, Rico Cilliers · https://polyhaven.com/a/fir_tree_01
+Twig colour and opacity atlas used on individually modelled branches.
+Terrain textures and sky converted to local WebP.
+
+Three.js with GLTFLoader, BufferGeometryUtils, fflate · MIT, see licenses.txt.
+Shared EDEK fonts Lilita One & Nunito · SIL Open Font License 1.1.
+Notices in /fonts/lilita-one-LICENSE.txt and /fonts/nunito-LICENSE.txt.
+Expedition badge lettering in Montserrat Black and Edek nameplate in Poppins ExtraBold.
+Raster or outlined lettering only, SIL OFL 1.1.
+https://github.com/google/fonts/tree/main/ofl/montserrat
+https://github.com/google/fonts/tree/main/ofl/poppins
+World client /js/edek-party-online.js and /ew/word.webp supplied by EDEK World.
+No third party game material is included.
+EDEK World 04 v2. Modele młyna, schroniska, wiaduktu, kolejki linowej, bramek i punktów dostaw oraz zdjęć w karpaty.glb powstały w Blenderze dla tej gry.
+Mills, lodge, viaduct, cable cars, slalom gates, photo and delivery markers in karpaty.glb are original Blender models created for this game.

@@ -1,0 +1,23 @@
+{
+  "id": "domki-edka",
+  "title": {
+    "pl": "Domki Edka",
+    "en": "Edek’s Playhouses"
+  },
+  "description": {
+    "pl": "Urządź leśny domek, odkryj skarby i wymyśl własną historię z Edkiem i trzema pluszakami.",
+    "en": "Decorate a forest cabin, uncover treasures and make up stories with Edek and three plush friends."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "gwiazdki",
+    "en": "stars"
+  },
+  "target": 9,
+  "accent": "#23CDA7",
+  "icon": "🏡",
+  "players": 4
+}

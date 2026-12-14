@@ -1,0 +1,4 @@
+/* Znak startowy. Elementy zachowują układ i dostępne nazwy z gry. */
+html[data-ew-game] h1.title-art{--znak:url("logo.webp?v=2")}
+html[data-ew-game]:lang(en) h1.title-art{--znak:url("logo-en.webp?v=2")}
+html[data-ew-game] h1.title-art{height:min(22vh,32vw);top:calc(var(--top) + .05em)} @media(max-aspect-ratio:91/100){html[data-ew-game] h1.title-art{height:min(18.5vh,40vw);top:calc(var(--top) + var(--d) + 2px)}}

@@ -1,0 +1,4 @@
+/* Znak startowy. Elementy zachowują układ i dostępne nazwy z gry. */
+html[data-ew-game] svg.title{--znak:url("logo-wide.webp?v=2")}
+html[data-ew-game]:lang(en) svg.title{--znak:url("logo-wide.webp?v=2")}
+html[data-ew-game] svg.title{background:var(--znak) 50% 50%/contain no-repeat;overflow:visible}html[data-ew-game] svg.title>*{opacity:0!important}

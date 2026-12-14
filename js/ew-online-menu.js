@@ -52,7 +52,7 @@
     'kolorowy-szal': [2, 'Kolorowy Szał', 'Colour Rush'],
     'turbo-deska': [2, 'Turbo Deska', 'Turbo Board'],
     'turbo-wozek': [2, 'Turbo Wózek', 'Turbo Cart'],
-    'edek-geo': [2, 'Edek Geo', 'Edek Geo'],
+    'edek-geo': [2, 'EDEK Geo 2.0', 'EDEK Geo 2.0'],
     'kontra-ges': [2, "Edek kontra Gęś", "Edek vs Goose"],
     'podloga-to-lawa': [2, "Podłoga to lawa", "The Floor Is Lava"],
     'mega-magnes': [2, "Mega Magnes", "Mega Magnet"],

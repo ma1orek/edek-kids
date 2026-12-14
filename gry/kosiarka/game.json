@@ -1,0 +1,23 @@
+{
+  "id": "kosiarka",
+  "title": {
+    "pl": "Kosiarka",
+    "en": "Mower"
+  },
+  "description": {
+    "pl": "Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.",
+    "en": "A mowing simulator with Edek. Steer around flower beds, carve EDEK into stadium turf and draw your own pattern on the lawn."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 800,
+  "accent": "#caef68",
+  "players": 1,
+  "online": false
+}

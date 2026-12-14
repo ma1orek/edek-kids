@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pl" data-ew-game="kosiarka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#153d32">
+<title>Kosiarka | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/kosiarka/">
+<meta name="description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.">
+<meta property="og:url" content="https://edek.kids/gry/kosiarka/">
+<meta property="og:title" content="Kosiarka | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Symulator koszenia z Edkiem. Koś równymi pasami wokół rabat, wytnij napis EDEK na stadionie i narysuj własny wzór na trawie.">
+<meta property="og:image" content="https://edek.kids/gry/kosiarka/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="club.css?v=73edd4e920">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<style>#solo{grid-column:1/-1}</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="glass"></div>
+<div id="load"><div class="rotor"></div><strong>28</strong><span></span></div>
+<main id="menu" hidden>
+ <img src="/ew/word.webp" alt="EDEK World" id="word">
+ <div id="crest"><div id="badge"><i></i><span></span><i></i></div><h1></h1>
+ <svg viewBox="0 0 310 26" fill="currentColor"><path d="M1 7L139 12L144 17L5 12ZM309 7L171 12L166 17L305 12ZM156 23Q152 5 169 1Q158 14 156 23M154 24Q150 15 139 5Q154 6 154 24M159 23Q169 10 178 17Z"/></svg></div>
+ <div id="rail">
+ <div id="course"><button id="prev" class="turn"><i></i></button><div id="destination"><div id="patch"></div><div id="ticket"><small id="serial"></small><b id="name"></b><button id="best"></button></div></div><button id="next" class="turn"><i></i></button></div>
+ <div class="actions"><button id="solo" class="go"></button><button id="online" hidden class="team"></button></div>
+ </div>
+ <div id="kit"><i></i><div><small></small><b></b></div></div>
+</main>
+<nav id="tools" hidden><button id="lang"></button><button id="sound"></button><button id="help">?</button><button id="pause" hidden></button></nav>
+<section id="play" hidden>
+ <div id="meter"><div id="dial"><b id="percent"></b></div><div id="data"><b id="area"></b><small id="task"></small><div class="track"><i id="progress"></i></div><span id="detail"></span></div></div>
+ <button id="radar"><span id="north">N</span><canvas width="288" height="288" id="map"></canvas></button>
+ <div id="prompt"></div>
+ <div id="leftPad"><div id="wheel"><i></i></div><div id="speed"><b>0</b><small>km/h</small></div><button data-key="ArrowLeft"><i></i></button><button data-key="ArrowRight"><i></i></button></div>
+ <div id="rightPad"><button data-key="ArrowUp"><i></i><span></span></button><button data-key="ArrowDown"><i></i><span></span></button></div>
+ <div id="dash"><button id="cam"></button><button id="deck"></button><button id="slow"></button><button id="end" hidden></button></div>
+</section>
+<div id="veil" hidden><section id="paper" role="dialog" aria-modal="true" aria-labelledby="modalName"><div id="inside"></div></section></div>
+<button id="return" hidden></button>
+<div id="sub" hidden></div>
+<script src="game.js?v=35572defce" defer></script>
+</body></html>

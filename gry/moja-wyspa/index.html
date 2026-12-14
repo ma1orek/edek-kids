@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl" data-ew-game="moja-wyspa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#134551">
+<link rel="canonical" href="https://edek.kids/gry/moja-wyspa/">
+<meta name="description" content="Wyspiarski symulator przetrwania. Ścinaj palmy, łów ryby, buduj domy i żegluj z ekipą. Graj solo lub w 2–5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/moja-wyspa/">
+<meta property="og:title" content="Rozbitkowie | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edek.kids/gry/moja-wyspa/cover.webp">
+<meta property="og:description" content="Wyspiarski symulator przetrwania. Ścinaj palmy, łów ryby, buduj domy i żegluj z ekipą. Graj solo lub w 2–5 osób.">
+<title>Rozbitkowie • EDEK World</title>
+<link rel="stylesheet" href="atlas.css">
+<link rel="icon" href="/ew/icon.webp">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#load,#loading,#loader,body.loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=61cea149c4"></script>
+<script defer src="/js/zasady-gier.js?v=ac99a04452" data-ew-help="moja-wyspa"></script>
+</head>
+<body>
+<canvas id="world"></canvas>
+<main id="deck" hidden>
+<header><img id="brand" src="/ew/word.webp" alt="EDEK World"><button id="lang">EN</button><button id="audio"></button><button id="help">?</button></header>
+<section id="menu">
+<img id="sign" alt="">
+<div id="ticket">
+<button id="solo"><b></b><small></small></button>
+<button id="online"><b></b><small></small></button>
+</div>
+</section>
+<section id="play" hidden>
+<button id="vitals"></button>
+<div id="bar"><button id="pack"></button><button id="craft"></button><button id="build"></button><button id="fish"></button><button id="life"></button></div>
+<div id="zoom"><button id="closer" aria-label="+"></button><button id="wider" aria-label="−"></button></div>
+<button id="rest" hidden></button><button id="leaveFish" hidden></button>
+<div id="blueprint" hidden><div id="planningTitle"><b id="placeName"></b><span id="placeInfo"></span></div>
+<div id="actions"><button id="stopPlan" aria-label="×"></button><button id="rotate" aria-label="↻"></button><div id="swatches"></div><button id="confirm"></button></div></div>
+<div id="toast" role="status" hidden></div>
+<div id="tags"></div><div id="flash" role="status" hidden></div>
+<button id="book"></button>
+<div id="task"><small></small><b></b><div id="stock"></div></div>
+<button id="pause">Ⅱ</button>
+<button id="pin"></button>
+<div id="stick"><i></i></div>
+<button id="act"></button>
+<div id="helm" hidden><button id="left">‹</button><button id="right">›</button></div>
+</section>
+<section id="overlay" hidden><article id="paper"></article></section>
+<div id="voice" role="status" hidden></div>
+</main>
+<div id="load"><div>◌</div><span>Rozbitkowie</span></div>
+<script type="module" src="game.js"></script>
+</body></html>

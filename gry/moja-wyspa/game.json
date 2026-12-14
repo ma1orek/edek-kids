@@ -1,0 +1,27 @@
+{
+  "id": "moja-wyspa",
+  "title": {
+    "pl": "Rozbitkowie",
+    "en": "Castaways"
+  },
+  "description": {
+    "pl": "Wyspiarski symulator przetrwania. Ścinaj palmy, łów ryby, rozpalaj ogień i buduj własną osadę ze znajomymi.",
+    "en": "An island survival simulator. Fell palms, fish, light a campfire and build a settlement with friends."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1090,
+  "accent": "#f26b3c",
+  "icon": "⛵",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

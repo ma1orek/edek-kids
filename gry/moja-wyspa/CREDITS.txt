@@ -1,0 +1,26 @@
+ROZBITKOWIE / CASTAWAYS
+EDEK World • 41 • 2026
+
+Edek, głos Edka, /ew/word.webp i klient pokoju /js/edek-party.js
+MERA Robotics, kanał Edek. Wewnętrzne materiały projektu.
+Postać z oryginalnego edek3d/edek_model.py, Edek('pusta'), otwarty hełm.
+Logo na korpusie z geometrii Poppins ExtraBold (Indian Type Foundry, SIL OFL).
+Nagrania lokalne PL/EN z biblioteki Edek mówi (ElevenLabs, głos Edka).
+Polskie „Brawo!” z odcinka o liczeniu. Bez syntezy sieciowej.
+Autorska praca na potrzeby EDEK World wykonana z pomocą Codex
+obejmuje świat, osadę, roślinność, łódź, animacje, efekty, atlas i kod gry.
+
+Modele Poly Haven, CC0 1.0, przeskalowane i zoptymalizowane w Blenderze
+Lambis Shell • Kuutti Siitonen • https://polyhaven.com/a/lambis_shell
+Rock 07 • Jenelle van Heerden • https://polyhaven.com/a/rock_07
+Wooden Crate 01 • James Ray Cock • https://polyhaven.com/a/wooden_crate_01
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js r183, GLTFLoader, SkeletonUtils, BufferGeometryUtils
+Copyright 2010–2026 Three.js Authors • MIT • three-LICENSE.txt
+https://github.com/mrdoob/three.js/tree/r183
+Lilita One i Nunito • SIL OFL 1.1 • /fonts/lilita-one-LICENSE.txt, /fonts/nunito-LICENSE.txt.
+Logo gry PL i EN to autorskie kompozycje z liter Lilita One i motywem wyspy, fali oraz koła ratunkowego w polskim tytule.
+Brak zasobów innych wydawców gier w paczce.
+Nowe modele obozu, narzędzi, wnętrza, ryb i zapasów wykonane w Blenderze dla projektu.

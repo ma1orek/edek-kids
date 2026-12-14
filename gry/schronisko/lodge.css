@@ -194,3 +194,11 @@ body[data-step="3"] #stripe{min-width:265px}
  #caption{top:17.2%}
  #tip{top:22.5%}
 }
+#caption button{background:#ffdf95;color:#163b37;border:2px solid #fff3cc;font:800 14px/1 Nunito;padding:5px 12px;min-height:36px;box-shadow:none}
+@media(min-aspect-ratio:1/1){
+ body[data-step="3"] #tip{left:62%;max-width:31vw}
+}
+@media(max-aspect-ratio:1/1){
+ #caption:has(button){top:15.9%}
+ body:has(#caption button) #tip{top:calc(16% + 50px)}
+}

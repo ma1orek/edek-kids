@@ -436,3 +436,27 @@ body:has(#sheet:not([hidden])) #speech{display:none}
  #play.k3 #board:has(span:nth-child(3))~#bonus,#play.k3 #board:has(span:nth-child(3))~#course{top:68px}
  #play.k3 #course div{margin:5px 0}
 }
+
+/* Follow the selected entrance along the edge when it's outside the camera. */
+.pin{transition:opacity .16s ease,filter .14s,scale .14s;will-change:opacity}
+.pin.goal{background:#ffed9f;box-shadow:0 0 0 2px #fff,0 4px 0 #15435c,0 6px 14px #00263a66}
+.pin.goal[data-edge]:not([data-edge=""]):after{display:none}
+.pin.goal[data-edge]:not([data-edge=""]):before{content:attr(data-edge);font-size:19px;line-height:1;font-weight:1000}
+@media(min-aspect-ratio:1001/1000){#sheet.wardrobe section{max-width:49vw;margin-right:1.75vw}}
+@media(max-aspect-ratio:1/1){#sheet.wardrobe section{max-width:min(460px,100%);margin:auto auto 0}}
+#play.k3 #course div{margin-left:39px}
+#course small{position:absolute;right:calc(100% + 6px);top:1px;transform:translateY(-50%);color:white;font-size:11px;font-weight:900;white-space:nowrap;line-height:1}
+#course i{transition:left .2s linear}
+@media(max-width:500px){#play.k3 #course{padding-left:6px;padding-right:25px}#play.k3 #course div{margin-left:35px}#course small{font-size:10px}}
+
+#sheet.wardrobe .head .cash{margin-left:auto;align-self:center}
+@media(max-height:700px) and (max-aspect-ratio:1/1),(max-height:520px) and (min-aspect-ratio:1/1){
+ #sheet.wardrobe section{gap:7px;padding:8px 11px 12px}
+ #sheet.wardrobe .head{gap:5px}
+ #sheet.wardrobe .head h2{font-size:23px}
+ #sheet.wardrobe .grid{gap:7px}
+ #sheet.wardrobe .row{min-height:40px;padding:3px 4px;gap:3px;font-size:13px}
+ #sheet.wardrobe .price{font-size:12px;padding:3px 4px}
+ #sheet.wardrobe .primary{min-height:39px;padding:4px 10px;font-size:18px}
+ #sheet.wardrobe .swatch{height:31px}
+}

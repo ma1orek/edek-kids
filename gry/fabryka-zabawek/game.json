@@ -1,0 +1,27 @@
+{
+  "id": "fabryka-zabawek",
+  "title": {
+    "pl": "Fabryka zabawek",
+    "en": "Toy Factory"
+  },
+  "description": {
+    "pl": "Rodzinny symulator fabryki. Wytłocz skorupkę, nawiń sprężynę i sprawdź, czy żabka trafi w cel. Ustaw taśmy i wyślij zamówienia razem z Edkiem.",
+    "en": "A family toy factory simulator. Stamp a shell, wind the spring and land a clockwork frog on target. Tune the belts and ship orders with Edek."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1600,
+  "accent": "#275FE9",
+  "icon": "🐸",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#135de1">
+<title>Fabryka zabawek | EDEK World</title>
+<link rel="icon" href="mark-pl.svg">
+<link rel="stylesheet" href="enamel.css?v=2e3107a0f2">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#loading"></script>
+<link rel="canonical" href="https://edek.kids/gry/fabryka-zabawek/">
+<meta name="description" content="Symulator fabryki zabawek. Wytłocz skorupkę, nawiń sprężynę i sprawdź skok żabki. Wyślij dziewięć zabawek solo lub w ekipie do 4 osób.">
+<meta property="og:url" content="https://edek.kids/gry/fabryka-zabawek/">
+<meta property="og:title" content="Fabryka zabawek | EDEK World">
+<meta property="og:description" content="Symulator fabryki zabawek. Wytłocz skorupkę, nawiń sprężynę i sprawdź skok żabki. Wyślij dziewięć zabawek solo lub w ekipie do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/fabryka-zabawek/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=713c54f51d"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head><body>
+<canvas id="scene"></canvas><div id="vignette"></div>
+<header><img src="/ew/word.webp" alt="EDEK World" id="word"><button id="lang">EN</button><button id="sound"></button><button id="help">?</button><button id="pause" hidden>Ⅱ</button></header>
+<main id="menu"><section id="marquee"><div id="sign"><img id="logo" alt=""><b id="tag"></b></div>
+ <div id="lever"><span id="loading"></span>
+ <div id="start" hidden><button id="solo"></button><button id="net"></button></div>
+ <div id="record"></div></div></section></main>
+<section id="play" hidden>
+ <div id="orders"></div><div id="score"></div>
+ <div id="pins"></div>
+ <button id="cam"></button>
+ <div id="events" aria-live="polite"></div><div id="friends"></div>
+ <div id="deck">
+  <div id="guide"></div>
+  <div id="meter" hidden><div id="zone"><i></i></div><b id="pin"></b></div>
+  <div id="adjust"></div><div id="keys"></div>
+ </div>
+</section>
+<div id="paper" hidden><article></article></div>
+<div id="voice" hidden><span></span><button id="repeat">↻</button></div>
+<script src="game.js?v=2e62b944fb"></script></body></html>

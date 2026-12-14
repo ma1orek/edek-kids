@@ -2,6 +2,7 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "fabryka-zabawek": [4,"Fabryka zabawek","Toy Factory"],
     "chowany": [5,"Chowany","Prop Hideout"],
     "policjanci-i-zlodzieje": [20,"Policjanci i złodzieje","Cops and Robbers"],
     "kamper-na-spolke": [5,"Kamper na spółkę","Camper Crew"],

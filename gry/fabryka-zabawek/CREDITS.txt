@@ -1,0 +1,17 @@
+FABRYKA ZABAWEK | TOY FACTORY
+EDEK World • 05 • symulator • 2026
+
+Projekt własny EDEK World opracowany z pomocą Codex. Gra, modele linii i żabki, oprawa, animacje, logotyp, synteza dźwięków i symulacja zamówień powstały dla tej gry. Pliki źródłowe w warsztacie fabryka-zabawek.
+Original EDEK World game created with Codex. Custom frog, mechanisms, workshop, typography treatment, animation, local synthesized sound and order simulation.
+
+Bartosz i zespół EDEK World. Model edek3d/edek_model.py, Edek('pusta'), napisy na korpusie i plecaku, logo /ew/word.webp. Materiały własne właściciela projektu.
+Local ElevenLabs eleven_v3 recordings by EDEK World, reused with project authorization. pl-win.mp3 and en-win.mp3 from traktor-edka voice pl5/en5. pl-go.mp3 and en-go.mp3 from edek-kurier voice pl-start/en-start. No remote speech service.
+
+Kenney • Factory Kit 3.0 • CC0 1.0 Universal
+https://kenney.nl/assets/factory-kit
+https://opengameart.org/content/conveyor-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+box-large, catwalk-straight, robot-arm-a, crane-lift. Background models adapted and recolored in Blender, combined in parade.glb.
+Three.js r187, GLTFLoader, BufferGeometryUtils • MIT. See licenses.txt.
+Nunito and Lilita One • SIL Open Font License 1.1 • local EDEK World fonts in /fonts/. Embedded Edek badge lettering from project model (Poppins ExtraBold). See nunito-LICENSE.txt, lilita-one-LICENSE.txt and poppins-OFL.txt.
+No gameplay footage or third-party game assets embedded.

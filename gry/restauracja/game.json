@@ -1,0 +1,23 @@
+{
+  "id": "restauracja",
+  "title": {
+    "pl": "Restauracja Babci",
+    "en": "Grandma’s Restaurant"
+  },
+  "description": {
+    "pl": "Rodzinny symulator restauracji. Smaż racuchy, piecz gofry, dolewaj kompot i obsługuj gości u Babci Zosi. Trzy poziomy trudności. Graj solo lub w zespole do czterech osób.",
+    "en": "Run Grandma’s restaurant in this family cooking simulator. Flip pancakes, bake waffles and serve cherry juice. Pick one of three difficulty levels and play solo or with up to four chefs."
+  },
+  "category": {
+    "pl": "Symulator",
+    "en": "Simulator"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 490,
+  "accent": "#ae243b",
+  "players": 1,
+  "onlinePlayers": 4
+}

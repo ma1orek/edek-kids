@@ -1,0 +1,9 @@
+RESTAURACJA BABCI / GRANDMA’S RESTAURANT • EDEK World • 16
+Projekt i wykonanie na potrzeby MERA Robotics. Własne mechaniki, projekt lokalu, grafika, animacja, udźwiękowienie i kod gry. Pliki źródłowe w work/restauracja.
+Postać i marka EDEK należą do projektu EDEK. Siatki z edek3d/edek_model.py, Edek('pusta'), zgodnie z MODEL_GOTOWY.txt. Bez zgody właściciela nie stanowią zasobu do ponownego użycia.
+Głos Edka z lokalnych nagrań ElevenLabs MERA Robotics. Wykaz w GLOS.md projektu.
+Kenney, Food Kit 2.0 (2024). CC0 1.0, https://opengameart.org/content/food-kit i https://kenney.nl/assets/food-kit . Modele strawberry, apple, apple-half, loaf-baguette, bottle-oil, pepper-mill, cup-coffee, honey, rollingPin. Własne modyfikacje palety, skali i materiału. Licencja kenney.txt.
+Three.js r187 z GLTFLoader i RoomEnvironment. MIT, https://github.com/mrdoob/three.js . Licencja three.txt.
+Fonty lokalne serii Nunito, Baloo 2 i Lilita One (OFL), pliki licencyjne w /fonts/. Poppins ExtraBold (OFL) w krzywych porcelany i modelu Edka. Lobster Regular w szyldzie i nagłówkach. Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), SIL Open Font License 1.1. https://github.com/google/fonts/tree/main/ofl/lobster, pełna licencja OFL.txt.
+Babcia Zosia, lis, zając, stroje, zastawa i tkaniny zostały zaprojektowane dla Restauracji Babci.
+Gra korzysta ze wspólnego klienta EdekParty i znaku /ew/word.webp. Brak zapożyczeń ze wzorców filmowych i innych gier komercyjnych.

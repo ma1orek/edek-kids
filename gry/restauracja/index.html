@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pl" data-ew-game="restauracja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#163e39"><title>Restauracja Babci | Edek World</title>
+<meta name="description" content="Rodzinny symulator restauracji. Smaż racuchy, piecz gofry, dolewaj kompot i obsługuj gości u Babci Zosi. Trzy poziomy trudności. Graj solo lub w zespole do czterech osób.">
+<link rel="icon" href="/ew/icon.webp"><link rel="stylesheet" href="bistro.css?v=34a5ef7f88">
+<script src="/ew/ew-start.js?v=cad2265ef0" data-loader="#load"></script>
+<link rel="canonical" href="https://edek.kids/gry/restauracja/">
+<meta property="og:url" content="https://edek.kids/gry/restauracja/">
+<meta property="og:title" content="Restauracja Babci | Edek World">
+<meta property="og:description" content="Rodzinny symulator restauracji. Smaż racuchy, piecz gofry, dolewaj kompot i obsługuj gości u Babci Zosi. Trzy poziomy trudności. Graj solo lub w zespole do czterech osób.">
+<meta property="og:image" content="https://edek.kids/gry/restauracja/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=4b83d858db"></script>
+</head>
+<body>
+<canvas id="kitchen"></canvas><div id="vignette"></div>
+<div id="load">EDEK WORLD</div>
+<main id="ui" hidden>
+<section id="home">
+<img src="/ew/word.webp" id="word" alt="Edek World">
+<div id="china">
+<img id="logo" src="logo-pl.svg" width="640" height="455" alt="Restauracja Babci"></div>
+<nav id="order"><button id="solo"></button><button id="party"></button><button id="guide"></button></nav>
+<div id="best"></div>
+</section>
+
+<header id="settings"><button id="difficulty" aria-haspopup="dialog"></button><button id="lang"></button><button id="audio"></button><button id="pause" hidden>Ⅱ</button></header>
+<section id="shift" hidden>
+<div id="hud"><b id="timer"></b><span id="counter"></span><strong id="score"></strong><small id="pace"></small></div>
+<div id="rush" hidden></div><div id="tickets"></div>
+<div id="hotspots"></div><div id="avatars"></div><div id="reward"></div>
+<div id="coach"><button id="hint"></button><small id="keys"></small></div>
+<button id="clear" hidden></button>
+</section>
+<div id="popup" hidden><article id="paper" role="dialog" aria-labelledby="dialogTitle"></article></div>
+<button id="caption" hidden></button><aside id="network" hidden></aside>
+</main>
+<script type="module" src="game.js?v=bb599b8186"></script></body></html>

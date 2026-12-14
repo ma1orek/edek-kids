@@ -1,0 +1,11 @@
+MISIE U LEKARZA | TEDDY CLINIC | EDEK World 08
+Autorska gra dla MERA Robotics. Scenografia, postacie misiów, narzędzia, ruch, kod, logo, piktogramy, rysunki, muzyka i efekty Web Audio powstały na potrzeby tej gry.
+Model Edka pochodzi z oryginalnego edek3d/edek_model.py (MERA Robotics), wariant Edek('pusta'). Bez zmian w projekcie postaci. Animacja korzysta z jego hierarchii kości i przegubów.
+Model Toy Car, © 2020 Guido Odendahl (samochód) i Eric Chadwick (kompozycja sceny i rozszerzenia), CC0 1.0.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar
+https://creativecommons.org/publicdomain/zero/1.0/
+Zmiany obejmują zmniejszenie liczby trójkątów karoserii, własny materiał szkła, teksturę w niższej rozdzielczości i pominięcie podłoża oraz kamer.
+Three.js 0.187.0, MIT, https://github.com/mrdoob/three.js (pełny tekst licencji w licenses.txt).
+Lilita One i Nunito na licencji SIL OFL z katalogu /fonts EDEK World. Teksty licencji w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Logo EDEK World i klient pokojów EdekParty pochodzą ze wspólnych zasobów MERA Robotics.
+Głos Edka w ElevenLabs eleven_v3, zatwierdzone lokalne nagrania MERA Robotics, pl-hi i en-hi z geo/*-0-0.mp3, pl-look, en-look, pl-record, en-record z edek-geo/voice. Bez syntezy podczas gry i usług zewnętrznych.

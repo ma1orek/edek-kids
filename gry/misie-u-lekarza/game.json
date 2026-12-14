@@ -1,0 +1,22 @@
+{
+  "id": "misie-u-lekarza",
+  "title": {
+    "pl": "Misie u lekarza",
+    "en": "Teddy Clinic"
+  },
+  "description": {
+    "pl": "Symulator kliniki pluszaków. Posłuchaj serduszka, załataj szew i przytul misia. Zbierz sześć rysunków od wdzięcznych pacjentów.",
+    "en": "A plush toy clinic simulator. Listen to a heartbeat, patch a seam and hug a bear. Collect six thank-you drawings."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "gwiazdek",
+    "en": "stars"
+  },
+  "target": 15,
+  "accent": "#bd414a",
+  "players": 1
+}

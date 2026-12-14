@@ -640,7 +640,8 @@ function nickRow(){
 }
 // Własne potwierdzenie nie blokuje połączenia ani zegara w grze.
 function askRoom(title,description,yes,run,stay=t('Anuluj','Cancel')){
- if(!state.room||byId('roomQuestion'))return
+ if(!state.room||byId('roomQuestion')?.open)return
+ byId('roomQuestion')?.remove()
  const room=state.room,box=element('dialog','','roomQuestion')
  box.id='roomQuestion';box.setAttribute('aria-labelledby','roomPrompt')
  const heading=element('h2',title);heading.id='roomPrompt'
@@ -1000,7 +1001,7 @@ function draw(){
  }else{
   if(lead&&!playing){
    const steps=element('ol','','steps')
-   const labels=[t('Wyślij zaproszenie','Send invite'),t('Poczekaj na gracza','Wait for a player'),t('Zagraj!','Play!')]
+   const labels=[t('Zaproś','Invite'),t('Poczekaj','Wait'),t('Zagraj!','Play!')]
    labels.forEach((s,i)=>{
     const done=st.players.length>1&&i<2
     const li=element('li',s,done?'done':i===(st.players.length>1?2:0)?'now':'')
@@ -1014,7 +1015,8 @@ function draw(){
   }
   if(lead&&!st.locked&&!playing)pane.append(invitation())
   if(lead&&st.locked&&!playing)pane.append(button(t('Wejście zamknięte • Otwórz pokój','Room locked • Unlock'),()=>send({type:'lock',value:false}),'aqua'))
-  const h=element('h3',t('Gracze','Players')+' '+st.players.length+'/'+st.capacity)
+  const h=element('h3',t('Gracze','Players'))
+  h.append(element('span',st.players.length+'/'+st.capacity,'headcount'))
   pane.append(h,roster());paintStatus()
   if(lead){
    pane.append(shelf())
@@ -1381,6 +1383,123 @@ function mount(){
   #emo .home{font-size:12px;padding:0 8px}
  }
  @media(max-width:365px){.exitRoom svg{display:none}.roomSummary h2{font-size:17px}}
+ /* Keep the same inner edges in the room header, game list and footer. */
+ dialog.wide{overflow-anchor:none;--gap:12px;--pad:24px;width:min(95vw,768px);--head-height:76px}
+ header.inRoom{gap:10px;height:var(--head-height,74px);border-bottom:1px solid #a6cfff29}
+ header.inRoom .roomSummary{display:grid;gap:3px;text-align:left}
+ header.inRoom .roomInfo{justify-content:flex-start;padding-left:4px;gap:7px;line-height:1.15}
+ header.inRoom .exitRoom,header.inRoom .close{min-height:44px;height:44px}
+ header.inRoom .close{width:44px}
+ header.inRoom .close:focus-visible{outline:2px solid #9deafa;outline-offset:0}
+ dialog.wide main{gap:var(--gap);padding-block:var(--gap) 0}
+ dialog.compact:has(header.inRoom) main{gap:12px;padding-block:12px 0}
+ dialog:has(header.inRoom) main>h3{margin:2px 0 -4px;display:flex;align-items:center;gap:9px}
+ .headcount{border-radius:11px;padding:3px 8px;background:#486cc0;color:#fff;font:800 14px/1.1 EWText,system-ui,sans-serif}
+ .steps{padding:9px 12px;border-radius:16px;justify-content:space-evenly;line-height:1.15}
+ .invite{border-radius:18px;padding:8px;gap:8px}
+ .invite>*{border-radius:12px}
+ .invite .aqua,.pickTitle .allGames{box-shadow:inset 0 -3px #149bb7;padding-block:6px 9px}
+ .pickTitle .allGames[aria-expanded=true]{box-shadow:none;padding-block:7px}
+ .invite :is(.copy,.aqua) .success{inset:0;transform:none;padding:0 3px;gap:4px;box-shadow:none;border-radius:inherit;font-size:13px}
+ @media(max-width:370px){.invite .copy .success{font-size:0;gap:0}}
+ .players{gap:10px}
+ .players .person{justify-content:center;align-items:center}
+ .players .who strong{line-height:1.15}
+ .players .kick{right:1px;top:1px}
+ .players .kick svg{margin:6px 6px 0 0}
+ .nickrow{align-items:stretch}
+ .nickrow .nickpick{padding-block:6px}
+ .nickrow .profile{width:54px}
+ .lock{border:1px solid #8aafff30;gap:10px;padding-inline:14px}
+ .lock small{font-size:13px}
+ .shelf:not(.all){gap:7px}
+ .shelf .arrow{min-height:56px;background:#273e84;border:1px solid #90acff52}
+ .shelf .arrow:disabled{opacity:.55}
+ .shelf .strip{padding-block:2px}
+ .shelf .tile[aria-pressed=true]{box-shadow:0 0 0 1px var(--sun)}
+ .shelf .tile:focus-visible{outline-offset:-3px}
+ .wide footer,.compact footer:not(:empty){padding:var(--gap,12px) var(--pad) max(14px,env(safe-area-inset-bottom));box-shadow:none;background:#10194efc}
+ footer .sun:not(:disabled){box-shadow:inset 0 2px #fff584,inset 0 -4px #ed8b12;padding-bottom:12px}
+ @media(min-width:681px){
+  dialog.wide header.inRoom img{width:96px}
+  dialog.wide .roomSummary{border-left:1px solid #b0d7ff54;margin-left:6px;padding-left:17px}
+  .wide .players{min-height:110px}
+  .wide .players .person{padding-block:8px}
+  .wide .players[style*="4"] .person{padding:8px 5px;flex-direction:column;gap:5px}
+  .wide .players[style*="4"] .avatar{width:42px}
+  .wide .players[style*="4"] strong{font-size:15px;margin-top:3px}
+  .wide .players[style*="4"] .empty svg{height:27px;width:27px}
+  .wide .players[style*="2"] .person:not(.empty){justify-content:flex-start;padding-inline:16px;gap:12px}
+  .nickrow .profile{width:56px}
+  .shelf:not(.all) .tile strong{font-size:14px;min-height:36px;padding:4px;line-height:1.08}
+ }
+ @media(min-width:681px) and (max-height:829px){
+  dialog.wide{--gap:9px;--head-height:64px;--pad:20px;max-height:97dvh}
+  dialog.wide .steps{padding-block:6px}
+  dialog.wide .invite{padding:6px}
+  .wide .players{min-height:98px}
+  .wide .players[style*="4"] .person{padding-block:5px;gap:3px}
+  .wide .players[style*="4"] .avatar{width:37px}
+  .wide .players[style*="4"] strong{font-size:14px}
+  .shelf:not(.all) .tile img{aspect-ratio:2.28}
+  .wide footer .sun{min-height:52px}
+  .wide footer{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ }
+ @media(max-width:680px){
+  dialog.wide{--pad:14px;--gap:10px;--head-height:64px;width:100%}
+  header.inRoom{gap:8px;padding-inline:var(--pad)}
+  .roomSummary h2{line-height:1.1}
+  header.inRoom .roomInfo{font-size:12px}
+  .steps{padding:8px 3px;gap:2px;align-items:flex-start}
+  .steps li{gap:4px;font-size:clamp(12px,3.4vw,14px)}
+  .steps b{height:24px;width:24px}
+  .invite{padding:7px;gap:7px}
+  .invite .aqua,.invite .copy,.invite .full{min-height:46px}
+  .players{gap:8px}
+  .players .person{padding-block:8px;gap:5px}
+  .wide .players{min-height:136px}
+  .wide .players[style*="4"]{grid-auto-rows:1fr}
+  .wide .players[style*="4"] .person{min-height:64px;gap:6px;padding:5px 7px;flex-direction:row}
+  .wide .players[style*="4"] .person:not(.empty){justify-content:flex-start}
+  .wide .players[style*="4"] .avatar{width:36px}
+  .wide .players[style*="4"] .who{text-align:left;margin:0}
+  .wide .players[style*="4"] .who small{justify-content:flex-start;font-size:11px;gap:3px}
+  .wide .players[style*="4"] .who strong{font-size:13px;margin-top:3px}
+  .wide .players[style*="4"] .empty svg{width:18px}
+  .wide .players[style*="2"] .avatar{width:52px}
+  .wide .players[style*="2"] .who strong{margin-top:5px;font-size:15px}
+  .wide .players[style*="2"] .person{gap:7px}
+  .wide .players[style*="4"] .kick{width:44px;min-height:44px;top:0;right:0}
+  .wide .players[style*="4"] .kick svg{margin:4px 4px 0 0}
+  .shelf:not(.all){gap:4px;margin:0}
+  .shelf .arrow{width:44px}
+  .nickrow{gap:7px}
+  .nickrow .profile{width:48px}
+  .nickrow .nickpick{padding-block:5px}
+  .lock{gap:2px 9px;padding:7px 10px}
+  .wide footer .sun,.compact footer .waiting{min-height:52px;font-size:20px}
+  .wide footer,.compact footer:not(:empty){padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ }
+ @media(max-width:370px){
+  .wide .players[style*="4"] .who small svg{display:none}
+  .wide .players[style*="4"] .avatar{width:31px}
+  .wide .players[style*="4"] .person{padding-inline:5px;gap:4px}
+  .wide .players[style*="4"] .person.empty{font-size:12px}
+  .wide .players[style*="4"] .who strong{font-size:12px}
+  .wide footer .sun:disabled{font-size:18px}
+ }
+ @media(max-width:680px) and (max-height:795px){
+  dialog.wide{--gap:8px;--head-height:60px}
+  dialog.wide .steps{padding-block:6px}
+  .wide .invite .digits{min-height:44px}
+  .wide footer{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ }
+ @media(max-height:520px){
+  dialog.wide{--head-height:58px;--gap:8px}
+  dialog.wide header.inRoom .roomSummary{border:0;margin:0;padding:0}
+  .wide footer,.compact footer:not(:empty){padding-block:7px max(8px,env(safe-area-inset-bottom))}
+  .wide footer .sun,.compact footer .waiting{min-height:46px}
+ }
  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
  </style><dialog aria-labelledby="title"><header><img src="/ew/word.webp" alt="EDEK World"><h2 id="title"></h2></header><main></main><div class="status" role="status"></div><footer></footer></dialog><div id="emo" hidden><button class="face" aria-label="${t('Emotki','Emotes')}">😀</button><div class="set"></div></div><div id="pops" aria-live="polite"></div>`

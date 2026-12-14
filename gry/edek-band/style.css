@@ -267,3 +267,32 @@ h1,strong,b,button,.score,.judge,.streak,.tag,.summary{font-family:Nunito,Arial;
  .online .hud .line{height:5px}
  .online .tag{font-size:clamp(9px,1.35vw,11px);max-width:18.9vw}
 }
+
+/* Align the four scores with the musicians and reserve a full row below the transport. */
+.play.online #cast{
+ position:absolute;top:calc(100% + clamp(6px,1.3vh,17px));left:50%;transform:translateX(-50%);
+ width:min(100%,119vh);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:4px
+}
+.play.online #cast .tag{
+ position:static;transform:none;grid-row:1;justify-self:center;max-width:100%;width:auto;min-width:0;
+ display:flex;align-items:center;justify-content:center;gap:.45em;font-size:clamp(11px,min(1.33vw,1.85vh),19px);
+ line-height:1.09;white-space:normal;overflow-wrap:anywhere;padding:.27em .58em;
+ background:linear-gradient(#293935fa,#131918fa);border-color:var(--c)
+}
+.play.online #cast b{color:var(--c);flex:none;font-variant-numeric:tabular-nums;margin:0}
+.play.online #cast i{display:none;font-style:normal}
+.play.online #cast .mine{box-shadow:0 2px var(--c),0 0 12px #fff1be3b}
+@media(orientation:portrait){
+ .play.online #cast{top:calc(100% + clamp(6px,3vh,34px));width:calc(100% + 10px)}
+ .play.online #cast .tag{font-size:clamp(10px,2.9vw,16px);flex-direction:column;gap:2px;width:100%;padding:4px 1px}
+ .play.online #cast i{display:inline}
+ .play.online .lane .performance{justify-content:flex-end}
+ .play.online .lane .performance strong{display:none}
+}
+@media(orientation:landscape) and (max-height:590px){
+ .play.online #cast{top:calc(100% + 5px);width:min(97%,161vh)}
+ .play.online #cast .tag{font-size:clamp(10px,1.4vw,12px);padding:2px 4px;box-shadow:none}
+}
+@media(orientation:landscape) and (max-aspect-ratio:5/4){
+ .play.online #lanes{width:calc(100vw - 230px)}
+}

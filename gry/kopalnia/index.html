@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pl" data-ew-game="kopalnia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#09131e">
+<link rel="icon" href="/ew/icon.webp"><title>Kopalnia | EDEK World</title>
+<link rel="stylesheet" href="mine.css?v=237d3e79a2"><link rel="stylesheet" href="shaft.css?v=ef8d3b1486">
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#loader"></script>
+<link rel="canonical" href="https://edek.kids/gry/kopalnia/">
+<meta name="description" content="Symulator kopalni 3D. Odszukaj trzy rdzenie, krusz skały impulsem i ulepszaj sprzęt. Graj solo lub w ekipie do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/kopalnia/">
+<meta property="og:title" content="Kopalnia | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edek.kids/gry/kopalnia/cover.webp">
+<meta property="og:description" content="Symulator kopalni 3D. Odszukaj trzy rdzenie, krusz skały impulsem i ulepszaj sprzęt. Graj solo lub w ekipie do 5 osób.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=c383da69e5"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="world"></canvas><div id="shade"></div>
+<div id="marks"></div>
+<main id="menu" hidden>
+ <img class="brand" src="/ew/word.webp" alt="EDEK World">
+ <header><img id="sign" alt="Kopalnia"><small id="motto"></small></header>
+ <footer>
+ <div id="lever"><button id="solo"><svg viewBox="0 0 30 30"><path d="M5 5l20 10L5 25Z" fill="currentColor"/></svg><span></span></button><button id="party"><svg viewBox="0 0 30 30"><circle cx="11" cy="10" r="5"/><path d="M2 26v-2a9 8 0 0 1 18 0v2M20 5a5 5 0 0 1 0 10m2 2q6 1 6 8"/></svg><span></span></button></div>
+ <div class="row"><button id="showcase"></button><button id="best"></button><button id="manual"></button></div>
+ </footer>
+</main>
+<div id="tools">
+<button id="lang" hidden>EN</button>
+<button id="sound"><svg viewBox="0 0 26 26"><path d="M3 10H7L13 5V21L7 16H3ZM17 8q5 5 0 10M20 5q8 8 0 16"/><path id="slash" d="M3 3L23 23"/></svg></button>
+<button id="pause" hidden><svg viewBox="0 0 26 26"><path d="M9 6V20M17 6V20" stroke-width="5"/></svg></button>
+</div>
+<section id="hud" hidden>
+ <div id="gauge"><div id="dial"></div><div><b id="biome"></b><span id="depth"></span></div></div>
+ <div id="task"></div><div id="purse"></div><div id="rush"></div><div id="burstNote"></div>
+ <div id="prompt"></div>
+ <div id="dock">
+ <button id="base"><svg viewBox="0 0 32 32"><path d="M3 28h26M8 28l4-16h8l4 16M5 13l11-9 11 9H5M12 17l10 9M20 17l-10 9"/></svg><span></span></button>
+ <output id="bag"></output>
+ <button id="view"><svg viewBox="0 0 32 32"><path d="M2 10L16 3 30 10 16 17ZM3 16L16 23 29 16M3 22L16 29 29 22"/></svg><span></span></button>
+ </div>
+ <div id="cross"><button data-dir="3">↑</button><button data-dir="1">←</button><button data-dir="2">→</button><button data-dir="4">↓</button></div>
+ <div id="planes"><button data-dir="6"></button><button data-dir="5"></button></div>
+ <button id="strike"><svg viewBox="0 0 40 40"><path d="M6 34L27 12M11 6Q30 5 34 27L29 19 18 10Z" stroke-width="4"/></svg></button>
+ <button id="burst"></button><div id="keys"></div>
+</section>
+<div id="mask" hidden><article id="paper"></article></div>
+<button id="caption" hidden></button>
+<div id="loader"><div class="geode"></div><span id="loadText">EDEK WORLD</span></div>
+<script type="module" src="game.js?v=bdff266b95"></script>
+</body></html>

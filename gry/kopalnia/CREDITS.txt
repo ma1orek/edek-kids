@@ -1,0 +1,14 @@
+EDEK WORLD · KOPALNIA / MINE · 27
+Projekt i wykonanie dla Bartosza i MERA Robotics, lokalnie 14.12.2026.
+Postać i marka EDEK, znaki i nagrania należą do ich właścicieli. Użycie wewnątrz projektu EDEK World.
+Edek('pusta') z edek_model.py, atelier.py, Blender 5.3. Zachowana siatka źródłowa z optymalizacją do gry. Oryginalny model ma otwartą ramkę z belką LED, kopułką i prześwitem. Logotypy na piersi i plecach pochodzą ze źródła. Własne akcesoria, narzędzie, wagoniki, wyciąg, belki, lampy, konstrukcja, złoża, drążone kafle i kryształy wykonane w Blenderze. Ruch na przegubach i IK w czasie gry.
+CC0 1.0, modele zaimportowane do Blendera, zredukowane siatki i tekstury
+Boulder 01, Rico Cilliers, Poly Haven, https://polyhaven.com/a/boulder_01
+Rock Face 02, Dario Barresi i Rico Cilliers, Poly Haven, https://polyhaven.com/a/rock_face_02
+Rock 06, Rob Tuytel, Poly Haven, tekstury PBR, https://polyhaven.com/a/rock_06
+https://polyhaven.com/license  https://creativecommons.org/publicdomain/zero/1.0/
+three.js r180, GLTFLoader, BufferGeometryUtils, RoomEnvironment, MIT. Autorzy i pełna licencja w three-LICENSE.txt. Importy bibliotek skierowano do plików lokalnych.
+Nunito i Lilita One, SIL OFL, lokalne pliki i licencje w /fonts/nunito-LICENSE.txt oraz /fonts/lilita-one-LICENSE.txt.
+Logo EDEK World z /ew/word.webp. Autorski projekt znaku Kopalnia / Mine, obraz wygenerowany dla gry narzędziem OpenAI, dwie wersje językowe wyodrębnione z atlasu warsztat/logo.png. Ikony i przyciski narysowane w art.js i CSS.
+ElevenLabs, głos Edka z lokalnej biblioteki EDEK World. pl-yes i en-yes z gry Skarby Edka. pl-win i en-win z gry Domki Edka. Nie wygenerowano nowej mowy. Odgłosy kilofa, trafień, windy i stali z lokalnej syntezy efektów Web Audio.
+Filmy poglądowe nie są częścią paczki. Brak połączeń z usługami osób trzecich. Gra online wymaga klienta pokojów EDEK World.

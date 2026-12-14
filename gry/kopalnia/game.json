@@ -1,0 +1,8 @@
+{
+ "id":"kopalnia",
+ "title":{"pl":"Kopalnia","en":"Mine"},
+ "description":{"pl":"Rodzinny symulator kopalni 3D. Znajdź trzy rdzenie, krusz skały impulsem i wymieniaj urobek na ulepszenia w sklepie. Dostarcz rubiny z głębi góry.","en":"A family 3D mining simulator. Track down three cores, shatter rock with a pulse, trade ore for upgrades and deliver rubies from deep in the mountain."},
+ "category":{"pl":"Symulacja","en":"Simulation"},
+ "unit":{"pl":"pkt","en":"pts"},
+ "target":3000,"accent":"#ffb815","players":1,"online":{"min":2,"max":5}
+}

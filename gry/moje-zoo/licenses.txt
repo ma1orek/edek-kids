@@ -1,0 +1,50 @@
+# Moje Zoo / My Zoo
+EDEK World, 2026. Gra, modele zwierząt, świat, animacje, ilustracje przedmiotów i synteza dźwięku opracowane dla tego projektu. Źródła modeli w zoo.py, wild.py i Moje Zoo - rezerwat.blend. Prawa do materiałów własnych pozostają przy właścicielu projektu.
+Edek, jego proporcje, części i oznaczenia z lokalnego modelu EDEK, edek3d/edek_model.py i ruchy.py. Logo i grafiki marki EDEK World dostarczył właściciel projektu.
+Oryginalny znak EDEK Kids w edek-kids.svg z projektu właściciela, kanal-edek/strona/img/edek-kids.svg. Użycie na ekranie ładowania, w menu i jako ikona gry.
+Kroje Baloo 2, Lilita One i Nunito na licencji SIL Open Font License 1.1. Pełne licencje w /fonts/baloo-2-LICENSE.txt, /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Biblioteka Three.js, dodatki GLTFLoader, SkeletonUtils i RoomEnvironment na licencji MIT. Dodatkowe informacje licencyjne w zoo.js.
+
+## Głos
+Lokalne nagrania Edka z ElevenLabs, model eleven_v3, głos i ustawienia z projektu właściciela (edek3d/glos3d.py, wariant TON). Polskie „Brawo!” pochodzi z pierwszych 0,57 s własnego nagrania edek3d/odcinki/p1_liczenie/glos/pozegnanie.wav. Trzy inne kwestie PL i cztery EN nagrano jednorazowo dla tej gry, teksty w lines.json. Zasoby głosowe do użytku w tym projekcie. Brak głosu systemowego i mikrofonu.
+
+
+## Materiały PBR i światło
+
+[Poly Haven, CC0](https://polyhaven.com/license). Materiały spakowane do WebP i osadzone lokalnie.
+
+- [aerial_grass_rock](https://polyhaven.com/a/aerial_grass_rock), Rob Tuytel
+- [bamboo_tunnel](https://polyhaven.com/a/bamboo_tunnel), Dimitrios Savva, Jarod Guest
+- [forest_ground_04](https://polyhaven.com/a/forest_ground_04), Rob Tuytel, Rico Cilliers
+- [lichen_rock](https://polyhaven.com/a/lichen_rock), Rico Cilliers
+- [mpumalanga_veld](https://polyhaven.com/a/mpumalanga_veld), Greg Zaal
+- [park_dirt](https://polyhaven.com/a/park_dirt), Christopher Melani
+- [rough_wood](https://polyhaven.com/a/rough_wood), Rob Tuytel
+- [sandy_gravel](https://polyhaven.com/a/sandy_gravel), Charlotte Baglioni
+- [sterkspruit_falls](https://polyhaven.com/a/sterkspruit_falls), Greg Zaal
+- [tree_bark_03](https://polyhaven.com/a/tree_bark_03), Rob Tuytel
+- [wood_table_001](https://polyhaven.com/a/wood_table_001), Dimitrios Savva, Rico Cilliers
+
+
+three 0.187.0
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

@@ -1,0 +1,22 @@
+{
+  "id": "straz-pozarna",
+  "title": {
+    "pl": "Straż pożarna",
+    "en": "Fire Brigade"
+  },
+  "description": {
+    "pl": "Rodzinny symulator straży pożarnej. Poprowadź wóz Edka, gaś pożary i ratuj zwierzątka. Zdobądź 12 medali w czterech dzielnicach solo lub w ekipie do 5 osób.",
+    "en": "A family fire brigade simulator. Drive Edek’s engine, put out fires and rescue pets. Earn 12 medals in four districts solo or in a crew of up to 5."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1600,
+  "accent": "#df3030",
+  "players": 5
+}

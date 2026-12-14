@@ -1,0 +1,18 @@
+STRAŻ POŻARNA / FIRE BRIGADE | EDEK World • 19
+
+Gra, wóz, akcesoria, zwierzęta, główna zabudowa, emblemat i efekty przygotowane dla tej produkcji.
+Oryginalny Edek z projektu EDEK, edek3d/edek_model.py, zgodnie z MODEL_GOTOWY.txt, Edek('pusta'). Animacja na przegubach oryginalnego modelu. Krój logo na modelu źródłowym: Poppins ExtraBold, Indian Type Foundry, SIL OFL.
+Głos Edka PL i EN: istniejące nagrania ElevenLabs z projektu EDEK World (Traktor Edka, voice/pl0, en0, pl5, en5). Start to pierwsze zdanie zatwierdzonych nagrań. Pozostałe efekty dźwiękowe tej gry: Web Audio.
+
+Modele uzupełniające zaimportowane w Blenderze:
+Kenney, Car Kit 3.1, CC0 1.0, https://kenney.nl/assets/car-kit
+taxi, van, sedan, cone i tekstura colormap.
+Kenney, City Kit Commercial 2.1, CC0 1.0, https://kenney.nl/assets/city-kit-commercial
+building-a, building-f, building-i, building-skyscraper-c i tekstura colormap.
+https://creativecommons.org/publicdomain/zero/1.0/
+Pakiety z istniejących lokalnych kopii. Treść licencji w licenses.txt.
+
+Three.js (MIT), GLTFLoader, RoomEnvironment i fflate (MIT), wersje i licencje w licenses.txt.
+Lilita One i Nunito z EDEK World, SIL Open Font License, teksty w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Logo EDEK World /ew/word.webp i klient pokojów /js/edek-party.js należą do projektu EDEK World.
+Materiały wideo użyte do analizy rozgrywki nie są częścią gry.

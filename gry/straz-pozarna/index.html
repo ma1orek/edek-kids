@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Straż pożarna | EDEK World</title>
+<script src="/ew/ew-start.js?v=bd628df36c" data-loader="#load,#loading,#loader,body.loading"></script>
+<link rel="canonical" href="https://edek.kids/gry/straz-pozarna/">
+<meta name="description" content="Rodzinny symulator straży pożarnej. Poprowadź wóz Edka, gaś pożary i ratuj zwierzątka. Zdobądź 12 medali w czterech dzielnicach solo lub w ekipie do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/straz-pozarna/">
+<meta property="og:title" content="Straż pożarna | EDEK World">
+<meta property="og:description" content="Rodzinny symulator straży pożarnej. Poprowadź wóz Edka, gaś pożary i ratuj zwierzątka. Zdobądź 12 medali w czterech dzielnicach solo lub w ekipie do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/straz-pozarna/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=f34432e5eb"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="ui.css?v=1e30ae58a2">
+<script src="game.js?v=f6e7e2964b" defer></script>
+</head>
+<body>
+<canvas id="city"></canvas><div class="edges"></div>
+<main id="menu">
+<svg id="crest" viewBox="0 0 640 428" role="img" aria-labelledby="title" xmlns="http://www.w3.org/2000/svg">
+<title id="title">STRAŻ POŻARNA</title>
+<defs>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fffcdc"/><stop offset=".18" stop-color="#ffe273"/><stop offset=".43" stop-color="#ffac28"/><stop offset=".66" stop-color="#fff1aa"/><stop offset=".87" stop-color="#ff9e1d"/><stop offset="1" stop-color="#e84f13"/></linearGradient>
+ <linearGradient id="carmine" x2="0.13" y2="1"><stop stop-color="#ff722f"/><stop offset=".42" stop-color="#ef2727"/><stop offset="1" stop-color="#93071e"/></linearGradient>
+ <linearGradient id="enamel" x2=".18" y2="1"><stop stop-color="#24609a"/><stop offset=".54" stop-color="#133059"/><stop offset="1" stop-color="#06162d"/></linearGradient>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#fffbe4"/><stop offset="1" stop-color="#ffcc89"/></linearGradient>
+ <linearGradient id="amber" x2="0" y2="1"><stop stop-color="#fff5a4"/><stop offset=".49" stop-color="#ffdb4a"/><stop offset="1" stop-color="#ff9d1c"/></linearGradient>
+ <path id="shield" d="M320 49Q409 89 486 86L481 231Q475 357 320 405Q165 357 159 231L154 86Q231 89 320 49Z"/>
+ <path id="wing" d="M193 158L52 115Q70 168 124 181L85 175Q99 208 145 221L111 217Q125 255 198 263Z"/>
+ <path id="plate" d="M98 154Q320 95 542 154L535 273Q320 238 105 273Z"/>
+ <path id="belt" d="M31 254Q320 207 609 254L589 346Q320 299 51 346Z"/>
+ <path id="spark" d="M0 -12Q2 -2 11 0Q2 2 0 12Q-2 2 -11 0Q-2 -2 0 -12" fill="#ffffdd"/>
+ <g id="fin">
+ <use href="#wing" fill="#182544" stroke="#08152b" stroke-width="17"/>
+ <use href="#wing" fill="url(#gold)" stroke="#ffce59" stroke-width="4"/>
+ <path d="M65 127L173 162L122 153Z" fill="#fff5c3"/>
+ <path d="M33 258L11 310L67 309L81 362L143 331L154 282Z" fill="#9e1028" stroke="#101c36" stroke-width="14"/>
+ </g>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+ <use href="#fin"/><use href="#fin" transform="translate(640 0) scale(-1 1)"/>
+ <use href="#shield" fill="url(#enamel)" stroke="#0a142d" stroke-width="28"/>
+ <use href="#shield" fill="url(#enamel)" stroke="url(#gold)" stroke-width="12"/>
+ <use href="#shield" transform="translate(320 238) scale(.93) translate(-320 -238)" stroke="#f6ad44" stroke-width="3" fill="none"/>
+ <path d="M265 139Q249 116 274 64Q277 88 291 87Q279 48 330 10Q326 47 350 57Q372 73 368 93L382 78Q398 115 365 149Z" stroke="#121e37" stroke-width="15" fill="url(#carmine)"/>
+ <path d="M265 139Q249 116 274 64Q277 88 291 87Q279 48 330 10Q326 47 350 57Q372 73 368 93L382 78Q398 115 365 149Z" fill="url(#carmine)" stroke="#ffcc49" stroke-width="5"/>
+ <path d="M286 137Q279 114 299 94L310 108Q299 83 325 55Q322 78 342 91Q364 110 346 138Z" fill="#ffcf32"/>
+ <path d="M313 131Q306 113 323 94Q326 106 337 112L335 130Z" fill="#ffffbe"/>
+ <use href="#plate" stroke="#0d1934" stroke-width="25" fill="url(#carmine)"/>
+ <use href="#plate" stroke="url(#gold)" stroke-width="9" fill="url(#carmine)"/>
+ <path d="M110 165Q320 111 530 165L529 190Q334 154 110 208Z" fill="#fff" opacity=".12"/>
+ <use href="#belt" fill="#661225" stroke="#0c1932" stroke-width="24" transform="translate(0 6)"/>
+ <use href="#belt" fill="url(#enamel)" stroke="url(#gold)" stroke-width="9"/>
+ <path d="M46 264Q320 220 594 264" fill="none" stroke="#5391bf" stroke-width="3"/>
+ <g fill="#ffbd3c" stroke="#74152a" stroke-width="4"><circle cx="124" cy="199" r="8"/><circle cx="516" cy="199" r="8"/></g>
+ <path id="arc1" fill="none" d="M134 240Q320 197 506 240"/>
+ <path id="arc2" fill="none" d="M60 329Q320 287 580 329"/>
+ <g font-family="L" text-anchor="middle" paint-order="stroke" font-size="108" stroke-linejoin="round">
+  <text stroke="#79091f" stroke-width="12" fill="#830a1c" transform="translate(0 6)"><textPath href="#arc1" startOffset="50%" textLength="359" lengthAdjust="spacingAndGlyphs" data-word="0">STRAŻ</textPath></text>
+  <text stroke="#9e1115" stroke-width="5" fill="url(#white)"><textPath href="#arc1" startOffset="50%" textLength="359" lengthAdjust="spacingAndGlyphs" data-word="0">STRAŻ</textPath></text>
+  <text stroke="#091634" stroke-width="11" fill="#83340d" font-size="85" transform="translate(0 5)"><textPath href="#arc2" startOffset="50%" textLength="493" lengthAdjust="spacingAndGlyphs" data-word="1">POŻARNA</textPath></text>
+  <text stroke="#341829" stroke-width="4" fill="url(#amber)" font-size="85"><textPath href="#arc2" startOffset="50%" textLength="493" lengthAdjust="spacingAndGlyphs" data-word="1">POŻARNA</textPath></text>
+  <text x="320" y="376" fill="url(#gold)" font-size="56">19</text>
+ </g>
+ <use href="#spark" transform="translate(260 352)"/><use href="#spark" transform="translate(380 352)"/>
+ <use href="#spark" transform="translate(103 153) scale(1.9)"/><use href="#spark" transform="translate(595 257) scale(1.4)"/>
+</g></svg>
+<div id="dash">
+<div id="dispatch"><button id="prev">‹</button><button id="map" class="paper"><small id="call"></small><b id="place"></b><span id="rank"></span></button><button id="next">›</button></div>
+<div class="switches"><button id="solo" disabled></button><button id="online" disabled></button></div>
+</div>
+</main>
+<header id="tools"><img alt="EDEK World" src="/ew/word.webp"><nav><button id="lang"></button><button id="audio"><svg viewBox="0 0 32 32"><path d="M3 11H9L16 5V27L9 21H3ZM21 10Q27 16 21 22M25 5Q35 16 25 27"/><path id="slash" d="M3 3L29 29"/></svg></button><button id="help">?</button><button id="pause" hidden></button></nav></header>
+<section id="hud" hidden>
+<div id="meter"><b id="score"></b><span id="count"></span></div>
+<div id="challenge"></div><div id="clock"></div><div id="roster"></div>
+<div id="spots"></div><div id="burst"></div><div id="guide" hidden></div>
+<footer><div id="mission"></div><div id="controls"><button id="left">◀</button><button id="act"><i></i><span id="actLabel"></span></button><button id="right">▶</button><button id="foam" hidden></button></div></footer>
+</section>
+<div id="notice" role="status"></div>
+<dialog id="panel" aria-labelledby="modalHeading"></dialog>
+</body></html>

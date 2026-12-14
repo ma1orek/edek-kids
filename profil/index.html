@@ -219,8 +219,28 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 #adult input{display:block;width:100%;min-width:0;min-height:48px;text-align:center;letter-spacing:.08em;font:800 21px Nunito,system-ui;color:#162456;background:white;border-radius:14px;padding:8px}
 #sum,#accountResult{font:26px Lilita,system-ui;padding:12px;text-align:center;color:#142754;background:#ffdd62;border-radius:16px;letter-spacing:.035em}
 #accountResult{font-size:clamp(18px,5.6vw,27px);user-select:text}#accountStatus{font-size:16px;color:#ffe091;margin:8px 0 0}
+#accountPlayer{display:flex;align-items:center;gap:14px;background:linear-gradient(112deg,#183375,#264699);border-radius:20px;padding:10px 14px;box-shadow:inset 0 0 0 1px #bdeaff4a}
+#accountPlayer b{font:22px/1.1 Lilita,system-ui;color:#ffdf71;overflow-wrap:anywhere;min-width:0}
+#accountPlayer .av{--s:56px}
+#adult form:not([hidden]){gap:15px}
+#adult #accountHelp,#adult #codeBox p{font-size:16px;line-height:1.35;margin:0}
+#adult #accountForm label{gap:5px}
+#adult #accountForm input{min-height:49px;box-shadow:inset 0 2px 3px #16255833}
+#adult #accountForm input:focus{outline:3px solid #5ae9ff;outline-offset:2px}
+#adult #submitAccount{min-height:52px;font:22px Lilita,system-ui;margin:2px 0 4px}
+#accountStatus:empty{display:none}
+@media(max-height:560px){#adult{padding:14px 18px}#adult form:not([hidden]){gap:9px}#adult .dialogHead{margin-bottom:6px}#accountPlayer .av{--s:36px}#accountPlayer{padding:5px 10px}}
 #adult button{min-height:44px}#account [hidden]{display:none!important}
 @media(max-width:480px){.acctRow>*{flex:1 1 43%;text-align:center}.acctRow button{font-size:17px;padding:11px 8px}.acctLinks a,.acctLinks button{font-size:14px}#adult{padding:16px}}
+#handleForm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;margin:9px 0}
+#roomName{font-weight:800;font-size:17px;padding:10px 12px;width:100%;border-radius:14px;text-align:left;letter-spacing:normal;min-height:44px}
+#saveName,#useInLeague{font-size:15px;min-height:44px;padding:8px 14px}
+#nameNote{font-size:14px;color:#ffdd6c;line-height:1.28;margin:8px 0}
+#nameNote:empty{display:none}#nameNote.good{color:#8bffdf}
+.nickEdit .or{margin:12px 0 7px;font-size:13px}
+#useInLeague{width:100%;margin:1px 0 11px}
+#nick{overflow-wrap:anywhere;max-width:100%}
+@media(min-width:791px){.avatarEdit{align-self:center;gap:14px}}
 </style></head>
 <body><svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
 <linearGradient id="gold" x1=".2" y1="0" x2=".6" y2="1"><stop stop-color="#fffad0"/><stop offset=".2" stop-color="#fff475"/><stop offset=".56" stop-color="#ffc511"/><stop offset="1" stop-color="#f17303"/></linearGradient>
@@ -281,7 +301,13 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
  </div>
  <div class="nickEdit">
  <h2><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg><span data-en="My room nickname">Mój nick w pokoju</span></h2>
- <p id="hint" data-en="Pick two words or shuffle.">Wybierz dwa słowa lub wylosuj parę.</p>
+ <form id="handleForm" autocomplete="off">
+  <input id="roomName" aria-label="Własny nick" data-label="Custom nickname" aria-describedby="hint nameNote" type="text" placeholder="Żubr42" maxlength="16" spellcheck="false" autocorrect="off" autocapitalize="off" required>
+  <button id="saveName" type="submit" class="gold" data-en="Save">Zapisz</button>
+ </form>
+ <p id="hint" data-en="Use 2 to 13 letters. Add up to 3 digits at the end. Keep personal details private.">Wpisz od 2 do 13 liter. Na końcu możesz dodać do 3 cyfr. Bez danych osobowych.</p>
+ <p id="nameNote" role="status"></p>
+ <div class="or" data-en="or pick two words">lub wybierz dwa słowa</div>
  <div class="words"><button id="w1" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button><button id="w2" aria-haspopup="dialog"><span></span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button></div>
  <div class="actions"><button id="dice" class="aqua"><svg class="ico dice" aria-hidden="true"><use href="#i-dice"/></svg><span data-en="Shuffle">Losuj nick</span></button><span id="save" role="status"></span></div>
  </div>
@@ -290,6 +316,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
  <section class="card" id="ranking">
  <h2 id="hRank"><svg class="ico trophy" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="My rankings">Moje rankingi</span></h2>
  <div class="leagueName"><div><small data-en="League nickname">Nick w lidze</small><strong id="rankInfo">…</strong></div><button id="rename" class="ghost"><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg><span data-en="Shuffle">Losuj</span></button></div>
+ <button type="button" class="aqua" id="useInLeague" data-en="Use my room name in the public league" hidden>Użyj nicku z pokoju w publicznej lidze</button>
  <div id="rankingError" class="note" role="status"></div><ul id="ranks"></ul>
  <button id="more" class="ghost wide" hidden><span data-en="Check all games">Sprawdź wszystkie gry</span><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></button>
  </section>
@@ -298,7 +325,7 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
 </div>
 <section class="card" id="account">
  <h2 data-en="Save my Edek">Zachowaj mojego Edka</h2>
- <p id="acctInfo" data-en="You can play without an account. A grown-up can help you sign in on another device with a private code and PIN.">Możesz grać bez konta. Z pomocą dorosłego wrócisz do swojego Edka na innym urządzeniu dzięki prywatnemu kodowi i PIN-owi.</p>
+ <p id="acctInfo"></p>
  <div class="acctRow">
   <button id="makeAccount" class="gold" data-en="Create account">Załóż konto</button>
   <button id="signIn" class="aqua" data-en="Sign in">Zaloguj się</button>
@@ -313,10 +340,11 @@ button.orb{display:block;cursor:pointer;line-height:0;min-height:0;overflow:hidd
    <button class="aqua" data-en="Continue">Dalej</button>
   </form>
   <form id="accountForm" hidden autocomplete="off">
+   <div id="accountPlayer" hidden></div>
    <p id="accountHelp"></p>
    <label id="loginLabel"><span data-en="Account code (12 characters)">Kod konta (12 znaków)</span><input id="loginCode" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="14" placeholder="ABCD EFGH JKLM"></label>
-   <label id="pinLabel"><span data-en="PIN (4 to 6 digits)">PIN (od 4 do 6 cyfr)</span><input id="accountPin" inputmode="numeric" type="password" maxlength="6" pattern="[0-9]{4,6}" autocomplete="off"></label>
-   <label id="againLabel"><span data-en="Repeat PIN">Powtórz PIN</span><input id="pinAgain" inputmode="numeric" type="password" maxlength="6" pattern="[0-9]{4,6}" autocomplete="off"></label>
+   <label id="pinLabel"><span data-en="PIN (4 to 6 digits)">PIN (4 do 6 cyfr)</span><input id="accountPin" inputmode="numeric" type="password" maxlength="6" pattern="[0-9]{4,6}" autocomplete="off" aria-describedby="accountHelp"></label>
+   <label id="againLabel"><span data-en="Enter the same PIN again">Wpisz ten sam PIN jeszcze raz</span><input id="pinAgain" inputmode="numeric" type="password" maxlength="6" pattern="[0-9]{4,6}" autocomplete="off"></label>
    <button id="submitAccount" class="gold"></button>
   </form>
   <div id="codeBox" hidden><p data-en="Write down this private account code. You also need your PIN. Keep both away from other players. This is not a room invitation.">Zapisz prywatny kod konta. Do logowania potrzebny jest także PIN. Nie pokazuj ich innym graczom. To nie jest zaproszenie do pokoju.</p><output id="accountResult"></output><button type="button" id="savedCode" class="aqua" data-en="Done">Gotowe</button></div>
@@ -397,7 +425,61 @@ $('online').href='/gry/?lang='+langId+'#online'
 const number=n=>new Intl.NumberFormat(pl?'pl-PL':'en-GB',{useGrouping:'always'}).format(n)
 const icon=k=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','ico '+k);s.setAttribute('aria-hidden','true');s.innerHTML='<use href="#i-'+k+'"/>';return s}
 try{localStorage.removeItem('ew.party.custom')}catch{}
-const shown=()=>name(nick)
+let handle='', handleSeq=0, editingName=false, leagueVersion=0
+const cleanName=v=>typeof v==='string'&&/^[a-zA-ZĄĆĘŁŃÓŚŹŻąćęłńóśźż]{2,13}[0-9]{0,3}$/u.test(v)?v:''
+try{handle=cleanName(localStorage.getItem('ew.party.handle'))}catch{}
+const shown=()=>handle||name(nick)
+function leagueButton(){
+ $('useInLeague').hidden=!handle||!R?.rename||handle===R.member.nick
+}
+function rememberHandle(value,cache=true){
+ handle=cleanName(value)
+ if(cache)try{localStorage.setItem('ew.party.handle',handle)}catch{}
+ if(!editingName)$('roomName').value=handle
+ head()
+ leagueButton()
+}
+$('roomName').value=handle
+if(!pl)$('roomName').placeholder='Bison42'
+$('roomName').oninput=()=>{editingName=true;$('nameNote').textContent=''}
+async function changeHandle(value){
+ if($('saveName').disabled||paused)return false
+ handleSeq++
+ const status=$('nameNote')
+ status.className=''
+ status.textContent=t('Zapisuję…','Saving…')
+ $('saveName').disabled=$('roomName').disabled=true
+ try{
+  const result=await call({op:'handle',pid:me.pid,value})
+  if(result.handle!==value||paused)throw Error('handle')
+  editingName=false
+  rememberHandle(result.handle)
+  status.className='good'
+  status.textContent=handle?t('Gotowe! W pokoju zobaczysz nick ','Saved! Your room name is ')+handle:''
+  return true
+ }catch(e){
+  status.textContent=e.status===400?t('Wybierz inny nick. Użyj liter i ewentualnie cyfr na końcu.','Try another nickname. Use letters and optional digits at the end.'):
+   e.status===429?t('Odczekaj 15 sekund i spróbuj ponownie.','Wait 15 seconds and try again.'):
+   e.status===403?t('Po zgłoszeniach przez dobę wybieraj gotowe słowa.','Following reports, use preset words for 24 hours.'):
+   t('Nie udało się zapisać nicku. Spróbuj ponownie.','Could not save your name. Please try again.')
+  return false
+ }finally{$('saveName').disabled=$('roomName').disabled=false}
+}
+$('handleForm').onsubmit=e=>{
+ e.preventDefault()
+ const value=$('roomName').value.trim().normalize('NFC')
+ if(!value){$('roomName').focus();return}
+ changeHandle(value)
+}
+async function usePair(next){
+ if($('saveName').disabled||paused)return
+ if(handle){
+  if(!confirm(t('Zastąpić własny nick nazwą ','Replace your custom name with ')+name(next)+'?'))return
+  if(!await changeHandle(''))return
+ }
+ editingName=false;$('roomName').value='';$('nameNote').textContent=''
+ nick=next;save()
+}
 const storedName=n=>name(n?.pair||n)
 const poses=t(['Edek wita','Magik','Gracz','Reżyser','Puzzle','W kinie'],['Waving','Magician','Gamer','Director','Puzzle','Cinema'])
 const shades=t(['Żółty','Turkusowy','Różowy','Zielony','Fioletowy','Pomarańczowy','Niebieski','Biały'],['Yellow','Turquoise','Pink','Green','Purple','Orange','Blue','White'])
@@ -457,9 +539,10 @@ function save(sync=true){
 }
 window.addEventListener('online',()=>{if(retry)save()})
 window.addEventListener('storage',e=>{
- if(e.key!=='ew.party.nick'&&e.key!=='edek.profile.v1')return
+ if(e.key!=='ew.party.handle'&&e.key!=='ew.party.nick'&&e.key!=='edek.profile.v1')return
  const other=read('edek.profile.v1')
  if(other?.pid!==me.pid)return
+ if(e.key==='ew.party.handle'){handleSeq++;rememberHandle(e.newValue,false);$('nameNote').textContent='';return}
  const pair=(localStorage.getItem('ew.party.nick')||'').split(',').map(Number)
  if(validNick(pair))nick=pair
  if(validAv(other.avatar))me.avatar=other.avatar
@@ -512,7 +595,7 @@ const choose=i=>{
  $('chooseTitle').textContent=i?t('Wybierz drugie słowo','Choose the second word'):t('Wybierz pierwsze słowo','Choose the first word')
  $('choices').replaceChildren(...WORDS[i+(pl?0:2)].map((s,k)=>{
    const b=el('button',s);b.type='button';b.dataset.value=k;b.setAttribute('aria-pressed',String(k===nick[i]))
-   b.onclick=()=>{nick[i]=k;$('picker').close();save()}
+   b.onclick=()=>{const next=nick.slice();next[i]=k;$('picker').close();usePair(next)}
    return b
  }))
  $('picker').showModal()
@@ -532,7 +615,7 @@ $('choices').onkeydown=e=>{
 }
 $('dice').onclick=()=>{
  const next=(nick[0]*16+nick[1]+1+Math.floor(Math.random()*255))%256
- nick=[Math.floor(next/16),next%16];save()
+ usePair([Math.floor(next/16),next%16])
 }
 head()
 function playLink(g,again=false){
@@ -551,11 +634,12 @@ function badge(n){const e=$('friendsN');e.hidden=!n;e.textContent=number(n)}
 let best={}
 async function load(){
  let p
- const stamp=seq
+ const stamp=seq, nameStamp=handleSeq
  try{p=await call({op:'get',pid:me.pid})}catch{
    $('friendsInfo').textContent=$('histInfo').textContent=t('Nie udało się połączyć. Sprawdź internet i odśwież profil.','Connection failed. Check your internet and refresh your profile.')
    return
  }
+ if(handleSeq===nameStamp)rememberHandle(p.handle)
  accountCode=p.account||"";accountView()
  if(seq===stamp){
   if(me.fromServer&&validNick(p.nick?.pair||p.nick)){nick=p.nick?.pair||p.nick;me.avatar=validAv(p.avatar)?p.avatar:me.avatar;delete me.fromServer;save(false)}
@@ -587,13 +671,25 @@ function score(id,n){
  const s=$(id);s.textContent=n==null?'-':(id==='rank'?'#':'')+number(n)
  s.classList.toggle('long',s.textContent.length>6)
 }
+function showLeague(){
+ $('rankInfo').textContent=R?.member?R.name(R.member):t('Liga niedostępna','League unavailable')
+ leagueButton()
+}
 async function league(){
+ const version=leagueVersion
  $('rename').hidden=!R?.roll
- $('rankInfo').textContent=R?.member?R.alias(R.member.alias):t('Liga niedostępna','League unavailable')
+ showLeague()
  try{
   const a=await R.leaders('all')
   score('points',a.own?.score??0);score('rank',a.own?a.rank:null)
-  if(a.own)$('rankInfo').textContent=R.alias(R.member.alias)
+  if(a.own&&version===leagueVersion){
+   if(typeof a.own.nick==='string'&&a.own.nick){
+    R.member.nick=a.own.nick
+    const saved=read('edek.scores.v3')
+    if(saved?.key===R.member.key)try{localStorage.setItem('edek.scores.v3',JSON.stringify(R.member))}catch{}
+   }
+   showLeague()
+  }
   if(!a.own)$('rankingError').textContent=t('Zagraj w pierwszą grę, żeby zdobyć punkty w lidze.','Play your first game to earn league points.')
  }catch{
   score('points',null);score('rank',null)
@@ -601,12 +697,26 @@ async function league(){
  }
 }
 $('rename').onclick=async()=>{
- if(!R)return
+ if(!R||R.member.nick&&!confirm(t('Zastąpić własny nick w lidze losową nazwą?','Replace your league nickname with a random one?')))return
+ leagueVersion++
  $('rename').disabled=true
  try{
   R.roll((R.member.alias+1+Math.floor(Math.random()*999999))%1000000)
-  $('rankInfo').textContent=R.alias(R.member.alias)
+  showLeague()
  }finally{$('rename').disabled=false}
+}
+$('useInLeague').onclick=async()=>{
+ if(!R?.rename||!handle)return
+ if(!confirm(t('Pokazać nick „','Show “')+handle+t('” wszystkim w publicznej lidze?','” to everyone in the public league?')))return
+ leagueVersion++
+ $('rename').disabled=$('useInLeague').disabled=true
+ try{
+  await R.rename(handle)
+  showLeague()
+  $('rankingError').textContent=t('Nick w lidze zapisany.','League nickname saved.')
+ }catch(e){
+  $('rankingError').textContent=e.message==='nick'?t('Liga nie przyjęła tego nicku. Wybierz inny.','The league did not accept this name. Choose another.'):t('Nie udało się zapisać nicku w lidze. Spróbuj ponownie.','Could not save your league name. Try again.')
+ }finally{$('rename').disabled=$('useInLeague').disabled=false}
 }
 async function ranks(all=false){
  if(!R)return
@@ -634,15 +744,15 @@ async function ranks(all=false){
  $('ranks').removeAttribute('aria-busy')
 }
 $('more').onclick=()=>ranks(true)
-let accountCode='',mode='',answer=0,busy=false
+let accountCode='',mode='',answer=null,busy=false
 const dialog=$('adult'),statusBox=$('accountStatus')
 const accountView=()=>{
  for(const id of ['showCode','signOut'])$(id).hidden=!accountCode
  $('makeAccount').hidden=!!accountCode
- $('acctInfo').textContent=accountCode?t('To urządzenie pamięta Twojego Edka. Chroń kod oraz PIN.','This device remembers your Edek. Keep your code and PIN private.'):t('Możesz grać bez konta. Z pomocą dorosłego wrócisz do swojego Edka na innym urządzeniu dzięki prywatnemu kodowi i PIN-owi.','Play without an account or ask a grown-up to help you use a private code and PIN on another device.')
+ $('acctInfo').textContent=accountCode?t('To urządzenie pamięta Twojego Edka. Chroń kod oraz PIN.','This device remembers your Edek. Keep your code and PIN private.'):t('Do gry nie potrzebujesz konta. Z kontem zabierzesz swojego Edka na inny telefon lub komputer.','You can play without an account. With an account, you can bring your Edek to another phone or computer.')
 }
 function clearIdentity(){
- for(const key of ['edek.profile.v1','ew.party.nick','ew.party.custom','edek.scores.v3','edek.scores.duo.v1','turbo-wozek:league-key-0','turbo-wozek:league-alias-0'])localStorage.removeItem(key)
+ for(const key of ['edek.profile.v1','ew.party.nick','ew.party.custom','ew.party.handle','edek.scores.v3','edek.scores.duo.v1','turbo-wozek:league-key-0','turbo-wozek:league-alias-0'])localStorage.removeItem(key)
 }
 function switchTo(r){
  if(!/^[a-f0-9]{64}$/.test(r?.pid))throw Error('profile')
@@ -653,8 +763,11 @@ function switchTo(r){
  location.reload()
 }
 function resetDialog(){
+ answer=null
  $('gate').reset();$('accountForm').reset()
- $('gate').hidden=false;$('accountForm').hidden=true;$('codeBox').hidden=true
+ $('gate').hidden=true;$('accountForm').hidden=true;$('codeBox').hidden=true
+ $('sum').textContent=''
+ $('accountPlayer').hidden=true
  $('accountResult').textContent=statusBox.textContent=''
 }
 function showCode(){
@@ -665,8 +778,8 @@ function showCode(){
  $('savedCode').focus()
 }
 const labels={
- register:[t('Załóż konto','Create account'),t('Ustal PIN z dorosłym. Zapiszcie kod w bezpiecznym miejscu. Nie prosimy o imię ani e-mail.','Set a PIN with a grown-up. Keep the code safe. No name or email needed.')],
- login:[t('Zaloguj się','Sign in'),t('Ten profil zastąpi aktualny profil na urządzeniu. Zapisz najpierw kod obecnego konta lub kod przeniesienia.','This replaces the current profile on this device. Save your existing account or transfer code first.')],
+ register:[t('Załóż konto','Create account'),t('Wymyśl PIN i wpisz go dwa razy. Potem zapisz kod konta razem z rodzicem.','Choose a PIN and enter it twice. Then save your account code with a parent.')],
+ login:[t('Zaloguj się','Sign in'),t('Logowanie zmieni profil na tym urządzeniu. Najpierw zapisz kod obecnego konta lub kod przeniesienia.','Signing in will switch profiles on this device. Save your current account or transfer code first.')],
  close:[t('Usuń konto','Delete account'),t('Wpisz kod i PIN usuwanego konta. Usuniesz konto, jego profil, historię i znajomych. Nie można tego cofnąć.','Enter the code and PIN of the account to delete. The account, profile, history and friends will be permanently deleted.')],
  logout:[t('Wyloguj się','Sign out'),t('Sprawdź, czy masz kod konta i PIN. Ten sprzęt przestanie pamiętać profil.','Make sure you have your code and PIN. This device will forget your profile.')],
  show:[t('Pokaż kod','Show code'),'']
@@ -675,9 +788,11 @@ for(const [id,key] of Object.entries({makeAccount:'register',signIn:'login',clos
  $(id).onclick=()=>{
   if(busy)return
   mode=key;resetDialog()
+  if(mode==='register'||mode==='login')return openAccountForm()
   $('gateTitle').textContent=t('Dla dorosłego','For a grown-up')
-  const a=12+Math.floor(Math.random()*28),b=3+Math.floor(Math.random()*6)
-  answer=a*b;$('sum').textContent=a+' × '+b+' = ?'
+  const a=2+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*(10-a))
+  answer=a+b;$('sum').textContent=a+' + '+b+' = ?'
+  $('gate').hidden=false
   dialog.showModal();$('answer').focus()
  }
 }
@@ -687,20 +802,34 @@ dialog.addEventListener('click',e=>{if(busy)e.stopImmediatePropagation()},true)
 $('savedCode').onclick=()=>dialog.close()
 $('gate').onsubmit=e=>{
  e.preventDefault()
+ if(busy||!dialog.open||$('gate').hidden||answer===null)return
  if(Number($('answer').value)!==answer){statusBox.textContent=t('Spróbuj ponownie.','Please try again.');$('answer').select();return}
- answer=-1;statusBox.textContent=''
+ answer=null;statusBox.textContent=''
  if(mode==='show')return showCode()
+ openAccountForm()
+}
+function openAccountForm(){
  $('gate').hidden=true;$('accountForm').hidden=false
+ if(mode==='register'){
+  $('accountPlayer').replaceChildren(avatar(me.avatar,''),el('b',shown()))
+  $('accountPlayer').hidden=false
+ }
  $('submitAccount').textContent=$('gateTitle').textContent=labels[mode][0]
  $('accountHelp').textContent=labels[mode][1]
  for(const [id,on] of [['loginCode',['login','close'].includes(mode)],['accountPin',mode!=='logout'],['pinAgain',mode==='register']]){
   const el=$(id);el.disabled=el.closest('label').hidden=!on;el.required=on
  }
- $('accountForm').querySelector('input:enabled,button').focus()
+ if(!dialog.open)dialog.showModal()
+ $('accountForm').querySelector('input:enabled,button').focus({preventScroll:true})
+}
+$('loginCode').oninput=e=>{
+ const raw=e.target.value
+ const compact=raw.toUpperCase().replace(/[\s-]/g,'')
+ if(compact.length===12&&/^[A-HJ-NP-Z2-9]+$/.test(compact))e.target.value=compact.match(/.{4}/g).join(' ')
 }
 $('accountForm').onsubmit=async e=>{
  e.preventDefault()
- if(busy||answer!==-1||!dialog.open||$('accountForm').hidden)return
+ if(busy||!dialog.open||$('accountForm').hidden||!$('gate').hidden)return
  const code=$('loginCode').value.toUpperCase().replace(/[- ]/g,''),pin=$('accountPin').value
  if(mode==='logout'){clearIdentity();location.reload();return}
  if(mode!=='register'&&!/^[A-HJ-NP-Z2-9]{12}$/.test(code)){statusBox.textContent=t('Kod ma 12 znaków.','Your code has 12 characters.');return}
@@ -762,7 +891,7 @@ $('del').onclick=async()=>{
  if(!confirm(t('Usunąć profil, historię meczów, znajomych i wyniki w rankingach? Tego nie da się cofnąć.','Delete your profile, match history, friends and ranking scores? This cannot be undone.')))return
  paused=true;pending=null
  try{if(R)await R.remove();await call({op:'forget',pid:me.pid})}catch{paused=false;$('moveStatus').textContent=t('Nie udało się dokończyć usuwania. Sprawdź połączenie.','Unable to finish deleting. Check the connection.');return}
- localStorage.removeItem('edek.profile.v1');localStorage.removeItem('ew.party.nick');localStorage.removeItem('ew.party.custom');localStorage.removeItem('edek.scores.v3')
+ localStorage.removeItem('edek.profile.v1');localStorage.removeItem('ew.party.nick');localStorage.removeItem('ew.party.custom');localStorage.removeItem('ew.party.handle');localStorage.removeItem('edek.scores.v3')
  location.reload()
 }
 })()

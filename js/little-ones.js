@@ -2,8 +2,8 @@
   // Secondary category shared by the homepage and the library. Only tag cards
   // already present on the page. strefa.js reads these tags to count and filter.
   const key = 'dla-najmlodszych'
-  const link = document.querySelector('#gry a[href$="#' + key + '"]')
-  if (!link) return
+  const label = document.querySelector('#gry [data-game-label="' + key + '"], #gry a[href$="#' + key + '"]')
+  if (!label) return
   const games = new Set([
     'edek-mowi', 'wesole-cyferki', 'pociag-kolorow', 'kto-tak-robi', 'magiczne-ksztalty',
     'magiczna-kolorowanka', 'tajny-rysunek', 'zwierzakowo', 'ogrodek-edka', 'domki-edka',
@@ -17,7 +17,7 @@
     }
     const badge = document.createElement('span')
     badge.className = 'little-badge'
-    badge.append(...Array.from(link.children, el => el.cloneNode(true)))
+    badge.append(...Array.from(label.children, el => el.cloneNode(true)))
     card.querySelector('.game-body')?.prepend(badge)
   }
 })()

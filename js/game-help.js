@@ -92,11 +92,24 @@
   if(!g){
    const pick=document.createElement('div')
    pick.className='guide-pick'
-   for(const [key,game] of Object.entries(guides)){
+   // Wspólna lista dla prezentacji i zasad w oknie, także dla gier ukrytych filtrem.
+   for(const help of document.querySelectorAll('#gry .game-tile .zone-help')){
+    const card=help.closest('.game-tile')
+    const heading=card.querySelector('.game-heading h3')
+    const poster=card.querySelector('video[poster]')?.poster
     const el=document.createElement('button')
     el.type='button'
-    el.innerHTML='<img alt="" src="'+game.poster+'"><span>'+(isEN()&&game.titleEN||game.title)+'</span>'
-    el.onclick=()=>navigate(key,true)
+    if(poster){
+     const img=document.createElement('img')
+     img.alt=''
+     img.loading='lazy'
+     img.src=poster
+     el.append(img)
+    }
+    const label=document.createElement('span')
+    label.textContent=(heading.querySelector('[data-l="'+text('pl','en')+'"]')||heading).textContent.trim()
+    el.append(label)
+    el.onclick=()=>help.click()
     pick.append(el)
    }
    pane.replaceChildren(pick)
@@ -139,7 +152,10 @@
   const id=hashId()
   if(id&&id!=='all'){location.replace('/gry/'+id+'/prezentacja/'+location.search);return}
   if(id)show(id)
-  else if(dialog.open)dialog.close()
+  else if(dialog.open){
+   document.querySelector('#game-rules[open]')?.close()
+   dialog.close()
+  }
  }
  dialog.addEventListener('close',()=>{
   // The browser may deliver a queued close event after a rapid Back / Forward.
@@ -154,5 +170,6 @@
  })
  window.addEventListener('popstate',sync)
  window.addEventListener('hashchange',sync)
- sync()
+ // Poczekaj na przyciski dodawane przez zasady-gier.js przy wejściu wprost na #jak-grac.
+ document.addEventListener('DOMContentLoaded',sync,{once:true})
 })()

@@ -69,17 +69,20 @@
     return '<span class="ew-player-count">' + label(count + ' graczy', count + ' players') + '</span>'
   }
 
-  // Przycisk „Zagraj online” w kafelku gry: zawsze w tym samym bloku co „Zagraj teraz”,
-  // zaraz pod nim, także na stronie głównej, gdzie nie ma okna z listą pokoi.
-  for (const [slug, [max, pl, en]] of Object.entries(games)) {
-    const play = document.querySelector('#gry .game-tile .zone-play a.game-start[href^="/gry/' + slug + '/"]')?.closest('.zone-play')
-    if (!play || play.querySelector('.ew-game-online')) continue
+  // Kolejność tabulatora ma odpowiadać temu, co widać na karcie, również bez pokoju.
+  for (const start of document.querySelectorAll('#gry .game-tile .zone-play a.game-start')) {
+    const play = start.parentElement
+    const help = play.querySelector('.zone-help')
+    if (help && help !== play.lastElementChild) play.append(help)
+    const slug = start.pathname.split('/')[2]
+    if (!Object.hasOwn(games, slug) || play.querySelector('.ew-game-online')) continue
+    const [max, pl, en] = games[slug]
     const shortcut = document.createElement('a')
     shortcut.className = 'ew-game-online'
     shortcut.href = room(slug)
     shortcut.innerHTML = globe + label('Zagraj online', 'Play online') + players(max) +
       '<span class="game-sr">' + label(pl, en) + '</span>'
-    play.querySelector('.game-start').after(shortcut)
+    start.after(shortcut)
   }
 
   const menu = document.getElementById('ew-online')

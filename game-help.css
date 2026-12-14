@@ -1,7 +1,4 @@
 .gi{display:block;flex:none;width:1.2em;height:1.2em}
-.home-shortcuts{display:flex;align-items:center;gap:12px}
-.home-games .home-duo-link{display:inline-flex;align-items:center;justify-content:center;gap:.45em;background:#5839cb;color:white;font:400 clamp(18px,1.66vw,28px)/1.1 var(--font);padding:.57em 1em;border-radius:99px;box-shadow:0 4px #38249c}
-.home-duo-link:hover{background:#6344df}
 .home-games .zone-play{display:flex;align-items:stretch;gap:9px;margin-top:auto;padding-top:5px}
 .home-games .zone-play .game-start{margin:0;flex:1;font-size:clamp(18px,1.46vw,27px);gap:.33em;padding-inline:.46em;white-space:nowrap}
 .home-games .zone-help{display:flex;align-items:center;justify-content:center;gap:.37em;font:400 clamp(16px,1.37vw,24px)/1.1 var(--font);padding:.58em .76em;white-space:nowrap;background:#ebe6ff;color:#47259d;border-radius:99px;box-shadow:0 4px #b4a2ed}
@@ -63,14 +60,7 @@
  .guide-switch,.guide-actions .cta{font-size:18px;padding-inline:.7em}
  .guide-actions .cta{flex:1}
 }
-@media(max-width:670px){
- .home-shortcuts{width:100%;gap:10px}
- .home-games .home-shortcuts a{flex:auto;font-size:clamp(17px,4.2vw,22px);padding:.65em .8em;white-space:nowrap}
- .home-games .home-shortcuts a .arrow{display:none}
-}
 @media(max-width:610px){
- #gry:has(.home-shortcuts) .row h2{font-size:clamp(29px,7vw,37px)}
- #gry:has(.home-shortcuts) .row{gap:15px}
  .home-games .zone-play .game-start{font-size:clamp(18px,5.1vw,23px)}
  .home-games .zone-help{font-size:clamp(16px,4.5vw,20px)}
 }
@@ -99,7 +89,6 @@
 @media(max-width:360px){
  .home-games .zone-play{gap:6px}
  .home-games .zone-help{padding-inline:.55em}
- .home-games .home-shortcuts a{font-size:16px;gap:.32em;padding-inline:.67em}
  .guide-tips li{font-size:15px}
 }
 

@@ -17,4 +17,4 @@ Czcionki • Alfa Slab One (OFL.txt, https://github.com/google/fonts/tree/main/o
 Three.js i fflate • licencje MIT w licenses.txt.
 Filmy porównawcze nie są składnikami gry.
 
-Rekin błękitny • autorski model, szczęka, płetwy i animacja zbudowane w tej produkcji, Rekin.blend, shark.py oraz sharks.js. Medal, wstęgi, ikony statystyk i animacja zwycięstwa są elementami własnego projektu.
+Rekin inspirowany żarłaczem białym • autorski model, szczęka, płetwy, sylwetka i animacja zbudowane w tej produkcji, Rekin.blend, shark.py, swim.mjs i sharks.js. Medal, wstęgi, ikony statystyk i animacja zwycięstwa są elementami własnego projektu.

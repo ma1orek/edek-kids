@@ -1,0 +1,26 @@
+{
+  "id": "gaski",
+  "title": {
+    "pl": "Gąski",
+    "en": "Goslings"
+  },
+  "description": {
+    "pl": "Poprowadź z Edkiem stado przez kwitnące miasteczko. Zbieraj pióra, przeskakuj piłki i wołaj pisklęta. Wybierz przygodę lub swobodny spacer solo albo w grupie od 2 do 5 osób.",
+    "en": "Lead the flock through a town in bloom. Collect feathers, jump over balls and call the goslings. Choose an adventure or roam freely, solo or with 2 to 5 players."
+  },
+  "category": {
+    "pl": "Współpraca",
+    "en": "Cooperation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 580,
+  "accent": "#172e4a",
+  "players": 5,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

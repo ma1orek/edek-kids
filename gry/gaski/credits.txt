@@ -1,0 +1,11 @@
+GĄSKI | GOSLINGS
+EDEK World • 35 • MERA Robotics
+
+Autorska gra kooperacyjna, kod rozgrywki, projekty gąsek, piskląt, akcesoriów, roślin, miasteczka i oznakowania, oświetlenie, animacje, efekty Web Audio i ich wersje WAV (efekty.py), logotyp i interfejs przygotowane w tej produkcji. Muzyka „Aleja” to autorska pętla skomponowana i wygenerowana instrumentalnie na potrzeby gry (music.py). Piłki, donice, pióra i motyle pochodzą z MajAkcja.blend. Pliki źródłowe w work/gaski. Zwiastuny i przykłady filmowe służyły do analizy. Nie są częścią gry.
+
+Postać Edek, logotyp EDEK, oryginalny model edek3d/edek_model.py, głos, EDEK World, /ew/word.webp, /ew/icon.webp i klient EdekParty pochodzą z zasobów właściciela projektu. Wykorzystanie w obrębie EDEK World. Brak publicznej licencji na dalszą dystrybucję postaci i głosu.
+Głos Edka z lokalnych nagrań ElevenLabs PL i EN. Źródło zatwierdzonych nagrań /gry/edek-party/vo, numery 0, 1 i 5. Szczegóły w work/gaski/GLOS.md. Nie używamy syntezy systemowej.
+
+Samochody taxi, sedan i van oraz colormap.png z Kenney Car Kit 3.1, Kenney, https://kenney.nl/assets/car-kit . Licencja Creative Commons Zero 1.0, https://creativecommons.org/publicdomain/zero/1.0/ . Oryginały wykorzystane w Blenderze, tekstura w GLB. Tekst licencji w work/gaski/cars/License.txt.
+Three.js r180, GLTFLoader, BufferGeometryUtils, https://github.com/mrdoob/three.js/tree/r180 . MIT, Copyright 2010-2025 Three.js Authors. Tekst licencji w LICENSE obok index.html.
+Lilita One i Nunito z EDEK World, SIL Open Font License 1.1. Pełne teksty licencji i autorzy w /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt. Poppins ExtraBold w geometrii napisu modelu właściciela, SIL OFL 1.1, https://github.com/google/fonts/tree/main/ofl/poppins .

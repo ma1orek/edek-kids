@@ -92,3 +92,38 @@ html[lang=en] #gry .game-scores #wozek-ek-leaders strong:after{content:" pts"}
  #gry:has(.home-rank-link) .row h2{font-size:clamp(24px,6.65vw,36px)}
  #gry:has(.home-rank-link) .row{gap:9px}
 }
+
+/* Dla najmłodszych */
+.home-games .home-little-link,.home-games .little-badge{
+ display:inline-flex;align-items:center;justify-content:center;gap:.4em;border-radius:99px;
+ color:#093362;background:#80f6d7;white-space:nowrap
+}
+.home-games .little-badge{
+ align-self:flex-start;margin-bottom:-.26em;
+ padding:.34em .72em;background:#b9fae9;
+ font:800 clamp(12px,.95vw,16px)/1.1 Nunito,Arial,sans-serif
+}
+.zone.show-ranks .little-badge{display:none}
+.home-games .little-badge .gi{width:1.28em;height:1.28em}
+.home-games .home-little-link{
+ font:400 clamp(18px,1.66vw,28px)/1.1 var(--font);padding:.57em 1em;
+ box-shadow:0 4px #159495
+}
+.home-games .home-little-link:hover{background:#b4ffed}
+#gry .tag-little:not([aria-current]){background:#80f6d7;color:#093362}
+#gry .tag-little:not([aria-current]) b{background:#c9fff1}
+#gry .home-shortcuts{flex-wrap:wrap}
+@media(max-width:760px){
+ #gry.zone .zone-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+ #gry.zone .zone-nav a{flex-direction:row;padding:8px 3px;gap:4px;min-height:44px}
+ #gry.zone .zone-nav a b{display:none}
+}
+@media(max-width:570px){
+ #gry .home-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #gry .home-shortcuts .home-little-link{grid-column:1/-1}
+ #gry.zone .zone-title h2{flex-basis:100%}
+ #gry.zone .zone-title :is(.ew-switch,.zone-how){flex:1;justify-content:center}
+}
+@media(max-width:365px){
+ #gry.zone .zone-nav .tag-little .gi{display:none}
+}

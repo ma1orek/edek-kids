@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl" data-ew-game="wielka-ucieczka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#16152f">
+<title>Wielka ucieczka | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/wielka-ucieczka/">
+<meta name="description" content="Przeprowadź pięciu małych Edków przez pokój, zanim wstanie słońce. Przeskocz odkurzacz i odciągnij kota kłębkiem. Graj solo lub w grupie do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/wielka-ucieczka/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wielka ucieczka | EDEK World">
+<meta property="og:description" content="Przeprowadź pięciu małych Edków przez pokój, zanim wstanie słońce. Przeskocz odkurzacz i odciągnij kota kłębkiem. Graj solo lub w grupie do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/wielka-ucieczka/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="night.css?v=b2e4fc493f">
+<script src="/ew/ew-start.js?v=bd628df3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=31321e410f"></script>
+</head>
+<body>
+<canvas id="room"></canvas><div id="shade"></div>
+<div id="menu">
+ <a href="/gry/" id="home"><img src="/ew/word.webp" alt="EDEK World"></a>
+ <img id="title" alt="Wielka ucieczka" src="logo-pl.svg">
+ <section id="map">
+ <button id="solo" disabled>Graj solo</button><button id="online" disabled>Zagraj online</button>
+ <button id="rules">?</button></section>
+ <div id="record"></div>
+</div>
+<nav id="options"><button id="lang">EN</button><button id="sound" aria-label="Dźwięk"></button><button id="pause" hidden>Ⅱ</button></nav>
+<section id="hud" hidden>
+ <div id="clock"><i></i><div id="time"></div></div>
+ <div id="task"><div id="badge"></div><div id="brief"><b></b><small></small></div><div id="steps"></div></div>
+ <canvas id="trail" width="660" height="148"></canvas>
+ <div id="target"></div><div id="warn"></div><div id="feedback" aria-live="polite"></div><div id="catch"></div>
+ <div id="controls"><div id="stick"><i></i></div><div id="actions"><button id="sneak"></button><button id="throw"></button><button id="jump"></button></div></div>
+ <div id="keys"></div>
+</section>
+<div id="sub" hidden aria-live="polite"><span></span><button hidden>↻</button></div>
+<section id="sheet" hidden><article role="dialog" aria-modal="true" aria-labelledby="heading"><div id="crest"></div><h1 id="heading"></h1><div id="detail"></div><p></p><div id="choices"></div></article></section>
+<div id="loading">✧</div>
+<script type="module" src="game.js?v=7585838cd5"></script>
+</body></html>

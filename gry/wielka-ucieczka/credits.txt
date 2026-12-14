@@ -1,0 +1,20 @@
+Wielka ucieczka / The Great Escape | EDEK World
+Gra nr 32, 14.12.2026. Projekt gry, program, animacje, ilustracje kredką, model Miso, odkurzacz Rondo, wyposażenie pokoju, własne materiały proceduralne i efekty Web Audio powstały dla tej gry.
+
+Edek, znaki EDEK oraz EDEK World, głos i klient pokoi są materiałami projektu MERA do użytku w EDEK World. Model edek3d/edek_model.py, Edek('pusta'), wywołany w Blenderze 5.3. Litery tabliczek z Poppins ExtraBold, Indian Type Foundry, SIL OFL 1.1. Fonty interfejsu Nunito oraz Lilita One z /fonts/, SIL OFL 1.1, pliki nunito-LICENSE.txt i lilita-one-LICENSE.txt w tym katalogu serwisu.
+
+Zabawkowy samochodzik
+Guido Odendahl (model samochodu) i Eric Chadwick (rozszerzenia materiałów i kompozycja sceny), Toy Car 2020, CC0 1.0.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar
+https://creativecommons.org/publicdomain/zero/1.0/
+Blender, import GLB, usunięcie tkaniny i kamer, zmiana szkła, mniejsze tekstury i liczba trójkątów.
+
+Three.js r180, GLTFLoader, BufferGeometryUtils, Three.js Authors, MIT, pełna licencja w three-LICENSE.txt. Lokalne ścieżki modułów, bez CDN. https://github.com/mrdoob/three.js/tree/r180
+
+Mowa z lokalnych nagrań Edka, ElevenLabs eleven_v3
+pl-hop oraz en-hop, „Hop!”.
+pl-win, „Brawo!”.
+en-win, „We made it! Well done!”.
+Nie udziela się osobnych praw do rozpowszechniania nagrań lub postaci.
+
+Wersja 2, logo Wielka ucieczka i The Great Escape. Autorskie kompozycje i ilustracje wektorowe z użyciem konturów liter Lilita One (Juan Montoreano, SIL Open Font License 1.1). Ikony i podział interfejsu przygotowane dla tej gry. Żadne grafiki z materiałów porównawczych nie trafiły do gry.

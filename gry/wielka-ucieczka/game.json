@@ -1,0 +1,27 @@
+{
+  "id": "wielka-ucieczka",
+  "title": {
+    "pl": "Wielka ucieczka",
+    "en": "The Great Escape"
+  },
+  "description": {
+    "pl": "Przeprowadź pięciu małych Edków przez pokój, zanim wstanie słońce. Przeskocz odkurzacz i odciągnij kota kłębkiem. Graj solo lub w grupie do 5 osób.",
+    "en": "Get five tiny robots across the bedroom before dawn. Jump over the vacuum and distract the cat with yarn. Play solo or in a team of up to 5."
+  },
+  "category": {
+    "pl": "Przygoda",
+    "en": "Adventure"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "accent": "#ff9164",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  },
+  "icon": "🧶"
+}

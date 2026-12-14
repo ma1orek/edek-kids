@@ -1,0 +1,27 @@
+{
+  "id": "tor-dla-chomika",
+  "title": {
+    "pl": "Tor dla chomika",
+    "en": "Hamster Run"
+  },
+  "description": {
+    "pl": "Symulator budowy toru. Zbuduj 10 tras z tunelami i mostkami, popraw zakręty po próbie Fistaszka i zaprojektuj własny tor. Solo lub razem w 2–4 osoby.",
+    "en": "Track building simulator. Build 10 courses with tunnels and bridges, smooth out the turns after Peanut’s test run and design your own track. Solo or with 2–4 players."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 90,
+  "accent": "#e76743",
+  "icon": "🐹",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  }
+}

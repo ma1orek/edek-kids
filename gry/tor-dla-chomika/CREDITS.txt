@@ -1,0 +1,19 @@
+TOR DLA CHOMIKA / HAMSTER RUN
+EDEK World • 12 • 2026
+
+Projekt i wykonanie na zlecenie Bartosza / MERA Robotics. Własne sceny, interfejs, liternictwo tytułu PL/EN, Fistaszek, konstrukcja toru, mechanika, symulacja, ruch, efekty i dźwięki. Plik źródłowy Blender w pracowni produkcyjnej.
+
+Edek, wzór i głos z projektu właściciela. Oryginał edek3d/edek_model.py, twarz pusta, z logo na tułowiu i plecaku. Głos Edka z lokalnych nagrań ElevenLabs PL i EN, wykaz w GLOS.md. Logo EDEK World i klient pokoju z zasobów projektu. Materiały własne i Edka nie są na licencji CC0.
+
+Modele Poly Haven na licencji CC0 1.0, przeskalowane, tekstury do 512 px, ponowny eksport z Blender 5.3
+Rubber Duck Toy • Plat251 • https://polyhaven.com/a/rubber_duck_toy
+Throw Pillows 01 • Serhii Khromov • https://polyhaven.com/a/throw_pillows_01
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js 0.183.2, GLTFLoader, BufferGeometryUtils, SkeletonUtils • three.js authors, MIT w three-LICENSE.txt. Zmienione ścieżki do modułów lokalnych.
+https://github.com/mrdoob/three.js
+Lilita One i Nunito, SIL Open Font License w /fonts/lilita-one-LICENSE.txt oraz /fonts/nunito-LICENSE.txt. Poppins ExtraBold służy wyłącznie do źródłowego napisu Edka, geometria w GLB.
+Materiały porównawcze wideo nie są częścią gry.
+
+Logo Tor dla chomika i Hamster Run, rysunki Fistaszka i przyjaciół oraz miniatury klocków z modeli toru wykonano dla tej gry. Liternictwo obu znaków na podstawie Lilita One (SIL OFL).

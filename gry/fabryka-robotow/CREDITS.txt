@@ -1,0 +1,18 @@
+FABRYKA ROBOTÓW / ROBOT FACTORY
+EDEK World 44 | MERA Robotics | wykonanie lokalne 14.12.2026
+Projekt gry, kod, stoły, P-44, hala, narzędzia symulacji i animacje przygotowane na potrzeby tej gry.
+Edek i znak EDEK World są materiałami projektu MERA Robotics. Oryginał edek3d/edek_model.py, Edek('pusta'), kanoniczna ramka z belką LED i kopułką. Nie podlegają licencji CC0.
+
+Modele Poly Haven. Licencja CC0 1.0, https://polyhaven.com/license i https://creativecommons.org/publicdomain/zero/1.0/
+Industrial Microscope | Lukas Walzer | https://polyhaven.com/a/industrial_microscope
+Ratchet Wrench | John Hutcheson | https://polyhaven.com/a/ratchet_wrench
+Pliers | PierreB3D | https://polyhaven.com/a/pliers
+Źródła glTF 1K, adaptacja w Blenderze, w tym przeskalowanie tekstur do 512 px i konwersja do GLB.
+
+Three.js r183, GLTFLoader, RoomEnvironment i narzędzia | Three.js Authors | MIT, tekst w lib/LICENSE | https://github.com/mrdoob/three.js
+Lilita One i Nunito | SIL Open Font License 1.1 | lokalne zasoby /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+EdekParty, /ew/word.webp i /ew/icon.webp | wspólne zasoby EDEK World.
+Głos Edka PL i EN | MERA Robotics, zatwierdzone nagrania ElevenLabs z projektu EDEK Geo. Atrybucje, napisy i sumy kontrolne w voice/credits.json.
+Sygnały elektromechaniczne i motywy muzyczne | własna lokalna synteza dźwięku Web Audio, bez syntezy mowy.
+Filmy referencyjne i gry innych wydawców posłużyły do analizy wewnętrznej. Brak ich fragmentów, modeli i tekstur w grze.
+Znak Fabryka Robotów / Robot Factory, autorska płytka, zębatka, błyskawica i przyciski pulpitu. Litery w logo na podstawie Lilita One, SIL OFL 1.1.

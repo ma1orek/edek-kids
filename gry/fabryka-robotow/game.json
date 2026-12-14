@@ -1,0 +1,24 @@
+{
+  "id": "fabryka-robotow",
+  "title": {
+    "pl": "Fabryka Robotów",
+    "en": "Robot Factory"
+  },
+  "description": {
+    "pl": "Symulator montażu robotów. Dobierz silniki i ramiona, pokaż robotowi gesty i sprawdź jego precyzję w zawodach solo lub online dla 2-5 osób.",
+    "en": "A robot assembly simulator. Fit motors and arms, teach gestures and compete in precision trials solo or with 2-5 players online."
+  },
+  "category": {
+    "pl": "Symulator",
+    "en": "Simulator"
+  },
+  "players": 1,
+  "online": {"min": 2, "max": 5},
+  "icon": "🤖",
+  "accent": "#ff7027",
+  "target": 1000,
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  }
+}

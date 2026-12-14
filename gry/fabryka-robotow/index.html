@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl" data-ew-game="fabryka-robotow">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#081c32">
+<title>Fabryka Robotów | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/fabryka-robotow/">
+<meta name="description" content="Symulator montażu robotów 3D z Edkiem. Wybierz napęd, naucz robota gestów i sprawdź jego precyzję solo lub w pokoju dla 2-5 graczy.">
+<meta property="og:url" content="https://edek.kids/gry/fabryka-robotow/">
+<meta property="og:title" content="Fabryka Robotów | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edek.kids/gry/fabryka-robotow/cover.webp">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="./machine.css?v=1a0357ba66">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#loading"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=5ff79c3d97"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D"></canvas>
+<div id="glass"></div>
+<div id="tags"></div>
+<header><div id="brand"><img src="/ew/word.webp" alt="EDEK World"><img id="seal" hidden alt=""></div><nav id="controls"></nav></header>
+<main id="ui"></main>
+<button id="caption" hidden></button>
+<dialog id="modal"></dialog>
+<div id="loading"><div class="coil"></div><strong id="loader">P-44</strong><progress></progress></div>
+<script type="module" src="./game.js?v=da7bcc6c41"></script>
+</body></html>

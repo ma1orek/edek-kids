@@ -1,0 +1,27 @@
+{
+  "id": "glina",
+  "title": {
+    "pl": "GLINA",
+    "en": "Clay"
+  },
+  "description": {
+    "pl": "Symulator garncarstwa. Wytocz naczynie z Edkiem, ozdób je i sprawdź, ile wody pomieści. Z przyjaciółmi stwórz wspólną kolekcję.",
+    "en": "Pottery simulator. Throw a pot with Edek, glaze it and test how much water it holds. Build a collection with friends."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 100,
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 4
+  },
+  "accent": "#bd6646",
+  "icon": "🏺"
+}

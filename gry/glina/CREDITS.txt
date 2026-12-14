@@ -1,0 +1,12 @@
+GLINA / CLAY   •   EDEK World   •   36
+Symulator garncarstwa. Pottery simulator.
+Autorskie modele stanowiska, pieca, dzbanka i narzędzi, animacja, deformacja, zdobienia, stempel, efekty dźwiękowe i kod gry. Pracownia.blend, atelier.py, maps.py, render.js.
+Edek, nazwa i znak EDEK World należą do projektu Bartosza. Oryginał edek_model.py, wariant Edek('pusta') według MODEL_GOTOWY.txt, bez zmiany modelu. Postać, logotyp, głos i nagrania poza licencją CC0.
+Nagrania Edka ElevenLabs PL i EN z lokalnej biblioteki Traktora Edka (voice/pl5.mp3 i en5.mp3).
+Lilita One i Nunito z EDEK World, SIL Open Font License, /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt. Ręcznie zaprojektowane litery GLINA i CLAY oraz motyw amfory. Podtytuły Lilita One. Edytowalne źródła w badge.py i logo.svg.
+Three.js r187 i dodatki, MIT, licenses.txt.
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+Potted Plant 02, Rico Cilliers, model glTF z materiałami importowany do Blendera, https://polyhaven.com/a/potted_plant_02
+Wood Table 001, Dimitrios Savva i Rico Cilliers, https://polyhaven.com/a/wood_table_001
+Brown Planks 03, Rob Tuytel, https://polyhaven.com/a/brown_planks_03
+Studio Small 09, Sergej Majboroda, https://polyhaven.com/a/studio_small_09

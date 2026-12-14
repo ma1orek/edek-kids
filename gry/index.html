@@ -49,7 +49,7 @@
 <style>#gry .game-scores ol li .ek-bot{display:inline-block;margin-left:6px;padding:1px 5px;background:#eceafb;border-radius:6px;color:#514783;font:900 10px/1.5 Nunito,sans-serif}#gry.zone .game-heading h3{overflow-wrap:anywhere}#gry.zone .game-heading .game-top{border:0;cursor:pointer}</style><style>#odlot .odlot-pilots{display:flex;justify-content:center;order:-1;padding:2px 0 10px}#odlot p[hidden]~.odlot-pilots{display:none}#odlot .game-scores p{text-align:center}</style>
 <link rel="stylesheet" href="/ew/front.css">
 <link rel="stylesheet" href="/css/ew-online-menu.css?v=aa95c2a3a6">
-<script defer src="/js/ew-online-menu.js?v=b48aa62060"></script>
+<script defer src="/js/ew-online-menu.js?v=e53d819d81"></script>
 <link rel="preload" href="/ew/lagoon.webp" as="image"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><link rel="stylesheet" href="/css/ew-hub.css?v=1">
 <link rel="stylesheet" href="/css/ew-player-bar.css?v=8311099b7"><script defer src="/js/ew-player-bar.js?v=8311099b7"></script>
 <style>#gry .game-scores p.ek-personal:not([hidden]):before{width:1.55em;height:1.55em}#gry .game-tile .game-scores p.ek-personal:not([hidden]){min-height:44px;max-height:none;gap:6px;flex:0 0 auto!important;border:1px solid #bad5fa;color:#283589;background:#e4eeff;padding:7px 10px;margin:3px 0 8px;border-radius:12px;line-height:1.28;font:800 14px/1.35 Nunito,system-ui;text-align:center}#gry .game-scores p.ek-personal[hidden]{display:none}</style>
@@ -102,6 +102,7 @@
     <button type="button" data-capacity="0" aria-pressed="true"><span data-l="pl">Wszystkie</span><span data-l="en">All games</span></button>
     <button type="button" data-capacity="2" aria-pressed="false"><span data-l="pl">Tylko 2</span><span data-l="en">2 only</span></button>
     <button type="button" data-capacity="4" aria-pressed="false"><span data-l="pl">2-4 osoby</span><span data-l="en">2-4 players</span></button>
+    <button type="button" data-capacity="5" aria-pressed="false"><span data-l="pl">2-5 osób</span><span data-l="en">2-5 players</span></button>
    </div>
   </div>
   <div id="online-empty" hidden><span data-l="pl">Nie ma takiej gry.</span><span data-l="en">No games found.</span>
@@ -166,6 +167,18 @@
     <div class="game-detail"><span data-l="pl">Otwarty port dla 32 graczy. Pięć gier, stroje i domki. Wejdź bez kodu i zagraj z innymi.</span><span data-l="en">An open harbour for 32 players. Five games, outfits and houses. Meet other players without a code.</span></div>
     <div class="zone-play">
     <a class="game-start cta gold" href="/gry/klub-edka/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Klub Edka</span></a></div>
+   </div>
+  </article>
+  <article data-categories="budowanie zrecznosciowe we-dwoje" class="game-tile" id="zlomowisko">
+   <div class="cover">
+    <a class="game-preview" href="/gry/zlomowisko/" tabindex="-1" aria-hidden="true"><img class="preview game-poster" loading="lazy" decoding="async" width="720" height="405" alt="" src="/gry/zlomowisko/cover.webp"><video class="preview race" muted loop playsinline preload="none" data-src="/gry/zlomowisko/podglad.mp4" tabindex="-1" aria-hidden="true"></video></a>
+    <button class="stop" type="button" aria-label="Odtwórz zwiastun / Play preview"></button>
+   </div>
+   <div class="game-body">
+    <div class="game-heading"><h3><span data-l="pl">Złomowisko</span><span data-l="en" lang="en">Scrapyard</span></h3></div>
+    <div class="game-detail"><span data-l="pl">Symulator złomowiska. Odzyskaj części, podnieś wrak magnesem i zgnieć go w prasie. Graj solo lub w załodze do 5 osób.</span><span data-l="en">Scrapyard simulator. Sort parts, lift a wreck with the magnet and crush it. Play solo or in a crew of up to 5.</span></div>
+    <div class="zone-play">
+    <a class="game-start cta gold" href="/gry/zlomowisko/"><svg class="symbol play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3Q4 0 7 1.5L22 10Q24 12 22 14L7 22.5Q4 24 4 21Z"/></svg><span data-l="pl">Zagraj teraz</span><span data-l="en" lang="en">Play now</span><span class="game-sr"> · Złomowisko</span></a></div>
    </div>
   </article>
   <article data-categories="przygody wyscigi we-dwoje rankingi" class="game-tile has-scores" id="edek-miasto">

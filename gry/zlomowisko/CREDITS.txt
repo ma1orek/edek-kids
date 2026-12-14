@@ -1,0 +1,25 @@
+ZŁOMOWISKO / SCRAPYARD • EDEK World 23
+
+Gra, reguły, sterowanie, interfejs, kształt liter i spawany szyld, modelowanie maszyn, efektów i wyposażenia, sterowanie przegubami i udźwiękowienie mechanizmów • produkcja EDEK World, grudzień 2026. Efekty wytwarzane lokalnie w Web Audio.
+
+Edek • model właściciela projektu z edek3d/edek_model.py. Wariant pusta, ruch na oryginalnych przegubach. Znak EDEK World i klient pokoi EdekParty pochodzą z projektu. Prawa do modelu, znaku i nagrań pozostają przy ich właścicielach. Dwa lokalne pliki z głosem Edka z ElevenLabs, za zgodą projektu do ponownego użycia, z biblioteki Traktora Edka (pl5.mp3, en5.mp3). Bez syntezy podczas gry.
+
+Mint, modele 3D z katalogu https://github.com/mintdotgg/free-3d-models
+Autor/publikujący Mint, modele oryginalne Mint z użyciem Mint AI 3D Modeler, CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+https://mint.gg/free-3d-models/rusty-abandoned-car
+https://mint.gg/free-3d-models/rusty-old-pickup-truck
+https://mint.gg/free-3d-models/rusty-old-van
+https://mint.gg/free-3d-models/heavy-wrecker-tow-truck
+https://mint.gg/free-3d-models/abandoned-factory-building
+https://mint.gg/free-3d-models/forklift
+https://mint.gg/free-3d-models/wrecked-crashed-car
+Import Blender 5.3, zmieniona skala i proporcje, uproszczone dalsze siatki, kompresja tekstur, miejscowa korozja, zmieniony dach sedana i odkształcenia karoserii.
+
+Poly Haven, CC0 1.0 • https://polyhaven.com/license
+Lot 01 • Philip Modin • https://polyhaven.com/a/lot_01
+Worn Asphalt • Amal Kumar • https://polyhaven.com/a/worn_asphalt
+Rusty Metal 02 • Rob Tuytel • https://polyhaven.com/a/rusty_metal_02
+
+Three.js i fflate • licencje MIT w licenses.txt.
+Lilita One i Nunito • SIL Open Font License 1.1 • /fonts/lilita-one-LICENSE.txt, /fonts/nunito-LICENSE.txt. Użyto plików lokalnych projektu.
+Materiały filmowe służyły wyłącznie do analizy. Nie są częścią gry.

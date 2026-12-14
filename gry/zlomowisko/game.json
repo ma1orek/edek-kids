@@ -1,0 +1,15 @@
+{
+  "slug": "zlomowisko",
+  "title": "Złomowisko",
+  "en": "Scrapyard",
+  "players": [
+    1,
+    5
+  ],
+  "max": 5,
+  "online": true,
+  "description": "Symulator złomowiska. Kup wrak, ocal części i przenieś karoserię pod prasę.",
+  "descriptionEn": "A scrapyard simulator. Buy wrecks, salvage parts and lift each shell into the press.",
+  "cover": "cover.webp",
+  "preview": "podglad.mp4"
+}

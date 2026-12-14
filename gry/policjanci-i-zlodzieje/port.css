@@ -127,3 +127,10 @@ progress{width:160px;height:6px;accent-color:coral}
 @media(max-height:460px){.standings{max-height:39vh}}
 .moreRows{font-size:13px;font-weight:800;letter-spacing:.03em;color:#8ceffd;padding:0 0 5px}
 .standings:focus-visible{outline:2px solid var(--a);outline-offset:1px}
+
+@media(min-width:721px) {
+ #sheet:has(.standings) article{padding-block:14px}
+ #sheet:has(.standings) #opts{margin-top:9px}
+ #sheet .standings{max-height:clamp(95px,calc(92dvh - 448px),310px)}
+ #sheet:has(.standings) #explain p{margin-block:5px}
+}

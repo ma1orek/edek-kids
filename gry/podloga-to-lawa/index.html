@@ -219,7 +219,7 @@ h2,p{margin:0}
 #game.app #bar,#game.app #exit{display:none!important}
 #game.app{--top:max(var(--s),env(safe-area-inset-top),var(--cut-top,0px));--bot:max(var(--s),env(safe-area-inset-bottom),var(--cut-bottom,0px));--l:max(var(--s),env(safe-area-inset-left),var(--cut-left,0px));--r:max(var(--s),env(safe-area-inset-right),var(--cut-right,0px))}
 </style>
-<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=d44b42e6c49d"></script><script src="/js/ew-match.js?v=4c533790"></script>
+<link rel="icon" href="/ew/icon.webp"><link rel="preload" href="/ew/word.webp" as="image"><link rel="stylesheet" href="/ew/game.css"><script defer src="https://merarobotics.com/mera-site.js"></script><script defer src="/js/analityka.js?v=2"></script><meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party"><script src="/js/edek-party-online.js?v=134cd403fc"></script><script src="/js/ew-match.js?v=4c533790"></script>
 <style>
 .ewChoices{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:clamp(14px,3vh,28px);width:100%}
 .ewChoices #multi,.ewChoices #ewPlay{margin:0;width:auto;padding:7px 13px;font-size:clamp(14px,2vmin,20px);min-height:44px;white-space:nowrap}
@@ -248,6 +248,7 @@ body[data-ew-seat] .unit.out .note{bottom:50%}
   #game #ewPlay{width:min(72vw,310px);font-size:20px;min-height:48px}
 }
 </style>
+<script defer src="/js/zasady-gier.js?v=09b39cc5e4" data-ew-help="podloga-to-lawa"></script>
 </head><body>
 <main id="game">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -345,5 +346,5 @@ document.getElementById('load').append(spark)
 document.querySelector('.branding img').decode().then(()=>document.getElementById('fuel').style.width='51%').catch(()=>{})
 </script>
 </main>
-<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=4"></script><script src="./lawa.js?v=pair1"></script>
+<script src="/js/ek-rounds.js?v=3"></script><script defer src="/js/ek-tables.js?v=bd1db5e316"></script><script src="./lawa.js?v=pair1"></script>
 </body></html>

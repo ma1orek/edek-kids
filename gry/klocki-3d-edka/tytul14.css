@@ -1,0 +1,8 @@
+/* Znak startowy. Elementy zachowują układ i dostępne nazwy z gry. */
+html[data-ew-game] header.folio h1{--znak:url("logo-wide.webp?v=2")}
+html[data-ew-game]:lang(en) header.folio h1{--znak:url("logo-wide-en.webp?v=2")}
+html[data-ew-game] header.folio h1{position:relative;color:transparent!important;-webkit-text-fill-color:transparent;text-shadow:none!important;-webkit-text-stroke-color:transparent!important;filter:none;background:transparent!important;overflow:visible}
+html[data-ew-game] header.folio h1>*{opacity:0!important}
+html[data-ew-game] header.folio h1::before{visibility:hidden}
+html[data-ew-game] header.folio h1::after{content:""!important;display:block!important;position:absolute;inset:auto;top:50%;left:50%;width:106%;height:160%;transform:translate(-50%,-50%);margin:0;padding:0;pointer-events:none;background:var(--znak) 50% 50%/contain no-repeat;filter:drop-shadow(0 3px 4px #0e0c274d);clip-path:none;opacity:1;z-index:2;animation:none;border:none;box-shadow:none}
+html[data-ew-game] header.folio h1{margin-top:.43em;margin-bottom:.17em}@media(max-height:500px){html[data-ew-game] header.folio h1::after{height:137%}}

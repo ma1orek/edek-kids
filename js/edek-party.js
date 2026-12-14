@@ -1,10 +1,10 @@
-// Invite-only Sumo, Edek Stars, Splash Squad and Edek Geo rooms. Only encrypted setup messages pass through the rendezvous service.
+// Invite-only Sumo, Edek Stars, Splash Squad and EDEK Geo 2.0 rooms. Only encrypted setup messages pass through the rendezvous service.
 // Positions and controls stay on direct, data-only connections to the host.
 (()=>{
 'use strict'
 const page=location.pathname.split('/')[2],endpoint=document.querySelector('meta[name=ew-party]')?.content
 if(window.EdekParty || !endpoint || !['balonowe-sumo','edek-stars','wodna-arena','edek-geo'].includes(page))return
-const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump'],'edek-stars':[4,'Edek Stars','Edek Stars'],'wodna-arena':[4,'Wodna arena','Splash Squad'],'edek-geo':[2,'Edek Geo','Edek Geo']}
+const games={'balonowe-sumo':[4,'Balonowe sumo','Bubble Bump'],'edek-stars':[4,'Edek Stars','Edek Stars'],'wodna-arena':[4,'Wodna arena','Splash Squad'],'edek-geo':[2,'EDEK Geo 2.0','EDEK Geo 2.0']}
 const geo=page==='edek-geo',capacity=games[page][0]
 const stars=page==='edek-stars',water=page==='wodna-arena',channelName=geo?'edek-geo':water?'edek-splash':stars?'edek-stars':'edek-sumo',namespace=geo?'geo/':water?'water/':stars?'stars/':''
 function t(a,b){return document.documentElement.lang==='pl'?a:b}

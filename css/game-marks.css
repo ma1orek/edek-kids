@@ -1,7 +1,8 @@
-/* Separate transparent title artwork for posters with a separate wordmark.
+/* Transparent title artwork for the game catalogue.
    Each 16:9 panel has the Polish lettering above the English lettering.
    The same image layer follows the poster into the room picker and search. */
 .game-preview::after,
+.hg-card > a:first-child::after,
 #ew-online-games a::after,
 .ek-result .ek-thumb::after{
   content:"";
@@ -10,7 +11,7 @@
   inset:0;
   background:var(--game-art,none) no-repeat center top / 100% 200%;
 }
-html[lang=en] :is(.game-preview,#ew-online-games a,.ek-result .ek-thumb)::after{background-position:center bottom}
+html[lang=en] :is(.game-preview,.hg-card > a:first-child,#ew-online-games a,.ek-result .ek-thumb)::after{background-position:center bottom}
 #ew-online-games a::after{bottom:auto;aspect-ratio:16/9}
 #ew-online #ew-online-games .ew-player-count{position:static;align-self:center;box-shadow:none;margin:0 auto 8px}
 .game-preview:has(video.on)::after,
@@ -23,7 +24,7 @@ html[lang=en] :is(.game-preview,#ew-online-games a,.ek-result .ek-thumb)::after{
   [href*="/gry/piaskownica/"],[href*="/gry/skarby-edka/"],
   [href*="/gry/edek-szczyt/"],[href*="/gry/glina/"],
   [href*="/gry/lody-gigant/"],[href*="/gry/bar-mleczny/"],[href*="/gry/laboratorium/"],
-  [href*="/gry/na-rybach/"],[href*="/gry/wodna-arena/"]
+  [href*="/gry/ping-pong-edka/"],[href*="/gry/na-rybach/"],[href*="/gry/wodna-arena/"]
 ) ~ .stop{top:12px;bottom:auto}
 .home-games .game-tile .game-preview[href*="/gry/edek-miasto/"] ~ .stop{left:12px;right:auto}
 .home-games .game-tile .game-preview[href*="/gry/edek-party/"] ~ .stop{top:12px;bottom:auto;left:40%;right:auto}
@@ -34,18 +35,38 @@ html[lang=en] #ew-online-games a:is([href*="/gry/pociag-bez-hamulcow/"],[href*="
 
 /* Original game assets. The ice-cream logo is already a two-language sprite. */
 a[href*="/gry/lody-gigant/"]{--game-art:url(/gry/lody-gigant/media/titles.webp)}
-:is(.game-preview[href*="/gry/lody-gigant/"],#ew-online-games a[href*="/gry/lody-gigant/"],.ek-result[href*="/gry/lody-gigant/"] .ek-thumb)::after{
+:is(.game-preview[href*="/gry/lody-gigant/"],.hg-card > a[href*="/gry/lody-gigant/"],#ew-online-games a[href*="/gry/lody-gigant/"],.ek-result[href*="/gry/lody-gigant/"] .ek-thumb)::after{
   inset:49% auto auto 48%;width:48%;aspect-ratio:2
 }
 a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-pl.svg)}
 html[lang=en] a[href*="/gry/pod-ziemia/"]{--game-art:url(/gry/pod-ziemia/logo-en.svg)}
-:is(.game-preview[href*="/gry/pod-ziemia/"],#ew-online-games a[href*="/gry/pod-ziemia/"],.ek-result[href*="/gry/pod-ziemia/"] .ek-thumb)::after{
+:is(.game-preview[href*="/gry/pod-ziemia/"],.hg-card > a[href*="/gry/pod-ziemia/"],#ew-online-games a[href*="/gry/pod-ziemia/"],.ek-result[href*="/gry/pod-ziemia/"] .ek-thumb)::after{
   inset:56% auto auto 30%;width:40%;aspect-ratio:1000/540;background-size:contain
 }
 html[lang=pl] a[href*="/gry/kaucjomat/"]{--game-art:url(/gry/kaucjomat/tytul.svg)}
-html[lang=pl] :is(.game-preview[href*="/gry/kaucjomat/"],.ek-result[href*="/gry/kaucjomat/"] .ek-thumb)::after{
+html[lang=pl] :is(.game-preview[href*="/gry/kaucjomat/"],.hg-card > a[href*="/gry/kaucjomat/"],.ek-result[href*="/gry/kaucjomat/"] .ek-thumb)::after{
   inset:60% auto auto 4%;width:47%;aspect-ratio:1000/411;background-size:contain
 }
+
+/* Keep controls clear of the letters when the grid switches columns. */
+#gry.home-games:not(.show-ranks) .game-tile .cover .game-preview:is(
+  [href*="/gry/fryzjer-edek/"]
+) ~ .little-badge{inset:10px auto auto 10px}
+#gry.home-games:not(.show-ranks) .game-tile .cover .game-preview[href*="/gry/piaskownica/"] ~ .little-badge{inset:10px 10px auto auto}
+#gry.home-games .game-tile .game-preview[href*="/gry/piaskownica/"] ~ .stop{left:12px;right:auto}
+@container ew-card (max-width:430px){
+  #gry.home-games .game-tile .cover .game-duo{
+    bottom:6px;left:8px;min-height:28px;padding:4px 9px;font-size:13px;gap:4px
+  }
+  #gry.home-games .game-tile .cover .game-duo svg{width:18px;height:18px}
+  #gry.home-games .game-tile .cover a.game-duo::before{
+    content:"";position:absolute;inset:-10px -4px -6px;border-radius:22px
+  }
+}
+.hg-card > a:first-child{position:relative;display:block}
+/* These three older category posters include a permanent title in the artwork. */
+.hg-card > a:is([href*="/gry/farma-edka/"],[href*="/gry/dziki-do-lasu/"],[href*="/gry/turbo-deska/"])::after{display:none}
+
 
 html[lang=en] a[href*="/gry/turbo-deska/"]{--game-art:url(/img/game-marks/turbo-deska.svg)}
 html[lang=en] a[href*="/gry/dziki-do-lasu/"]{--game-art:url(/img/game-marks/dziki-do-lasu.svg)}

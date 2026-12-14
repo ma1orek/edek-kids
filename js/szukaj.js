@@ -386,7 +386,7 @@ function mount() {
   window.visualViewport?.addEventListener('scroll',fitKeyboard)
   function open(source,kind) {
     if(dialog.open||document.querySelector('dialog[open]'))return
-    stylesheet('/css/game-marks.css?v=1')
+    stylesheet('/css/game-marks.css?v=2')
     previous=source
     current=kind
     input.value=''

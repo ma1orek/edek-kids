@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#122334">
+<title>Król Kanapy • Edek World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="cloth.css?v=655a3c8ead">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#load"></script>
+<meta name="description" content="Król Kanapy. Zdobądź koronę, skacz na poduszkach i przetrwaj finał. Graj solo, w duecie lub w pokoju dla 2 do 10 osób.">
+<link rel="canonical" href="https://edek.kids/gry/krol-kanapy/">
+<meta property="og:image" content="https://edek.kids/gry/krol-kanapy/cover.webp">
+<meta property="og:title" content="Król Kanapy | Sofa King">
+<meta property="og:url" content="https://edek.kids/gry/krol-kanapy/">
+<meta name="ew-party" content="wss://edek-krol-kanapy.edekkids.workers.dev/api/party">
+<script src="pokoj.js?v=ac38dd2ee2"></script>
+</head>
+<body>
+<canvas id="canvas"></canvas><div id="vignette"></div>
+<div id="marks"></div>
+<main id="menu">
+ <img id="brand" alt="Edek World" src="/ew/word.webp">
+ <img id="title" alt="Król Kanapy" src="logo-pl.svg">
+ <section id="hem">
+  <div id="selectors"><button id="stage"></button><button id="thread"><i></i><span></span></button></div>
+  <div id="modes">
+   <button id="solo" class="patch"><svg viewBox="0 0 32 32"><path d="M8 5L27 16L8 27Z"/></svg>Solo</button>
+   <button id="duet" class="patch"></button>
+   <button id="online" class="patch"></button>
+  </div>
+  <p id="promise"></p>
+ </section>
+</main>
+<nav id="options"><button id="lang"></button><button id="help">?</button><button id="sound"><svg viewBox="0 0 36 36"><path d="M4 13H10L18 6V30L10 23H4Z"/><g stroke="currentColor" fill="none" stroke-width="3" stroke-linecap="round"><path class="loud" d="M23 12Q29 18 23 24M28 8Q37 18 28 28"/><path class="mute" d="M23 13L32 23M23 23L32 13"/></g></svg></button><button id="pause" hidden>Ⅱ</button></nav>
+<div id="hud" hidden>
+ <div id="watch"><b id="timer"></b><small id="phase"></small></div>
+ <div id="score"></div><div id="tips"></div>
+ <div id="touch"><div id="pad"><span id="nub"></span></div><button id="action"></button></div>
+ <div id="broadcast"></div>
+</div>
+<aside id="box" hidden>
+ <div id="ceremony" hidden>
+  <div id="spot" aria-hidden="true"></div>
+  <div id="champ" aria-live="polite"><span></span><strong></strong><small></small></div>
+ </div>
+ <section role="dialog" aria-labelledby="heading">
+ <h1 id="heading"></h1><div id="details"></div>
+ <div id="actions"></div>
+</section></aside>
+<div id="status" hidden></div>
+<button id="caption" hidden></button>
+<div id="load"><div><strong>♛</strong><p id="stitch">•••</p></div></div>
+<script type="module" src="main.js?v=34bfa3bd5c"></script>
+</body></html>

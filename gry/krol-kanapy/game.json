@@ -1,0 +1,23 @@
+{
+  "id": "krol-kanapy",
+  "title": {
+    "pl": "Król Kanapy",
+    "en": "Sofa King"
+  },
+  "description": {
+    "pl": "Zostań królem kanapy! Wskocz w złote koło, rozkołysz materac i utrzymaj koronę najdłużej. W finale uważaj na krawędź.",
+    "en": "Take the crown! Jump into the gold circle, rock the sofa and hold the crown the longest. Stay on the cushions in the final."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "s",
+    "en": "s"
+  },
+  "target": 3,
+  "accent": "#df5656",
+  "icon": "♛",
+  "players": 10
+}

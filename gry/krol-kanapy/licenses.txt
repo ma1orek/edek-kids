@@ -1,0 +1,23 @@
+KRÓL KANAPY / SOFA KING
+EDEK World • gra 34 • krol-kanapy
+Autorska gra, projekt salonu i kanapy, mechanika, dźwięki syntetyczne, animacja, kod gry i aplikacja graficzna. Znak Edek World, model, głos i pliki wspólne należą do materiałów projektu. Licencje niżej dotyczą wskazanych składników.
+
+Edek
+edek_model.py, MODEL_GOTOWY.txt, twarz pusta. Eksport Blender 5.3, LOD siatek i szkielet segmentowy. Model i znaki wyłącznie w ramach projektu Edek World. Tabliczki modelu z czcionką Poppins ExtraBold, SIL Open Font License 1.1. https://github.com/google/fonts/tree/main/ofl/poppins
+Znak Edek World /ew/word.webp. Głos Edka, zaakceptowane nagrania ElevenLabs EDEK Party /gry/edek-party/vo/pl1.mp3, en1.mp3, pl5.mp3, en5.mp3. Kopie lokalne.
+
+Modele Poly Haven, CC0 1.0, import glTF do Blendera, warianty do gry ze zmniejszonymi mapami i uproszczonymi siatkami.
+https://polyhaven.com/a/throw_pillows_01 • Throw Pillows 01 • Serhii Khromov
+https://polyhaven.com/a/potted_plant_02 • Potted Plant 02 • Rico Cilliers
+https://polyhaven.com/a/alarm_clock_01 • Alarm Clock 01 • James Ray Cock (model i tekstury), Yann Kervran (rig)
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js 0.179.1 oraz GLTFLoader, BufferGeometryUtils, RoomEnvironment, MIT
+https://github.com/mrdoob/three.js/tree/r179
+Zmieniono jedynie lokalne ścieżki importów. Pełny tekst w three-LICENSE.txt.
+Lilita One, Nunito, SIL Open Font License 1.1. Wspólne fonty i licencje /fonts/lilita-one-LICENSE.txt oraz /fonts/nunito-LICENSE.txt. Autorskie logo korzysta z konturów Lilita One.
+
+Żadne materiały filmowe ani modele z Gang Beasts lub Party Animals nie wchodzą w skład gry.
+
+EDEK Party • wersja pokoi dla gry Król Kanapy. MERA Robotics / EDEK World.

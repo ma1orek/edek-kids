@@ -216,9 +216,18 @@ const waitingPage=new Set()
 let pending=null,staleMatch=false,selectionTimer=0,selecting=''
 const needsPage=()=>state.game!==page||staleMatch
 const changing=()=>needsPage()||others().some(id=>waitingPage.has(id))
+// Joining the full raft can trigger both a roster update and a ready check per player.
+// A single acknowledgement suffices for the same host on the same connection.
+let raftReadyAt=-1000,raftReadySocket=null,raftReadyHost=''
 function announce(){
  if(needsPage())return signal('lobby')
- return loaded()&&signal('ready')
+ if(state.game!=='ostatni-na-tratwie')return loaded()&&signal('ready')
+ if(!loaded())return false
+ const now=performance.now()
+ if(ws===raftReadySocket&&state.host===raftReadyHost&&now-raftReadyAt<180)return true
+ if(!signal('ready'))return false
+ raftReadySocket=ws;raftReadyHost=state.host;raftReadyAt=now
+ return true
 }
 function enterGame(){
  if(going||!needsPage()||!state.connected||!Object.hasOwn(games,state.game))return

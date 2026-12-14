@@ -1,0 +1,6 @@
+{
+ "id":"magiczne-ksztalty","title":{"pl":"Magiczne kształty","en":"Magic Shapes"},
+ "description":{"pl":"Dopasuj wesołe klocki i rozświetl tęczowy ogród Edka. Zobacz, jak ożyją trzy zabawki!","en":"Match the smiling blocks and light up Edek’s rainbow garden. Bring three toys to life!"},
+ "category":{"pl":"Dla najmłodszych","en":"For little ones"},"unit":{"pl":"klocki","en":"blocks"},
+ "target":12,"players":2,"accent":"#8556eb","icon":"🌈"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "skarby-edka",
+  "title": {
+    "pl": "Skarby Edka",
+    "en": "Treasure Hunt"
+  },
+  "description": {
+    "pl": "Odkop z Edkiem 15 skarbów w podziemnej komorze. Przesuwaj i obracaj znaleziska samodzielnie lub z przyjaciółmi.",
+    "en": "Uncover 15 treasures with Edek in an underground chamber. Drag and turn the finds on your own or with friends."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Skill"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1500,
+  "accent": "#dd973c",
+  "icon": "🔎",
+  "players": 4
+}

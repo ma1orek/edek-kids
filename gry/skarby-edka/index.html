@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pl" data-ew-game="skarby-edka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#123f55">
+<title>Skarby Edka | EDEK World</title>
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="/ew/game.css">
+<link rel="stylesheet" href="style.css?v=f203692e1c">
+<link rel="stylesheet" href="field.css?v=a39d7c7ef4">
+<link rel="canonical" href="https://edek.kids/gry/skarby-edka/">
+<meta name="description" content="Odkop z Edkiem 15 skarbów. Przesuwaj znaleziska, obracaj je i szukaj ukrytych przedmiotów. Graj solo lub online w grupie od 2 do 4 osób.">
+<meta property="og:url" content="https://edek.kids/gry/skarby-edka/">
+<meta property="og:title" content="Skarby Edka | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Odkop z Edkiem 15 skarbów. Przesuwaj znaleziska, obracaj je i szukaj ukrytych przedmiotów. Graj solo lub online w grupie od 2 do 4 osób.">
+<meta property="og:image" content="https://edek.kids/gry/skarby-edka/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=50989bcea1"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="5"/></symbol>
+<symbol id="friends" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4"/><path d="M1 21Q1 14 8 14T15 21M15 5A4 4 0 0 1 15 13M18 15Q22 16 22 21"/></symbol>
+<symbol id="vol" viewBox="0 0 24 24"><path d="M2 9H6L12 4V20L6 15H2ZM16 9Q19 12 16 15M19 5Q26 12 19 19"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M2 9H6L12 4V20L6 15H2ZM16 9L22 15M22 9L16 15"/></symbol>
+<symbol id="rotate" viewBox="0 0 24 24"><path d="M20 6V12H14M19.5 11A8 8 0 1 0 19 16"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22M10 7V13M7 10H13"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M10 1H14M12 9V13L15 15M19 6L21 4"/></symbol>
+<symbol id="relax" viewBox="0 0 24 24"><path d="M12 12C3-3 -3 21 7 17C13 15 13 6 18 7C27 7 22 27 12 12Z"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1L16 8L24 9L18 15L19 23L12 19L5 23L6 15L0 9L8 8Z"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M2 11L12 3L22 11M5 9V21H10V15H14V21H19V9"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M2 12H21M10 4L2 12L10 20"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path fill="currentColor" stroke="#142345" stroke-width="1.5" d="M8 13V4C8 1 12 1 12 4V9Q14 7 16 10Q18 9 19 11Q22 10 22 14L21 19L18 23H10L3 15Q1 11 5 12L8 15Z"/></symbol>
+</defs></svg>
+<canvas id="world"></canvas><div id="wash"></div>
+<div id="touches"></div><div id="sparks"></div>
+<div id="menu" hidden>
+ <div id="top"><a href="/gry/" id="homeLink"><img src="/ew/word.webp" class="ew-mark" alt="EDEK World"></a>
+ <nav><button id="lang" class="disc"></button><button id="sound" class="disc"></button><button id="help" class="disc">?</button></nav></div>
+ <div id="headline"><h1 id="title"></h1>
+ <div id="choices"><button id="solo" class="big"></button><button id="online" class="big sea"></button></div></div>
+</div>
+<div id="hud" hidden>
+ <div id="badges"><div id="level" class="panel"></div><div id="time" class="panel"></div></div>
+ <div id="goal" class="panel"><div id="preview"><canvas id="prize"></canvas></div><div><small id="seek"></small><b id="name"></b><div id="track"></div></div></div>
+ <div id="actions"><span id="score" class="panel"></span><button class="disc" id="stop"></button><button class="disc" id="quiet"></button></div>
+ <div id="crew"></div>
+ <div id="tutorial"></div>
+ <div id="aids"><button class="disc" id="spin"></button><button class="disc" id="hint"></button></div>
+ <div id="cursor" hidden></div>
+</div>
+<div id="caption" role="status"></div><button id="retry" class="disc" hidden></button><div id="toast" role="status"></div>
+<div id="modal" hidden><section role="dialog" aria-modal="true" aria-labelledby="heading" id="dialog"></section></div>
+<div id="loading"><img src="/ew/word.webp" width="172" alt="EDEK World"><div class="loader"></div></div>
+<script src="hunt.js?v=5dc335947c" defer></script>
+</body></html>

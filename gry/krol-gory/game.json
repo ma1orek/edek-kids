@@ -1,0 +1,27 @@
+{
+  "id": "krol-gory",
+  "title": {
+    "pl": "KRÓL GÓRY",
+    "en": "King of the Hill"
+  },
+  "description": {
+    "pl": "Wejdź na lodowiec z dowolnej strony. Omijaj ruchome odbojniki, łap krawędzie i uzbieraj najwięcej czasu przy fladze.",
+    "en": "Climb the glacier from any side. Dodge moving bumpers, grab ledges and spend the most time by the flag."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "s",
+    "en": "s"
+  },
+  "target": 20,
+  "accent": "#e23a22",
+  "icon": "🏔️",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

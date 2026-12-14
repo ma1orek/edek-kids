@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 234" role="img" aria-label="KRÓL GÓRY">
+ <defs><linearGradient id="ice" x1="0" x2="0" y1="0" y2="1"><stop offset=".54" stop-color="#fff"/><stop offset=".55" stop-color="#def6ff"/><stop offset="1" stop-color="#90d5fd"/></linearGradient>
+ <g id="title" transform="translate(48 104) skewX(-10) scale(0.9354838709677419 1)" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H25V39L45 0H74L44 49L72 100H42L25 62V100H0Z"/><path transform="translate(74 0)" d="M0 0H55L70 14V54L57 65L74 100H46L31 69H25V100H0ZM25 20V48H41L46 43V25L41 20Z"/><path transform="translate(150 0)" d="M15 0H57L72 15V84L56 100H15L0 85V16ZM26 24V76L30 80H42L46 76V24L42 20H30Z M28 -7L43 -29H71L49 -7Z"/><path transform="translate(228 0)" d="M0 0H26V77H60V100H0Z"/><path transform="translate(313 0)" d="M15 0H70V21H31L25 27V75L30 80H47V61H36V42H72V100H15L0 85V16Z"/><path transform="translate(391 0)" d="M15 0H57L72 15V84L56 100H15L0 85V16ZM26 24V76L30 80H42L46 76V24L42 20H30Z M28 -7L43 -29H71L49 -7Z"/><path transform="translate(469 0)" d="M0 0H55L70 14V54L57 65L74 100H46L31 69H25V100H0ZM25 20V48H41L46 43V25L41 20Z"/><path transform="translate(545 0)" d="M0 0H28L40 36L51 0H78L51 60V100H25V60Z"/></g>
+ </defs>
+ <path fill="#10284b" d="M124 112L243 31l24 15L325 0l54 45 26-15 126 80Z"/>
+ <path fill="#f3fbff" d="M176 93l68-48 24 16 56-46 54 46 27-16 65 47-74-29 12 16-39-6-38-37 12 29-20-9-47 32 10-24-36 13-7-16Z"/>
+ <path fill="#f33c25" d="M252 62l32 17 42-22 44 22 30-17-17 42H266Z"/><path fill="white" d="M313 81l13-10 12 10-12 12Z"/>
+ <use href="#title" transform="translate(0 11)" fill="#071b33" stroke="#071b33" stroke-linejoin="round" stroke-width="21"/>
+ <use href="#title" fill="#163567" stroke="#10284b" stroke-linejoin="round" stroke-width="23"/>
+ <use href="#title" transform="translate(0 6)" fill="#3883b8"/>
+ <use href="#title" fill="url(#ice)"/>
+ </svg>

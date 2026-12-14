@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl" data-ew-game="krol-gory"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>KRÓL GÓRY | EDEK World</title><link rel="icon" href="/ew/icon.webp"><link rel="stylesheet" href="stok.css?v=4a238ca1f4">
+<script src="/ew/ew-start.js?v=8b9808f3" data-loader="#boot"></script>
+<link rel="canonical" href="https://edek.kids/gry/krol-gory/">
+<meta name="description" content="Wejdź na lodowiec z dowolnej strony. Przeskakuj śnieżki i zdobądź najwięcej czasu przy fladze. Solo lub online dla 2-20 graczy.">
+<meta property="og:url" content="https://edek.kids/gry/krol-gory/">
+<meta property="og:title" content="Król Góry | EDEK World">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Wejdź na lodowiec z dowolnej strony. Przeskakuj śnieżki i zdobądź najwięcej czasu przy fladze. Solo lub online dla 2-20 graczy.">
+<meta property="og:image" content="https://edek.kids/gry/krol-gory/cover.webp">
+<meta name="theme-color" content="#102d52">
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=763682a7f8"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head><body>
+<canvas id="stage"></canvas><div id="tags"></div>
+<div id="boot"><img src="/ew/word.webp"><div id="wait">KRÓL GÓRY</div><progress></progress></div>
+<header><img id="ew" alt="EDEK World" src="/ew/word.webp"><nav>
+<button id="lang">EN</button>
+<button id="audio"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z M16 8q4 4 0 8 M19 5q7 7 0 14"/><path id="cross" d="M3 3l18 18"/></svg></button>
+<button id="rules">?</button><button id="pause" hidden>Ⅱ</button>
+</nav></header>
+<main id="menu" hidden>
+<section id="brand"><svg id="crest" viewBox="0 0 300 83"><path fill="#142e55" d="M14 81L93 24l16 9L153 0l38 35 20-9 75 55Z"/><path fill="#f3fbff" d="M42 70l52-36 17 10 41-33 38 35 20-10 45 34-51-20 8 13-27-4-28-28 7 21-14-6-34 25 7-17-24 7-3-13Z"/><path fill="#ff452f" d="M96 48l19 13 34-15 33 16 24-13-11 30H105Z"/><path fill="#fff" d="M141 61l8-6 8 6-8 9Z"/></svg>
+<h1 id="brandText"></h1><div id="rule"></div></section>
+<div id="ticket">
+<div id="sides"><button id="prev" aria-label="←"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="face"></button><button id="next" aria-label="→"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<div id="select"><button id="level"></button><button id="scarf"></button></div>
+<div id="start"><button id="solo"></button><button id="net"></button></div>
+<div id="record"></div></div></main>
+<section id="hud" hidden>
+<div id="clock"><span id="seconds"></span><small id="clockLabel"></small></div>
+<div id="meter"><svg viewBox="0 0 24 24"><path d="M5 22V3l14 3-14 5"/></svg><i id="rise"></i><b id="marker"></b><span id="height"></span></div>
+<div id="mine"><svg viewBox="0 0 36 30"><path fill="currentColor" d="M3 8l8 6 7-11 7 11 8-6-4 14H7zM8 26h20"/></svg><b id="score">0.0 s</b><span id="rank"></span></div>
+<div id="leader"></div><div id="message"></div>
+<button id="map"><svg viewBox="0 0 24 24"><path d="M1 19L10 4l5 8 3-4 5 11Z M6 11l4 2 3-3"/></svg></button>
+<div id="keys"></div><div id="danger" hidden></div>
+<div id="touch"><div id="pad"><div id="nub"></div></div><button id="push"></button><button id="jump"></button></div>
+</section>
+<div id="caption" role="status" hidden></div>
+<section id="overlay" hidden><article><small id="eyebrow"></small><h2 id="heading"></h2><div id="content"></div><div id="actions"></div></article></section>
+<script src="gra.js?v=c8ca5d6fc6"></script></body></html>

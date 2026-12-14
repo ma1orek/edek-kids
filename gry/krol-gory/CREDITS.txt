@@ -1,0 +1,15 @@
+KRÓL GÓRY / KING OF THE HILL
+EDEK World • 49
+
+Postać i znak EDEK, klient EdekParty i nagrania Edka pochodzą z projektu Bartosza. Model źródłowy edek3d/edek_model.py, wariant Edek('pusta'). Oryginalny napis na postaci z Poppins ExtraBold, Indian Type Foundry (SIL OFL 1.1).
+Opracowanie gry obejmuje autorski teren, trasę, maszty, flagi, garderobę, kolej linową, świerki, bramki, sprężyny, animacje i dźwięki Web Audio.
+
+Zasoby Poly Haven (CC0 1.0, https://polyhaven.com/license)
+Rock 07, Jenelle van Heerden, https://polyhaven.com/a/rock_07
+Snow 02, Rob Tuytel, https://polyhaven.com/a/snow_02
+Snow Field, Sergej Majboroda, https://polyhaven.com/a/snow_field
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Lokalne nagrania Edka PL i EN, ElevenLabs. Za zgodą w ramach projektu EDEK World, bez licencji na osobną redystrybucję nagrań. Źródło start, camp i win z pakietu edek-szczyt/voice, end z traktor-edka/voice (pl5 i en5). https://elevenlabs.io/terms-of-use
+Lilita One i Nunito, SIL OFL 1.1. Teksty licencji /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt
+Three.js i fflate (MIT), licencje w licenses.txt. Blender 5.3, esbuild. Fragmenty filmów referencyjnych nie wchodzą w skład gry.

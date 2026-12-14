@@ -1,0 +1,26 @@
+{
+  "id": "wielki-plac-budowy",
+  "title": {
+    "pl": "Wielki plac budowy",
+    "en": "The Big Build"
+  },
+  "description": {
+    "pl": "Rodzinny symulator budowy. Przekaż ładunek, wbij nity i razem z klasą opuść przęsła na dwóch linach. Sprawdź most pod obciążeniem.",
+    "en": "A family construction simulator. Hand off cargo, drive rivets and lower spans on two cables with your class. Put the bridge through a load test."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 1600,
+  "accent": "#ff6929",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="216" viewBox="0 0 640 216">
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M21 0H0V21" fill="none" stroke="#59899c" stroke-width="1"/></pattern></defs>
+<path fill="#14364a" d="M6 4H633V186H435L415 208H223L202 186H6Z"/>
+<path fill="url(#grid)" d="M6 4H633V186H6Z" opacity=".48"/>
+<g stroke="#82bccc" fill="none" stroke-width="2"><path d="M25 168V24H222M410 24H614V168M38 40H96M539 40H602M25 160H614"/><path d="M15 24H33M606 24H625M15 160H33M606 160H625"/></g>
+<g fill="#ff6725"><path d="M36 62H206L220 46H51ZM420 46H590L605 62H435Z"/><circle cx="23" cy="24" r="4"/><circle cx="614" cy="24" r="4"/></g>
+<g text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="1000" fill="#fff5dc"><text x="320" y="61" font-size="54" letter-spacing="3" textLength="182" lengthAdjust="spacingAndGlyphs">WIELKI</text><text x="320" y="145" font-size="89" letter-spacing="-2" textLength="568" lengthAdjust="spacingAndGlyphs">PLAC BUDOWY</text></g>
+<g stroke="#ff782b" stroke-width="7" stroke-linejoin="round" fill="none"><path d="M228 192H412M236 192L270 167L301 192L322 167L347 192L373 167L403 192M270 167H373"/></g></svg>

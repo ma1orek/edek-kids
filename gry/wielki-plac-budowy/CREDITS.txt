@@ -1,0 +1,5 @@
+Wielki plac budowy / The Big Build
+Projekt gry, modele kanionu, mostu, stacji, żurawi, animacja, udźwiękowienie i kod gry przygotowane dla EDEK World. Model Edka należy do projektu EDEK. Eksport oryginalnego edek_model.py, wariant Edek('pusta'). Nie obejmuje go licencja CC0.
+Kenney, Car Kit, https://kenney-assets.itch.io/car-kit . CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/ . Modele truck, truck-flat, tractor-shovel i cone. Pobrane z lustra https://github.com/Hidencod/tge-assets/tree/main/packs/car-kit . Własny montaż, osprzęt i animacja w grze.
+Three.js (MIT), zob. licenses.txt. Lilita One i Nunito z EDEK World na SIL Open Font License 1.1, pliki /fonts/lilita-one-LICENSE.txt i /fonts/nunito-LICENSE.txt.
+Logo EDEK World i gotowe kwestie Edka z lokalnej biblioteki ElevenLabs projektu EDEK. PL "Brawo!", EN "Well done!". Dźwięki maszyn i sygnały generowane lokalnie.

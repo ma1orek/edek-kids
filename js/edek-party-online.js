@@ -431,7 +431,7 @@ function img(src,alt=''){const im=element('img','');im.src=src;im.alt=alt;im.dra
 function gameCover(key){
  const im=element('img','')
  im.alt='';im.draggable=false;im.loading='lazy';im.decoding='async'
- im.src='/gry/'+key+(key==='turbo-deska'?'/podglad.jpg':key==='chowany'&&!pl?'/cover-en.webp':key==='policjanci-i-zlodzieje'&&!pl?'/cover-en.webp':key==='gdzie-jest-edek'&&!pl?'/cover-en.webp':key==='gromada'&&!pl?'/cover-en.webp':key==='korki'&&!pl?'/cover-en.webp':key==='wielka-ucieczka'&&!pl?'/cover-en.webp':'/cover.webp')
+ im.src='/gry/'+key+(key==='turbo-deska'?'/podglad.jpg':key==='fabryka-zabawek'&&!pl?'/cover-en.webp':key==='chowany'&&!pl?'/cover-en.webp':key==='policjanci-i-zlodzieje'&&!pl?'/cover-en.webp':key==='gdzie-jest-edek'&&!pl?'/cover-en.webp':key==='gromada'&&!pl?'/cover-en.webp':key==='korki'&&!pl?'/cover-en.webp':key==='wielka-ucieczka'&&!pl?'/cover-en.webp':'/cover.webp')
  return im
 }
 function avatar(v){

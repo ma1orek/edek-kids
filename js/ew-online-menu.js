@@ -150,7 +150,7 @@
     tile.href = room(slug)
     tile.dataset.names = normal(pl+' '+en)
     tile.dataset.players = max
-    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : slug === 'policjanci-i-zlodzieje' && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
+    const cover = slug === 'turbo-deska' ? 'podglad.jpg' : (slug === 'fabryka-zabawek' || slug === 'policjanci-i-zlodzieje') && lang() === 'en' ? 'cover-en.webp' : 'cover.webp'
     const poster = document.getElementById(slug)?.querySelector('.game-poster')?.src || '/gry/' + slug + '/' + cover
     tile.innerHTML = '<img loading="lazy" decoding="async" src="' + poster + '" width="320" height="180" alt="">' +
       '<span class="ew-game-name">' + label(pl, en) + '</span>' + players(max)
@@ -197,6 +197,7 @@
       if (url.pathname === '/gry/korki/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/gdzie-jest-edek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/wielka-ucieczka/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
+      if (url.pathname === '/gry/fabryka-zabawek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
     }
     join.href = '/graj/?lang=' + lang() + '#kod'
     menu.showModal()

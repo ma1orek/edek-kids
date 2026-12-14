@@ -1,0 +1,27 @@
+GDZIE JEST EDEK? / WHERE IS EDEK?
+EDEK World • 09
+
+Edek, logo EDEK World i głos / Edek, EDEK World brand and voice
+MERA Robotics. Oryginał edek_model.py, twarz pusta, ruch z kinematyką nóg autora. Lokalne klipy Edka z ElevenLabs, archiwum Geo 2.0. Źródła i skróty w voice/credits.json. Prawa do Edka, nagrań i marki pozostają przy właścicielach.
+
+Makiety, obsada drugoplanowa, ruch, kamera, interfejs i kod gry
+Projekt własny dla EDEK World. Modele z Blendera, sceny składane w czasie gry. Wyjątki poniżej.
+
+Łodzie i boja / Boats and buoy
+Kenney (Kenny Vleugels), Watercraft Kit, Creative Commons CC0 1.0.
+https://kenney.nl/assets/watercraft-kit
+https://creativecommons.org/publicdomain/zero/1.0/
+boat-fishing-small, boat-tug-b, boat-sail-a, buoy. Zmienione materiały, skala, osie, animacja.
+Źródło plików GLB, kopia biblioteki CC0
+https://github.com/Touhid-HZ/shooter-asset-library/tree/main/assets/vehicles
+
+Rendering
+three.js 0.183.2, GLTFLoader, BufferGeometryUtils, SkeletonUtils, RoomEnvironment.
+https://github.com/mrdoob/three.js
+MIT, tekst licencji w lib/LICENSE. Poprawiono ścieżki importów do pracy lokalnej.
+
+Typografia EDEK World
+Lilita One, Nunito. SIL Open Font License 1.1. Lokalne pliki EDEK World.
+/fonts/lilita-one-LICENSE.txt
+/fonts/nunito-LICENSE.txt
+Nagłówek korzysta z lokalnej rodziny szeryfowej systemu bez kopiowania pliku fontu.

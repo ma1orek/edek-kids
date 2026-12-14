@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pl" data-ew-game="gdzie-jest-edek">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#e52f39">
+<title>Gdzie jest Edek? | EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/gdzie-jest-edek/">
+<meta name="description" content="Wypatrz Edka wśród straganów, na festynie i w porcie. Zbliżaj mapę i szukaj samodzielnie, w drużynie lub na wyścigi.">
+<meta property="og:url" content="https://edek.kids/gry/gdzie-jest-edek/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gdzie jest Edek? | EDEK World">
+<meta property="og:description" content="Wypatrz Edka wśród straganów, na festynie i w porcie. Zbliżaj mapę i szukaj samodzielnie, w drużynie lub na wyścigi.">
+<meta property="og:image" content="https://edek.kids/gry/gdzie-jest-edek/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="map.css?v=467bfd1525">
+<script src="/ew/ew-start.js?v=cad2265ef0" data-loader="#load"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=208d2f901d"></script>
+<script defer src="https://merarobotics.com/mera-site.js"></script>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<path id="glass" d="M17 17l6 6M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/>
+<path id="vol" d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6M19 6q6 6 0 12"/>
+<path id="quiet" d="M3 9h4l5-4v14l-5-4H3zM17 10l5 5m0-5-5 5"/>
+<path id="pause" d="M8 5v14m8-14v14"/>
+<path id="map" d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6 3V6"/>
+<path id="mark" d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/>
+<path id="stars" d="M12 2l2.8 7 7.2 1-5.3 5 .9 7-5.6-3.3L6 22l1-7-5-5 7-1z"/>
+<path id="comp" d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0zm-5-4-2.5 5.5L8 16l2.5-5.5z"/>
+<path id="play" fill="currentColor" d="M5 3l15 9L5 21Z"/>
+<g id="people"><circle cx="8" cy="8" r="4"/><path d="M1 21v-2a7 6 0 0 1 14 0v2zm15-17a4 4 0 0 1 0 8m2 2q5 1 5 7h-5"/></g>
+<path id="bulb" d="M9 17c0-4-4-4-4-9a7 7 0 1 1 14 0c0 5-4 5-4 9zm1 4h4m-2-5v-6m-2-1 2 2 2-2"/>
+<path id="clock" d="M9 2h6m-3 1v2m6 2 2-2m0 9a8 8 0 1 1-16 0 8 8 0 1 1 16 0zm-8-4v4l3 2"/>
+<path id="book" d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9h4m-4 4h4m6-4h4m-4 4h4"/>
+<path id="chev" d="m9 5 7 7-7 7"/>
+<g id="rays" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 44 31 51 24 26 48 39 50 6 65 34 85 10 81 45 110 37 94 60 118 68 90 75 105 99 72 87 65 116 49 89 29 107 34 78 7 83 21 66Z"/></g>
+</defs></svg>
+<canvas id="view" aria-label="Atlas 3D"></canvas>
+<section id="home" hidden>
+ <div class="shout">
+ <svg class="burst" viewBox="0 0 430 410" fill="none" stroke="#122136" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <g fill="#ffda38">
+  <path d="m369 237 8 20 24 4-20 13 3 22-18-15-21 9 10-20-15-18 23 4Z"/>
+ </g>
+ <g stroke="white" stroke-width="7"><path d="M100 48 80 22m45 17-5-30M303 354l21 24m-42-9 12 28M77 298l-36 17m46 4-20 20"/></g>
+ <path d="M364 164Q406 76 315 78Q280 79 265 109L291 104M265 109L268 84" stroke="#fff" stroke-width="12"/>
+ <path d="M364 164Q406 76 315 78Q280 79 265 109L291 104M265 109L268 84" stroke="#e72937" stroke-width="6"/>
+ </svg></div>
+ <div class="page"></div>
+ <img class="brand" alt="Edek World" src="/ew/word.webp">
+ <div class="coverui">
+  <div class="identity"><img id="wordmark" src="title.svg" alt="Gdzie jest Edek?"></div>
+  <div class="choices">
+   <button id="chapter"></button>
+   <div class="ribbon"><button id="solo"></button><button id="online"></button></div>
+   <div class="modes"><button id="coop"></button><button id="race"></button></div>
+  </div>
+ </div>
+</section>
+<div class="tools" id="tools" hidden><button id="help">?</button><button id="lang"></button><button id="mute"></button></div>
+<div id="hud" hidden>
+ <div class="info"><strong id="step"></strong><span id="loc"></span><div class="stats"><svg class="ico sun" viewBox="0 0 24 24"><use href="#stars"/></svg><b id="score"></b><svg class="ico" viewBox="0 0 24 24"><use href="#clock"/></svg><span id="watch"></span></div></div>
+ <div id="crew"></div>
+ <div class="scale"><button id="plus">+</button><button id="fit"></button><button id="minus">−</button></div>
+ <div class="actions"><button id="tip"></button><button id="break"></button></div>
+ <div id="needle" hidden><span>➤</span></div><div id="hair" hidden></div>
+ <div id="fog" hidden></div>
+ <div id="tags"></div>
+ <div id="signal" aria-live="polite" hidden></div>
+ <div id="tutorial" hidden></div>
+ <div id="hit" hidden></div>
+</div>
+<button id="caption" hidden></button>
+<section id="sheet" hidden>
+ <article><div class="bind" aria-hidden="true"></div><h2 id="heading"></h2>
+  <div id="message"></div><div id="buttons"></div>
+ </article>
+</section>
+<div id="load"><div class="dial">✧</div><span>EDEK WORLD</span></div>
+<script type="module" src="game.js?v=364b79bbf2"></script>
+</body></html>

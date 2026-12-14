@@ -1,0 +1,27 @@
+{
+  "id": "gdzie-jest-edek",
+  "title": {
+    "pl": "Gdzie jest Edek?",
+    "en": "Where is Edek?"
+  },
+  "description": {
+    "pl": "Wypatrz Edka wśród straganów, na festynie i w porcie. Zbliżaj mapę i szukaj samodzielnie, w drużynie lub na wyścigi.",
+    "en": "Spot Edek at the market, the festival and the harbour. Zoom in and search on your own, as a team or in a race."
+  },
+  "category": {
+    "pl": "Spostrzegawczość",
+    "en": "Hidden objects"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 350,
+  "accent": "#e62b37",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  },
+  "icon": "🔎"
+}

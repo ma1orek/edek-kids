@@ -2,6 +2,7 @@
   'use strict'
   // Only live room games, matching edek-online/worker/party.json. Local duo stays separate.
   const games = {
+    "gdzie-jest-edek": [5,"Gdzie jest Edek?","Where is Edek?"],
     "owocki": [4,"Owocki","Fruit Splash"],
     "gromada": [20,"Gromada","The Crowd"],
     "tsunami": [5,"TSUNAMI","Tsunami"],
@@ -188,6 +189,7 @@
       tile.href = url.href
       if (url.pathname === '/gry/gromada/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/korki/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
+      if (url.pathname === '/gry/gdzie-jest-edek/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
       if (url.pathname === '/gry/wielka-ucieczka/') tile.querySelector('img').src = url.pathname + (lang() === 'en' ? 'cover-en.webp' : 'cover.webp')
     }
     join.href = '/graj/?lang=' + lang() + '#kod'

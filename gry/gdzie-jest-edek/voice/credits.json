@@ -1,0 +1,54 @@
+{
+  "owner": "MERA Robotics",
+  "voice": "Edek, ElevenLabs eleven_v3",
+  "clips": {
+    "pl-close": {
+      "source": "kanal-edek/edek3d/odcinki/eo537_mlodsze_od_dinozaurow/glos/lecimy.wav",
+      "caption": "Lecimy bliżej...",
+      "seconds": 1.18,
+      "sha256": "d8f527c6a7e0e4ee4885f93a36104c37f5ee71243384bbf704ac690c9fd170c5"
+    },
+    "en-close": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "Let’s fly closer!",
+      "seconds": 1.28,
+      "sha256": "2d3133e1a84bb8172dae28d0a607dd8f8dbc8b275bab6010d9cd2a5330aadbdb"
+    },
+    "pl-hint": {
+      "source": "kanal-edek/edek3d/odcinki/eo409_mlotek_pioro/glos/teraz.wav",
+      "caption": "Patrz uważnie. Teraz!",
+      "seconds": 1.84,
+      "sha256": "ee0bc788963bed085aac87c6c2dbaaf09a34d2ba8aae03c9845ab10f82e22e52"
+    },
+    "en-hint": {
+      "source": "kanal-edek/jezyki/glos/eo409_mlotek_pioro/en/teraz.wav",
+      "caption": "Watch. Now!",
+      "seconds": 1.74,
+      "sha256": "f8b38fbb478e2ca2d5a22b15c173f777c7223f243be40b5a2a45df2afe25f492"
+    },
+    "pl-record": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "Mamy nowy rekord!",
+      "seconds": 1.6,
+      "sha256": "fc6650c4928f021aa1c569df8f609ba939796d60c0c9f162851b9ce8d576100e"
+    },
+    "en-record": {
+      "source": "Geo 2.0 • ElevenLabs eleven_v3 • Edek",
+      "caption": "A new record!",
+      "seconds": 1.76,
+      "sha256": "ab9fe628cae9dd5d17b1db490ad6bc9f1c864e594d20bffa407c52fa2bc0a91d"
+    },
+    "pl-look": {
+      "source": "kanal-edek/edek3d/odcinki/eo335_patyczak/glos/hak.wav (excerpt)",
+      "caption": "Patrz uważnie!",
+      "seconds": 1.13,
+      "sha256": "f4cc0558ff75dc2a928bc6e8ea89bf91aa2a1942021ec0431209a5d4409803ec"
+    },
+    "en-look": {
+      "source": "kanal-edek/jezyki/glos/eo335_patyczak/en/hak.wav (excerpt)",
+      "caption": "Look closely!",
+      "seconds": 0.92,
+      "sha256": "4844edb3336518b893877abf291a79d546af69094ff83297a72a977627fa5ca9"
+    }
+  }
+}

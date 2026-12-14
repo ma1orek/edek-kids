@@ -2,7 +2,7 @@ Klub Edka | EDEK World. Port, wnętrza, akcesoria, ruch, kod i dźwięk do gry w
 Edek pochodzi z materiałów projektu kanal-edek, edek3d/edek_model.py, eksport wariantu z belką LED używany w Mega Myjni. Fizyka tenisa stołowego z gry Ping-pong Edka. Logo EDEK World, imię i postać należą do projektu.
 Głos Edka z lokalnych nagrań ElevenLabs z projektu Ogródek Edka (s4_roslinka/fasolka i angielskie powitanie) oraz Ping-pong Edka (06_zgadywanka/glos/koniec i angielski okrzyk). Pliki głosu do użytku w EDEK World.
 Typografia Lilita One i Nunito na licencji SIL OFL 1.1. Napisy w geometrii modeli wykonane z Poppins ExtraBold, Indian Type Foundry, SIL OFL 1.1. Three.js 0.180.0 z GLTFLoader, MIT.
-Znak 3D Klubu Edka z Blendera, liternictwo Montserrat Black na licencji SIL OFL 1.1.
+Znak 3D Klubu Edka z Blendera, liternictwo Lilita One na licencji SIL OFL 1.1.
 
 The MIT License
 

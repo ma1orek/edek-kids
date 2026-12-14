@@ -356,5 +356,6 @@ try{
  view=await makeView($('canvas'));menu()
  view.render(game,0,'menu',0,mark)
  $('load').hidden=true;ready=true
+ if(new URLSearchParams(location.search).get('gracze')==='2'&&!location.hash&&!state().connected)$('duet').click()
  last=performance.now();requestAnimationFrame(loop)
 }catch(e){console.error(e);$('stitch').textContent=t('Sprawdź WebGL2 i odśwież stronę.','Check WebGL2 and reload.')}

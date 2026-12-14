@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pl">
+<html lang="pl" data-ew-game="krol-kanapy">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
@@ -13,8 +13,21 @@
 <meta property="og:image" content="https://edek.kids/gry/krol-kanapy/cover.webp">
 <meta property="og:title" content="Król Kanapy | Sofa King">
 <meta property="og:url" content="https://edek.kids/gry/krol-kanapy/">
-<meta name="ew-party" content="wss://edek-krol-kanapy.edekkids.workers.dev/api/party">
-<script src="pokoj.js?v=ac38dd2ee2"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script>
+(() => {
+ const id = /^#party=([A-HJ-NP-Z2-9]{12})$/.exec(location.hash)?.[1]
+ if (!id) return
+ try {
+  if (sessionStorage.getItem('ew.party.'+id)) return
+  if (location.search && !sessionStorage.getItem('ew.kanapa34.'+id)) return
+  document.querySelector('meta[name=ew-party]').content='wss://edek-krol-kanapy.edekkids.workers.dev/api/party'
+  document.write('<script src="pokoj.js?v=ac38dd2ee2"><\/script>')
+ } catch {}
+})()
+</script>
+<script src="/js/edek-party-online.js?v=74c47c2d19"></script>
 </head>
 <body>
 <canvas id="canvas"></canvas><div id="vignette"></div>
@@ -51,5 +64,5 @@
 <div id="status" hidden></div>
 <button id="caption" hidden></button>
 <div id="load"><div><strong>♛</strong><p id="stitch">•••</p></div></div>
-<script type="module" src="main.js?v=34bfa3bd5c"></script>
+<script type="module" src="main.js?v=e1d72f2596"></script>
 </body></html>

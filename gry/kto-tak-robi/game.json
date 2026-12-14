@@ -1,0 +1,7 @@
+{
+ "id":"kto-tak-robi",
+ "title":{"pl":"Kto tak robi?","en":"What Makes That Sound?"},
+ "description":{"pl":"Posłuchaj i wskaż, co słyszysz. Razem z Edkiem ożywiaj zwierzęta, pojazdy i przedmioty.","en":"Listen and tap what you hear. Bring animals, vehicles and toys to life with Edek."},
+ "category":{"pl":"Dla najmłodszych","en":"Little ones"},
+ "unit":{"pl":"pkt","en":"pts"},"target":18,"accent":"#8049ea","icon":"🎵","players":2
+}

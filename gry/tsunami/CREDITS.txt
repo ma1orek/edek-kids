@@ -1,0 +1,20 @@
+TSUNAMI / Tsunami | EDEK World 50 | 10
+
+Projekt wyspy, chaty, zapór, kadrowanie, animacje, identyfikacja z rafy, symulacja, dźwięk fal i rytmy budowy wykonane dla TSUNAMI.
+Edek jest oryginalnym modelem projektu z edek_model.py, twarz pusta, autor i prawa po stronie projektu EDEK. Animacje korzystają z jego układu stawów i IK.
+EDEK World, znaki serii i zatwierdzone lokalne nagrania Edka ElevenLabs są materiałem projektu. Nie wchodzą w zakres CC0.
+PL i EN. Początek oraz pochwała z traktor-edka/voice, odpowiednio fragment pierwszego zdania 0–0,88 s i kwestia 5. Pytanie o powtórkę z cymbergaj-edka/voice/*-again.mp3. Napisy i wyciszenie w grze.
+
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+Lambis Shell, Kuutti Siitonen. https://polyhaven.com/a/lambis_shell
+Coast Rocks 01, Rob Tuytel i Rico Cilliers. https://polyhaven.com/a/coast_rocks_01
+Sand 01, Rob Tuytel. https://polyhaven.com/a/sand_01
+Wood Planks, Amal Kumar. https://polyhaven.com/a/wood_planks
+Secluded Beach HDRI, Greg Zaal. Rico Cilliers jest autorem dodatkowych zdjęć katalogowych. https://polyhaven.com/a/secluded_beach
+Oba modele zaimportowane do Blendera i uproszczone do gry. Mapy kolorów, normalnych i środowiska są lokalne.
+
+Three.js r187 z GLTFLoader, HDRLoader, MIT. https://github.com/mrdoob/three.js
+Lilita One i Nunito z EDEK World, SIL Open Font License. Krzywe tytułu opracowane na podstawie Lilita One.
+Treści licencji w licenses.txt. Gra bez zależności wykonawczych od CDN.
+
+Modele zastrzałów, kotew, uszczelek, pompy, wirnika, latarni i trofeum wykonano w Blenderze dla TSUNAMI. Noc pereł, podwójne uderzenie z dwóch kierunków, świetliki i świecący plankton są częścią tego samego projektu.

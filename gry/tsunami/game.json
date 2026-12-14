@@ -1,0 +1,26 @@
+{
+  "id": "tsunami",
+  "title": {
+    "pl": "TSUNAMI",
+    "en": "Tsunami"
+  },
+  "description": {
+    "pl": "Symulator zapory na wyspie. Wzmocnij przęsła, włącz pompę w porę i ocal chatę Edka. Graj solo lub w ekipie od 2 do 5 osób.",
+    "en": "Island seawall simulator. Reinforce the wall, time your pump and save Edek’s hut. Play solo or online in a crew of 2 to 5."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "%",
+    "en": "%"
+  },
+  "accent": "#fc563f",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  },
+  "target": 100
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl" data-ew-game="tsunami"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>TSUNAMI · EDEK World</title>
+<link rel="canonical" href="https://edek.kids/gry/tsunami/">
+<meta name="description" content="Symulator zapory na wyspie. Wzmocnij przęsła, włącz pompę w porę i ocal chatę Edka. Graj solo lub w ekipie od 2 do 5 osób.">
+<meta property="og:url" content="https://edek.kids/gry/tsunami/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TSUNAMI | EDEK World">
+<meta property="og:description" content="Symulator zapory na wyspie. Wzmocnij przęsła, włącz pompę w porę i ocal chatę Edka. Graj solo lub w ekipie od 2 do 5 osób.">
+<meta property="og:image" content="https://edek.kids/gry/tsunami/cover.webp"><link rel="icon" href="/ew/icon.webp">
+<link rel="stylesheet" href="lagoon.css?v=0b0c803730">
+<script src="/ew/ew-start.js?v=bd628df3" data-loader="#boot"></script>
+<meta name="ew-party" content="wss://edek-party.edekkids.workers.dev/api/party">
+<meta name="ew-share" content="https://edek.kids">
+<script src="/js/edek-party-online.js?v=7cc0d6f08f"></script>
+<script defer src="game.js?v=4a793d2385"></script></head>
+<body>
+<canvas id="ocean"></canvas>
+<main id="ui">
+<div id="boot"><img src="reef.svg" alt="TSUNAMI"><div class="tide"></div></div>
+<section id="home" hidden>
+ <img id="brand" src="/ew/word.webp" alt="EDEK World">
+ <div id="mark"><img src="reef.svg" alt="TSUNAMI"><h1 id="tagline"></h1></div>
+ <div id="enter"><div id="track"></div><div class="line"><button id="solo" class="sun"></button><button id="net"></button></div></div>
+</section>
+<section id="play" hidden>
+ <div id="status"><span id="stage"></span><strong id="metric"></strong><small id="goal"></small></div>
+ <div id="crew" hidden></div>
+ <div id="board" hidden></div><div id="how"></div><div id="dock" hidden><div id="tools"></div><div id="actions"><button id="switchKit"></button><button id="undo"></button><button id="run" class="sun"></button></div></div>
+ <button id="pump" hidden></button><div id="meter" hidden><span id="phase"></span><div><i></i></div></div>
+ <section id="end" hidden class="sheet"><small id="resultTag"></small><h2 id="outcome"></h2><strong id="score"></strong><div id="change"></div><div id="prize" hidden></div><p id="advice"></p><div class="line"><button id="retry"></button><button id="next" class="sun"></button></div><button id="back" class="plain"></button></section>
+</section>
+<nav><button id="lang"></button><button id="audio"></button><button id="help">?</button><button id="pause" hidden></button></nav>
+<div id="note" role="status" hidden></div><button id="speech" hidden></button>
+<div id="veil" hidden><section class="sheet" id="manual"><h2 id="heading"></h2><p id="rules"></p><p id="keys"></p><div class="line"><button id="resume" class="sun"></button><button id="exit"></button></div></section></div>
+</main></body></html>

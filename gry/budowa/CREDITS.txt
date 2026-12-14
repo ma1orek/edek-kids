@@ -1,0 +1,20 @@
+BUDOWA | CONSTRUCTION
+Symulator budowy osiedla | Housing construction simulator
+EDEK World, projekt lokalny 2026.
+
+Gra autorska. Skrypt models.py, układ przestrzeni, maszyny, osiedle, model fizyki, sterowanie, animacja, grafika interfejsu i synteza dźwięków przygotowane dla tej gry. Pliki źródłowe w work/budowa.
+Oryginalny Edek, logo EDEK World i nagrania Edka należą do projektu. Źródło postaci edek3d/edek_model.py, Edek('pusta'). Bez zmiany proporcji lub zastępowania twarzy. Materiały te nie są objęte licencją CC0.
+Głos Edka z lokalnych nagrań ElevenLabs PL i EN w traktor-edka/voice. Wstępy z pl0 i en0 (pierwsze 844 ms), zakończenia z pl5 i en5.
+Główne liternictwo interfejsu Nunito (OFL, /fonts/nunito-LICENSE.txt) oraz Lilita One (OFL, /fonts/lilita-one-LICENSE.txt). Znak osiedla rysowany w SVG.
+
+Poly Haven CC0 1.0, modele skanowane, tekstury i panorama oświetleniowa
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Cement Bag, PierreB3D https://polyhaven.com/a/cement_bag
+Concrete Road Barrier, Amal Kumar https://polyhaven.com/a/concrete_road_barrier
+Brown Mud 02, Rob Tuytel https://polyhaven.com/a/brown_mud_02
+Concrete Layers 02, Rob Tuytel https://polyhaven.com/a/concrete_layers_02
+Qwantani Dawn Pure Sky, Greg Zaal i Jarod Guest https://polyhaven.com/a/qwantani_dawn_puresky
+
+Three.js i fflate, licencje MIT w licenses.txt.
+Filmy referencyjne i materiały innych wydawców posłużyły tylko do analizy rozgrywki. Nie wchodzą w skład gry.

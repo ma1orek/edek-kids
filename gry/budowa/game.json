@@ -1,0 +1,26 @@
+{
+  "id": "budowa",
+  "title": {
+    "pl": "BUDOWA",
+    "en": "Construction"
+  },
+  "description": {
+    "pl": "Symulator budowy osiedla z Edkiem. Wybieraj maszyny na trzech działkach lub realizuj kontrakty solo i w ekipie do 5 osób.",
+    "en": "A construction simulator with Edek. Switch between machines across three lots or take contracts alone or with a crew of up to five."
+  },
+  "category": {
+    "pl": "Symulacja",
+    "en": "Simulation"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 700,
+  "accent": "#ff6528",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 5
+  }
+}

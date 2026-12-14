@@ -1,0 +1,26 @@
+{
+  "id": "wyspa-znika",
+  "title": {
+    "pl": "Wyspa znika",
+    "en": "Sinking Island"
+  },
+  "description": {
+    "pl": "Uciekaj z pękających skał i uskakuj przed mewami. Zbieraj bursztyny na dłuższe skoki. Graj solo lub przepychaj się ze znajomymi do ostatniej fali.",
+    "en": "Escape crumbling cliffs, dodge diving gulls and collect amber for longer jumps. Play solo or nudge friends off the island before the last wave."
+  },
+  "category": {
+    "pl": "Zręcznościowe",
+    "en": "Arcade"
+  },
+  "unit": {
+    "pl": "pkt",
+    "en": "pts"
+  },
+  "target": 900,
+  "accent": "#ff6733",
+  "players": 1,
+  "online": {
+    "min": 2,
+    "max": 20
+  }
+}

@@ -126,7 +126,7 @@ footer{display:flex;gap:10px;padding:12px 21px 19px;flex-wrap:wrap;flex:none}
 footer a,footer button{flex:1 1 36%;min-height:48px;color:white;background:#3452c5;box-shadow:inset 0 2px #ffffff57,0 4px #213477;font:400 clamp(17px,4.5vw,21px)/1.08 "EWBubble",system-ui,sans-serif}
 footer .sun{background:linear-gradient(#ffe476,#ffc638);color:#32234d;box-shadow:inset 0 3px #fff095,0 4px #db8217}
 footer .extra{flex:1 0 100%;min-height:36px;background:none;color:#2d4895;box-shadow:none;padding:2px;font:800 14px "EWAtlas",system-ui,sans-serif}
-footer .extra svg{height:16px;width:16px}
+footer .extra svg{height:16px;width:16px} .follow{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:center;padding:9px 16px 13px;border-top:2px solid var(--line);font:800 13px/1.3 "EWAtlas",system-ui,sans-serif;color:#4a5b8f;flex:none} .follow span{flex:1 0 100%;text-align:center} .follow a{color:#2d4895;text-decoration:underline;text-underline-offset:2px;min-height:30px;display:inline-flex;align-items:center} @media(max-height:560px){.follow{display:none}}
 @media(max-width:440px){
  header{grid-template-columns:54px 1fr 44px;gap:7px;padding:13px}
  dialog{font-size:15px;border-radius:24px}
@@ -175,7 +175,8 @@ footer .extra svg{height:16px;width:16px}
    <footer>${game?'<button id="ok" type="button" class="sun">'+glyph('check')+pick('Rozumiem!','Got it!')+'</button>'+(more?'<button id="more" type="button">'+glyph('book')+pick('Więcej','More')+'</button>':'') :
    '<a class="sun" href="'+escape(start.href)+'">'+glyph('play')+(online===start?pick('Zagraj online','Play online'):pick('Graj','Play'))+'</a>'+
     (online&&online!==start?'<a href="'+escape(online.href)+'">'+glyph('duo')+pick('Graj online','Play online')+'</a>':'')+
-    (page?'<a class="extra" href="'+escape(page)+'">'+pick('Zobacz prezentację','Explore the game')+glyph('right')+'</a>':'')}</footer></dialog>`
+    (page?'<a class="extra" href="'+escape(page)+'">'+pick('Zobacz prezentację','Explore the game')+glyph('right')+'</a>':'')}</footer>
+   <div class="follow"><span>${pick('Więcej Edka dla rodziców i dzieci:','More Edek for parents and kids:')}</span><a href="https://www.youtube.com/@edekkids?sub_confirmation=1" target="_blank" rel="noopener">${pick('Subskrybuj na YouTube','Subscribe on YouTube')}</a><a href="https://www.tiktok.com/@edekkids" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/edekkids/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/edekkids" target="_blank" rel="noopener">Facebook</a></div></dialog>`
   document.body.append(node)
   const dlg=root.querySelector('dialog')
   open=dlg

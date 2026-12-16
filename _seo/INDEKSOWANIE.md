@@ -18,8 +18,10 @@ Mapa strony `https://edek.kids/sitemap.xml` zawiera 631 adresów (wcześniej 345
 warchocki.pl, IndexNow (api.indexnow.org i Yandex): nowy poradnik PL i EN oraz strony główne `/edek-world/`.
 merarobotics.com, IndexNow: nowy poradnik PL i EN oraz strony główne `/edek-world/`.
 
-Google Search Console: niezgłoszone. Panel wymaga zalogowanego konta Google właściciela, a przeglądarka sesji nie ma dostępu do search.google.com. Do zrobienia ręcznie: dodać w GSC mapę `https://edek.kids/sitemap.xml` i poprosić o indeksację `/gry/poradniki/` oraz `/games/guides/`.
+Google Search Console, 16.12.2026: usługa `https://edek.kids/` (prefiks URL) dodana na koncie właściciela i zweryfikowana plikiem `google016936a5879b330b.html` w katalogu głównym portalu. Tego pliku nie wolno usuwać ani nadpisywać, bo weryfikacja przepadnie. Mapa `sitemap.xml` zgłoszona, stan „Success”, 631 stron i 11 filmów. Prośba o indeksację wysłana dla `/gry/poradniki/` i `/games/guides/` (`/gry/` było już w indeksie) oraz dla wpisów wspierających PL i EN na merarobotics.com i warchocki.pl.
 
 ## Jak powtórzyć
 
 Po każdym `python _seo/zbierz.py && python _seo/gen.py` i wypchnięciu zmian wysłać listę z `_seo/adresy.json` metodą POST na `https://api.indexnow.org/indexnow` (host `edek.kids`, klucz jak wyżej).
+
+Google: po większej zmianie wystarczy, że mapa jest aktualna. Ręczna prośba o indeksację w Search Console (pole u góry, „Request indexing”) ma sens tylko dla kilku najważniejszych nowych adresów, limit to kilkanaście dziennie.

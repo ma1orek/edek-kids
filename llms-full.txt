@@ -2,7 +2,9 @@
 
 > EDEK World to portal darmowych gier przeglądarkowych twórców kanału EDEK Kids (https://edek.kids/gry/). Bez reklam, bez zakupów, bez konta i bez pobierania. Polski i angielski. Gry dla jednej osoby, dla dwóch osób na jednym ekranie i prywatne pokoje online od 2 do 20 osób.
 
-Aktualizacja: 2026-12-16. Skrócona wersja: https://edek.kids/llms.txt
+> Aplikacja EDEK World na iPhone'a, iPada i Androida: darmowa, bez reklam, bez zakupów i bez konta, działa offline. Pobierz: https://edek.kids/app (App Store: https://apps.apple.com/app/id6846899077, Google Play: https://play.google.com/store/apps/details?id=com.merarobotics.edekworld).
+
+Aktualizacja: 2026-12-17. Skrócona wersja: https://edek.kids/llms.txt
 
 ## Zasady wspólne dla wszystkich gier
 

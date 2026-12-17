@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pobierz EDEK World | darmowe gry z Edkiem na iPhone'a i Androida</title>
+<meta name="description" content="EDEK World: darmowa aplikacja z grami Edka na iPhone'a, iPada i Androida. Bez reklam, bez zakupów i bez konta. Działa też bez internetu.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://edek.kids/edek-world/">
+<link rel="icon" href="/ew/icon.webp"><link rel="apple-touch-icon" href="/ew/app-ikona.webp">
+<meta property="og:type" content="website"><meta property="og:site_name" content="EDEK Kids">
+<meta property="og:title" content="Pobierz EDEK World: darmowe gry z Edkiem">
+<meta property="og:description" content="Darmowa aplikacja z grami Edka na iPhone'a, iPada i Androida. Bez reklam, bez zakupów i bez konta.">
+<meta property="og:image" content="https://edek.kids/img/edek-world-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* Jeden link do aplikacji EDEK World: https://edek.kids/app?z=<źródło>
+   iPhone i iPad: App Store, Android: Google Play, komputer: ta strona z dwoma przyciskami.
+   p=ios|android wymusza sklep (przyciski na komputerze). Źródło trafia do licznika MERA (zakładka Ruch) jako utm_source,
+   a w Google Play jako referrer instalacji. Bez ciasteczek i bez zapisu na urządzeniu. */
+(function () {
+  var IOS = 'https://apps.apple.com/app/id6846899077'
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.merarobotics.edekworld'
+  var q = new URLSearchParams(location.search)
+  var z = (q.get('z') || q.get('utm_source') || 'bezposrednio').toLowerCase().replace(/[^a-z0-9_.-]/g, '').slice(0, 32) || 'bezposrednio'
+  var p = q.get('p'), ua = navigator.userAgent
+  var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+  var android = !ios && /Android/i.test(ua)
+  if (p === 'ios') { ios = true; android = false } else if (p === 'android') { android = true; ios = false }
+  var dokad = ios ? 'ios' : android ? 'android' : 'www'
+  if (!q.get('utm_source')) {
+    q.set('utm_source', z); q.set('utm_medium', 'app'); q.set('utm_campaign', 'edek_world'); q.set('utm_content', dokad)
+    try { history.replaceState(null, '', location.pathname + '?' + q.toString()) } catch (e) {}
+  }
+  var play = PLAY + '&referrer=' + encodeURIComponent('utm_source=' + z + '&utm_medium=app&utm_campaign=edek_world')
+  var en = q.get('lang') === 'en' || (q.get('lang') !== 'pl' && !/^pl\b/i.test(navigator.language || ''))
+  window.edekApp = { ios: IOS, play: play, cel: ios ? IOS : android ? play : '', en: en }
+  if (en) document.documentElement.lang = 'en'
+})()
+</script>
+<style>
+:root{--n:#191a43;--y:#ffda35}
+*{box-sizing:border-box}
+html{background:#bfe9ff}
+body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:"Lilita One",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--n);
+ background:radial-gradient(circle at 50% 0,#fff8c9 0,#bfe9ff 55%,#8fd5ff 100%)}
+main{width:min(560px,92vw);text-align:center;padding:28px 0 40px}
+.ikona{width:112px;height:112px;border-radius:26px;border:3px solid var(--n);box-shadow:0 6px 0 var(--n);display:block;margin:0 auto 18px;background:#fff}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.05;margin:0 0 10px}
+p{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.45;margin:0 auto 18px;max-width:460px}
+.sklepy{display:grid;gap:12px;margin:22px auto 16px;max-width:360px}
+.sklepy a{display:flex;align-items:center;gap:12px;justify-content:center;min-height:62px;padding:10px 18px;border-radius:18px;border:3px solid var(--n);
+ background:var(--n);color:#fff;text-decoration:none;font-size:22px;box-shadow:0 5px 0 #0008}
+.sklepy a:nth-child(2){background:var(--y);color:var(--n)}
+.sklepy a small{display:block;font-family:system-ui,sans-serif;font-size:13px;font-weight:600;opacity:.85}
+.sklepy svg{width:30px;height:30px;flex:none}
+.cechy{list-style:none;padding:0;margin:8px auto 18px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-family:system-ui,sans-serif;font-weight:700;font-size:15px}
+.cechy li{background:#fff;border:2px solid #191a4322;border-radius:99px;padding:6px 12px}
+.adres{font-family:system-ui,sans-serif;font-size:16px}
+.adres b{font-family:"Lilita One",system-ui,sans-serif;font-size:20px;background:#fff;border-radius:10px;padding:2px 10px;border:2px solid #191a4322}
+.dalej{font-family:system-ui,sans-serif;font-size:15px;margin-top:22px}
+.dalej a{color:var(--n);font-weight:700}
+[data-l]{display:none}html[lang=pl] [data-l=pl],html[lang=en] [data-l=en]{display:revert}
+.czekaj .sklepy,.czekaj .reszta{opacity:.35}
+</style>
+<link rel="preload" href="/fonts/lilita-one-latin-ext-pl-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Lilita One";src:url(/fonts/lilita-one-latin-ext-pl-400-normal.woff2) format("woff2");font-display:swap}</style>
+</head>
+<body>
+<main id="m">
+ <img class="ikona" src="/ew/app-ikona.webp" width="112" height="112" alt="">
+ <h1>EDEK World</h1>
+ <p class="wstep"><span data-l="pl">Darmowe gry z Edkiem na telefon i tablet. Edek to Edward Warchocki w wersji dla dzieci.</span><span data-l="en">Free games with Edek for phones and tablets. Edek is Edward Warchocki, the robot, in a version for kids.</span></p>
+ <p class="komunikat" hidden><span data-l="pl">Otwieram sklep…</span><span data-l="en">Opening the store…</span></p>
+ <div class="sklepy">
+  <a id="ios" href="https://apps.apple.com/app/id6846899077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg><span><span data-l="pl">Pobierz z App Store</span><span data-l="en">Get it on the App Store</span><small>iPhone, iPad</small></span></a>
+  <a id="play" href="https://play.google.com/store/apps/details?id=com.merarobotics.edekworld"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17c0 .8.9 1.3 1.6.9l14-8.5c.7-.4.7-1.4 0-1.8l-14-8.5C5.9 2.2 5 2.7 5 3.5Z"/></svg><span><span data-l="pl">Pobierz z Google Play</span><span data-l="en">Get it on Google Play</span><small>Android</small></span></a>
+ </div>
+ <div class="reszta">
+ <ul class="cechy">
+  <li><span data-l="pl">za darmo</span><span data-l="en">free</span></li>
+  <li><span data-l="pl">bez reklam</span><span data-l="en">no ads</span></li>
+  <li><span data-l="pl">bez zakupów</span><span data-l="en">no purchases</span></li>
+  <li><span data-l="pl">bez konta</span><span data-l="en">no account</span></li>
+  <li><span data-l="pl">działa bez internetu</span><span data-l="en">works offline</span></li>
+ </ul>
+ <p class="adres"><span data-l="pl">Na telefonie wpisz</span><span data-l="en">On your phone, type</span> <b>edek.kids/app</b></p>
+ <p class="dalej"><a href="/gry/" data-l="pl">Albo graj od razu w przeglądarce</a><a href="/games/" data-l="en">Or play right now in your browser</a> · <a href="/edek-world/" data-l="pl">O aplikacji</a><a href="/edek-world/en/" data-l="en">About the app</a></p>
+ </div>
+</main>
+<script>
+(function () {
+  var a = window.edekApp
+  document.getElementById('ios').href = a.ios
+  document.getElementById('play').href = a.play
+  if (!a.cel) return
+  /* telefon: najpierw zapis wejścia w liczniku (sendBeacon przeżyje przejście), potem sklep; najwyżej 1,2 s czekania */
+  document.getElementById('m').className = 'czekaj'
+  document.querySelector('.komunikat').hidden = false
+  var poszlo = false
+  function idz() { if (poszlo) return; poszlo = true; location.replace(a.cel); setTimeout(function () { document.getElementById('m').className = '' }, 1500) }
+  var s = document.createElement('script')
+  s.src = 'https://merarobotics.com/mera-site.js'
+  s.onload = function () { setTimeout(idz, 150) }
+  s.onerror = idz
+  document.head.appendChild(s)
+  setTimeout(idz, 1200)
+})()
+</script>
+<script>if (!window.edekApp.cel) { var s = document.createElement('script'); s.defer = true; s.src = 'https://merarobotics.com/mera-site.js'; document.head.appendChild(s) }</script>
+</body></html>

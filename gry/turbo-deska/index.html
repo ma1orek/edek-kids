@@ -249,7 +249,7 @@ function setupDuo(freeze){
   state="loading";el("brand").inert=true;el("start").inert=true;el("tools").inert=true;freeze(true);race.hidden=false;dialog("Kto dalej?","Ładuję oba tory…");
   for(let i=0;i<2;i++){
    const box=document.createElement("section");
-   box.innerHTML="<header>"+player+" "+(i+1)+"<output>0 m</output></header><iframe tabindex='-1' title='Tor "+(i+1)+"'></iframe><footer></footer>";
+   box.innerHTML="<header>"+player+" "+(i+1)+"<output>0 m</output></header><iframe tabindex='-1' title='Tor "+(i+1)+"'></iframe><footer><p class="prawne" style="font-size:14px;margin:16px 0 0;text-align:center"><a href="/kontakt/">O nas i kontakt</a> · <a href="/regulamin/">Regulamin</a> · <a href="/prywatnosc/">Prywatność</a></p></footer>";
    const f=box.querySelector("iframe"),p={box,output:box.querySelector("output")};players.push(p);
    ["←","↑","→"].forEach((label,j)=>{
     const b=document.createElement("button");b.textContent=label;

@@ -135,9 +135,9 @@ def strona(url_pl, url_en, l, tytul_, opis_, h1, lede, tresc, obraz_, lds, tag, 
               [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(okruchy + [(h1, url)])]}
     trail = ' <span>›</span> '.join(f'<a href="{u}">{E(n)}</a>' for n, u in okruchy)
     stopka = (('<footer><a href="/">EDEK Kids</a><a href="/gry/">Wszystkie gry</a><a href="/gry/poradniki/">Poradniki</a><a href="/edek-world/">EDEK World</a>'
-               f'<a href="{YT}">YouTube ↗</a><a href="/dla-rodzicow/">Dla rodziców</a></footer>'),
+               f'<a href="{YT}">YouTube ↗</a><a href="/dla-rodzicow/">Dla rodziców</a><a href="/kontakt/">O nas i kontakt</a><a href="/regulamin/">Regulamin</a><a href="/prywatnosc/">Prywatność</a></footer>'),
               ('<footer><a href="/en/">EDEK Kids</a><a href="/games/">Games</a><a href="/games/guides/">Guides</a><a href="/edek-world/en/">EDEK World</a>'
-               f'<a href="{YT}">YouTube ↗</a><a href="/dla-rodzicow/">Parents</a></footer>'))[l]
+               f'<a href="{YT}">YouTube ↗</a><a href="/dla-rodzicow/">Parents</a><a href="/kontakt/#en">About &amp; contact</a><a href="/regulamin/#en">Terms</a><a href="/prywatnosc/#en">Privacy</a></footer>'))[l]
     full = f'{tytul_} | EDEK World'
     return f'''<!doctype html>
 <html lang="{("pl", "en")[l]}"><head>

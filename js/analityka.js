@@ -154,7 +154,7 @@
     p.style.cssText = 'margin:0;flex:1 1 300px'
     p.textContent = t[0] + ' '
     var a = D.createElement('a')
-    a.href = '/dla-rodzicow/#rodzice'
+    a.href = /^en/.test(D.documentElement.lang || '') ? '/prywatnosc/#en' : '/prywatnosc/'
     a.textContent = t[3]
     a.style.cssText = 'color:#7747f4'
     p.appendChild(a)

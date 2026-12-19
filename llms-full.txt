@@ -4,7 +4,7 @@
 
 > Aplikacja EDEK World na iPhone'a, iPada i Androida: darmowa, bez reklam, bez zakupów i bez konta, działa offline. Pobierz: https://edek.kids/app (App Store: https://apps.apple.com/app/id6846899077, Google Play: https://play.google.com/store/apps/details?id=com.merarobotics.edekworld).
 
-Aktualizacja: 2026-12-17. Skrócona wersja: https://edek.kids/llms.txt
+Aktualizacja: 2026-12-19. Skrócona wersja: https://edek.kids/llms.txt
 
 ## Zasady wspólne dla wszystkich gier
 
@@ -13,7 +13,7 @@ Aktualizacja: 2026-12-17. Skrócona wersja: https://edek.kids/llms.txt
 - Urządzenia: telefon, tablet, komputer. Przeglądarka, bez instalowania.
 - Bezpieczeństwo: brak czatu i pól na własny tekst. Do prywatnego pokoju wchodzi się z linku lub kodu od gospodarza.
 - Języki: polski i angielski (przycisk PL / EN, adres z ?lang=en).
-- Twórcy: EDEK Kids, MERA Robotics. Edek to dziecięca wersja robota Edwarda Warchockiego.
+- Twórcy: EDEK Kids, MERA Robotics. Edek to robot Edward Warchocki w świecie gier.
 - Porównania do innych gier opisują tylko rodzaj rozgrywki. Gry EDEK World nie są powiązane z tamtymi tytułami ani ich wydawcami.
 
 ## Gry (PL)
@@ -1181,7 +1181,7 @@ Aktualizacja: 2026-12-17. Skrócona wersja: https://edek.kids/llms.txt
 
 ## Games (EN)
 
-EDEK World is a free browser game portal for kids and families by the makers of the EDEK Kids channel: no ads, no in-game purchases, no account, no download. Polish and English. Solo games, two players on one screen and private online rooms for 2 to 20 players.
+EDEK World is a free browser game portal for everyone by the makers of the EDEK Kids channel: no ads, no in-game purchases, no account, no download. Polish and English. Solo games, two players on one screen and private online rooms for 2 to 20 players.
 
 ### Edek Club
 

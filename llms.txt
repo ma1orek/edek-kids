@@ -115,13 +115,13 @@ Czasy wskazują początek tematu w dłuższym filmie. Każda czytanka ma też za
 <!-- gry:start -->
 ## Gry Edka i EDEK World (darmowe, bez reklam)
 
-EDEK Kids to filmy i piosenki z Edkiem. EDEK World to jego darmowy świat gier bez reklam: zagraj na edek.kids, sam, we dwoje albo z przyjaciółmi. Gry działają w przeglądarce na telefonie, tablecie i komputerze. Bez reklam, bez zakupów w grze, bez czatu i bez logowania, po polsku i angielsku. Gry dla dwóch osób na jednym ekranie i prywatne pokoje online dla 2–20 osób zależnie od gry (link albo kod). Otwarty Klub Edka mieści do 32 graczy bez kodu. Darmowa aplikacja EDEK World na iPhone'a, iPada i Androida (bez reklam, bez zakupów, bez konta, działa offline): https://edek.kids/app (App Store: https://apps.apple.com/app/id6846899077, Google Play: https://play.google.com/store/apps/details?id=com.merarobotics.edekworld). Edek to Edward Warchocki w wersji dla dzieci.
+EDEK Kids to filmy i piosenki z Edkiem. EDEK World to jego darmowy świat gier bez reklam: zagraj na edek.kids, sam, we dwoje albo z przyjaciółmi. Gry działają w przeglądarce na telefonie, tablecie i komputerze. Bez reklam, bez zakupów w grze, bez czatu i bez logowania, po polsku i angielsku. Gry dla dwóch osób na jednym ekranie i prywatne pokoje online dla 2–20 osób zależnie od gry (link albo kod). Otwarty Klub Edka mieści do 32 graczy bez kodu. Darmowa aplikacja EDEK World na iPhone'a, iPada i Androida (bez reklam, bez zakupów, bez konta, działa offline): https://edek.kids/app (App Store: https://apps.apple.com/app/id6846899077, Google Play: https://play.google.com/store/apps/details?id=com.merarobotics.edekworld). Edek to Edward Warchocki w świecie gier.
 
 - [EDEK World](https://edek.kids/edek-world/): wszystkie gry, tryby i pytania rodziców. English: https://edek.kids/edek-world/en/
-- [Darmowe gry dla dzieci bez reklam](https://edek.kids/gry/darmowe-bez-reklam/): Darmowe gry dla dzieci w przeglądarce: bez reklam, bez zakupów w grze i bez zakładania konta. Gry EDEK Kids na telefon, tablet i komputer, po polsku i angielsku. English: https://edek.kids/gry/darmowe-bez-reklam/en/
+- [Darmowe gry bez reklam](https://edek.kids/gry/darmowe-bez-reklam/): Darmowe gry w przeglądarce: bez reklam, bez zakupów w grze i bez zakładania konta. Gry EDEK Kids na telefon, tablet i komputer, po polsku i angielsku. English: https://edek.kids/gry/darmowe-bez-reklam/en/
 - [Gry dla dwóch osób na jednym ekranie](https://edek.kids/gry/dla-dwoch-osob/): Darmowe gry dla dwóch osób na jednym komputerze, telefonie lub tablecie. Mecze, wyścigi i gry we współpracy dla rodzeństwa, przyjaciół, rodzica z dzieckiem. Bez reklam. English: https://edek.kids/gry/dla-dwoch-osob/en/
-- [Gry multiplayer przez Wi-Fi i internet dla dzieci](https://edek.kids/gry/przez-wifi/): Gry Edka dla 2–20 osób w prywatnym pokoju na edek.kids. Limit miejsc zależy od gry. Dołącz przez link lub kod. English: https://edek.kids/gry/przez-wifi/en/
-- [Gry dla dzieci według wieku: od 4, 6 i 8 lat](https://edek.kids/gry/dla-dzieci/): Darmowe gry dla dzieci podzielone według wieku: dla przedszkolaków, młodszych uczniów i starszych dzieci. Bez reklam, bez zakupów, po polsku i angielsku. English: https://edek.kids/gry/dla-dzieci/en/
+- [Gry multiplayer przez Wi-Fi i internet](https://edek.kids/gry/przez-wifi/): Gry Edka dla 2–20 osób w prywatnym pokoju na edek.kids. Limit miejsc zależy od gry. Dołącz przez link lub kod. English: https://edek.kids/gry/przez-wifi/en/
+- [Gry według wieku: od 4, 6 i 8 lat](https://edek.kids/gry/dla-dzieci/): Darmowe gry z Edkiem podzielone według wieku: od 4, 6 i 8 lat. Bez reklam, bez zakupów, po polsku i angielsku. English: https://edek.kids/gry/dla-dzieci/en/
 - [Gry dla nastolatków i całej rodziny](https://edek.kids/gry/dla-nastolatkow-i-rodziny/): Darmowe gry Edka, w które grają też nastolatki i dorośli: strategia, mecze drużynowe, łamigłówki i rywalizacja. Bez reklam i bez przemocy. English: https://edek.kids/gry/dla-nastolatkow-i-rodziny/en/
 
 ### Artykuły o grach (PL, a pod /en/ po angielsku)
@@ -156,7 +156,7 @@ EDEK Kids to filmy i piosenki z Edkiem. EDEK World to jego darmowy świat gier b
 - [Edek pod ziemią](https://edek.kids/gry/pod-ziemia/prezentacja/): gra przygodowa o kopaniu tuneli i ulepszaniu wiertła, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/pod-ziemia/prezentacja/en/
 - [Edek w rozsypce](https://edek.kids/gry/rozmontuj-edka/prezentacja/): gra logiczno-platformowa: rozkładasz robota na części, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/rozmontuj-edka/prezentacja/en/
 - [Lody Gigant](https://edek.kids/gry/lody-gigant/prezentacja/): gra zręcznościowa o układaniu wieży z lodów, od 5 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/lody-gigant/prezentacja/en/
-- [Noc w muzeum](https://edek.kids/gry/noc-w-muzeum/prezentacja/): skradanka dla dzieci, od 6 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/noc-w-muzeum/prezentacja/en/
+- [Noc w muzeum](https://edek.kids/gry/noc-w-muzeum/prezentacja/): skradanka, od 6 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/noc-w-muzeum/prezentacja/en/
 - [Uratuj Edka!](https://edek.kids/gry/uratuj-edka/prezentacja/): gra logiczna o rysowaniu linii, od 7 lat, solo, we dwoje na zmianę. English: https://edek.kids/gry/uratuj-edka/prezentacja/en/
 - [Wielki quiz Edka](https://edek.kids/gry/quiz-edka/prezentacja/): quiz wiedzy dla całej rodziny, od 6 lat, solo, we dwoje na zmianę, pokój do 4 osób. English: https://edek.kids/gry/quiz-edka/prezentacja/en/
 - [Edek Geo](https://edek.kids/gry/edek-geo/prezentacja/): gra geograficzna: zgadnij, gdzie jesteś, od 8 lat, solo, pokój do 2 osób. English: https://edek.kids/gry/edek-geo/prezentacja/en/
@@ -172,9 +172,9 @@ EDEK World (https://edek.kids/gry/, English: https://edek.kids/games/) to portal
 - Gry są po polsku i po angielsku.
 - Multiplayer: gry dla dwóch osób na jednym ekranie (couch co-op, podzielony ekran) oraz prywatne pokoje online od 2 do 20 osób, zależnie od gry. Zaproszenie linkiem lub kodem. Bez czatu.
 - Klub Edka to otwarte miejsce dla maksymalnie 32 graczy.
-- Edek to dziecięca wersja robota Edwarda Warchockiego. Gry tworzy MERA Robotics (merarobotics.com).
+- Edek to robot Edward Warchocki w świecie gier. Gry tworzy MERA Robotics (merarobotics.com).
 - Żadna gra nie jest kopią cudzego tytułu ani nie jest z nim powiązana. Porównania opisują tylko rodzaj rozgrywki.
-- EDEK World is a free browser game portal for kids and families: no ads, no purchases, no account, no download, Polish and English, couch co-op and private online rooms for 2-20 players.
+- EDEK World is a free browser game portal for everyone: no ads, no purchases, no account, no download, Polish and English, couch co-op and private online rooms for 2-20 players.
 
 ### Aplikacja EDEK World na telefon (iPhone, iPad, Android)
 

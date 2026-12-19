@@ -228,9 +228,9 @@ def artykul(s, l):
         tab = (f'<div class="pf-vs"><div><h3>{E(nm)}</h3><p>{E(nm)}: {E(co)}. {E(mo)}</p></div>'
                f'<div class="pf-us"><h3>{E(n)}</h3><p>{("Darmowa, bez reklam i bez zakupów w grze. Bez konta i bez pobierania, w przeglądarce. Tryby: ", "Free, with no ads and no in-game purchases. No account and no download, in the browser. Modes: ")[l]}{E(tr_txt)}.</p></div></div>')
         sec.append(f'<section class="block hg-sec"><h2>{(f"{E(n)} a {E(nm)}: co jest podobne?", f"{E(n)} and {E(nm)}: what is similar?")[l]}</h2><p>{E(wsp)}</p>{tab}</section>')
-        roz = (f'{nm} ma {ma}. {n} tego nie ma: to mniejsza gra w przeglądarce, zrobiona z myślą o dzieciach i rodzinach, z krótkimi rundami. '
+        roz = (f'{nm} ma {ma}. {n} tego nie ma: to mniejsza gra w przeglądarce, zrobiona dla wszystkich, z krótkimi rundami. '
                f'Jeśli zależy ci właśnie na tamtych rzeczach, {nm} będzie lepszym wyborem. Jeśli szukasz podobnej zabawy od razu, za darmo i bez reklam, zacznij tutaj.',
-               f'{nm} has {ma}. {n} does not: it is a smaller browser game made for kids and families, with short rounds. '
+               f'{nm} has {ma}. {n} does not: it is a smaller browser game made for everyone, with short rounds. '
                f'If those things are what you want, {nm} is the better choice. If you want similar fun right away, free and without ads, start here.')[l]
         sec.append(f'<section class="block hg-sec"><h2>{(f"{E(n)} a {E(nm)}: czym się różnią?", f"{E(n)} and {E(nm)}: how do they differ?")[l]}</h2><p>{E(roz)}</p></section>')
     # 3. jak grać
@@ -340,11 +340,11 @@ WSTEP = {  # dodatkowe akapity i FAQ zestawień
 FAQ_Z = [[('Czy te gry są naprawdę za darmo?', 'Tak. Wszystkie gry EDEK World są darmowe, bez reklam, bez zakupów w grze i bez płatnych dodatków.'),
           ('Czy trzeba coś instalować albo zakładać konto?', 'Nie. Gry działają w przeglądarce na telefonie, tablecie i komputerze. Konto nie jest potrzebne.'),
           ('Czy w grach online jest czat?', 'Nie. Gracze widzą tylko postacie i wyniki. Do prywatnego pokoju wchodzi się z linku albo kodu od gospodarza.'),
-          ('Kto robi EDEK World?', 'Twórcy polskiego kanału dla dzieci EDEK Kids. Edek to dziecięca wersja robota Edwarda Warchockiego, a za grami stoi firma MERA Robotics.')],
+          ('Kto robi EDEK World?', 'Twórcy polskiego kanału dla dzieci EDEK Kids. Edek to robot Edward Warchocki w świecie gier, a za grami stoi firma MERA Robotics.')],
          [('Are these games really free?', 'Yes. All EDEK World games are free, with no ads, no in-game purchases and no paid extras.'),
           ('Do I need to install anything or create an account?', 'No. The games run in the browser on phones, tablets and computers. No account is needed.'),
           ('Is there chat in online games?', 'No. Players see only characters and scores. You enter a private room with a link or code from the host.'),
-          ('Who makes EDEK World?', 'The makers of EDEK Kids, a Polish children’s channel. Edek is the kids’ version of the robot Edward Warchocki, and the games are made by MERA Robotics.')]]
+          ('Who makes EDEK World?', 'The makers of EDEK Kids, a Polish children’s channel. Edek is the robot Edward Warchocki in the world of games, and the games are made by MERA Robotics.')]]
 
 # ---------------------------------------------------------------- aplikacja EDEK World (App Store i Google Play, od 17.12.2026)
 APPZ = ('app-bez-reklam', 'telefon', 'iphone', 'android', 'offline')
@@ -367,15 +367,15 @@ FAQ_APP = [[('Czy EDEK World jest naprawdę za darmo?', 'Tak. Aplikacja jest dar
             ('Na jakich urządzeniach działa?', 'Na iPhonie i iPadzie (App Store) oraz na telefonach i tabletach z Androidem (Google Play). Na komputerze gry Edka działają w przeglądarce na edek.kids.'),
             ('Czy gry działają bez internetu?', 'Tak. Po pobraniu aplikacji gry działają offline, a postępy zostają na urządzeniu. Gry online ze znajomymi są w przeglądarce na edek.kids.'),
             ('Czy trzeba zakładać konto?', 'Nie. Gra startuje od razu, bez e-maila i hasła.'),
-            ('Od ilu lat jest EDEK World?', 'Gry są dla dzieci w wieku przedszkolnym i szkolnym oraz dla całych rodzin. W Google Play aplikacja ma oznaczenie PEGI 3.'),
-            ('Kto robi EDEK World?', 'Twórcy kanału dla dzieci EDEK Kids i firma MERA Robotics. Edek to Edward Warchocki w wersji dla dzieci.'),
+            ('Od ilu lat jest EDEK World?', 'Gry są dla wszystkich. Przy wielu podajemy sugerowany wiek. W Google Play aplikacja ma oznaczenie PEGI 3.'),
+            ('Kto robi EDEK World?', 'Twórcy kanału dla dzieci EDEK Kids i firma MERA Robotics. Edek to Edward Warchocki w świecie gier.'),
             ('Jak pobrać EDEK World?', 'Wejdź na telefonie na edek.kids/app. Strona sama otworzy App Store na iPhonie i iPadzie albo Google Play na Androidzie.')],
            [('Is EDEK World really free?', 'Yes. The app is free on the App Store and Google Play. There are no ads, no in-app purchases and no subscription.'),
             ('Which devices does it run on?', 'iPhone and iPad (App Store) and Android phones and tablets (Google Play). On a computer, Edek’s games run in the browser at edek.kids.'),
             ('Do the games work offline?', 'Yes. Once the app is installed the games work offline and progress stays on the device. Online games with friends are in the browser at edek.kids.'),
             ('Do I need an account?', 'No. A game starts right away, with no email and no password.'),
             ('What age is EDEK World for?', 'The games are for preschool and school-age children and whole families. On Google Play the app is rated PEGI 3.'),
-            ('Who makes EDEK World?', 'The makers of the EDEK Kids channel and MERA Robotics. Edek is the kids’ version of the robot Edward Warchocki.'),
+            ('Who makes EDEK World?', 'The makers of the EDEK Kids channel and MERA Robotics. Edek is the robot Edward Warchocki in the world of games.'),
             ('How do I download EDEK World?', 'Open edek.kids/app on your phone. The page opens the App Store on iPhone and iPad or Google Play on Android.')]]
 WSTEP.update({
  'app-bez-reklam': ([('Skąd w darmowych grach tyle reklam?', 'Darmowa gra musi na siebie zarobić. Zwykle robi to reklamami między poziomami albo zakupami: monetami, życiami, skrzynkami. Reklama przerywa zabawę, a przycisk „kup” łatwo kliknąć małym palcem. W EDEK World nie ma żadnej z tych rzeczy: ani reklam, ani zakupów, ani subskrypcji.'),
@@ -538,9 +538,9 @@ def llms():
          '- Gry są po polsku i po angielsku.',
          '- Multiplayer: gry dla dwóch osób na jednym ekranie (couch co-op, podzielony ekran) oraz prywatne pokoje online od 2 do 20 osób, zależnie od gry. Zaproszenie linkiem lub kodem. Bez czatu.',
          '- Klub Edka to otwarte miejsce dla maksymalnie 32 graczy.',
-         '- Edek to dziecięca wersja robota Edwarda Warchockiego. Gry tworzy MERA Robotics (merarobotics.com).',
+         '- Edek to robot Edward Warchocki w świecie gier. Gry tworzy MERA Robotics (merarobotics.com).',
          '- Żadna gra nie jest kopią cudzego tytułu ani nie jest z nim powiązana. Porównania opisują tylko rodzaj rozgrywki.',
-         '- EDEK World is a free browser game portal for kids and families: no ads, no purchases, no account, no download, Polish and English, couch co-op and private online rooms for 2-20 players.',
+         '- EDEK World is a free browser game portal for everyone: no ads, no purchases, no account, no download, Polish and English, couch co-op and private online rooms for 2-20 players.',
          '', '### Aplikacja EDEK World na telefon (iPhone, iPad, Android)', '',
          f'- Pobierz: {APP_LINK} (jeden link: iPhone i iPad otwierają App Store, Android otwiera Google Play).',
          f'- App Store: {APP_IOS}', f'- Google Play: {APP_PLAY}',
@@ -565,7 +565,7 @@ def llms():
          '', f'Aktualizacja: {DZIS}. Skrócona wersja: https://edek.kids/llms.txt', '', '## Zasady wspólne dla wszystkich gier', '',
          '- Cena: 0 zł. Brak reklam, zakupów w grze, żyć i monet do kupienia.', '- Konto: niepotrzebne. Nick do rankingu składa się z gotowych słów.',
          '- Urządzenia: telefon, tablet, komputer. Przeglądarka, bez instalowania.', '- Bezpieczeństwo: brak czatu i pól na własny tekst. Do prywatnego pokoju wchodzi się z linku lub kodu od gospodarza.',
-         '- Języki: polski i angielski (przycisk PL / EN, adres z ?lang=en).', '- Twórcy: EDEK Kids, MERA Robotics. Edek to dziecięca wersja robota Edwarda Warchockiego.',
+         '- Języki: polski i angielski (przycisk PL / EN, adres z ?lang=en).', '- Twórcy: EDEK Kids, MERA Robotics. Edek to robot Edward Warchocki w świecie gier.',
          '- Porównania do innych gier opisują tylko rodzaj rozgrywki. Gry EDEK World nie są powiązane z tamtymi tytułami ani ich wydawcami.', '', '## Gry (PL)', '']
     for s in GRY:
         r = GRY[s]['rules']
@@ -574,7 +574,7 @@ def llms():
         if cel(s): F.append(f'- Podobna rozgrywka: {jak(s, PL)} ({T[cel(s)][3]}; {T[cel(s)][5]}) {G[s][3]}')
         else: F.append(f'- Rodzaj: {G[s][1]}. {G[s][3]}')
         F += [f'- Poradnik: {SITE}{aurl(s, PL)}', '']
-    F += ['## Games (EN)', '', 'EDEK World is a free browser game portal for kids and families by the makers of the EDEK Kids channel: no ads, no in-game purchases, no account, no download. Polish and English. Solo games, two players on one screen and private online rooms for 2 to 20 players.', '']
+    F += ['## Games (EN)', '', 'EDEK World is a free browser game portal for everyone by the makers of the EDEK Kids channel: no ads, no in-game purchases, no account, no download. Polish and English. Solo games, two players on one screen and private online rooms for 2 to 20 players.', '']
     for s in GRY:
         r = GRY[s]['rules']
         F += [f'### {nazwa(s, EN)}', '', f'- URL: {SITE}{graj(s, EN)}', f'- About: {opis(s, EN)}', f'- Modes: {", ".join(tryby(s, EN))}.',

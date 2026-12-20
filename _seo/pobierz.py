@@ -68,9 +68,6 @@ MENU = ('index.html', 'en/index.html', 'gry/index.html', 'games/index.html',
         'edek-world/index.html', 'edek-world/en/index.html', 'pytania/index.html')
 MENU_CSS = '<link rel="stylesheet" href="/css/ew-pobierz.css?v=1">'
 POBIERZ = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>'
-APPLE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.08 1c.12 1.28-.46 2.64-1.23 3.5-.83.94-2.16 1.65-3.45 1.56-.15-1.19.46-2.57 1.27-3.45C14.55 1.63 15.92 1.07 17.08 1Zm3.49 7.65c-.15.09-2.85 1.65-2.82 4.86.04 3.75 3.37 5.02 3.4 5.03-.02.09-.53 1.85-1.76 3.66-1.06 1.56-2.19 3.1-3.93 3.14-1.69.03-2.23-1-4.16-1-1.95 0-2.56.97-4.15 1.03-1.68.07-2.97-1.69-4.04-3.23-2.2-3.18-3.86-8.99-1.61-12.89 1.12-1.93 3.12-3.15 5.3-3.18 1.66-.04 3.24 1.12 4.24 1.12 1 0 2.87-1.38 4.85-1.18.83.03 3.2.34 4.68 2.64Z" transform="translate(2 -.5) scale(.93)"/></svg>'
-GOOGLE = '<svg viewBox="0 0 32 36" aria-hidden="true"><path fill="#48cafa" d="M2 1.3Q.7 2 .7 3.8v28.4Q.7 34 2 34.7L19 18Z"/><path fill="#34d28d" d="M2 1.3Q3.3.4 5 1.4l19.3 11L18.6 18Z"/><path fill="#ffcc25" d="m18.5 18 5.7-5.7 6.4 3.6q2.7 2.1 0 4.2l-6.4 3.6Z"/><path fill="#ff4c61" d="M2 34.7q1.3.9 3-.1l19.3-11-5.7-5.7Z"/></svg>'
-
 
 def pasek(doc):
     doc = re.sub(r'<!-- ew-install:start -->.*?<!-- ew-install:end -->', '', doc, flags=re.S)
@@ -85,23 +82,6 @@ def pasek(doc):
     assert doc.count(marker) == 1
     return doc.replace(marker, marker + '<!-- ew-install:start -->' + linki + '<!-- ew-install:end -->', 1).replace(
         '</head>', MENU_CSS + '</head>', 1)
-
-
-def sekcja_aplikacji():
-    def sklep(platforma, znak, sklep, en):
-        return (f'<a href="/app/?z=ek&amp;p={platforma}">{znak}<span>'
-                f'<small><span data-l="pl">Pobierz z</span><span data-l="en">{en}</span></small>{sklep}</span></a>')
-
-    return ('<!-- ew-app:start --><section class="wrap ew-pocket" id="aplikacja" aria-labelledby="ew-app-title">'
-            '<img class="ew-pocket-icon" src="/ew/app-ikona.webp" width="112" height="112" alt="">'
-            '<div><h2 id="ew-app-title">'
-            '<a data-l="pl" href="/app/?z=ek&amp;lang=pl">EDEK World <span>na telefon</span></a>'
-            '<a data-l="en" href="/app/?z=ek&amp;lang=en">EDEK World <span>on mobile</span></a></h2>'
-            '<p data-l="pl">Graj z Edkiem za darmo, nawet bez internetu. Bez reklam i zakupów w aplikacji.</p>'
-            '<p data-l="en">Play with Edek for free, even offline. No ads or in-app purchases.</p></div>'
-            '<div class="ew-stores">' + sklep('ios', APPLE, 'App Store', 'Download on the')
-            + sklep('android', GOOGLE, 'Google Play', 'Get it on')
-            + '</div></section><!-- ew-app:end -->')
 
 
 # strony stałe: (plik, język, źródło, dwujęzyczna, (wzorzec, przed/po))
@@ -153,6 +133,8 @@ TEKSTY = {
 
 
 def main():
+    import sklep
+
     zmienione = set()
     # 1. teksty
     for p, pary in TEKSTY.items():
@@ -166,12 +148,13 @@ def main():
     for p, l, z, dw, (wz, gdzie) in STRONY:
         f = os.path.join(R, p); doc = bez_bloku(open(f, encoding='utf-8').read())
         assert doc.count(wz) >= 1, (p, wz)
-        b = sekcja_aplikacji() if p in ("index.html", "en/index.html") else blok(l, z, dw)
+        b = blok(l, z, dw)
         doc = doc.replace(wz, b + wz, 1) if gdzie == 'przed' else doc.replace(wz, wz + b, 1)
         stale[p] = glowa(doc, l)
     for p in MENU:
         doc = stale[p] if p in stale else open(os.path.join(R, p), encoding="utf-8").read()
-        stale[p] = pasek(doc)
+        doc = pasek(doc)
+        stale[p] = sklep.wstaw(doc, p) if p in sklep.STRONY else doc
     for p, doc in stale.items():
         f = os.path.join(R, p)
         if open(f, encoding='utf-8').read() != doc:

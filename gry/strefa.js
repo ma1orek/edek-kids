@@ -48,12 +48,39 @@
   quick.append(shortcut)
  }
  zone.append(quick)
- function toFilters(){
-  row.scrollIntoView({block:'start',behavior:'instant'})
-  row.querySelector('[aria-current]')?.focus({preventScroll:true})
- }
- quick.querySelector('button').onclick=toFilters
+ // Na mniejszych ekranach obie grupy filtrów mieszczą się pod jednym przyciskiem.
  let frame=0
+ const modes=row.querySelector('.zone-nav'), genres=row.querySelector('.zone-genres')
+ const compact=matchMedia('(max-width:1159px), (max-height:790px)')
+ const toggle=quick.querySelector('button').cloneNode(true)
+ toggle.className='ew-filters'
+ modes.id='ew-modes'
+ genres.id='ew-genres'
+ modes.before(toggle)
+ function showFilters(open){
+  toggle.setAttribute('aria-controls',compact.matches?'ew-modes ew-genres':'ew-genres')
+  toggle.setAttribute('aria-expanded',String(open))
+  modes.hidden=compact.matches&&!open
+  genres.hidden=!open
+  checkPosition()
+ }
+ toggle.onclick=()=>showFilters(genres.hidden)
+ compact.addEventListener('change',()=>showFilters(!genres.hidden))
+ row.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!genres.hidden&&!e.target.closest('.ek-game-search')){
+   showFilters(false)
+   toggle.focus()
+  }
+ })
+ function toFilters(reveal=true){
+  if(reveal)showFilters(true)
+  row.scrollIntoView({block:'start',behavior:'instant'})
+  const active=row.querySelector('[aria-current]')
+  const target=active?.getClientRects().length?active:toggle
+  target.focus({preventScroll:true})
+ }
+ quick.querySelector('button').onclick=()=>toFilters()
+ showFilters(false)
  function checkPosition(){
   if(frame)return
   frame=requestAnimationFrame(()=>{
@@ -67,7 +94,7 @@
   const link=e.target.closest('.zone-hero-actions a[href^="#"],.zone-quick a')
   if(link&&link.hash===location.hash&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
    e.preventDefault()
-   toFilters()
+   toFilters(false)
   }
  })
  // Pasek pod filtrami: ile gier widać i jak wrócić do wszystkich.
@@ -78,6 +105,9 @@
  status.innerHTML='<p><span data-l="pl">Pokazujemy <b class="zone-shown"></b> z <b class="zone-total"></b> gier</span><span data-l="en" lang="en">Showing <b class="zone-shown"></b> of <b class="zone-total"></b> games</span></p>'+
   '<a href="#gry" class="zone-all"><svg class="gi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg><span data-l="pl">Pokaż wszystkie</span><span data-l="en" lang="en">Show all</span></a>'
  for(const el of status.querySelectorAll('.zone-total'))el.textContent=String(cards.length)
+ const activeLabel=document.createElement('b')
+ activeLabel.className='ew-active-filter'
+ status.querySelector('p').prepend(activeLabel)
  row.append(status)
  let current='gry', search
  import('/js/szukaj.js?v=1').then(({gameSearch})=>{
@@ -106,6 +136,12 @@
    if(ranks||card.hidden)card.querySelector('video')?.pause()
   }
   const label=key==='gry'?original:selected
+  if(key!==current&&compact.matches&&!genres.hidden){
+   if(document.activeElement?.closest('[data-category]'))toggle.focus({preventScroll:true})
+   showFilters(false)
+  }
+  activeLabel.hidden=key==='gry'
+  if(!activeLabel.hidden)activeLabel.replaceChildren(...Array.from(label.querySelectorAll(':scope > [data-l]'),el=>el.cloneNode(true)))
   const shown=cards.filter(card=>!card.hidden).length
   for(const el of status.querySelectorAll('.zone-shown'))el.textContent=String(shown)
   status.hidden=key==='gry'&&!search?.active()

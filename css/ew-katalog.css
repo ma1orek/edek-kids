@@ -1,0 +1,298 @@
+/* Aplikacje dzielą jeden rząd. Po rozwinięciu lista zajmuje całą szerokość. */
+.ew-mobile{
+ --em-navy:#11265c;--em-blue:#4232b8;--em-size:56px;--em-more:350px;
+ background:#fff9ea;color:var(--em-navy);text-align:left;
+ border-block:1px solid #e6d9b8;padding:12px 0 13px;
+ font:800 15px/1.26 Nunito,Arial,sans-serif
+}
+.ew-mobile .em-row{
+ display:grid;grid-template-columns:minmax(0,1fr) var(--em-more);align-items:start;
+ width:min(92%,1160px);margin:0 auto
+}
+.ew-mobile a{color:inherit;text-decoration:none}
+.ew-mobile :is(a,summary):focus-visible{outline:3px solid #1372e2;outline-offset:3px}
+.ew-mobile .em-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.em-app{
+ grid-area:1/1;z-index:1;display:flex;align-items:center;justify-content:space-between;
+ min-height:var(--em-size);gap:14px;padding-right:clamp(16px,3.6vw,52px)
+}
+#ew-app-title{margin:0;display:block;font:inherit;letter-spacing:normal;color:inherit}
+#ew-app-title a{display:flex;align-items:center;min-height:var(--em-size);gap:15px}
+#ew-app-title img{flex:none;width:var(--em-size);height:var(--em-size);border-radius:24%;transform:rotate(-5deg);box-shadow:0 3px 0 #11164d}
+#ew-app-title b,.ew-sklep summary{font:400 clamp(21px,1.9vw,27px)/1.07 var(--font);letter-spacing:-.012em}
+#ew-app-title em{font-style:normal;color:var(--em-blue)}
+#ew-app-title :is(small,strong),.ew-sklep summary small{display:block;font:800 13.5px/1.2 Nunito,Arial,sans-serif;color:#414b6d;margin-top:3px;letter-spacing:normal}
+#ew-app-title strong{display:none}
+#ew-app-title a:hover b{text-decoration:underline;text-underline-offset:3px}
+.em-stores{display:flex;gap:10px}
+.em-stores a{
+ display:flex;align-items:center;justify-content:center;gap:8px;
+ font:400 18px/1 var(--font);letter-spacing:.01em;color:white;background:#0d1432;
+ padding:6px 12px 7px;border-radius:13px;box-shadow:0 2px 0 #00031b;
+ min-height:46px;white-space:nowrap
+}
+.em-stores svg{width:21px;height:24px;flex:none}
+.em-stores small{display:block;font:800 10.5px/1.1 Nunito,Arial,sans-serif;color:#fff;margin-bottom:1px}
+.em-stores a:hover{background:#26398c}
+.ew-mobile .ew-sklep{grid-area:1/1/2/-1;min-width:0;margin:0;padding:0;border:none}
+.ew-sklep summary{
+ list-style:none;display:flex;align-items:center;justify-content:space-evenly;cursor:pointer;color:var(--em-navy);
+ gap:10px;padding-left:clamp(14px,2vw,30px);margin-left:auto;border-left:1px solid #d5caa9;
+ width:var(--em-more);min-height:var(--em-size);font-size:21px;box-sizing:border-box
+}
+.ew-sklep[open] summary{color:var(--em-blue)}
+.ew-sklep summary::-webkit-details-marker{display:none}
+.em-icons{display:flex;padding-left:2px;flex:none}
+.em-icons img{display:block;width:39px;height:39px;margin-left:-11px;box-sizing:border-box;border:2px solid #fff9ea;border-radius:29%;box-shadow:0 2px 3px #16225235}
+.em-icons img:first-child{margin-left:0;transform:rotate(-8deg)}
+.em-icons img:last-child{transform:rotate(7deg)}
+.ew-sklep summary .em-arr{width:34px;height:34px;padding:7px;box-sizing:border-box;border-radius:50%;background:#e8e4ff;color:var(--em-blue);transform:rotate(90deg);flex:none}
+.ew-sklep[open] summary .em-arr{transform:rotate(-90deg)}
+.ew-sklep summary:is(:hover,:focus-visible) .em-arr,.ew-sklep[open] summary .em-arr{background:var(--em-blue);color:white}
+.ew-sklep .em-drawer{padding:18px 0 4px;margin-top:15px;border-top:1px solid #e3d7b6}
+.em-download{display:none}
+.em-head{display:flex;align-items:baseline;gap:5px 16px;flex-wrap:wrap;margin-bottom:12px}
+.em-head h2{margin:0;font:400 clamp(22px,2vw,27px)/1.1 var(--font);color:var(--em-navy);letter-spacing:normal}
+.em-head p{margin:0;color:#404b6c;font:800 14px/1.3 Nunito,Arial,sans-serif}
+.ew-sklep ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:0;margin:0;list-style:none;max-width:none;line-height:1.26}
+.ew-sklep li{display:flex;min-width:0}
+.ew-sklep li a{
+ display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1fr auto;
+ width:100%;gap:12px;padding:13px;border-radius:20px;color:white;
+ background:linear-gradient(125deg,#203f98,#432c9b);box-shadow:0 3px 0 #1d2060
+}
+.ew-sklep li a:hover{background:linear-gradient(120deg,#1c59c5,#5536c9)}
+.ew-sklep li img{width:54px;height:54px;display:block;border-radius:25%;border:2px solid white;box-sizing:border-box}
+.em-game b{display:block;font:400 20px/1.12 var(--font)}
+.em-game small{display:block;font:800 13px/1.3 Nunito,Arial,sans-serif;color:#edf2ff;margin-top:5px}
+.em-buy{grid-column:1/-1;display:flex;align-items:center;gap:5px;font:400 16px/1 var(--font)}
+.em-buy strong{font:900 12px/1.2 Nunito,Arial,sans-serif;color:#ffea71;margin-right:auto}
+.em-buy svg{width:1em;height:1em;flex:none}
+.em-buy .em-arr{width:.9em}
+html[lang=pl] .ew-mobile [data-l=en],html[lang=en] .ew-mobile [data-l=pl]{display:none}
+@media(max-width:1110px){
+ .ew-mobile{--em-more:312px;--em-size:50px}
+ .em-app{padding-right:14px}
+ .em-icons img{width:34px;height:34px}
+ .ew-sklep summary{padding-left:16px;font-size:19px}
+ .ew-sklep ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #ew-app-title a{gap:10px}
+ #ew-app-title small,.ew-sklep summary small{font-size:13px}
+}
+@media(max-width:980px){
+ .ew-mobile{--em-more:210px}
+ .ew-sklep summary small,.ew-sklep summary .em-icons{display:none}
+ .ew-sklep summary{justify-content:center;gap:12px}
+ #ew-app-title em{display:none}
+ .em-stores{gap:7px}
+ .em-stores a{padding:5px 10px 6px}
+}
+@media(max-width:825px){
+ .ew-mobile{--em-more:162px}
+ .em-app{padding-right:10px;gap:6px}
+ #ew-app-title small{display:none}
+ #ew-app-title strong{display:block;font-size:13px}
+ .ew-sklep summary{padding-left:10px;gap:6px}
+}
+@media(max-width:700px){
+ .ew-mobile{--em-size:46px;--em-more:205px;padding:9px 0 10px}
+ .em-app .em-stores{display:none}
+ .ew-sklep summary{font-size:17px}
+ .ew-sklep summary .em-icons{display:flex}
+ .em-icons img{width:29px;height:29px;margin-left:-10px}
+ .ew-sklep summary .em-arr{width:26px;height:26px;padding:5px}
+ .em-download{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:18px}
+ .em-download>b{font:400 20px/1.1 var(--font)}
+ .em-download .em-stores{flex:auto}
+ .em-download a{flex:auto}
+ .ew-sklep .em-drawer{padding-top:12px;margin-top:10px}
+ .ew-sklep ul{grid-template-columns:1fr;gap:10px}
+ .ew-sklep li a{gap:8px 12px;padding:12px;border-radius:17px}
+}
+@media(max-width:455px){
+ .ew-mobile{--em-more:134px;--em-size:43px}
+ .ew-sklep summary{display:grid;grid-template-columns:auto 26px;grid-template-rows:auto auto;gap:2px 8px;padding-left:9px;text-align:center;font-size:15px}
+ .ew-sklep summary .em-icons{justify-content:center;padding:0}
+ .em-icons img{width:24px;height:24px;margin-left:-5px;border-width:1px}
+ .ew-sklep summary .em-arr{grid-column:2;grid-row:1/3}
+ #ew-app-title a{gap:9px}
+ #ew-app-title b{font-size:20px}
+ #ew-app-title strong{font-size:12px;color:var(--em-blue)}
+}
+@media(max-width:355px){
+ .ew-mobile{--em-more:118px;--em-size:40px}
+ #ew-app-title a{gap:7px}
+ #ew-app-title b{font-size:17px}
+ #ew-app-title strong{font-size:12px}
+ .ew-sklep summary{font-size:14px;gap:1px 5px;padding-left:4px}
+ .em-icons img{width:22px;height:22px}
+ .em-stores a{font-size:16px;padding-inline:5px;gap:5px}
+ .em-stores svg{width:17px}
+}
+
+/* Wejście do katalogu. Układ konta i pokoju zostawia miejsce na pierwsze gry. */
+.games.collection .ew-stage{height:clamp(152px,12.7vw,209px);max-width:1160px}
+.games.collection .ew-stage .ew-pick{width:17%;top:50%}
+.games.collection .ew-stage .ew-far{width:14%;top:42%}
+.games.collection .ew-stage .ew-2{left:16%}
+.games.collection .ew-stage .ew-3{right:16%}
+.games.collection .ew-sky .ew-actions{padding-bottom:15px}
+body.games.collection #gry.zone{padding-top:17px}
+body.games.collection #gry.zone .zone-row{gap:10px 14px!important;margin-bottom:12px!important}
+body.games.collection #gry .zone-title h2{font-size:clamp(26px,2.7vw,42px)}
+body.games.collection #gry .zone-nav,body.games.collection #gry .zone-genres{
+ display:flex;flex-flow:row wrap;flex-basis:100%;min-width:0;gap:8px;overflow:visible;padding:0
+}
+body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres)[hidden]{display:none}
+body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres) a{min-height:44px}
+body.games.collection #gry.zone .zone-row .ek-game-search{max-width:430px;flex:1 1 152px;margin-left:auto;height:46px;padding-block:0}
+#gry .zone-row .ew-filters{
+ display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+ font:400 18px/1.1 var(--font);border-radius:25px;padding:8px 17px;color:#11265c;
+ background:#ffdf49;border:2px solid #fff4bb;min-height:46px
+}
+#gry .zone-row .ew-filters svg{width:20px;height:20px}
+#gry .zone-row .ew-filters::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-left:2px}
+#gry .zone-row .ew-filters[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+#gry .zone-row .ew-filters:hover{background:#ffef83}
+#gry .zone-row .ew-filters:focus-visible{outline:3px solid white;outline-offset:3px}
+#gry.zone .zone-status .ew-active-filter{color:#ffdf49}
+#gry.zone .zone-status .ew-active-filter::after{content:" · ";color:white}
+body.games.collection #gry .zone-nav a{font-size:clamp(16px,1.15vw,19px)}
+body.games.collection #gry .zone-genres a{font-size:clamp(15px,1.1vw,18px);padding:6px 13px}
+#gry .ew-play-tools{
+ display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+ gap:8px 14px;margin:0 0 17px;padding:8px 12px;border-radius:20px;
+ background:#081d5e80;border:1px solid #88beff61
+}
+#gry .ew-play-tools .ew-player-bar,#gry .ew-play-tools .room-invite{
+ align-items:center;gap:12px;background:none;border:0;border-radius:0;
+ box-shadow:none;overflow:visible;margin:0;padding:0;min-width:0
+}
+#gry .ew-play-tools .ew-player-bar,#gry:not(.show-ranks) .ew-play-tools .room-invite{display:flex}
+#gry .ew-play-tools .ew-player-icon{width:42px;height:42px;border-width:2px}
+#gry .ew-play-tools .ew-player-intro{flex:none}
+#gry .ew-play-tools .ew-player-intro b,#gry .ew-play-tools .room-pitch h2{font:400 19px/1.1 var(--font);margin:0;letter-spacing:normal;color:#fff}
+#gry .ew-play-tools .ew-player-msg,#gry .ew-play-tools .room-pitch p,#gry .ew-play-tools .room-eyebrow{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0}
+#gry .ew-play-tools .room-invite::before,#gry .ew-play-tools .room-art{display:none}
+#gry .ew-play-tools :is(.ew-player-links,.room-actions){display:flex;gap:8px;align-items:center;flex-wrap:nowrap}
+#gry .ew-play-tools :is(.ew-player-links a,.room-actions>*,.discovery a,.discovery button){
+ font:400 17px/1.05 var(--font);min-height:44px;white-space:nowrap;
+ padding:7px 15px;gap:6px;box-shadow:none;border-radius:15px;
+}
+#gry .ew-play-tools :is(.ew-player-links a,.room-actions a,.discovery button,.discovery a){color:#fff;background:#1a3b87;border:1px solid #8aaff4}
+#gry .ew-play-tools :is(.ew-player-links a,.room-actions a,.discovery button,.discovery a):hover{background:#315ab4}
+#gry .ew-play-tools .room-actions button{background:#8ff6e7;color:#102659}
+#gry .ew-play-tools .room-actions button:hover{background:#c2fff5}
+#gry .ew-play-tools .discovery{margin:0;gap:6px;min-width:0}
+#gry .ew-play-tools :focus-visible{outline:3px solid #ffda35;outline-offset:2px}
+#gry .ew-play-tools #last-game{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+#gry .ew-play-tools #last-game b{font:800 14px/1.15 Nunito,Arial,sans-serif}
+@media(max-width:1260px){
+ #gry .ew-play-tools .room-pitch{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ #gry .ew-play-tools{column-gap:9px}
+ #gry .ew-play-tools :is(.ew-player-links a,.room-actions>*,.discovery button,.discovery a){padding-inline:11px}
+}
+@media(max-width:1060px){
+ #gry .ew-play-tools .ew-player-intro{position:absolute;width:1px;clip-path:inset(50%);overflow:hidden}
+}
+@media(max-width:850px){
+ .games.collection .ew-stage{height:clamp(128px,20vw,160px)}
+ .games.collection .ew-stage .ew-pick{width:20%}
+ .games.collection .ew-stage .ew-far{width:16%}
+ .games.collection .ew-stage .ew-2{left:12%}
+ .games.collection .ew-stage .ew-3{right:12%}
+ #gry .ew-play-tools :is(.ew-player-links a,.room-actions>*,.discovery button){font-size:16px;padding-inline:10px;flex:auto}
+ #gry .ew-play-tools .ew-player-bar{gap:7px}
+ body.games.collection #gry .zone-nav a{padding:6px 12px}
+ body.games.collection #gry .zone-genres a{padding-inline:12px}
+}
+@media(max-width:760px){
+ .games.collection .ew-stage .ew-pick{width:min(25%,154px)}
+ .games.collection .ew-stage .ew-2{left:4%}
+ .games.collection .ew-stage .ew-3{right:4%}
+ #gry .ew-play-tools{display:grid;grid-template-columns:1fr auto;gap:7px;padding:8px;margin-bottom:12px;border-radius:18px}
+ #gry .ew-play-tools .ew-player-bar{grid-column:1/-1}
+ #gry .ew-play-tools :is(.ew-player-links,.room-actions){flex:1;gap:7px}
+ #gry .ew-play-tools .ew-player-icon{height:40px;width:40px}
+ #gry .ew-play-tools .ew-player-intro{position:static;width:auto;height:auto;clip-path:none;overflow:visible}
+ #gry:not(.show-ranks) .ew-play-tools .discovery{display:contents}
+ #gry .ew-play-tools #last-game{grid-column:1/-1}
+ #gry .ew-play-tools :is(.ew-player-links a,.room-actions>*,.discovery button){font-size:15px;border-radius:13px;padding:5px 8px}
+ #gry .ew-play-tools #mix-games{min-width:44px;justify-content:center}
+ #gry .ew-play-tools #mix-games span{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden;white-space:nowrap}
+ body.games.collection #gry.zone{padding-top:12px}
+ body.games.collection #gry.zone .zone-row{gap:8px!important;margin-bottom:10px!important}
+ body.games.collection #gry .zone-title{flex-wrap:nowrap}
+ body.games.collection #gry .zone-title h2{width:auto;flex:1;font-size:clamp(20px,5.5vw,25px)}
+ body.games.collection #gry .zone-title :is(button.ew-switch,.zone-how){flex:none;width:auto;margin:0;min-height:44px}
+ body.games.collection #gry .zone-nav b{font-size:12px}
+ body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres) a{flex:auto;flex-direction:row;gap:5px;font-size:15px;white-space:normal;line-height:1.13;text-align:center;padding:6px 11px}
+ body.games.collection #gry.zone .zone-row .ek-game-search{flex:1 1 112px;margin-left:0;max-width:none;height:44px;padding-left:12px;gap:6px}
+ body.games.collection #gry .ek-game-search input{font-size:16px}
+ #gry .zone-row .ew-filters{font-size:16px;gap:6px;min-height:44px;padding:6px 13px}
+ #gry .zone-row .ew-filters svg{width:18px;height:18px}
+}
+@media(max-width:550px){
+ .games.collection .ew-stage{height:clamp(110px,31vw,150px)}
+ .games.collection .ew-stage .ew-pick{width:24%}
+ .games.collection .ew-sky .ew-actions{gap:8px;padding-bottom:12px}
+ .games.collection .ew-sky .ew-actions :is(.cta,button#watch-games){min-height:44px}
+ #gry .ew-play-tools .ew-player-intro{position:absolute;width:1px;clip-path:inset(50%);overflow:hidden}
+ body.games.collection #gry .zone-title :is(button.ew-switch,.zone-how){font-size:14px;padding:4px 8px}
+}
+@media(max-width:379px){
+ body.games.collection #gry .zone-title .ew-switch span{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}
+ body.games.collection #gry .zone-title .ew-switch svg{display:block;width:20px;height:20px}
+ body.games.collection #gry .zone-title button.ew-switch{min-width:44px}
+}
+@media(min-width:761px) and (max-width:970px){
+ body.games.collection #gry.zone .zone-row .ek-game-search{flex:1 1 142px;max-width:none}
+}
+@media(max-width:550px){
+ body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres){gap:7px;display:grid;grid-template-columns:1fr 1fr}
+ body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres) a{padding:7px 4px;min-width:0;border-radius:16px}
+ body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres) a .gi{width:17px;height:17px;flex:none}
+ body.games.collection #gry.zone .zone-row :is(.zone-nav,.zone-genres) a:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-height:790px) and (min-width:971px){
+ .games.collection .ew-stage{height:clamp(145px,20vh,163px);max-width:1000px}
+ .games.collection .ew-sky .ew-actions{padding-bottom:12px}
+ .games.collection .ew-mobile{padding:9px 0 11px;--em-size:50px}
+}
+
+/* Niski ekran. Zostaw czytelne cele dotykowe, skróć tło i pasek zwiastuna. */
+@media(max-height:710px) and (max-width:760px), (max-height:510px){
+ .games.collection .mast:not(.open) .wrap{height:60px}
+ .games.collection .mast .brand{max-width:80px}
+ .games.collection .ew-stage{height:clamp(78px,14vh,98px);max-width:420px}
+ .games.collection .ew-stage .ew-pick{width:22%;aspect-ratio:1.55}
+ .games.collection .ew-stage .ew-far{display:none}
+ .games.collection .ew-sky .ew-actions{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px 44px;
+  max-width:490px;padding:4px 8px 10px;gap:6px
+ }
+ .games.collection .ew-sky .ew-actions :is(.cta,#watch-games){font-size:14px;padding:4px 2px;min-height:44px;min-width:0;width:100%}
+ .games.collection .ew-sky .ew-actions :is(#ew-online-open,.zone-go) svg{display:none}
+ .games.collection .ew-sky .ew-actions :is([href="#rankingi"],#watch-games) span{
+  position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px
+ }
+ .games.collection .ew-sky .ew-actions :is([href="#rankingi"],#watch-games) svg{display:block;width:19px;height:19px}
+ .games.collection .ew-mobile{padding:7px 0}
+ .games.collection .ew-mobile .em-app,.games.collection .ew-mobile summary,.games.collection #ew-app-title a{min-height:44px}
+}
+@media(min-width:540px) and (max-height:510px){
+ .games.collection .ew-sky{display:flex;align-items:center;justify-content:center}
+ .games.collection .ew-stage{width:31%;height:72px;margin:0}
+ .games.collection .ew-sky .ew-actions{flex:1;margin:0}
+ .games.collection .ew-mobile{--em-size:42px;padding:5px 0}
+ body.games.collection #gry.zone .zone-row{gap:6px!important}
+ body.games.collection #gry.zone .zone-title{flex:auto;width:auto;justify-content:flex-start;gap:7px}
+ body.games.collection #gry.zone .zone-title button.ew-switch{margin-left:auto}
+ body.games.collection #gry.zone .zone-title h2{flex:none;font-size:20px}
+ body.games.collection #gry.zone .zone-title :is(button.ew-switch,.zone-how){font-size:14px;min-width:42px;justify-content:center;padding:5px}
+ body.games.collection #gry.zone .zone-title :is(button.ew-switch,.zone-how) span{position:absolute;width:1px;overflow:hidden;clip-path:inset(50%)}
+ body.games.collection #gry.zone .zone-title :is(button.ew-switch,.zone-how) svg{display:block;width:20px;height:20px}
+ body.games.collection #gry.zone .zone-row .ek-game-search{max-width:320px}
+ #gry .zone-row .ew-filters{font-size:15px;padding-inline:9px;gap:5px}
+}
